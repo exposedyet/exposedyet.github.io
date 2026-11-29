@@ -1,8 +1,8 @@
 /* ExposedYet service worker: network first (always fresh when online), cached copy when offline. Same-origin only. */
-const CACHE = "exposedyet-v8";
+const CACHE = "exposedyet-v9";
 const CORE = ["./", "index.html", "passwords.html", "link-checker.html", "phishing.html", "footprint.html", "checklist.html", "glossary.html", "about.html", "privacy.html", "404.html",
-  "assets/css/style.css?v=8", "assets/js/common.js?v=8", "assets/js/passwords.js?v=8", "assets/js/wordlist.js?v=8", "assets/js/linkcheck.js?v=8", "assets/js/scamtools.js?v=8",
-  "assets/js/phishing.js?v=8", "assets/js/checklist.js?v=8", "assets/js/footprint.js?v=8", "assets/js/glossary.js?v=8", "assets/js/home.js?v=8", "scams.html", "assets/js/scams.js?v=8", "assets/js/scam-alerts.js?v=8", "favicon.svg", "icon-192.png", "assets/js/i18n-it.js?v=8", "it/", "it/index.html", "it/passwords.html", "it/link-checker.html", "it/phishing.html", "it/scams.html", "it/footprint.html", "it/checklist.html", "it/glossary.html", "it/about.html", "it/privacy.html"];
+  "assets/css/style.css?v=9", "assets/js/common.js?v=9", "assets/js/passwords.js?v=9", "assets/js/wordlist.js?v=9", "assets/js/linkcheck.js?v=9", "assets/js/scamtools.js?v=9",
+  "assets/js/phishing.js?v=9", "assets/js/checklist.js?v=9", "assets/js/footprint.js?v=9", "assets/js/glossary.js?v=9", "assets/js/home.js?v=9", "scams.html", "assets/js/scams.js?v=9", "assets/js/scam-alerts.js?v=9", "favicon.svg", "icon-192.png", "assets/js/i18n-it.js?v=9", "it/", "it/index.html", "it/passwords.html", "it/link-checker.html", "it/phishing.html", "it/scams.html", "it/footprint.html", "it/checklist.html", "it/glossary.html", "it/about.html", "it/privacy.html"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).catch(() => {}).then(() => self.skipWaiting()));
 });

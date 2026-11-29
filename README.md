@@ -1,6 +1,6 @@
 # ExposedYet?
 
-Free cybersecurity tools and plain English guides. A fully static website: no server, no database, no cost to host. Live at https://exposedyet.github.io
+Free cybersecurity tools and plain English guides. A fully static website: no server, no database, no cost to host. Live at https://exposedyet.com
 
 ## Pages
 - `index.html`: live scan of what websites see (IP, map, provider, hostname, VPN hint, WebRTC leak, blocker check, device details), privacy exposure score with fixes, browser fingerprint demo, FAQ

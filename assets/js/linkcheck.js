@@ -15,7 +15,7 @@
   const BAD_TLDS = new Set("zip mov xyz top tk ml ga cf gq click country work rest icu cam buzz monster cyou sbs bond quest lol cfd autos boats mom online site website space fun link fit loan win bid racing review stream download party date faith accountant cricket science men gdn kim support help".split(" "));
   const KEYWORDS = ["login", "log-in", "signin", "sign-in", "verify", "verification", "secure", "security", "account", "update", "confirm", "banking", "wallet", "password", "unlock", "suspend", "billing", "invoice", "refund", "helpdesk", "recover", "webscr", "validate", "authenticate", "reactivate", "claim", "prize", "gift", "bonus", "redeliver", "parcel", "customs", "toll", "unpaid", "overdue", "penalty", "accedi", "accesso", "verifica", "conferma", "aggiorna", "sblocca", "rimborso", "pagamento", "pacco", "consegna", "sicurezza", "conto", "multa", "pedaggio", "giacenza"];
   const GOV_RE = /(^|\.)(gov|mil)$|\.(gov|gob|gouv|govt|go|gv)\.[a-z]{2}$|(^|\.)gc\.ca$|(^|\.)(nhs\.uk|nhs\.net|police\.uk)$/;
-  const OWN_HOSTS = ["exposedyet.github.io"];
+  const OWN_HOSTS = ["exposedyet.com", "www.exposedyet.com", "exposedyet.github.io"];
   // brand -> official registrable domains. any:true means brand.<any country tld> is official
   const BRANDS = {
     paypal: { name: "PayPal", d: ["paypal.com", "paypal.me", "paypalobjects.com"], any: true },

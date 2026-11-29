@@ -14,7 +14,7 @@ It does four things:
 import glob, html, json, os, re, sys, unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE = "https://exposedyet.github.io/"
+BASE = "https://exposedyet.com/"
 PAGES = ["index.html", "passwords.html", "link-checker.html", "phishing.html", "scams.html", "footprint.html",
          "checklist.html", "glossary.html", "about.html", "privacy.html", "404.html"]
 CSP = ("default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
