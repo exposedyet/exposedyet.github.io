@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://exposedyet.github.io/sitemap.xml

@@ -43,31 +43,44 @@
     { kind: "sms", from: "HMRC", body: "HMRC: You are eligible for a tax refund of £326.18. Claim before midnight at hmrc-refund-gov.uk.claim-now.info", scam: true,
       why: "The real domain is claim-now.info. HMRC never texts about refunds with links. Government sites in the UK end in .gov.uk with nothing after it." },
   ];
+  Q.push(
+    { kind: "sms", from: "myGov", body: "myGov: Your account has been suspended due to unusual sign in activity. Restore access within 12 hours: mygov-au-verify.com", scam: true,
+      why: "The real myGov site is my.gov.au, and Services Australia says it never sends links in texts or emails asking you to log in. The urgency and the fake domain give it away." },
+    { kind: "email", from: "Australian Taxation Office", subject: "Your notice of assessment is ready", body: "Your notice of assessment is now available. To view it, log in to ATO online services through your myGov account. For your security, this message does not contain any links.", scam: false,
+      why: "No link, no attachment, no payment request: it simply tells you to log in yourself. That is exactly how genuine government notifications work. Still, always type my.gov.au yourself." }
+  );
+  let deck = [];
+  function shuffle(a) { const b = a.slice(); for (let k = b.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); [b[k], b[j]] = [b[j], b[k]]; } return b; }
+  function newDeck() {
+    // keep a healthy mix of scams and legit messages
+    const scams = shuffle(Q.filter((q) => q.scam)), legit = shuffle(Q.filter((q) => !q.scam));
+    deck = shuffle(scams.slice(0, 7).concat(legit.slice(0, 3)));
+  }
   const KIND = { email: ["mail", "Email"], sms: ["message", "Text message"], call: ["phoneCall", "Phone call"], chat: ["message", "WhatsApp"], qr: ["qr", "QR code"] };
 
   let i = 0, answers = [];
   function render() {
     const box = $("quiz-card");
-    const prog = '<div class="quiz-progress">' + Q.map((_, k) => '<i class="' + (k < answers.length ? (answers[k] ? "done-ok" : "done-bad") : k === i ? "cur" : "") + '"></i>').join("") + "</div>";
-    if (i >= Q.length) {
+    const prog = '<div class="quiz-progress">' + deck.map((_, k) => '<i class="' + (k < answers.length ? (answers[k] ? "done-ok" : "done-bad") : k === i ? "cur" : "") + '"></i>').join("") + "</div>";
+    if (i >= deck.length) {
       const score = answers.filter(Boolean).length;
-      const pct = score / Q.length;
+      const pct = score / deck.length;
       const color = pct >= 0.9 ? "var(--green)" : pct >= 0.6 ? "var(--amber)" : "var(--red)";
       const title = pct === 1 ? "Perfect! Scammers will hate you" : pct >= 0.8 ? "Great instincts" : pct >= 0.6 ? "Not bad, but careful" : "Scammers would get you";
-      box.innerHTML = prog + '<div class="center"><div class="score-big" style="color:' + color + '">' + score + "/" + Q.length + '</div><h3 style="margin-top:10px">' + title + '</h3><p class="muted">The golden rule: never trust the link, number or attachment in an unexpected message. Go to the official app or site yourself.</p>' +
+      box.innerHTML = prog + '<div class="center"><div class="score-big" style="color:' + color + '">' + score + "/" + deck.length + '</div><h3 style="margin-top:10px">' + title + '</h3><p class="muted">The golden rule: never trust the link, number or attachment in an unexpected message. Go to the official app or site yourself.</p>' +
         '<div class="hero-cta" style="justify-content:center"><button class="btn btn-primary" id="q-again">' + SS.icon("refresh") + 'Try again</button><button class="btn btn-ghost" id="q-share">' + SS.icon("users") + "Share with family</button></div></div>";
-      $("q-again").onclick = () => { i = 0; answers = []; render(); };
+      $("q-again").onclick = () => { i = 0; answers = []; newDeck(); render(); };
       $("q-share").onclick = async () => {
-        const data = { title: "Scam or legit quiz", text: "I scored " + score + "/" + Q.length + " on this scam spotting quiz. Can you beat me?", url: location.href.split("#")[0] + "#quiz" };
+        const data = { title: "Scam or legit quiz", text: "I scored " + score + "/" + deck.length + " on this scam spotting quiz. Can you beat me?", url: location.href.split("#")[0] + "#quiz" };
         if (navigator.share) { try { await navigator.share(data); } catch (e) {} } else SS.copyText(data.text + " " + data.url);
       };
       return;
     }
-    const q = Q[i];
+    const q = deck[i];
     const [ic, label] = KIND[q.kind];
     const isText = q.kind === "sms" || q.kind === "chat";
     box.innerHTML = prog +
-      '<div class="muted mono" style="font-size:13px;margin-bottom:10px">Question ' + (i + 1) + " of " + Q.length + "</div>" +
+      '<div class="muted mono" style="font-size:13px;margin-bottom:10px">Question ' + (i + 1) + " of " + deck.length + "</div>" +
       '<div class="msg' + (isText ? " sms" : "") + '"><div class="kind">' + SS.icon(ic) + label + "</div>" +
       '<div class="meta"><div><b>From:</b> ' + q.from + "</div>" + (q.subject ? "<div><b>Subject:</b> " + q.subject + "</div>" : "") + "</div>" +
       (isText ? '<div class="bubble">' + q.body + "</div>" : "<div>" + q.body + "</div>") + "</div>" +
@@ -76,18 +89,38 @@
     box.querySelectorAll("[data-a]").forEach((b) => b.addEventListener("click", () => answer(b.dataset.a === "1")));
   }
   function answer(saidScam) {
-    const q = Q[i];
+    const q = deck[i];
     const ok = saidScam === q.scam;
     answers.push(ok);
     $("q-actions").querySelectorAll("button").forEach((b) => { b.disabled = true; });
     $("q-res").innerHTML = '<div class="quiz-result alert ' + (ok ? "good" : "bad") + '">' + SS.icon(ok ? "checkCircle" : "xCircle") +
       "<div><h4>" + (ok ? "Correct! " : "Not quite. ") + "This is " + (q.scam ? "a scam" : "legit") + ".</h4><p>" + q.why + "</p></div></div>" +
-      '<div style="text-align:right;margin-top:14px"><button class="btn btn-primary" id="q-next">' + (i === Q.length - 1 ? "See my score" : "Next question") + SS.icon("arrow") + "</button></div>";
+      '<div style="text-align:right;margin-top:14px"><button class="btn btn-primary" id="q-next">' + (i === deck.length - 1 ? "See my score" : "Next question") + SS.icon("arrow") + "</button></div>";
     $("q-next").onclick = () => { i++; render(); $("quiz-card").scrollIntoView({ behavior: "smooth", block: "center" }); };
     // update the progress bar immediately
     const bars = $("quiz-card").querySelectorAll(".quiz-progress i");
     bars[i].className = ok ? "done-ok" : "done-bad";
   }
 
-  document.addEventListener("DOMContentLoaded", () => { initAnatomy(); render(); });
+  // ---------- where to report: pick country from the time zone ----------
+  function initReport() {
+    const seg = document.getElementById("report-seg");
+    if (!seg) return;
+    const tz = (Intl.DateTimeFormat().resolvedOptions().timeZone || "");
+    let c = "other";
+    if (/^Australia\//.test(tz)) c = "au";
+    else if (/^Europe\/(London|Belfast)$/.test(tz)) c = "uk";
+    else if (/^Pacific\/(Auckland|Chatham)$/.test(tz)) c = "nz";
+    else if (/^America\/(Toronto|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Montreal|Moncton|Whitehorse|Yellowknife|Iqaluit)$/.test(tz)) c = "ca";
+    else if (/^America\/|^US\/|^Pacific\/Honolulu$/.test(tz)) c = "us";
+    const showC = (k, auto) => {
+      seg.querySelectorAll("button").forEach((b) => { b.classList.toggle("on", b.dataset.c === k); b.setAttribute("aria-selected", b.dataset.c === k ? "true" : "false"); });
+      document.querySelectorAll(".report-panel").forEach((p) => { p.hidden = p.dataset.c !== k; });
+      document.getElementById("report-hint").textContent = auto && k !== "other" ? "Chosen from your device's time zone. Tap another country if needed." : "";
+    };
+    seg.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => showC(b.dataset.c, false)));
+    showC(c, true);
+  }
+
+  document.addEventListener("DOMContentLoaded", () => { initAnatomy(); initReport(); newDeck(); render(); });
 })();

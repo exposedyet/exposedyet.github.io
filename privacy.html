@@ -3,13 +3,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy __T__amp; Disclaimer · ExposedYet</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Privacy &amp; Disclaimer · ExposedYet</title>
+  <meta name="description" content="The page you were looking for does not exist.">
   <meta name="theme-color" content="#050912">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <!-- seo -->
+  <link rel="canonical" href="https://exposedyet.github.io/privacy.html">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ExposedYet?">
+  <meta property="og:title" content="Privacy &amp; Disclaimer · ExposedYet">
+  <meta property="og:description" content="The page you were looking for does not exist.">
+  <meta property="og:url" content="https://exposedyet.github.io/privacy.html">
+  <meta property="og:image" content="https://exposedyet.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ExposedYet: see what websites know about you">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Privacy &amp; Disclaimer · ExposedYet">
+  <meta name="twitter:description" content="The page you were looking for does not exist.">
+  <meta name="twitter:image" content="https://exposedyet.github.io/og-image.png">
+  <!-- /seo -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=4">
+  <link rel="stylesheet" href="assets/css/style.css?v=5">
 </head>
 <body>
   <header id="site-header"></header>
@@ -27,20 +48,23 @@
         <div class="card"><h3>Third party services your browser talks to</h3><p class="muted">To make some tools work, your browser connects directly to these free services. They may see your IP address, as every website does:</p>
           <ul class="muted" style="padding-left:18px">
             <li><b>IP location</b> (home page): ipwho.is, with ipapi.co and geojs.io as backups.</li>
-            <li><b>Map tiles</b>: OpenStreetMap. <b>Country flags</b>: flagcdn.com.</li>
+            <li><b>Map</b>: OpenStreetMap tiles. <b>Country flags</b>: flagcdn.com.</li>
+            <li><b>Reverse DNS, link checks and email security checks</b>: Cloudflare DNS over HTTPS (cloudflare-dns.com) receives the domain or IP address being looked up. Domain age comes from rdap.org and the domain registries it points to.</li>
             <li><b>WebRTC leak test</b>: public STUN servers from Google and Cloudflare.</li>
             <li><b>Password breach check</b>: api.pwnedpasswords.com receives only the first 5 characters of a SHA-1 hash of your password (k-anonymity). Your password is never sent.</li>
-            <li><b>Link checker</b>: Cloudflare DNS over HTTPS and rdap.org receive the domain name you check, not the full link.</li>
+            <li><b>Company breach search</b>: the public breach list from haveibeenpwned.com, with company logos from logos.haveibeenpwned.com. Your searches stay in your browser.</li>
+            <li><b>Email header analyser</b>: only the sending server's IP address is sent to ipwho.is to show its country. The headers themselves are analysed in your browser.</li>
+            <li><b>Message checker, QR scanner, fingerprint demo and exposure score</b>: run entirely on your device. Camera images and photos are never uploaded.</li>
             <li><b>Fonts</b>: Google Fonts.</li>
           </ul>
         </div>
-        <div class="card"><h3>Saved on your device</h3><p class="muted">Your checklist ticks are saved in your browser's local storage so they are still there next time. Clear your browser data or press "Reset progress" to remove them.</p></div>
+        <div class="card"><h3>Saved on your device</h3><p class="muted">Your checklist ticks are saved in your browser's local storage so they are still there next time. Clear your browser data or press "Reset progress" to remove them. The site also saves a copy of its own pages on your device so the tools keep working offline. No personal data is included.</p></div>
         <div class="card"><h3>Disclaimer</h3><p class="muted">The information and tools on this site are for general education. No automated check can guarantee that a website, message or password is safe. Results such as "no obvious red flags" or crack time estimates are guides, not guarantees. If you have lost money or think an account is compromised, contact your bank, the service provider and your local police.</p></div>
         <div class="card"><h3>External links</h3><p class="muted">We link to services we believe are reputable. We are not affiliated with them and are not responsible for their content or privacy practices.</p></div>
       </div>
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="assets/js/common.js?v=4"></script>
+  <script src="assets/js/common.js?v=5"></script>
 </body>
 </html>

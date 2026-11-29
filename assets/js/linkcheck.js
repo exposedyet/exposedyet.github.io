@@ -13,7 +13,9 @@
     "wordpress.com mystrikingly.com jimdosite.com ipfs.io r2.dev s3.amazonaws.com translate.goog surge.sh fly.dev deno.dev myshopify.com").split(" "));
   const SHORTENERS = new Set("bit.ly tinyurl.com t.co goo.gl is.gd cutt.ly rebrand.ly ow.ly shorturl.at buff.ly rb.gy t.ly tiny.cc bl.ink s.id v.gd lnkd.in qrco.de shorturl.com short.io tiny.one".split(" "));
   const BAD_TLDS = new Set("zip mov xyz top tk ml ga cf gq click country work rest icu cam buzz monster cyou sbs bond quest lol cfd autos boats mom online site website space fun link fit loan win bid racing review stream download party date faith accountant cricket science men gdn kim support help".split(" "));
-  const KEYWORDS = ["login", "log-in", "signin", "sign-in", "verify", "verification", "secure", "security", "account", "update", "confirm", "banking", "wallet", "password", "unlock", "suspend", "billing", "invoice", "refund", "helpdesk", "recover", "webscr", "validate", "authenticate", "reactivate", "claim", "prize", "gift", "bonus", "redeliver", "parcel", "customs"];
+  const KEYWORDS = ["login", "log-in", "signin", "sign-in", "verify", "verification", "secure", "security", "account", "update", "confirm", "banking", "wallet", "password", "unlock", "suspend", "billing", "invoice", "refund", "helpdesk", "recover", "webscr", "validate", "authenticate", "reactivate", "claim", "prize", "gift", "bonus", "redeliver", "parcel", "customs", "toll", "unpaid", "overdue", "penalty"];
+  const GOV_RE = /(^|\.)(gov|mil)$|\.(gov|gob|gouv|govt|go|gv)\.[a-z]{2}$|(^|\.)gc\.ca$|(^|\.)(nhs\.uk|nhs\.net|police\.uk)$/;
+  const OWN_HOSTS = ["exposedyet.github.io"];
   // brand -> official registrable domains. any:true means brand.<any country tld> is official
   const BRANDS = {
     paypal: { name: "PayPal", d: ["paypal.com", "paypal.me", "paypalobjects.com"], any: true },
@@ -72,6 +74,23 @@
     walmart: { name: "Walmart", d: ["walmart.com"] },
     aliexpress: { name: "AliExpress", d: ["aliexpress.com"] },
     yahoo: { name: "Yahoo", d: ["yahoo.com"], any: true },
+    commbank: { name: "Commonwealth Bank", d: ["commbank.com.au", "commonwealthbank.com.au"] },
+    netbank: { name: "CommBank NetBank", d: ["commbank.com.au"] },
+    westpac: { name: "Westpac", d: ["westpac.com.au", "westpac.co.nz"] },
+    nab: { name: "NAB", d: ["nab.com.au"], short: true },
+    anz: { name: "ANZ", d: ["anz.com", "anz.com.au", "anz.co.nz"], short: true },
+    stgeorge: { name: "St.George Bank", d: ["stgeorge.com.au"] },
+    auspost: { name: "Australia Post", d: ["auspost.com.au"] },
+    australiapost: { name: "Australia Post", d: ["auspost.com.au"] },
+    mygov: { name: "myGov", d: ["my.gov.au"] },
+    medicare: { name: "Medicare", d: ["servicesaustralia.gov.au", "my.gov.au"] },
+    centrelink: { name: "Centrelink", d: ["servicesaustralia.gov.au", "my.gov.au"] },
+    ato: { name: "Australian Taxation Office", d: ["ato.gov.au"], short: true },
+    linkt: { name: "Linkt", d: ["linkt.com.au"], short: true },
+    telstra: { name: "Telstra", d: ["telstra.com.au", "telstra.com"] },
+    optus: { name: "Optus", d: ["optus.com.au"] },
+    dvla: { name: "DVLA", d: ["gov.uk"], short: true },
+    tvlicensing: { name: "TV Licensing", d: ["tvlicensing.co.uk"] },
     wikipedia: { name: "Wikipedia", d: ["wikipedia.org", "wikimedia.org"] },
     github: { name: "GitHub", d: ["github.com"] },
   };
@@ -88,6 +107,40 @@
   function deHomoglyph(s) {
     return s.replace(/rn/g, "m").replace(/vv/g, "w").replace(/0/g, "o").replace(/1/g, "l").replace(/3/g, "e").replace(/4/g, "a").replace(/5/g, "s").replace(/7/g, "t").replace(/8/g, "b").replace(/\$/g, "s").replace(/-/g, "");
   }
+  // RFC 3492 punycode decoder, to show what an xn-- domain really looks like
+  function punyDecode(input) {
+    const base = 36, tMin = 1, tMax = 26, skew = 38, damp = 700;
+    const out = []; let i = 0, n = 128, bias = 72;
+    let basic = input.lastIndexOf("-"); if (basic < 0) basic = 0;
+    for (let j = 0; j < basic; j++) out.push(input.charCodeAt(j));
+    for (let idx = basic > 0 ? basic + 1 : 0; idx < input.length;) {
+      const oldi = i; let w = 1;
+      for (let k = base; ; k += base) {
+        if (idx >= input.length) throw new Error("bad");
+        const c = input.charCodeAt(idx++);
+        const digit = c - 48 < 10 ? c - 22 : c - 65 < 26 ? c - 65 : c - 97 < 26 ? c - 97 : base;
+        if (digit >= base) throw new Error("bad");
+        i += digit * w;
+        const t = k <= bias ? tMin : k >= bias + tMax ? tMax : k - bias;
+        if (digit < t) break;
+        w *= base - t;
+      }
+      const len = out.length + 1;
+      let delta = oldi === 0 ? Math.floor((i - oldi) / damp) : (i - oldi) >> 1;
+      delta += Math.floor(delta / len);
+      let k = 0;
+      while (delta > ((base - tMin) * tMax) >> 1) { delta = Math.floor(delta / (base - tMin)); k += base; }
+      bias = k + Math.floor(((base - tMin + 1) * delta) / (delta + skew));
+      n += Math.floor(i / len); i %= len;
+      out.splice(i++, 0, n);
+    }
+    return String.fromCodePoint(...out);
+  }
+  function unicodeHost(host) {
+    return host.split(".").map((l) => { if (!l.startsWith("xn--")) return l; try { return punyDecode(l.slice(4)); } catch (e) { return l; } }).join(".");
+  }
+  const CONFUSABLE = { "а": "a", "е": "e", "о": "o", "р": "p", "с": "c", "у": "y", "х": "x", "і": "i", "ј": "j", "ԁ": "d", "ӏ": "l", "ѕ": "s", "һ": "h", "ԛ": "q", "ԝ": "w", "ο": "o", "α": "a", "ν": "v", "ρ": "p", "τ": "t", "ι": "i", "κ": "k", "ε": "e", "ɑ": "a", "ı": "i", "ɡ": "g" };
+  function skeleton(s) { return [...s].map((c) => CONFUSABLE[c] || c).join(""); }
   function splitHost(host) {
     const labels = host.split(".");
     let sufLen = 1, platform = null;
@@ -110,10 +163,17 @@
   }
 
   // ---------- static analysis ----------
-  function analyse(raw) {
-    let input = raw.trim().replace(/^[<"'(]+|[>"')]+$/g, "");
+  function analyse(raw, depth) {
+    let input = raw.trim();
     const findings = [];
     const add = (level, title, text, pts) => findings.push({ level, title, text, pts: pts || 0 });
+    if (/\s/.test(input)) {
+      const m = input.match(/(https?:\/\/[^\s<>"']+|(?:www\.)?(?:[a-z0-9-]+\.)+[a-z]{2,}(?:\/[^\s<>"']*)?)/i);
+      if (!m) return { error: "That looks like a message, not a link. Use the Message tab to check a whole text or email.", suggestMessage: true };
+      add("info", "We found a link in your text", "We checked " + m[1] + ". To check the whole message for scam signs, use the Message tab.", 0);
+      input = m[1];
+    }
+    input = input.replace(/^[<"'(\[]+|[>"')\].,;!?]+$/g, "");
     let emailMode = false;
     if (/^[^\s/@]+@[^\s/@]+\.[a-z]{2,}$/i.test(input)) { emailMode = true; input = input.split("@")[1]; }
     const schemeGiven = /^[a-z][a-z0-9+.-]*:\/\//i.test(input);
@@ -139,7 +199,15 @@
     if (url.username || url.password) add("bad", "Hidden @ trick in the link", "Everything before an @ in a web address is ignored. Scammers use it to put a trusted name at the front. The real site is " + host + ".", 30);
 
     // punycode
-    if (parts.labels.some((l) => l.startsWith("xn--"))) add("bad", "Uses look alike international characters", "This address contains special characters (shown as xn--) that can look identical to normal letters, for example a Cyrillic \"а\" instead of \"a\".", 35);
+    if (parts.labels.some((l) => l.startsWith("xn--"))) {
+      const uni = unicodeHost(host);
+      const latin = /[a-z]/.test(uni), cyr = /[\u0400-\u04FF]/.test(uni), greek = /[\u0370-\u03FF]/.test(uni);
+      const skel = skeleton(uni);
+      const fakeBrand = Object.keys(BRANDS).find((k) => BRANDS[k].d.some((d) => skel === d || skel.endsWith("." + d)) || (k.length >= 5 && skel.split(/[.-]/).includes(k)));
+      if (fakeBrand) add("bad", "Fake letters imitating " + BRANDS[fakeBrand].name, "This address displays as \"" + uni + "\", but some letters are from another alphabet. It only looks like " + BRANDS[fakeBrand].d[0] + ". This is a homograph attack.", 60);
+      else if (latin && (cyr || greek)) add("bad", "Mixes letters from different alphabets", "This address displays as \"" + uni + "\" and mixes Latin letters with Cyrillic or Greek ones that look identical. Real websites almost never do this.", 40);
+      else add("warn", "International domain name", "This address displays as \"" + uni + "\". International names are legitimate in many languages, but check every letter carefully.", 10);
+    }
 
     // port
     if (url.port && !["80", "443"].includes(url.port)) add("warn", "Unusual port number (:" + url.port + ")", "Normal websites do not need a port number in the address. This is often seen on hacked or temporary servers.", 10);
@@ -148,7 +216,7 @@
     if (SHORTENERS.has(host)) add("warn", "Shortened link hides the real destination", host + " is a link shortener. The final website could be anything. Check where it leads with a scanner below before clicking.", 20);
 
     // free platform
-    if (parts.platform) add("warn", "Hosted on a free website platform (" + parts.platform + ")", "Anyone can create a site here for free in minutes. Banks and big companies do not host their login pages on these platforms.", 20);
+    if (parts.platform && !OWN_HOSTS.includes(host)) add("warn", "Hosted on a free website platform (" + parts.platform + ")", "Anyone can create a site here for free in minutes. Banks and big companies do not host their login pages on these platforms.", 20);
 
     // tld
     if (!isIP && BAD_TLDS.has(parts.tld)) add("warn", "Domain ending often abused by scammers (." + parts.tld + ")", "Cheap domain endings like ." + parts.tld + " are used heavily for scams. Plenty of honest sites use them too, but stay alert.", 15);
@@ -161,9 +229,14 @@
     const kws = KEYWORDS.filter((k) => hay.includes(k));
     const hasKw = kws.length > 0;
 
+    const isGov = !isIP && GOV_RE.test(host);
+    const isOwn = OWN_HOSTS.includes(host);
+    if (isGov) add("good", "Official government or public sector domain", host + " uses a protected government ending that the public cannot register. Still type government addresses yourself rather than clicking links in messages.", -25);
+    if (isOwn) add("good", "This is ExposedYet", "You are checking our own website. Hello!", -25);
+
     // brand checks
-    let official = null, impersonated = null, lookalike = null;
-    if (!isIP) {
+    let official = isGov || isOwn ? "_trusted" : null, impersonated = null, lookalike = null;
+    if (!isIP && !isGov && !isOwn) {
       const regTokens = parts.regLabel.split("-").filter(Boolean);
       const allTokens = host.split(/[.-]/).filter(Boolean);
       const pathTokens = (url.pathname + url.search).toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
@@ -191,19 +264,40 @@
       }
       if (lookalike) add("bad", "Looks like " + BRANDS[lookalike.key].name + ", but it is not", "\"" + lookalike.token + "\" is a lookalike of \"" + lookalike.key + "\". This is a very common phishing trick. The official site is " + BRANDS[lookalike.key].d[0] + ".", 45);
       else if (impersonated) add(impersonated.where === "address" ? "bad" : "warn", "Uses the name " + BRANDS[impersonated.key].name + " but is not their website", "The " + (impersonated.where === "address" ? "web address" : "link") + " mentions " + BRANDS[impersonated.key].name + ", but the real owner of this site is " + parts.reg + ". " + BRANDS[impersonated.key].name + "'s official site is " + BRANDS[impersonated.key].d[0] + ".", impersonated.where === "address" ? 40 : 20);
-      if (official) add("good", "Official " + BRANDS[official].name + " domain", parts.reg + " belongs to " + BRANDS[official].name + ". Still be careful of what the page asks you to do.", -25);
+      if (official && BRANDS[official]) add("good", "Official " + BRANDS[official].name + " domain", parts.reg + " belongs to " + BRANDS[official].name + ". Still be careful of what the page asks you to do.", -25);
+    }
+
+    // redirect parameters (link passes through one site to another)
+    let inner = null;
+    try {
+      for (const [, v] of url.searchParams) {
+        const val = v.trim();
+        if (/^(https?:)?\/\/[^\s]+\.[^\s]+/i.test(val) || /^www\.[^\s]+\.[a-z]{2,}/i.test(val)) { inner = val.startsWith("//") ? "https:" + val : val; break; }
+      }
+      if (!inner) { const m = decodeURIComponent(url.pathname).match(/\/(https?:\/\/[^\s]+)/i); if (m) inner = m[1]; }
+    } catch (e) {}
+    if (inner) {
+      let innerHost = "";
+      try { innerHost = new URL(/^https?:/i.test(inner) ? inner : "https://" + inner).hostname; } catch (e) {}
+      if (innerHost && innerHost !== host) {
+        let innerScore = 0;
+        if (!depth) { const ia = analyse(inner, 1); if (!ia.error) innerScore = Math.max(0, Math.min(100, ia.findings.reduce((t, f) => t + f.pts, 0))); }
+        // a trusted first hop does not make the destination trusted
+        findings.forEach((f) => { if (f.level === "good" && f.pts < 0) { f.pts = 0; f.text += " But this link only passes through it on the way to another site."; } });
+        findings.push({ level: innerScore >= 30 ? "bad" : "warn", title: "Redirects you to another website: " + innerHost, text: "This link passes through " + host + " and then sends you to " + innerHost + " (quick risk score of the destination: " + innerScore + "). Scammers use redirects on trusted sites to disguise where a link really goes.", pts: 15 + Math.round(innerScore * 0.6), action: { label: "Check the destination", url: inner } });
+      }
     }
 
     // keywords
     if (kws.length && !official) add("warn", "Pressure words: " + kws.slice(0, 4).join(", "), "Phishing links love words like login, verify, secure and account to make you act quickly.", Math.min(20, kws.length * 7));
 
     // hyphens / long names
-    const hy = (parts.regLabel.match(/-/g) || []).length;
+    const hy = parts.regLabel.startsWith("xn--") ? 0 : (parts.regLabel.match(/-/g) || []).length;
     if (hy >= 2) add("warn", "Many hyphens in the domain name", "Names like secure-account-login.com are typical of throwaway scam domains.", 8);
     if (host.length > 45) add("warn", "Unusually long web address", "Very long addresses are often designed to hide the real domain.", 6);
     if (/\d{3,}/.test(parts.regLabel) && !isIP) add("info", "Domain contains a long number", "Random numbers in a domain name are slightly more common on generated scam domains.", 4);
 
-    return { url, host, parts, findings, schemeGiven, official, isIP, emailMode };
+    return { url, host, parts, findings, schemeGiven, official, isIP, emailMode, isGov, isOwn, redirect: findings.some((f) => f.action) };
   }
 
   // ---------- live checks ----------
@@ -282,7 +376,8 @@
     const el = document.createElement("div");
     el.className = "finding " + f.level;
     el.style.animationDelay = (i || 0) * 60 + "ms";
-    el.innerHTML = '<div class="fi">' + SS.icon(ICON_FOR[f.level]) + "</div><div><h4>" + esc(f.title) + "</h4><p>" + esc(f.text) + "</p></div>" +
+    el.innerHTML = '<div class="fi">' + SS.icon(ICON_FOR[f.level]) + "</div><div><h4>" + esc(f.title) + "</h4><p>" + esc(f.text) + "</p>" +
+      (f.action ? '<button type="button" class="btn btn-ghost btn-sm finding-act" style="margin-top:10px" data-url="' + esc(f.action.url) + '">' + SS.icon("radar") + esc(f.action.label) + "</button>" : "") + "</div>" +
       '<div class="pts">' + (f.pts > 0 ? "+" + f.pts : f.pts < 0 ? f.pts : "") + "</div>";
     return el;
   }
@@ -309,7 +404,9 @@
     $("second-opinion").innerHTML = links.map(([t, u, ic]) => '<a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer">' + SS.icon(ic) + esc(t) + "</a>").join("");
   }
 
+  let runId = 0;
   async function run(raw) {
+    const myRun = ++runId;
     const out = $("lc-result");
     const a = analyse(raw);
     out.hidden = false;
@@ -319,7 +416,10 @@
       $("g-num").textContent = "?";
       $("verdict").textContent = "Cannot check that";
       $("verdict").style.color = "var(--amber)";
-      $("verdict-sub").textContent = a.error;
+      $("verdict-sub").innerHTML = esc(a.error) + (a.suggestMessage ? ' <button type="button" class="btn btn-ghost btn-sm" id="to-msg" style="margin-left:6px">' + SS.icon("message") + "Open the Message tab</button>" : "");
+      const tm = $("to-msg");
+      if (tm) tm.onclick = () => { if (window.ScamTabs) { $("msg-input").value = raw; window.ScamTabs.show("message"); document.getElementById("msg-form").requestSubmit(); } };
+      setGauge(0); $("g-num").textContent = "?"; $("g-num").style.color = "var(--amber)"; $("verdict").textContent = "Cannot check that"; $("verdict").style.color = "var(--amber)";
       $("url-break").innerHTML = "";
       $("live-status").textContent = "";
       $("second-opinion").innerHTML = "";
@@ -339,13 +439,22 @@
     btn.disabled = true;
     $("live-status").innerHTML = SS.icon("refresh", "spin").replace("<svg", '<svg style="width:14px;height:14px;display:inline;vertical-align:-2px;margin-right:6px"') + "Checking live threat databases and domain age…";
     out.scrollIntoView({ behavior: "smooth", block: "start" });
-    await liveChecks(a, (level, title, text, pts) => { all.push({ level, title, text, pts }); score += pts; draw(); });
+    await liveChecks(a, (level, title, text, pts) => { if (myRun !== runId) return; if (a.redirect && pts < 0) pts = 0; all.push({ level, title, text, pts }); score += pts; draw(); });
+    if (myRun !== runId) return;
     btn.disabled = false;
     $("live-status").innerHTML = SS.icon("checkCircle").replace("<svg", '<svg style="width:14px;height:14px;display:inline;vertical-align:-2px;margin-right:6px;color:var(--green)"') + "Scan complete. Checked " + all.length + " signals.";
     if (!all.some((f) => f.level !== "info")) draw();
   }
 
+  window.LinkCheck = { analyse, run, scoreColor, BRANDS, splitHost, GOV_RE };
+
   document.addEventListener("DOMContentLoaded", () => {
+    $("findings").addEventListener("click", (e) => {
+      const b = e.target.closest(".finding-act");
+      if (!b) return;
+      $("lc-input").value = b.dataset.url;
+      run(b.dataset.url);
+    });
     $("lc-form").addEventListener("submit", (e) => { e.preventDefault(); const v = $("lc-input").value; if (v.trim()) run(v); });
     document.querySelectorAll("[data-ex]").forEach((b) => b.addEventListener("click", () => { $("lc-input").value = b.dataset.ex; run(b.dataset.ex); }));
     const q = new URLSearchParams(location.search).get("url");

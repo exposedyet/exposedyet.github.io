@@ -3,64 +3,182 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Is This Link Safe? Free Scam Website Checker · ExposedYet</title>
-  <meta name="description" content="Paste a link and check it for scam and phishing warning signs: fake brand names, lookalike domains, brand new websites and known threats. Free, instant, no sign up.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Scam Checker: Is This Link, Message or QR Code Safe? · ExposedYet</title>
+  <meta name="description" content="Free scam checker: paste a suspicious link, text message or email, scan a QR code safely, or analyse email headers. Spots fake brands, lookalike domains, brand new websites and scam wording.">
   <meta name="theme-color" content="#050912">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <!-- seo -->
+  <link rel="canonical" href="https://exposedyet.github.io/link-checker.html">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ExposedYet?">
+  <meta property="og:title" content="Scam Checker: Is This Link, Message or QR Code Safe? · ExposedYet">
+  <meta property="og:description" content="Free scam checker: paste a suspicious link, text message or email, scan a QR code safely, or analyse email headers. Spots fake brands, lookalike domains, brand new websites and scam wording.">
+  <meta property="og:url" content="https://exposedyet.github.io/link-checker.html">
+  <meta property="og:image" content="https://exposedyet.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ExposedYet: see what websites know about you">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scam Checker: Is This Link, Message or QR Code Safe? · ExposedYet">
+  <meta name="twitter:description" content="Free scam checker: paste a suspicious link, text message or email, scan a QR code safely, or analyse email headers. Spots fake brands, lookalike domains, brand new websites and scam wording.">
+  <meta name="twitter:image" content="https://exposedyet.github.io/og-image.png">
+  <!-- /seo -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=4">
+  <link rel="stylesheet" href="assets/css/style.css?v=5">
 </head>
 <body>
   <header id="site-header"></header>
   <main>
     <section class="page-hero">
       <div class="container center">
-        <span class="eyebrow"><i data-icon="link"></i>Link scanner</span>
-        <h1>Is this link <span class="grad">safe or a scam?</span></h1>
-        <p class="lead">Got a strange link in an email, text or social media message? Paste it below. We check for the tricks scammers use and look the domain up in live threat databases. We never open the site itself.</p>
+        <span class="eyebrow"><i data-icon="radar"></i>Scam checker</span>
+        <h1>Is it <span class="grad">safe or a scam?</span></h1>
+        <p class="lead">Check a suspicious link, a whole text message or email, a QR code, or the hidden headers of an email. Everything is analysed in your browser. We never open the suspicious site.</p>
       </div>
     </section>
 
     <section style="padding-top:20px">
       <div class="container">
-        <form class="card glow" id="lc-form" style="max-width:900px;margin:0 auto" autocomplete="off">
-          <div class="field">
-            <i data-icon="link"></i>
-            <input type="text" id="lc-input" placeholder="Paste a link, e.g. paypa1-secure-login.com/verify" inputmode="url" spellcheck="false" autocapitalize="off" aria-label="Link to check">
-            <button class="btn btn-primary" type="submit" id="lc-btn"><i data-icon="radar"></i>Scan</button>
-          </div>
-          <div class="privacy-note"><i data-icon="shieldCheck"></i>Safe to paste: we only analyse the text of the link. We never visit the website.</div>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;font-size:13px" class="muted">Try an example:
-            <button type="button" class="how-btn" data-ex="http://paypa1-account-verify.com/login">paypa1-account-verify.com</button>
-            <button type="button" class="how-btn" data-ex="https://www.amazon.co.uk.order-help.top/track?id=8812">amazon.co.uk.order-help.top</button>
-            <button type="button" class="how-btn" data-ex="https://www.wikipedia.org">wikipedia.org</button>
-          </div>
-        </form>
+        <div class="tabs" role="tablist" aria-label="Scam checker tools">
+          <button class="tab on" role="tab" aria-selected="true" data-tab="link" id="t-link"><i data-icon="link"></i><span>Link</span></button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="message" id="t-message"><i data-icon="message"></i><span>Message</span></button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="qr" id="t-qr"><i data-icon="qr"></i><span>QR code</span></button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="email" id="t-email"><i data-icon="mail"></i><span>Email headers</span></button>
+        </div>
 
-        <div id="lc-result" style="max-width:900px;margin:24px auto 0" hidden>
-          <div class="card">
-            <div class="gauge-wrap">
-              <div class="gauge">
-                <svg viewBox="0 0 220 220"><circle class="track" cx="110" cy="110" r="94"/><circle class="val" id="g-val" cx="110" cy="110" r="94" stroke-dasharray="590.6" stroke-dashoffset="590.6"/></svg>
-                <div class="center-txt"><div class="n" id="g-num">0</div><div class="l">Risk score</div></div>
-              </div>
-              <div>
-                <div class="verdict" id="verdict">Scanning…</div>
-                <p class="muted" id="verdict-sub"></p>
-                <div class="url-break" id="url-break"></div>
-                <div id="live-status" class="muted" style="font-size:13px;margin-top:10px"></div>
-              </div>
+        <!-- LINK -->
+        <div class="tab-panel" id="p-link" role="tabpanel" aria-labelledby="t-link">
+          <form class="card glow tool-box" id="lc-form" autocomplete="off">
+            <div class="field">
+              <i data-icon="link"></i>
+              <input type="text" id="lc-input" placeholder="Paste a link, e.g. paypa1-secure-login.com/verify" inputmode="url" spellcheck="false" autocapitalize="off" aria-label="Link to check">
+              <button class="btn btn-primary" type="submit" id="lc-btn"><i data-icon="radar"></i>Scan</button>
             </div>
-            <div class="findings" id="findings"></div>
-          </div>
+            <div class="privacy-note"><i data-icon="shieldCheck"></i>Safe to paste: we only analyse the text of the link. We never visit the website.</div>
+            <div class="examples muted">Try an example:
+              <button type="button" class="how-btn" data-ex="http://paypa1-account-verify.com/login">paypa1-account-verify.com</button>
+              <button type="button" class="how-btn" data-ex="https://www.amazon.co.uk.order-help.top/track?id=8812">amazon.co.uk.order-help.top</button>
+              <button type="button" class="how-btn" data-ex="https://linkt-toll-unpaid.com/pay">linkt-toll-unpaid.com</button>
+              <button type="button" class="how-btn" data-ex="https://www.wikipedia.org">wikipedia.org</button>
+            </div>
+          </form>
 
-          <div class="card" style="margin-top:20px">
-            <h3 style="display:flex;align-items:center;gap:10px"><i data-icon="search"></i>Get a second opinion</h3>
-            <p class="muted" style="font-size:14px">These trusted free scanners check the link against even more threat databases. Each opens in a new tab with your link filled in.</p>
-            <div class="search-buttons" id="second-opinion"></div>
+          <div id="lc-result" class="tool-box" style="margin-top:24px" hidden aria-live="polite">
+            <div class="card">
+              <div class="gauge-wrap">
+                <div class="gauge">
+                  <svg viewBox="0 0 220 220"><circle class="track" cx="110" cy="110" r="94"/><circle class="val" id="g-val" cx="110" cy="110" r="94" stroke-dasharray="590.6" stroke-dashoffset="590.6"/></svg>
+                  <div class="center-txt"><div class="n" id="g-num">0</div><div class="l">Risk score</div></div>
+                </div>
+                <div>
+                  <div class="verdict" id="verdict">Scanning…</div>
+                  <p class="muted" id="verdict-sub"></p>
+                  <div class="url-break" id="url-break"></div>
+                  <div id="live-status" class="muted" style="font-size:13px;margin-top:10px"></div>
+                </div>
+              </div>
+              <div class="findings" id="findings"></div>
+            </div>
+
+            <div class="card" style="margin-top:20px">
+              <h3 style="display:flex;align-items:center;gap:10px"><i data-icon="search"></i>Get a second opinion</h3>
+              <p class="muted" style="font-size:14px">These trusted free scanners check the link against even more threat databases. Each opens in a new tab with your link filled in.</p>
+              <div class="search-buttons" id="second-opinion"></div>
+            </div>
           </div>
+        </div>
+
+        <!-- MESSAGE -->
+        <div class="tab-panel" id="p-message" role="tabpanel" aria-labelledby="t-message" hidden>
+          <form class="card glow tool-box" id="msg-form" autocomplete="off">
+            <label for="msg-input" class="tool-label"><i data-icon="message"></i>Paste the suspicious text message, email or chat message</label>
+            <textarea id="msg-input" rows="7" placeholder="e.g. Linkt: You have an unpaid toll of $3.95. Pay within 24 hours to avoid a $150 fine: linkt-au-pay.com" spellcheck="false"></textarea>
+            <div class="tool-actions">
+              <button class="btn btn-primary" type="submit"><i data-icon="radar"></i>Check message</button>
+              <button class="btn btn-ghost" type="button" id="msg-example"><i data-icon="sparkles"></i>Try an example</button>
+            </div>
+            <div class="privacy-note"><i data-icon="lock"></i>Your message never leaves your device. Remove personal details if you want to be extra safe.</div>
+          </form>
+          <div id="msg-result" class="tool-box" style="margin-top:24px" hidden aria-live="polite">
+            <div class="card">
+              <div class="gauge-wrap">
+                <div class="gauge">
+                  <svg viewBox="0 0 220 220"><circle class="track" cx="110" cy="110" r="94"/><circle class="val" id="m-val" cx="110" cy="110" r="94" stroke-dasharray="590.6" stroke-dashoffset="590.6"/></svg>
+                  <div class="center-txt"><div class="n" id="m-num">0</div><div class="l">Scam score</div></div>
+                </div>
+                <div>
+                  <div class="verdict" id="m-verdict">…</div>
+                  <p class="muted" id="m-sub"></p>
+                  <div class="legend"><span><i class="hl hl-bad"></i>Strong scam sign</span><span><i class="hl hl-warn"></i>Warning sign</span><span><i class="hl hl-link"></i>Link</span></div>
+                </div>
+              </div>
+              <div class="msg-preview" id="m-preview"></div>
+              <div class="findings" id="m-findings"></div>
+              <div id="m-links"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- QR -->
+        <div class="tab-panel" id="p-qr" role="tabpanel" aria-labelledby="t-qr" hidden>
+          <div class="card glow tool-box">
+            <div class="tool-label"><i data-icon="qr"></i>Check a QR code before you open it</div>
+            <p class="muted" style="font-size:14px">Fake QR codes on parking meters, posters, letters and emails lead to payment scams. Scan it here first: we show you where it really goes without opening anything.</p>
+            <div class="qr-actions">
+              <button class="btn btn-primary" type="button" id="qr-cam"><i data-icon="smartphone"></i>Scan with camera</button>
+              <label class="btn btn-ghost" for="qr-file"><i data-icon="download"></i>Upload a photo or screenshot</label>
+              <input type="file" id="qr-file" accept="image/*" hidden>
+            </div>
+            <div class="qr-stage" id="qr-stage" hidden>
+              <video id="qr-video" playsinline muted></video>
+              <div class="qr-frame"></div>
+              <button class="btn btn-ghost btn-sm" type="button" id="qr-stop">Stop camera</button>
+            </div>
+            <div id="qr-status" class="muted" style="font-size:14px;margin-top:12px" aria-live="polite"></div>
+            <div id="qr-result" style="margin-top:14px"></div>
+            <div class="privacy-note"><i data-icon="lock"></i>The camera image and photos are processed only on your device. Nothing is uploaded.</div>
+          </div>
+        </div>
+
+        <!-- EMAIL HEADERS -->
+        <div class="tab-panel" id="p-email" role="tabpanel" aria-labelledby="t-email" hidden>
+          <form class="card glow tool-box" id="eh-form" autocomplete="off">
+            <label for="eh-input" class="tool-label"><i data-icon="mail"></i>Paste the full email headers (the "original" message)</label>
+            <details class="howto">
+              <summary>How do I get the email headers?</summary>
+              <ul>
+                <li><b>Gmail:</b> open the email, click the three dots ⋮ next to Reply, then <b>Show original</b>. Click <b>Copy to clipboard</b>.</li>
+                <li><b>Outlook.com / new Outlook:</b> open the email, click the three dots, then <b>View</b> → <b>View message source</b>.</li>
+                <li><b>Outlook desktop (classic):</b> open the email in its own window, then <b>File</b> → <b>Properties</b> and copy the <b>Internet headers</b> box.</li>
+                <li><b>Apple Mail:</b> select the email, then <b>View</b> → <b>Message</b> → <b>All Headers</b>, or <b>Raw Source</b>.</li>
+                <li><b>Yahoo Mail:</b> open the email, click the three dots, then <b>View raw message</b>.</li>
+              </ul>
+            </details>
+            <textarea id="eh-input" rows="8" placeholder="Received: from ...&#10;Authentication-Results: ...&#10;From: ...&#10;Subject: ..." spellcheck="false"></textarea>
+            <div class="tool-actions">
+              <button class="btn btn-primary" type="submit"><i data-icon="radar"></i>Analyse headers</button>
+              <button class="btn btn-ghost" type="button" id="eh-example"><i data-icon="sparkles"></i>Try an example</button>
+            </div>
+            <div class="privacy-note"><i data-icon="lock"></i>Analysed only in your browser. The sender's IP address is looked up to show its country.</div>
+          </form>
+          <div id="eh-result" class="tool-box" style="margin-top:24px" hidden aria-live="polite"></div>
+
+          <form class="card tool-box" id="sp-form" style="margin-top:24px" autocomplete="off">
+            <div class="tool-label"><i data-icon="shieldCheck"></i>Can someone fake emails from this domain?</div>
+            <p class="muted" style="font-size:14px">Enter a domain (like your company's or your bank's). We check its public email security records (SPF, DMARC and MX). Weak records make it easy for scammers to send emails pretending to be that domain.</p>
+            <div class="field">
+              <i data-icon="globe"></i>
+              <input type="text" id="sp-input" placeholder="example.com" spellcheck="false" autocapitalize="off" aria-label="Domain to check">
+              <button class="btn btn-primary" type="submit"><i data-icon="search"></i>Check</button>
+            </div>
+            <div id="sp-result" style="margin-top:16px" aria-live="polite"></div>
+          </form>
         </div>
       </div>
     </section>
@@ -90,7 +208,8 @@
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="assets/js/common.js?v=4"></script>
-  <script src="assets/js/linkcheck.js?v=4" defer></script>
+  <script src="assets/js/common.js?v=5"></script>
+  <script src="assets/js/linkcheck.js?v=5" defer></script>
+  <script src="assets/js/scamtools.js?v=5" defer></script>
 </body>
 </html>

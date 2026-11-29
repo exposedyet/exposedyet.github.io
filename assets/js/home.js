@@ -19,7 +19,7 @@
     if (!cc || !/^[a-z]{2}$/i.test(cc)) return "";
     const c = cc.toLowerCase();
     w = w || 20;
-    return '<img class="flag-img" src="https://flagcdn.com/w40/' + c + '.png" width="' + w + '" height="' + Math.round(w * 0.75) + '" alt="" loading="lazy" onerror="this.remove()">';
+    return '<img class="flag-img" src="https://flagcdn.com/w40/' + c + '.png" width="' + w + '" height="' + Math.round(w * 0.75) + '" alt="" loading="lazy">';
   }
 
   // ---------- Terminal text animation ----------
@@ -147,16 +147,122 @@
     });
   }
 
+
+  // ---------- Reverse DNS (PTR) via Cloudflare DNS over HTTPS ----------
+  function expandV6(ip) {
+    let [head, tail] = ip.split("::");
+    const h = head ? head.split(":") : [];
+    const t = tail !== undefined && tail ? tail.split(":") : [];
+    const fill = tail !== undefined ? Array(8 - h.length - t.length).fill("0") : [];
+    return h.concat(fill, t).map((x) => x.padStart(4, "0")).join("");
+  }
+  async function reverseDNS(ip) {
+    try {
+      let name;
+      if (ip.includes(":")) name = expandV6(ip).split("").reverse().join(".") + ".ip6.arpa";
+      else name = ip.split(".").reverse().join(".") + ".in-addr.arpa";
+      const r = await SS.fetchTimeout("https://cloudflare-dns.com/dns-query?name=" + encodeURIComponent(name) + "&type=PTR", { headers: { accept: "application/dns-json" } }, 5000);
+      if (!r.ok) return undefined;
+      const d = await r.json();
+      const a = (d.Answer || []).find((x) => x.type === 12);
+      return a ? a.data.replace(/\.$/, "") : null;
+    } catch (e) { return undefined; }
+  }
+
+  // ---------- Content blocker detection (no network request, uses a bait element) ----------
+  function detectBlocker() {
+    return new Promise((resolve) => {
+      const bait = document.createElement("div");
+      bait.className = "adsbox ad-banner ad-placement pub_300x250 textads banner-ads sponsored-ad";
+      bait.setAttribute("aria-hidden", "true");
+      bait.style.cssText = "position:absolute;left:-9999px;top:-9999px;width:2px;height:2px;";
+      bait.innerHTML = "&nbsp;";
+      document.body.appendChild(bait);
+      setTimeout(() => {
+        const cs = getComputedStyle(bait);
+        const blocked = bait.offsetHeight === 0 || bait.offsetParent === null || cs.display === "none" || cs.visibility === "hidden" || !document.body.contains(bait);
+        bait.remove();
+        resolve(blocked);
+      }, 300);
+    });
+  }
+
+  // ---------- Browser fingerprint (canvas + device details) ----------
+  function canvasData() {
+    try {
+      const c = document.createElement("canvas");
+      c.width = 280; c.height = 60;
+      const x = c.getContext("2d");
+      x.textBaseline = "top";
+      x.font = "16px 'Arial'";
+      x.fillStyle = "#f60"; x.fillRect(100, 1, 62, 20);
+      x.fillStyle = "#069"; x.fillText("ExposedYet? fingerprint 😀 Ωπ", 2, 15);
+      x.fillStyle = "rgba(102,204,0,0.7)"; x.font = "18px 'Times New Roman'"; x.fillText("ExposedYet? fingerprint 😀 Ωπ", 4, 32);
+      const g = x.createLinearGradient(0, 0, 280, 0); g.addColorStop(0, "red"); g.addColorStop(1, "blue");
+      x.fillStyle = g; x.beginPath(); x.arc(240, 30, 20, 0, Math.PI * 2); x.fill();
+      return c.toDataURL();
+    } catch (e) { return ""; }
+  }
+  function canvasProtected(data) {
+    if (!data) return true;
+    // a blank or white canvas means the browser blocks canvas reading
+    const blank = document.createElement("canvas"); blank.width = 280; blank.height = 60;
+    return data === blank.toDataURL();
+  }
+  async function fingerprint(gpu, canvas) {
+    const parts = [navigator.userAgent, navigator.language, (navigator.languages || []).join(","), screen.width + "x" + screen.height + "x" + screen.colorDepth,
+      window.devicePixelRatio, navigator.hardwareConcurrency, navigator.deviceMemory, navigator.maxTouchPoints, browserTZ, new Date().getTimezoneOffset(), gpu, canvas, navigator.platform];
+    try {
+      const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(parts.join("|")));
+      const hex = [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
+      return hex.slice(0, 16).match(/.{4}/g).join(" ").toUpperCase();
+    } catch (e) { return "unavailable"; }
+  }
+
+  // ---------- Exposure score ----------
+  const XC = 2 * Math.PI * 94;
+  function xColor(v) { return v >= 70 ? "var(--red)" : v >= 40 ? "var(--amber)" : "var(--green)"; }
+  function renderExposure(items) {
+    const total = Math.min(100, items.reduce((a, i) => a + i.pts, 0));
+    const g = $("x-val");
+    g.style.strokeDashoffset = XC * (1 - Math.max(total, 2) / 100);
+    g.style.stroke = xColor(total); g.style.color = xColor(total);
+    const n = $("x-num"); n.textContent = total; n.style.color = xColor(total);
+    const v = $("x-verdict");
+    v.textContent = total >= 70 ? "Highly exposed" : total >= 40 ? "Partly exposed" : "Well protected";
+    v.style.color = xColor(total);
+    $("x-sub").textContent = total >= 70 ? "Websites and trackers can see and recognise a lot about you. The fixes below are free and take minutes."
+      : total >= 40 ? "You have some protection. A couple of quick fixes would lower your exposure further."
+      : "Nice work. You are hiding more than most people. Remember: no setup makes you invisible.";
+    const order = { bad: 0, warn: 1, good: 2 };
+    $("x-list").innerHTML = items.slice().sort((a, b) => order[a.level] - order[b.level] || b.pts - a.pts).map((i, k) =>
+      '<div class="finding ' + i.level + '" style="animation-delay:' + k * 60 + 'ms"><div class="fi">' + SS.icon(i.level === "good" ? "checkCircle" : i.level === "bad" ? "xCircle" : "alert") + "</div><div><h4>" + esc(i.title) + "</h4><p>" + i.text + "</p>" +
+      (i.fix && i.level !== "good" ? '<div class="fix"><b>Fix:</b> ' + i.fix + "</div>" : "") + '</div><div class="pts">' + (i.pts ? "+" + i.pts : "") + "</div></div>"
+    ).join("");
+    const share = $("x-share");
+    share.disabled = false;
+    share.onclick = async () => {
+      const data = { title: "ExposedYet?", text: "My privacy exposure score on ExposedYet is " + total + "/100 (" + v.textContent.toLowerCase() + "). What is yours?", url: location.origin + location.pathname };
+      if (navigator.share) { try { await navigator.share(data); } catch (e) {} } else SS.copyText(data.text + " " + data.url);
+    };
+  }
+
   // ---------- Run ----------
   async function run() {
     deviceInfo();
-    const [info, rtc] = await Promise.all([lookupIP(), webrtcIPs()]);
+    const gpu = gpuName();
+    const canvas = canvasData();
+    const fpPromise = fingerprint(gpu, canvas).then((id) => { $("fp-id").textContent = id; });
+    const [info, rtc, blocked] = await Promise.all([lookupIP(), webrtcIPs(), detectBlocker()]);
+    const items = [];
+    let dc = false, leak = false;
 
     if (!info) {
       $("ip").textContent = "Hidden";
       $("ip-sub").innerHTML = "We could not look up your IP. An ad blocker or privacy extension may be blocking it. That is a good sign for your privacy.";
-      ["v-city", "v-country", "v-isp", "v-asn", "v-coords", "v-vpn", "v-tz"].forEach((id) => setV(id, "Blocked"));
+      ["v-city", "v-country", "v-isp", "v-asn", "v-coords", "v-vpn", "v-tz", "v-host"].forEach((id) => setV(id, "Blocked"));
       showMap(NaN, NaN);
+      items.push({ level: "good", pts: 0, title: "Your IP lookup was blocked", text: "A privacy tool stopped us looking up your IP location. Most websites will still see your IP address itself." });
     } else {
       $("ip").textContent = info.ip;
       const isV6 = info.ip.includes(":");
@@ -169,7 +275,7 @@
       setV("v-isp", esc(info.isp || "Unknown"));
       setV("v-asn", esc(info.asn ? (String(info.asn).startsWith("AS") ? info.asn : "AS" + info.asn) : "Unknown"));
       setV("v-coords", isFinite(info.lat) ? (+info.lat).toFixed(2) + ", " + (+info.lon).toFixed(2) : "Unknown");
-      const dc = looksLikeDatacenter(info);
+      dc = looksLikeDatacenter(info);
       const tzMismatch = info.tz && browserTZ !== "Unknown" && info.tz !== browserTZ;
       if (dc) setV("v-vpn", "Likely VPN or proxy", "good");
       else if (tzMismatch) setV("v-vpn", "Possibly (time zones differ)", "warn");
@@ -186,14 +292,50 @@
         const other = rtc.filter((x) => x !== info.ip);
         const sameFamily = other.filter((x) => x.includes(":") === isV6);
         if (other.length === 0) setV("v-webrtc", "No leak (matches your IP)", "good");
-        else if (sameFamily.length && dc) setV("v-webrtc", "LEAK: real IP " + esc(sameFamily[0]), "bad");
+        else if (sameFamily.length && dc) { setV("v-webrtc", "LEAK: real IP " + esc(sameFamily[0]), "bad"); leak = true; }
         else setV("v-webrtc", "Also visible: " + esc(other[0]), dc ? "bad" : "warn");
+      }
+
+      // exposure items from network data
+      const place = esc([info.city, info.country].filter(Boolean).join(", "));
+      if (dc && !tzMismatch) items.push({ level: "good", pts: 0, title: "Your real IP address looks hidden", text: "Your connection appears to come from a VPN, proxy or hosting network, so websites see that instead of your home connection." });
+      else if (dc || tzMismatch) items.push({ level: "warn", pts: 10, title: "You may be using a VPN, but clues remain", text: "Your device time zone does not match where your IP address appears to be. Websites can use this mismatch to spot VPN users.", fix: "This is normal with a VPN. Choose a VPN server in your own country if you want it to look less obvious." });
+      else items.push({ level: "bad", pts: 25, title: "Your real IP address and provider are visible", text: "Every site can see <b>" + esc(info.ip) + "</b> and that you use <b>" + esc(info.isp || "your provider") + "</b>.", fix: "Use a reputable VPN when you want to hide this. Proton VPN has a good free plan." });
+      if (!dc && info.city) items.push({ level: "warn", pts: 10, title: "Your approximate location is visible", text: "Your IP address places you around <b>" + place + "</b>.", fix: "A VPN shows the VPN server's location instead of yours." });
+      if (leak) items.push({ level: "bad", pts: 20, title: "WebRTC is leaking your real IP", text: "Even with a VPN, your browser revealed another IP address through WebRTC.", fix: "Turn on WebRTC leak protection in your VPN app, or in uBlock Origin settings tick \"Prevent WebRTC from leaking local IP addresses\"." });
+
+      // reverse DNS (not blocking the main results)
+      const host = await reverseDNS(info.ip);
+      if (host === undefined) setV("v-host", "Lookup unavailable");
+      else if (host === null) setV("v-host", "None (not revealing)", "good");
+      else {
+        setV("v-host", esc(host), dc ? null : "warn");
+        if (!dc) items.push({ level: "warn", pts: 5, title: "Your connection has a public hostname", text: "Your IP address resolves to <b>" + esc(host) + "</b>, which can reveal your provider, region or connection type.", fix: "Nothing to fix yourself; a VPN hides it." });
       }
     }
     if (!info) {
       if (rtc && rtc.length) setV("v-webrtc", "Visible: " + esc(rtc[0]), "warn");
       else setV("v-webrtc", rtc === null ? "WebRTC disabled (safe)" : "No leak detected", "good");
     }
+
+    // blocker
+    if (blocked) { setV("v-block", "Detected: good", "good"); items.push({ level: "good", pts: 0, title: "You use an ad or tracker blocker", text: "Your browser hides advertising elements, which also blocks many trackers and malicious ads." }); }
+    else { setV("v-block", "Not detected", "warn"); items.push({ level: "warn", pts: 15, title: "No ad or tracker blocker detected", text: "Trackers and ad networks can follow you from site to site. Malicious ads are also a common way to spread malware.", fix: "Install uBlock Origin (Firefox, Edge) or uBlock Origin Lite (Chrome), or use the Brave browser." }); }
+
+    // privacy signals
+    const gpc = navigator.globalPrivacyControl === true;
+    const dnt = navigator.doNotTrack === "1" || window.doNotTrack === "1";
+    if (gpc) items.push({ level: "good", pts: 0, title: "Global Privacy Control is on", text: "Your browser tells websites not to sell or share your data. In some places, including California, sites must respect it." });
+    else items.push({ level: "warn", pts: 5, title: "Global Privacy Control is off", text: dnt ? "Do Not Track is on, but most sites ignore it. Its successor, Global Privacy Control, is off." : "Your browser does not ask websites to stop selling or sharing your data.", fix: "Brave and the DuckDuckGo browser turn it on automatically. In Firefox look for \"Tell websites not to sell or share my data\" in Settings, Privacy &amp; Security." });
+    const genericGPU = !gpu || gpu === "Hidden" || /^(apple gpu|webkit webgl|mozilla)$/i.test(gpu);
+    if (genericGPU) items.push({ level: "good", pts: 0, title: "Your graphics card model is hidden", text: "Your browser does not reveal the exact graphics hardware." });
+    else items.push({ level: "warn", pts: 10, title: "Your exact graphics card is visible", text: "Websites can read <b>" + esc(gpu) + "</b>. Combined with your screen and settings, it helps identify your device.", fix: "Brave, Safari and Firefox (with fingerprinting protection) limit what the graphics card reveals." });
+    if (canvasProtected(canvas)) items.push({ level: "good", pts: 0, title: "Canvas fingerprinting is blocked", text: "Your browser stops websites from reading a hidden drawing used to fingerprint devices." });
+    else items.push({ level: "warn", pts: 10, title: "Your browser can be fingerprinted", text: "Websites can draw an invisible image and read back tiny differences unique to your device. See your fingerprint ID below.", fix: "Brave randomises fingerprints. Firefox and Safari include fingerprinting protection; Tor Browser blocks it fully." });
+    items.push({ level: "warn", pts: 5, title: "Device details are always shared", text: "Your screen size, language, time zone and number of processor cores are visible to every site. Almost every browser shares these.", fix: "Not fully avoidable. Privacy browsers make these values more generic." });
+
+    await fpPromise;
+    renderExposure(items);
     scanDone(!!info);
   }
 

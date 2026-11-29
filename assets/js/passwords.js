@@ -101,8 +101,24 @@
       return '<span class="s">' + e + "</span>";
     }).join("");
   }
+  const WEAK_PINS = new Set(["1234", "0000", "1111", "1212", "7777", "1004", "2000", "4444", "2222", "6969", "9999", "3333", "5555", "6666", "1122", "1313", "8888", "4321", "2001", "1010", "123456", "654321", "111111", "000000", "123123", "112233", "121212", "696969", "159753", "147258", "789456", "102030", "999999", "555555", "666666", "222222", "333333", "777777", "888888", "444444", "12345678", "11111111", "87654321", "00000000"]);
+  function weakPin(p) {
+    if (WEAK_PINS.has(p)) return true;
+    if (/^(\d)\1+$/.test(p)) return true; // all same digit
+    const asc = "01234567890123456789", desc = "98765432109876543210";
+    if (asc.includes(p) || desc.includes(p)) return true; // straight runs
+    if (p.length === 4 && /^(19[4-9]\d|20[0-3]\d)$/.test(p)) return true; // looks like a year
+    if (/^(\d\d)\1+$/.test(p) || /^(\d\d\d)\1+$/.test(p)) return true; // repeating pairs or triples
+    return false;
+  }
+  function genPin() {
+    const n = +$("pinlen").value;
+    let pin;
+    for (let t = 0; t < 100; t++) { pin = Array.from({ length: n }, () => randInt(10)).join(""); if (!weakPin(pin)) break; }
+    return { pw: pin, bits: n * Math.log2(10), pin: true };
+  }
   function generate() {
-    const r = mode === "random" ? genRandom() : genPhrase();
+    const r = mode === "random" ? genRandom() : mode === "phrase" ? genPhrase() : genPin();
     current = r.pw;
     $("gen-pw").innerHTML = colorize(r.pw);
     const bits = r.bits;
@@ -111,10 +127,67 @@
     $("gen-strength").textContent = ["Very weak", "Weak", "Okay", "Strong", "Very strong"][lvl];
     $("gen-strength").style.color = METER_COLORS[lvl];
     $("gen-entropy").textContent = Math.round(bits) + " bits of entropy";
-    const sec = Math.pow(2, bits - 1) / GPU_RATE;
     const crack = $("gen-crack");
+    if (r.pin) {
+      // PINs are protected by attempt limits, so show the guessing odds instead of offline crack time
+      const odds = Math.round(Math.pow(10, r.pw.length) / 10);
+      $("gen-crack-label").textContent = "Chance a thief guesses it in 10 tries:";
+      crack.textContent = "1 in " + odds.toLocaleString();
+      crack.style.color = odds >= 100000 ? "var(--green)" : odds >= 1000 ? "var(--lime)" : "var(--amber)";
+      $("gen-strength").textContent = r.pw.length >= 6 ? "Good PIN" : "Basic PIN";
+      $("gen-strength").style.color = r.pw.length >= 6 ? "var(--green)" : "var(--amber)";
+      paintMeter($("gen-meter"), r.pw.length >= 8 ? 4 : r.pw.length >= 6 ? 3 : 2);
+      return;
+    }
+    $("gen-crack-label").textContent = "Time to crack with a GPU rig:";
+    const sec = Math.pow(2, bits - 1) / GPU_RATE;
     crack.textContent = human(sec);
     crack.style.color = timeColor(sec);
+  }
+
+  // ---------- crack time table ----------
+  const CT_COLS = [["Numbers only", 10], ["Lowercase letters", 26], ["Upper and lower case", 52], ["Letters and numbers", 62], ["Letters, numbers, symbols", 94]];
+  const CT_MIN = 4, CT_MAX = 18;
+  function shortTime(sec) {
+    const Y = 31557600;
+    if (sec < 1) return "Instantly";
+    const u = (n, one, many) => n + " " + (n === 1 ? one : many);
+    if (sec < 60) return u(Math.round(sec), "sec", "secs");
+    if (sec < 3600) return u(Math.round(sec / 60), "min", "mins");
+    if (sec < 86400) return u(Math.round(sec / 3600), "hour", "hours");
+    if (sec < 86400 * 30.44) return u(Math.round(sec / 86400), "day", "days");
+    if (sec < Y) return u(Math.round(sec / (86400 * 30.44)), "month", "months");
+    const y = sec / Y;
+    if (y < 1000) return u(Math.round(y), "year", "years");
+    if (y < 1e6) return Math.round(y / 1e3) + "k years";
+    if (y < 1e9) return Math.round(y / 1e6) + "m years";
+    if (y < 1e12) return Math.round(y / 1e9) + "bn years";
+    return "Trillions of yrs";
+  }
+  function renderTable() {
+    const t = $("crack-table");
+    if (!t) return;
+    let html = "<thead><tr><th>Length</th>" + CT_COLS.map((c) => "<th>" + c[0] + "</th>").join("") + "</tr></thead><tbody>";
+    for (let L = CT_MIN; L <= CT_MAX; L++) {
+      html += '<tr><th scope="row">' + L + (L === CT_MAX ? "+" : "") + "</th>" + CT_COLS.map((c, i) => {
+        const sec = Math.pow(c[1], L) / 2 / GPU_RATE;
+        return '<td data-l="' + L + '" data-c="' + i + '" style="--c:' + timeColor(sec) + '">' + shortTime(sec) + "</td>";
+      }).join("") + "</tr>";
+    }
+    t.innerHTML = html + "</tbody>";
+  }
+  function highlightTable(pw) {
+    const t = $("crack-table");
+    if (!t) return;
+    t.querySelectorAll("td.you").forEach((x) => x.classList.remove("you"));
+    if (!pw) return;
+    const pool = (/[a-z]/.test(pw) ? 26 : 0) + (/[A-Z]/.test(pw) ? 26 : 0) + (/\d/.test(pw) ? 10 : 0) + (/[^A-Za-z0-9]/.test(pw) ? 32 : 0);
+    let best = 0, diff = Infinity;
+    CT_COLS.forEach((c, i) => { const d = Math.abs(Math.log(c[1]) - Math.log(pool || 10)); if (d < diff) { diff = d; best = i; } });
+    const L = Math.max(CT_MIN, Math.min(CT_MAX, pw.length));
+    if (pw.length < CT_MIN) return;
+    const cell = t.querySelector('td[data-l="' + L + '"][data-c="' + best + '"]');
+    if (cell) cell.classList.add("you");
   }
   function setRangeFill(el) {
     const p = ((el.value - el.min) / (el.max - el.min)) * 100;
@@ -127,6 +200,7 @@
       document.querySelectorAll("[data-mode]").forEach((x) => x.classList.toggle("on", x === b));
       $("opts-random").hidden = mode !== "random";
       $("opts-phrase").hidden = mode !== "phrase";
+      $("opts-pin").hidden = mode !== "pin";
       generate();
     }));
     $("p-sep").querySelectorAll("button").forEach((b) => b.addEventListener("click", (e) => {
@@ -135,7 +209,7 @@
       $("p-sep").querySelectorAll("button").forEach((x) => x.classList.toggle("on", x === b));
       generate();
     }));
-    ["len", "words"].forEach((id) => {
+    ["len", "words", "pinlen"].forEach((id) => {
       const el = $(id);
       setRangeFill(el);
       el.addEventListener("input", () => { $(id + "-val").textContent = el.value; setRangeFill(el); generate(); });
@@ -234,6 +308,7 @@
     $("breach-btn").disabled = !pw;
     $("breach-result").innerHTML = "";
     charChecks(pw);
+    highlightTable(pw);
     if (!pw) {
       $("crack-time").textContent = "Type to test";
       $("crack-time").style.color = "var(--dim)";
@@ -314,6 +389,7 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
+    renderTable();
     initGenerator();
     initChecker();
   });

@@ -3,14 +3,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>How to Spot Phishing Emails &amp; Scam Texts · ExposedYet</title>
   <meta name="description" content="Learn the 8 red flags of phishing emails, scam texts and fake calls. Interactive examples, a spot the scam quiz, and what to do if you clicked.">
   <meta name="theme-color" content="#050912">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <!-- seo -->
+  <link rel="canonical" href="https://exposedyet.github.io/phishing.html">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ExposedYet?">
+  <meta property="og:title" content="How to Spot Phishing Emails &amp; Scam Texts · ExposedYet">
+  <meta property="og:description" content="Learn the 8 red flags of phishing emails, scam texts and fake calls. Interactive examples, a spot the scam quiz, and what to do if you clicked.">
+  <meta property="og:url" content="https://exposedyet.github.io/phishing.html">
+  <meta property="og:image" content="https://exposedyet.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ExposedYet: see what websites know about you">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Spot Phishing Emails &amp; Scam Texts · ExposedYet">
+  <meta name="twitter:description" content="Learn the 8 red flags of phishing emails, scam texts and fake calls. Interactive examples, a spot the scam quiz, and what to do if you clicked.">
+  <meta name="twitter:image" content="https://exposedyet.github.io/og-image.png">
+  <!-- /seo -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=4">
+  <link rel="stylesheet" href="assets/css/style.css?v=5">
 </head>
 <body>
   <header id="site-header"></header>
@@ -92,13 +112,33 @@
       </div>
     </section>
 
+    <!-- BIGGEST SCAMS -->
+    <section class="reveal" id="scams">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i data-icon="alert"></i>Real numbers</span>
+          <h2 style="margin-top:14px">The scams costing people the most</h2>
+          <p class="lead">Australians reported <b style="color:var(--text)">$2.18 billion</b> in scam losses in 2025. These five types caused 60% of it. The same scams are hitting people in the UK, US and everywhere else.</p>
+        </div>
+        <div class="grid grid-3 scam-cards">
+          <div class="card"><div class="scam-amt">$837.7m</div><div class="icon-badge c-red"><i data-icon="zap"></i></div><h3>Investment scams</h3><p class="muted">Fake trading platforms, crypto "opportunities" and celebrity deepfake ads. Victims often see fake profits at first, then cannot withdraw.</p><p class="flagline"><b>Red flag:</b> guaranteed or very high returns, pressure to invest more.</p></div>
+          <div class="card"><div class="scam-amt">$166.8m</div><div class="icon-badge c-orange"><i data-icon="mail"></i></div><h3>Payment redirection</h3><p class="muted">A hacked or fake email from a builder, lawyer, supplier or real estate agent says their bank details have changed.</p><p class="flagline"><b>Red flag:</b> "new bank details". Always call to confirm on a number you already have.</p></div>
+          <div class="card"><div class="scam-amt">$139.9m</div><div class="icon-badge c-pink"><i data-icon="users"></i></div><h3>Romance scams</h3><p class="muted">Someone you met online builds trust for weeks or months, then has an emergency, a visa problem or an investment tip.</p><p class="flagline"><b>Red flag:</b> they never video call and eventually ask for money.</p></div>
+          <div class="card"><div class="scam-amt">$97.6m</div><div class="icon-badge c-amber"><i data-icon="hook"></i></div><h3>Phishing</h3><p class="muted">The most reported scam of all: fake texts and emails from banks, toll roads, delivery firms and government agencies.</p><p class="flagline"><b>Red flag:</b> a link plus urgency. Check it with our <a href="link-checker.html#message">scam checker</a>.</p></div>
+          <div class="card"><div class="scam-amt">$69.9m</div><div class="icon-badge c-violet"><i data-icon="monitor"></i></div><h3>Remote access scams</h3><p class="muted">A "technician" from your bank, internet provider or Microsoft asks you to install an app so they can "fix" a problem.</p><p class="flagline"><b>Red flag:</b> anyone asking you to install AnyDesk or TeamViewer.</p></div>
+          <div class="card"><div class="scam-amt">26.5%</div><div class="icon-badge c-cyan"><i data-icon="users"></i></div><h3>Older people hit hardest</h3><p class="muted">Australians aged 65 and over are about 17% of the population but reported 26.5% of losses to Scamwatch.</p><p class="flagline"><b>Do this:</b> share this page and agree a family safe word.</p></div>
+        </div>
+        <p class="muted" style="font-size:12px;margin-top:14px">Source: National Anti-Scam Centre, Targeting Scams Report 2025 (published March 2026), combining Scamwatch, ReportCyber, IDCARE, AFCX and ASIC data. Amounts in Australian dollars.</p>
+      </div>
+    </section>
+
     <!-- QUIZ -->
     <section id="quiz" class="reveal">
       <div class="container">
         <div class="section-head center">
           <span class="eyebrow"><i data-icon="zap"></i>Interactive quiz</span>
           <h2 style="margin-top:14px">Scam or legit?</h2>
-          <p class="lead">Real world examples. Can you tell the difference?</p>
+          <p class="lead">10 real world examples, in a new random order every time. Can you tell the difference?</p>
         </div>
         <div class="card glow quiz-card" id="quiz-card"></div>
       </div>
@@ -120,18 +160,59 @@
               <div class="step"><div><h4>Turn on two factor authentication</h4><p>So the scammer cannot log in even if they have your password.</p></div></div>
               <div class="step"><div><h4>Sign out other sessions</h4><p>Most services (Google, Microsoft, Apple, Facebook) let you see logged in devices and sign them out.</p></div></div>
               <div class="step"><div><h4>Downloaded something? Scan your device</h4><p>Run a full scan with Microsoft Defender (built into Windows) or Malwarebytes Free. If in doubt, get help.</p></div></div>
-              <div class="step"><div><h4>Report it</h4><p>Reporting helps get scam sites taken down. See the options on the right.</p></div></div>
+              <div class="step"><div><h4>Report it</h4><p>Reporting helps get scam sites taken down. See where to report it in your country.</p></div></div>
             </div>
           </div>
           <div class="grid" style="gap:14px">
             <div class="card">
-              <h3 style="display:flex;align-items:center;gap:8px"><i data-icon="flag"></i>Report phishing</h3>
-              <ul class="muted" style="padding-left:18px;margin:10px 0 0;font-size:15px;display:grid;gap:8px">
-                <li><b style="color:var(--text)">UK:</b> forward scam emails to <span class="mono" style="color:var(--cyan)">report@phishing.gov.uk</span> and scam texts to <span class="mono" style="color:var(--cyan)">7726</span> (free).</li>
-                <li><b style="color:var(--text)">USA:</b> report at <a href="https://reportfraud.ftc.gov" target="_blank" rel="noopener">reportfraud.ftc.gov</a> and forward emails to <span class="mono" style="color:var(--cyan)">reportphishing@apwg.org</span>.</li>
-                <li><b style="color:var(--text)">Anywhere:</b> report the site to Google at <a href="https://safebrowsing.google.com/safebrowsing/report_phish/" target="_blank" rel="noopener">Safe Browsing</a>, and use "Report phishing" in Gmail or Outlook.</li>
-                <li><b style="color:var(--text)">Lost money:</b> contact your bank first, then your national police fraud reporting service.</li>
-              </ul>
+              <h3 style="display:flex;align-items:center;gap:8px"><i data-icon="flag"></i>Where to report it</h3>
+              <div class="seg country-seg" id="report-seg" role="tablist" aria-label="Choose your country">
+                <button data-c="au">Australia</button><button data-c="uk">UK</button><button data-c="us">USA</button><button data-c="ca">Canada</button><button data-c="nz">NZ</button><button data-c="other">Other</button>
+              </div>
+              <p class="muted" id="report-hint" style="font-size:12px;margin:8px 0 0"></p>
+              <div class="report-panel" data-c="au">
+                <ul>
+                  <li><b>Any scam, even if you lost nothing:</b> <a href="https://www.scamwatch.gov.au/report-a-scam" target="_blank" rel="noopener">Scamwatch</a> (National Anti-Scam Centre). Reports help take scam sites down.</li>
+                  <li><b>Lost money or personal information:</b> <a href="https://www.cyber.gov.au/report-and-recover" target="_blank" rel="noopener">ReportCyber</a> at cyber.gov.au, or call the cyber hotline <span class="mono">1300 CYBER1</span> (1300 292 371), 24/7.</li>
+                  <li><b>Identity stolen or ID documents exposed:</b> <a href="https://www.idcare.org" target="_blank" rel="noopener">IDCARE</a>, free support on <span class="mono">1800 595 160</span>.</li>
+                  <li><b>Scams pretending to be myGov, Medicare or Centrelink:</b> contact Services Australia on <span class="mono">1800 941 126</span>.</li>
+                </ul>
+              </div>
+              <div class="report-panel" data-c="uk" hidden>
+                <ul>
+                  <li><b>Scam emails:</b> forward them to <span class="mono">report@phishing.gov.uk</span>.</li>
+                  <li><b>Scam texts:</b> forward them to <span class="mono">7726</span> (free).</li>
+                  <li><b>Lost money or fraud:</b> <a href="https://www.reportfraud.police.uk" target="_blank" rel="noopener">Report Fraud</a> (it replaced Action Fraud in December 2025) or call <span class="mono">0300 123 2040</span>. In Scotland, call Police Scotland on <span class="mono">101</span>.</li>
+                </ul>
+              </div>
+              <div class="report-panel" data-c="us" hidden>
+                <ul>
+                  <li><b>Scams and fraud:</b> <a href="https://reportfraud.ftc.gov" target="_blank" rel="noopener">reportfraud.ftc.gov</a> (Federal Trade Commission).</li>
+                  <li><b>Phishing emails:</b> forward them to <span class="mono">reportphishing@apwg.org</span>.</li>
+                  <li><b>Scam texts:</b> forward them to <span class="mono">7726</span> (SPAM) on most carriers.</li>
+                  <li><b>Online crime with losses:</b> the FBI's <a href="https://www.ic3.gov" target="_blank" rel="noopener">IC3</a>.</li>
+                </ul>
+              </div>
+              <div class="report-panel" data-c="ca" hidden>
+                <ul>
+                  <li><b>Scams and fraud:</b> the <a href="https://antifraudcentre-centreantifraude.ca" target="_blank" rel="noopener">Canadian Anti-Fraud Centre</a>.</li>
+                  <li><b>Scam texts:</b> forward them to <span class="mono">7726</span> (SPAM).</li>
+                  <li><b>Lost money:</b> contact your bank and your local police.</li>
+                </ul>
+              </div>
+              <div class="report-panel" data-c="nz" hidden>
+                <ul>
+                  <li><b>Scams and online harm:</b> <a href="https://netsafe.org.nz" target="_blank" rel="noopener">Netsafe</a>.</li>
+                  <li><b>Scam texts:</b> forward them free to <span class="mono">7726</span> (Department of Internal Affairs).</li>
+                  <li><b>Lost money:</b> contact your bank and the Police.</li>
+                </ul>
+              </div>
+              <div class="report-panel" data-c="other" hidden>
+                <ul>
+                  <li><b>Lost money:</b> call your bank first, then your national police fraud reporting service.</li>
+                  <li><b>Any country:</b> report the website to Google <a href="https://safebrowsing.google.com/safebrowsing/report_phish/" target="_blank" rel="noopener">Safe Browsing</a>, and use "Report phishing" in Gmail or Outlook.</li>
+                </ul>
+              </div>
             </div>
             <div class="card">
               <h3 style="display:flex;align-items:center;gap:8px"><i data-icon="link"></i>Not sure about a link?</h3>
@@ -144,7 +225,7 @@
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="assets/js/common.js?v=4"></script>
-  <script src="assets/js/phishing.js?v=4" defer></script>
+  <script src="assets/js/common.js?v=5"></script>
+  <script src="assets/js/phishing.js?v=5" defer></script>
 </body>
 </html>

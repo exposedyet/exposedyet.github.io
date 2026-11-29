@@ -75,7 +75,7 @@
   const NAV = [
     { href: "index.html", label: "Home", icon: "home" },
     { href: "passwords.html", label: "Passwords", icon: "key" },
-    { href: "link-checker.html", label: "Link Checker", icon: "link" },
+    { href: "link-checker.html", label: "Scam Checker", icon: "radar" },
     { href: "phishing.html", label: "Phishing", icon: "hook" },
     { href: "footprint.html", label: "Your Footprint", icon: "userSearch" },
     { href: "checklist.html", label: "Checklist", icon: "listCheck" },
@@ -83,7 +83,7 @@
   ];
   function currentPage() {
     const p = location.pathname.split("/").pop();
-    return p === "" ? "index.html" : p;
+    return p === "" ? "index.html" : p.endsWith(".html") ? p : p + ".html";
   }
   function renderHeader() {
     const host = document.getElementById("site-header");
@@ -115,10 +115,11 @@
       '<p style="margin-top:12px;max-width:420px">Free tools and plain English guides to help you stay safe online. Everything runs in your browser. We do not have accounts, we do not track you, and we do not store anything you type.</p></div>' +
       "<div><h4>Tools</h4><ul>" +
       '<li><a href="passwords.html">Password generator</a></li><li><a href="passwords.html#checker">How long to crack?</a></li>' +
-      '<li><a href="link-checker.html">Is this link safe?</a></li><li><a href="index.html#scan">What sites see about you</a></li></ul></div>' +
+      '<li><a href="link-checker.html">Is this link safe?</a></li><li><a href="link-checker.html#message">Check a message</a></li><li><a href="link-checker.html#qr">Scan a QR code</a></li>' +
+      '<li><a href="link-checker.html#email">Email header analyser</a></li><li><a href="footprint.html#companies">Has a company been hacked?</a></li><li><a href="index.html#exposure">Privacy exposure score</a></li></ul></div>' +
       "<div><h4>Learn</h4><ul>" +
       '<li><a href="phishing.html">Spot phishing</a></li><li><a href="phishing.html#quiz">Phishing quiz</a></li>' +
-      '<li><a href="footprint.html">Your digital footprint</a></li><li><a href="checklist.html">Security checklist</a></li><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy &amp; disclaimer</a></li></ul></div>' +
+      '<li><a href="footprint.html">Your digital footprint</a></li><li><a href="checklist.html">Security checklist</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy &amp; disclaimer</a></li></ul></div>' +
       "</div>" +
       '<div class="foot-bottom"><span>&copy; ' + new Date().getFullYear() + " " + SITE.name + ". Information only. No tool can guarantee a site or message is safe.</span>" +
       '<span>Created by <a href="about.html">Diego Valente</a> · <a href="https://www.linkedin.com/in/diego-valente-cyber" target="_blank" rel="noopener">LinkedIn</a> · No cookies. No trackers.</span></div></div>';
@@ -229,7 +230,23 @@
 
   window.SS = { icon, hydrateIcons, toast, copyText, esc, fetchTimeout, store, countUp, SITE };
 
+  // hide images that fail to load (flags, breach logos) instead of showing a broken icon
+  document.addEventListener("error", (e) => {
+    const t = e.target;
+    if (t && t.tagName === "IMG" && (t.classList.contains("flag-img") || t.classList.contains("br-logo"))) t.style.display = "none";
+  }, true);
+
+  // offline support and "install as app"
+  if ("serviceWorker" in navigator && location.protocol === "https:") {
+    window.addEventListener("load", () => { navigator.serviceWorker.register("sw.js").catch(() => {}); });
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
+    const main = document.querySelector("main");
+    if (main && !main.id) main.id = "main";
+    const skip = document.createElement("a");
+    skip.className = "skip-link"; skip.href = "#main"; skip.textContent = "Skip to content";
+    document.body.prepend(skip);
     renderHeader();
     renderFooter();
     hydrateIcons();

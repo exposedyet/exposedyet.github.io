@@ -1,0 +1,20 @@
+{
+  "name": "ExposedYet? Free Online Security Tools",
+  "short_name": "ExposedYet",
+  "description": "See what websites know about you, test passwords, check scam links, messages and QR codes.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#050912",
+  "theme_color": "#050912",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Scam checker", "url": "link-checker.html", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Check a message", "url": "link-checker.html#message", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Password generator", "url": "passwords.html", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+  ]
+}

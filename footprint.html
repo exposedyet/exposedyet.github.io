@@ -3,14 +3,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>What Is Online About Me? Check Data Breaches &amp; Your Digital Footprint · ExposedYet</title>
   <meta name="description" content="Find out if your email was hacked in a data breach, search yourself like a stalker would, and remove your personal data from people search sites. Free tools and trusted links.">
   <meta name="theme-color" content="#050912">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <!-- seo -->
+  <link rel="canonical" href="https://exposedyet.github.io/footprint.html">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ExposedYet?">
+  <meta property="og:title" content="What Is Online About Me? Check Data Breaches &amp; Your Digital Footprint · ExposedYet">
+  <meta property="og:description" content="Find out if your email was hacked in a data breach, search yourself like a stalker would, and remove your personal data from people search sites. Free tools and trusted links.">
+  <meta property="og:url" content="https://exposedyet.github.io/footprint.html">
+  <meta property="og:image" content="https://exposedyet.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ExposedYet: see what websites know about you">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="What Is Online About Me? Check Data Breaches &amp; Your Digital Footprint · ExposedYet">
+  <meta name="twitter:description" content="Find out if your email was hacked in a data breach, search yourself like a stalker would, and remove your personal data from people search sites. Free tools and trusted links.">
+  <meta name="twitter:image" content="https://exposedyet.github.io/og-image.png">
+  <!-- /seo -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=4">
+  <link rel="stylesheet" href="assets/css/style.css?v=5">
 </head>
 <body>
   <header id="site-header"></header>
@@ -46,6 +66,28 @@
             </div>
           </div>
           <div class="alert info" style="margin-top:20px"><i data-icon="info"></i><div><h4>Found in a breach? Do not panic.</h4><p>Most people are in at least one. Change the password on that site and anywhere you reused it, turn on two factor authentication, and test your new password in our <a href="passwords.html#checker">password lab</a>.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPANY BREACH SEARCH -->
+    <section class="reveal" id="companies">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i data-icon="database"></i>Built in tool</span>
+          <h2 style="margin-top:14px">Has this company been hacked?</h2>
+          <p class="lead">Search more than 900 known data breaches by company or website name. See when it happened, how many accounts leaked and exactly what data was exposed.</p>
+        </div>
+        <div class="card glow">
+          <div class="field">
+            <i data-icon="search"></i>
+            <input type="text" id="br-input" placeholder="Search a company, e.g. Canva, LinkedIn, Adobe, Dropbox" autocomplete="off" aria-label="Company or website name">
+          </div>
+          <div id="br-status" class="muted" style="font-size:13px;margin-top:10px" aria-live="polite">Data from Have I Been Pwned. It loads when you start typing.</div>
+          <div class="breach-grid" id="br-results"></div>
+          <h3 style="margin:26px 0 4px;font-size:18px;display:flex;align-items:center;gap:8px"><i data-icon="clock"></i>Most recently added breaches</h3>
+          <p class="muted" style="font-size:14px;margin:0 0 6px">The newest breaches loaded into Have I Been Pwned. If you use any of these services, change your password there.</p>
+          <div class="breach-grid" id="br-latest"><p class="muted" style="font-size:14px">Loading…</p></div>
         </div>
       </div>
     </section>
@@ -109,7 +151,7 @@
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="assets/js/common.js?v=4"></script>
-  <script src="assets/js/footprint.js?v=4" defer></script>
+  <script src="assets/js/common.js?v=5"></script>
+  <script src="assets/js/footprint.js?v=5" defer></script>
 </body>
 </html>
