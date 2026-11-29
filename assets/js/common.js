@@ -11,11 +11,64 @@
     goatcounter: "https://exposedyet.goatcounter.com/count",
   };
   const LANG = (document.documentElement.lang || "en").slice(0, 2).toLowerCase();
-  // translation helper: English text in, Italian out when the page is Italian and a translation exists
+  const ROOT = LANG === "it" ? "../" : "";
+  const LOCALE = LANG === "it" ? "it-IT" : undefined;
+  // ---------- translation (Italian pages only) ----------
+  let REs = null;
+  function compiled() {
+    if (!REs) REs = (window.I18N_IT_RE || []).map(([p, r]) => { try { return [new RegExp(p), r]; } catch (e) { return null; } }).filter(Boolean);
+    return REs;
+  }
+  // English text in, Italian out when the page is Italian and a translation exists
   function tr(en, vars) {
-    let out = (LANG === "it" && window.I18N_IT && window.I18N_IT[en]) || en;
+    let out = en;
+    if (LANG === "it" && window.I18N_IT && en) {
+      const key = String(en).replace(/\s+/g, " ").trim();
+      if (Object.prototype.hasOwnProperty.call(window.I18N_IT, key)) out = window.I18N_IT[key];
+      else {
+        for (const [re, rep] of compiled()) {
+          const m = key.match(re);
+          if (m) { out = rep.replace(/\$(T?)(\d)/g, (x, t, n) => (t ? tr(m[+n] || "") : m[+n] || "")); break; }
+        }
+      }
+    }
     if (vars) out = out.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k] : m));
     return out;
+  }
+  // translate text created by the tools as it appears on Italian pages
+  function startDomTranslation() {
+    if (LANG !== "it" || !window.I18N_IT || !("MutationObserver" in window)) return;
+    const done = new WeakMap();
+    const ATTRS = ["placeholder", "aria-label", "title", "alt"];
+    const skip = (el) => !el || el.closest("script,style,textarea,[translate='no'],.leaflet-control-attribution");
+    function textNode(n) {
+      if (!n.parentElement || skip(n.parentElement)) return;
+      const v = n.nodeValue;
+      if (done.get(n) === v || !/[A-Za-z]{2}/.test(v)) return;
+      const core = v.trim();
+      const t = tr(core);
+      if (t !== core) { const nv = v.replace(core, t); n.nodeValue = nv; done.set(n, nv); } else done.set(n, v);
+    }
+    function element(el) {
+      if (skip(el)) return;
+      for (const a of ATTRS) { const v = el.getAttribute && el.getAttribute(a); if (v) { const t = tr(v); if (t !== v) el.setAttribute(a, t); } }
+    }
+    function walk(root) {
+      if (root.nodeType === 3) return textNode(root);
+      if (root.nodeType !== 1 || skip(root)) return;
+      element(root);
+      const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT);
+      let n;
+      while ((n = w.nextNode())) { if (n.nodeType === 3) textNode(n); else element(n); }
+    }
+    new MutationObserver((list) => {
+      for (const m of list) {
+        if (m.type === "characterData") textNode(m.target);
+        else if (m.type === "attributes") element(m.target);
+        else m.addedNodes.forEach(walk);
+      }
+    }).observe(document.documentElement, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ATTRS });
+    walk(document.body);
   }
 
   // ---------- Icon set (24px stroke icons) ----------
@@ -100,6 +153,26 @@
     const p = location.pathname.split("/").pop();
     return p === "" ? "index.html" : p.endsWith(".html") ? p : p + ".html";
   }
+  function counterpartUrl() {
+    const file = currentPage() + location.search + location.hash;
+    return LANG === "it" ? "../" + file : "it/" + file;
+  }
+  function langSwitch() {
+    return '<div class="lang-switch" role="group" aria-label="Language / Lingua">' +
+      (LANG === "it" ? '<a href="' + counterpartUrl() + '" lang="en" hreflang="en" data-lang="en">EN</a><span class="on" aria-current="true">IT</span>'
+                     : '<span class="on" aria-current="true">EN</span><a href="' + counterpartUrl() + '" lang="it" hreflang="it" data-lang="it">IT</a>') + "</div>";
+  }
+  function suggestItalian() {
+    if (LANG !== "en") return;
+    const pref = (navigator.languages && navigator.languages[0]) || navigator.language || "";
+    if (!/^it\b/i.test(pref) || store("ey-lang-dismissed")) return;
+    const bar = document.createElement("div");
+    bar.className = "lang-bar"; bar.setAttribute("lang", "it");
+    bar.innerHTML = '<span>' + icon("globe") + 'Questo sito è disponibile anche in italiano.</span><a class="btn btn-primary btn-sm" href="' + counterpartUrl() + '">Passa all\'italiano</a><button type="button" class="icon-btn" aria-label="Chiudi">' + icon("x") + "</button>";
+    bar.querySelector("button").addEventListener("click", () => { store("ey-lang-dismissed", 1); bar.remove(); });
+    const header = document.getElementById("site-header");
+    header.after(bar);
+  }
   function renderHeader() {
     const host = document.getElementById("site-header");
     if (!host) return;
@@ -108,6 +181,7 @@
     host.innerHTML =
       '<div class="container nav">' +
       '<a class="brand" href="index.html" aria-label="' + SITE.name + ' home"><span class="brand-logo">' + icon("shieldCheck") + "</span><span>Exposed<b>Yet?</b></span></a>" +
+      langSwitch() +
       '<button class="nav-toggle" aria-label="Open menu" aria-expanded="false">' + icon("menu") + "</button>" +
       '<ul class="nav-links">' +
       NAV.map((n) => '<li><a href="' + n.href + '"' + (n.href === cur ? ' class="active" aria-current="page"' : "") + ">" + icon(n.icon) + n.label + "</a></li>").join("") +
@@ -243,7 +317,7 @@
     requestAnimationFrame(step);
   }
 
-  window.SS = { icon, hydrateIcons, toast, copyText, esc, fetchTimeout, store, countUp, SITE, tr, lang: LANG };
+  window.SS = { icon, hydrateIcons, toast, copyText, esc, fetchTimeout, store, countUp, SITE, tr, lang: LANG, locale: LOCALE, root: ROOT };
 
   // ---------- Feedback button ----------
   function renderFeedback() {
@@ -285,6 +359,8 @@
     } catch (e) {}
   }
 
+  document.addEventListener("click", (e) => { const a = e.target.closest("[data-lang]"); if (a) store("ey-lang-dismissed", 1); });
+
   // hide images that fail to load (flags, breach logos) instead of showing a broken icon
   document.addEventListener("error", (e) => {
     const t = e.target;
@@ -293,10 +369,11 @@
 
   // offline support and "install as app"
   if ("serviceWorker" in navigator && location.protocol === "https:") {
-    window.addEventListener("load", () => { navigator.serviceWorker.register("sw.js").catch(() => {}); });
+    window.addEventListener("load", () => { navigator.serviceWorker.register(ROOT + "sw.js").catch(() => {}); });
   }
 
   document.addEventListener("DOMContentLoaded", () => {
+    startDomTranslation();
     const main = document.querySelector("main");
     if (main && !main.id) main.id = "main";
     const skip = document.createElement("a");
@@ -305,6 +382,7 @@
     renderHeader();
     renderFooter();
     renderFeedback();
+    suggestItalian();
     countVisit();
     hydrateIcons();
     startBackground();

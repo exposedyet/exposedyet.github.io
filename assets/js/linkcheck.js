@@ -13,7 +13,7 @@
     "wordpress.com mystrikingly.com jimdosite.com ipfs.io r2.dev s3.amazonaws.com translate.goog surge.sh fly.dev deno.dev myshopify.com").split(" "));
   const SHORTENERS = new Set("bit.ly tinyurl.com t.co goo.gl is.gd cutt.ly rebrand.ly ow.ly shorturl.at buff.ly rb.gy t.ly tiny.cc bl.ink s.id v.gd lnkd.in qrco.de shorturl.com short.io tiny.one".split(" "));
   const BAD_TLDS = new Set("zip mov xyz top tk ml ga cf gq click country work rest icu cam buzz monster cyou sbs bond quest lol cfd autos boats mom online site website space fun link fit loan win bid racing review stream download party date faith accountant cricket science men gdn kim support help".split(" "));
-  const KEYWORDS = ["login", "log-in", "signin", "sign-in", "verify", "verification", "secure", "security", "account", "update", "confirm", "banking", "wallet", "password", "unlock", "suspend", "billing", "invoice", "refund", "helpdesk", "recover", "webscr", "validate", "authenticate", "reactivate", "claim", "prize", "gift", "bonus", "redeliver", "parcel", "customs", "toll", "unpaid", "overdue", "penalty"];
+  const KEYWORDS = ["login", "log-in", "signin", "sign-in", "verify", "verification", "secure", "security", "account", "update", "confirm", "banking", "wallet", "password", "unlock", "suspend", "billing", "invoice", "refund", "helpdesk", "recover", "webscr", "validate", "authenticate", "reactivate", "claim", "prize", "gift", "bonus", "redeliver", "parcel", "customs", "toll", "unpaid", "overdue", "penalty", "accedi", "accesso", "verifica", "conferma", "aggiorna", "sblocca", "rimborso", "pagamento", "pacco", "consegna", "sicurezza", "conto", "multa", "pedaggio", "giacenza"];
   const GOV_RE = /(^|\.)(gov|mil)$|\.(gov|gob|gouv|govt|go|gv)\.[a-z]{2}$|(^|\.)gc\.ca$|(^|\.)(nhs\.uk|nhs\.net|police\.uk)$/;
   const OWN_HOSTS = ["exposedyet.github.io"];
   // brand -> official registrable domains. any:true means brand.<any country tld> is official
@@ -91,6 +91,24 @@
     optus: { name: "Optus", d: ["optus.com.au"] },
     dvla: { name: "DVLA", d: ["gov.uk"], short: true },
     tvlicensing: { name: "TV Licensing", d: ["tvlicensing.co.uk"] },
+    poste: { name: "Poste Italiane", d: ["poste.it", "posteitaliane.it"], short: true },
+    posteitaliane: { name: "Poste Italiane", d: ["poste.it", "posteitaliane.it"] },
+    postepay: { name: "Postepay", d: ["poste.it", "postepay.it"] },
+    intesasanpaolo: { name: "Intesa Sanpaolo", d: ["intesasanpaolo.com", "intesasanpaolo.it"] },
+    intesa: { name: "Intesa Sanpaolo", d: ["intesasanpaolo.com", "intesasanpaolo.it"] },
+    unicredit: { name: "UniCredit", d: ["unicredit.it", "unicredit.eu", "unicreditgroup.eu"] },
+    bancobpm: { name: "Banco BPM", d: ["bancobpm.it"] },
+    bnl: { name: "BNL", d: ["bnl.it"], short: true },
+    fineco: { name: "Fineco", d: ["finecobank.com", "fineco.it"] },
+    mediolanum: { name: "Banca Mediolanum", d: ["bancamediolanum.it", "mediolanum.it"] },
+    inps: { name: "INPS", d: ["inps.it"], short: true },
+    agenziaentrate: { name: "Agenzia delle Entrate", d: ["agenziaentrate.gov.it", "agenziaentrateriscossione.gov.it"] },
+    telepass: { name: "Telepass", d: ["telepass.com", "telepass.it"] },
+    autostrade: { name: "Autostrade per l'Italia", d: ["autostrade.it"] },
+    enel: { name: "Enel", d: ["enel.it", "enel.com"], short: true },
+    satispay: { name: "Satispay", d: ["satispay.com"] },
+    vodafone: { name: "Vodafone", d: ["vodafone.it", "vodafone.com", "vodafone.co.uk"], any: true },
+    brt: { name: "BRT", d: ["brt.it"], short: true },
     wikipedia: { name: "Wikipedia", d: ["wikipedia.org", "wikimedia.org"] },
     github: { name: "GitHub", d: ["github.com"] },
   };
@@ -338,7 +356,7 @@
           if (!ev) throw new Error("noreg");
           const created = new Date(ev.eventDate);
           const days = Math.floor((Date.now() - created.getTime()) / 86400000);
-          const when = created.toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" });
+          const when = created.toLocaleDateString(SS.locale, { year: "numeric", month: "short", day: "numeric" });
           if (days < 30) onFinding("bad", "Brand new domain: registered " + days + " day" + (days === 1 ? "" : "s") + " ago", "Created on " + when + ". Most scam sites are less than a month old. Real businesses rarely send you to a domain this new.", 35);
           else if (days < 180) onFinding("warn", "Young domain: about " + Math.round(days / 30) + " months old", "Created on " + when + ". Not proof of a scam, but treat it with caution.", 18);
           else if (days < 365) onFinding("info", "Domain is under a year old", "Created on " + when + ".", 8);
@@ -388,7 +406,7 @@
     const sub = p.sub ? p.sub + "." : "";
     let path = (a.url.port ? ":" + a.url.port : "") + (a.url.pathname === "/" ? "" : a.url.pathname) + a.url.search;
     if (path.length > 80) path = path.slice(0, 80) + "…";
-    return '<span class="scheme">' + esc(scheme) + '</span><span class="sub">' + esc(sub) + '</span><span class="reg">' + esc(p.reg) + '</span><span class="path">' + esc(path) + "</span>" +
+    return '<span translate="no"><span class="scheme">' + esc(scheme) + '</span><span class="sub">' + esc(sub) + '</span><span class="reg">' + esc(p.reg) + '</span><span class="path">' + esc(path) + "</span></span>" +
       '<div style="font-family:var(--font);font-size:13px;color:var(--muted);margin-top:8px">The real owner of this link is <b style="color:var(--cyan)">' + esc(p.platform ? p.reg + " (a user site on " + p.platform + ")" : p.reg) + "</b></div>";
   }
   function secondOpinion(a) {

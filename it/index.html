@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>ExposedYet · Strumenti di sicurezza online gratuiti</title>
+  <meta name="description" content="See what websites know about you, generate strong passwords, test how long a password takes to crack, check if a link is a scam and learn to spot phishing. Free, private, no sign up.">
+  <meta name="theme-color" content="#050912">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <!-- seo -->
+  <link rel="canonical" href="https://exposedyet.github.io/it/">
+  <link rel="alternate" hreflang="en" href="https://exposedyet.github.io/">
+  <link rel="alternate" hreflang="it" href="https://exposedyet.github.io/it/">
+  <link rel="alternate" hreflang="x-default" href="https://exposedyet.github.io/">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ExposedYet?">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:title" content="ExposedYet · Strumenti di sicurezza online gratuiti">
+  <meta property="og:description" content="See what websites know about you, generate strong passwords, test how long a password takes to crack, check if a link is a scam and learn to spot phishing. Free, private, no sign up.">
+  <meta property="og:url" content="https://exposedyet.github.io/it/">
+  <meta property="og:image" content="https://exposedyet.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ExposedYet · Strumenti di sicurezza online gratuiti">
+  <meta name="twitter:description" content="See what websites know about you, generate strong passwords, test how long a password takes to crack, check if a link is a scam and learn to spot phishing. Free, private, no sign up.">
+  <meta name="twitter:image" content="https://exposedyet.github.io/og-image.png">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "ExposedYet?", "url": "https://exposedyet.github.io/it/", "inLanguage": "it", "description": "See what websites know about you, generate strong passwords, test how long a password takes to crack, check if a link is a scam and learn to spot phishing. Free, private, no sign up.", "author": {"@type": "Person", "name": "Diego Valente", "url": "https://www.linkedin.com/in/diego-valente-cyber"}}, {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "it", "mainEntity": [{"@type": "Question", "name": "È pericoloso che i siti vedano il mio indirizzo IP?", "acceptedAnswer": {"@type": "Answer", "text": "Di solito no. Ogni sito che visiti ha bisogno del tuo indirizzo IP per inviarti la pagina. Mostra il tuo provider e la zona approssimativa, non il tuo nome né la tua casa esatta. Il rischio sta nella combinazione: gli inserzionisti lo collegano ad altri dati per creare un profilo, e i truffatori possono usare la tua città o il tuo provider per rendere credibili i messaggi falsi."}}, {"@type": "Question", "name": "Qualcuno può trovare il mio indirizzo di casa dal mio IP?", "acceptedAnswer": {"@type": "Answer", "text": "Non dal solo indirizzo IP. La localizzazione di solito indica la rete del tuo provider nella tua città, che può trovarsi a chilometri di distanza. Solo il tuo provider può collegare un indirizzo IP a un cliente, e normalmente lo comunica solo alla polizia su richiesta legale."}}, {"@type": "Question", "name": "ExposedYet salva ciò che scrivo?", "acceptedAnswer": {"@type": "Answer", "text": "No. Non ci sono account né database. Gli strumenti per le password funzionano interamente nel tuo browser. Il controllo delle password trapelate invia solo i primi 5 caratteri di un'impronta cifrata (hash) della tua password, mai la password stessa. Consulta la nostra pagina sulla privacy per ogni servizio con cui il sito comunica."}}, {"@type": "Question", "name": "Mi serve una VPN?", "acceptedAnswer": {"@type": "Answer", "text": "Per la maggior parte delle persone a casa, una VPN è facoltativa. Nasconde il tuo indirizzo IP ai siti e ti protegge sul Wi Fi pubblico, ma non ferma phishing, malware o password deboli. Aggiornamenti, autenticazione a due fattori e un gestore di password ti proteggono molto di più. Se ne vuoi una, scegli un fornitore affidabile con una politica no log; Proton VPN ha un piano gratuito."}}, {"@type": "Question", "name": "Il controllo dei link è preciso al 100%?", "acceptedAnswer": {"@type": "Answer", "text": "Nessuno strumento può esserlo. Controlliamo il link alla ricerca dei trucchi usati dai truffatori e lo cerchiamo in database gratuiti di minacce, ma un sito truffa appena creato potrebbe non essere ancora elencato. Considera un buon risultato come \"nessun evidente segnale d'allarme\" e vai sempre tu nell'app o sul sito ufficiale quando ci sono di mezzo soldi o password."}}, {"@type": "Question", "name": "ExposedYet è davvero gratuito?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Niente pubblicità, niente piani a pagamento e nessuna vendita di dati. È un progetto indipendente creato da Diego Valente per aiutare le persone a restare al sicuro online."}}]}]</script>
+  <!-- /seo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=8">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow"><span class="dot"></span>Controllo di sicurezza dal vivo</span>
+        <h1>Scopri cosa ogni sito<br><span class="grad">sa già di te</span></h1>
+        <p class="lead">Appena apri una pagina web, questa può vedere il tuo indirizzo IP, la tua posizione approssimativa, il tuo provider internet, il dispositivo e il browser. Ecco esattamente cosa vediamo in questo momento, più strumenti gratuiti per proteggere il resto.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#scan"><i data-icon="radar"></i>Mostrami la mia esposizione</a>
+          <a class="btn btn-ghost" href="#tools"><i data-icon="sparkles"></i>Scopri gli strumenti gratuiti</a>
+        </div>
+
+        <!-- LIVE SCAN -->
+        <div class="card glow scan" id="scan">
+          <div class="scan-top">
+            <div class="scan-dots"><i></i><i></i><i></i></div>
+            <span id="scan-text">exposedyet://scan --target=you</span>
+            <span class="scan-status" id="scan-status"><span class="dot"></span><span>SCANSIONE</span></span>
+          </div>
+          <div class="scan-body">
+            <div class="scan-left">
+              <div class="ip-label">Il tuo indirizzo IP pubblico</div>
+              <div class="ip-big" id="ip"><span class="skeleton" style="width:60%"></span></div>
+              <div class="ip-sub" id="ip-sub"><span class="skeleton" style="width:200px"></span></div>
+              <div class="kv-grid">
+                <div class="kv"><div class="k"><i data-icon="pin"></i>Città / Regione</div><div class="v" id="v-city"><span class="skeleton"></span></div></div>
+                <div class="kv"><div class="k"><i data-icon="globe"></i>Paese</div><div class="v" id="v-country"><span class="skeleton"></span></div></div>
+                <div class="kv"><div class="k"><i data-icon="server"></i>Provider internet</div><div class="v" id="v-isp"><span class="skeleton"></span></div></div>
+                <div class="kv"><div class="k"><i data-icon="hash"></i>Rete (ASN)</div><div class="v" id="v-asn"><span class="skeleton"></span></div></div>
+                <div class="kv"><div class="k"><i data-icon="pin"></i>Coordinate</div><div class="v" id="v-coords"><span class="skeleton"></span></div></div>
+                <div class="kv" id="kv-vpn"><div class="k"><i data-icon="shield"></i>VPN / Proxy</div><div class="v" id="v-vpn"><span class="skeleton"></span></div></div>
+                <div class="kv" id="kv-webrtc"><div class="k"><i data-icon="wifi"></i>Test di fuga WebRTC</div><div class="v" id="v-webrtc"><span class="skeleton"></span></div></div>
+                <div class="kv" id="kv-tz"><div class="k"><i data-icon="clock"></i>Controllo fuso orario</div><div class="v" id="v-tz"><span class="skeleton"></span></div></div>
+                <div class="kv" id="kv-host"><div class="k"><i data-icon="server"></i>Nome host (DNS inverso)</div><div class="v" id="v-host"><span class="skeleton"></span></div></div>
+                <div class="kv" id="kv-block"><div class="k"><i data-icon="shield"></i>Blocco pubblicità / tracker</div><div class="v" id="v-block"><span class="skeleton"></span></div></div>
+              </div>
+            </div>
+            <div class="scan-right">
+              <div class="scan-lines"></div>
+              <div class="scan-beam" id="beam"></div>
+              <div id="map" aria-label="Mappa della tua posizione approssimativa"></div>
+              <div class="map-note">La posizione è stimata dal tuo indirizzo IP. Spesso è precisa a livello di città, a volte sbaglia di molto. Con una VPN vedrai la posizione del server VPN.</div>
+            </div>
+          </div>
+          <div class="device-grid">
+            <div class="kv"><div class="k"><i data-icon="monitor"></i>Sistema operativo</div><div class="v" id="d-os">…</div></div>
+            <div class="kv"><div class="k"><i data-icon="globe"></i>Browser</div><div class="v" id="d-browser">…</div></div>
+            <div class="kv"><div class="k"><i data-icon="smartphone"></i>Schermo</div><div class="v" id="d-screen">…</div></div>
+            <div class="kv"><div class="k"><i data-icon="cpu"></i>Core CPU / RAM</div><div class="v" id="d-cpu">…</div></div>
+            <div class="kv"><div class="k"><i data-icon="gpu"></i>Scheda grafica</div><div class="v" id="d-gpu">…</div></div>
+            <div class="kv"><div class="k"><i data-icon="message"></i>Lingue</div><div class="v" id="d-lang">…</div></div>
+            <div class="kv"><div class="k"><i data-icon="clock"></i>Fuso orario del dispositivo</div><div class="v" id="d-tz">…</div></div>
+            <div class="kv" id="kv-dnt"><div class="k"><i data-icon="eyeOff"></i>Do Not Track / GPC</div><div class="v" id="d-dnt">…</div></div>
+          </div>
+        </div>
+
+        <!-- EXPOSURE SCORE -->
+        <div class="card glow exposure" id="exposure">
+          <div class="exposure-left">
+            <div class="ip-label" style="text-align:center">La tua esposizione della privacy</div>
+            <div class="gauge" style="margin:10px auto 0">
+              <svg viewBox="0 0 220 220"><circle class="track" cx="110" cy="110" r="94"/><circle class="val" id="x-val" cx="110" cy="110" r="94" stroke-dasharray="590.6" stroke-dashoffset="590.6"/></svg>
+              <div class="center-txt"><div class="n" id="x-num">…</div><div class="l">su 100</div></div>
+            </div>
+            <div class="verdict center" id="x-verdict" style="font-size:22px;margin-top:10px">Calcolo in corso…</div>
+            <p class="muted center" style="font-size:13px" id="x-sub">Più è alto, più ogni sito può vedere di te.</p>
+            <div class="center"><button class="btn btn-ghost btn-sm" id="x-share" disabled><i data-icon="users"></i>Condividi il mio punteggio</button></div>
+          </div>
+          <div class="exposure-right">
+            <h3 style="display:flex;align-items:center;gap:10px;margin-bottom:4px"><i data-icon="eye"></i>Cosa ti rende riconoscibile e come rimediare</h3>
+            <p class="muted" style="font-size:14px;margin:0">Ogni voce aumenta il punteggio. Correggi quelle rosse e arancioni per abbassarlo.</p>
+            <div class="findings" id="x-list"></div>
+            <div class="fp-box">
+              <div>
+                <div class="ip-label">L'ID impronta del tuo browser</div>
+                <div class="fp-id" id="fp-id">…</div>
+              </div>
+              <p class="muted" style="font-size:13px;margin:0">Creato solo dai dettagli del tuo dispositivo, senza cookie. Apri questa pagina in una finestra privata o in incognito: di solito l'ID resta lo stesso. Ecco come i tracker possono riconoscerti anche dopo che hai cancellato i cookie.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding:0 0 10px"><div class="container" id="alert-banner"></div></section>
+
+    <!-- WHAT IT MEANS -->
+    <section class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i data-icon="info"></i>Cosa significa</span>
+          <h2 style="margin-top:14px">Devi preoccuparti?</h2>
+          <p class="lead">Non molto, ma è utile saperlo. Ogni sito che visiti riceve automaticamente queste informazioni. Gli inserzionisti le combinano per creare un tuo profilo e i truffatori usano la tua città e il tuo provider per rendere credibili i messaggi falsi.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card"><div class="icon-badge c-cyan"><i data-icon="globe"></i></div><h3>Il tuo indirizzo IP</h3><p class="muted">È come l'indirizzo del mittente della tua connessione internet. Rivela il tuo provider e la zona approssimativa, non la tua casa esatta. Il tuo provider può collegarlo a te, quindi la polizia può richiederlo.</p></div>
+          <div class="card"><div class="icon-badge c-violet"><i data-icon="fingerprint"></i></div><h3>Impronta del browser</h3><p class="muted">Dimensioni dello schermo, scheda grafica, caratteri e impostazioni formano un'impronta che può seguirti da un sito all'altro, anche senza cookie. Browser orientati alla privacy come Firefox, Brave e Safari la riducono.</p></div>
+          <div class="card"><div class="icon-badge c-green"><i data-icon="shieldCheck"></i></div><h3>Come nasconderlo</h3><p class="muted">Una VPN affidabile nasconde il tuo IP ai siti (non ti rende anonimo). Un browser orientato alla privacy e un ad blocker come uBlock Origin riducono molto il tracciamento.</p></div>
+        </div>
+        <div class="card" style="margin-top:20px">
+          <h3 style="display:flex;align-items:center;gap:10px"><i data-icon="search"></i>Approfondisci con questi scanner gratuiti</h3>
+          <div class="search-buttons" id="deep-links">
+            <a href="https://coveryourtracks.eff.org" target="_blank" rel="noopener"><i data-icon="fingerprint"></i>EFF Cover Your Tracks: quanto è unico il tuo browser?</a>
+            <a href="https://browserleaks.com" target="_blank" rel="noopener"><i data-icon="eye"></i>BrowserLeaks: ogni dettaglio che il tuo browser lascia trapelare</a>
+            <a href="https://ipleak.net" target="_blank" rel="noopener"><i data-icon="wifi"></i>ipleak.net: test di fughe VPN e DNS</a>
+            <a href="https://www.dnsleaktest.com" target="_blank" rel="noopener"><i data-icon="server"></i>DNS Leak Test: chi vede i siti che visiti</a>
+            <a id="shodan-link" href="https://www.shodan.io" target="_blank" rel="noopener"><i data-icon="radar"></i>Shodan: c'è qualcosa di esposto sulla tua rete?</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOOLS -->
+    <section id="tools" class="reveal">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow"><i data-icon="zap"></i>Strumenti gratuiti</span>
+          <h2 style="margin-top:14px">Tutto ciò che serve per restare al sicuro</h2>
+          <p class="lead">Nessuna registrazione, nessun cookie di tracciamento. I nostri strumenti funzionano nel tuo browser, quindi ciò che scrivi resta sul tuo dispositivo.</p>
+        </div>
+        <div class="grid grid-3">
+          <a class="card tool-card c-cyan" href="passwords.html"><span class="shine"></span><div class="icon-badge c-cyan"><i data-icon="key"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Integrato</span></div><h3>Generatore di password e PIN</h3><p>Crea password indecifrabili, passphrase facili da ricordare o PIN sicuri con un clic.</p><span class="go">Genera ora <i data-icon="arrow"></i></span></a>
+          <a class="card tool-card c-violet" href="passwords.html#checker"><span class="shine"></span><div class="icon-badge c-violet"><i data-icon="clock"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Integrato</span></div><h3>Quanto ci vuole a violarla?</h3><p>Scopri quanto velocemente un hacker potrebbe indovinare la tua password e se è trapelata in una violazione di dati.</p><span class="go">Prova una password <i data-icon="arrow"></i></span></a>
+          <a class="card tool-card c-amber" href="link-checker.html"><span class="shine"></span><div class="icon-badge c-amber"><i data-icon="link"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Integrato</span></div><h3>Questo link è sicuro?</h3><p>Incolla un link e cerchiamo i segni di truffa: marchi falsi, lettere false, domini appena creati, minacce note.</p><span class="go">Controlla un link <i data-icon="arrow"></i></span></a>
+          <a class="card tool-card c-orange" href="link-checker.html#message"><span class="shine"></span><div class="icon-badge c-orange"><i data-icon="message"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Integrato</span><span class="tag">Nuovo</span></div><h3>Questo messaggio è una truffa?</h3><p>Incolla un SMS, un'email o un messaggio WhatsApp sospetto. Evidenziamo ogni trucco e controlliamo i link.</p><span class="go">Controlla un messaggio <i data-icon="arrow"></i></span></a>
+          <a class="card tool-card c-blue" href="link-checker.html#qr"><span class="shine"></span><div class="icon-badge c-blue"><i data-icon="qr"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Integrato</span><span class="tag">Nuovo</span></div><h3>Scansiona un codice QR in sicurezza</h3><p>Scopri dove porta davvero un codice QR prima di aprirlo. Funziona con la fotocamera o con uno screenshot.</p><span class="go">Scansiona un codice <i data-icon="arrow"></i></span></a>
+          <a class="card tool-card c-red" href="footprint.html#breach"><span class="shine"></span><div class="icon-badge c-red"><i data-icon="mail"></i></div><div class="tags"><span class="tag ext"><i data-icon="external"></i>Siti partner affidabili</span></div><h3>La mia email è stata violata?</h3><p>Verifica se la tua email è comparsa in una violazione di dati con i servizi gratuiti più affidabili.</p><span class="go">Controlla la mia email <i data-icon="arrow"></i></span></a>
+          <a class="card tool-card c-pink" href="footprint.html#companies"><span class="shine"></span><div class="icon-badge c-pink"><i data-icon="database"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Integrato</span><span class="tag">Nuovo</span></div><h3>Questa azienda è stata violata?</h3><p>Cerca tra oltre 900 violazioni note per nome dell'azienda e scopri esattamente quali dati sono trapelati.</p><span class="go">Cerca violazioni <i data-icon="arrow"></i></span></a>
+          <a class="card tool-card c-green" href="phishing.html"><span class="shine"></span><div class="icon-badge c-green"><i data-icon="hook"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Interattivo</span></div><h3>Riconosci il phishing</h3><p>Impara gli 8 campanelli d'allarme di email e SMS truffa, poi mettiti alla prova con il nostro quiz.</p><span class="go">Fai il quiz <i data-icon="arrow"></i></span></a>
+          <a class="card tool-card c-violet" href="footprint.html"><span class="shine"></span><div class="icon-badge c-violet"><i data-icon="userSearch"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Integrato</span><span class="tag ext"><i data-icon="external"></i>Link</span></div><h3>Cosa c'è online su di me?</h3><p>Cercati come farebbe uno stalker, poi rimuovi i tuoi dati dai siti di ricerca persone.</p><span class="go">Analizza la mia impronta <i data-icon="arrow"></i></span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="reveal">
+      <div class="container">
+        <div class="stats">
+          <div class="card stat"><div class="num grad"><span data-count="68" data-suffix="%">68%</span></div><div class="lbl">delle violazioni di dati coinvolge un errore umano, come cliccare un link di phishing</div><div class="src">Verizon Data Breach Investigations Report 2024</div></div>
+          <div class="card stat"><div class="num grad">$<span data-count="16" data-suffix=".6B">16.6B</span></div><div class="lbl">persi per crimini informatici denunciati negli USA in un solo anno</div><div class="src">FBI Internet Crime Report 2024</div></div>
+          <div class="card stat"><div class="num grad"><span data-count="99" data-suffix=".9%">99.9%</span></div><div class="lbl">degli attacchi automatici agli account viene bloccato dall'autenticazione a due fattori</div><div class="src">Microsoft Security</div></div>
+          <div class="card stat"><div class="num grad"><span data-count="15" data-suffix="B+">15B+</span></div><div class="lbl">account violati elencati su Have I Been Pwned</div><div class="src">haveibeenpwned.com</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOP TIPS -->
+    <section class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i data-icon="shieldCheck"></i>L'essenziale</span>
+          <h2 style="margin-top:14px">8 abitudini che fermano la maggior parte degli attacchi</h2>
+          <p class="lead">Non serve essere esperti. Questi semplici passi ti proteggono dalla grande maggioranza degli attacchi e delle truffe reali.</p>
+        </div>
+        <div class="grid grid-4">
+          <div class="card tip"><div class="icon-badge c-cyan"><i data-icon="refresh"></i></div><div class="num">01</div><h3>Aggiorna tutto</h3><p>Attiva gli aggiornamenti automatici per telefono, computer, browser e app. La maggior parte degli attacchi sfrutta falle già corrette.</p></div>
+          <div class="card tip"><div class="icon-badge c-violet"><i data-icon="smartphone"></i></div><div class="num">02</div><h3>Attiva la 2FA</h3><p>Aggiungi un secondo passaggio (un codice da app o una passkey) a email, banca e social. Una password rubata da sola diventa inutile.</p></div>
+          <div class="card tip"><div class="icon-badge c-green"><i data-icon="key"></i></div><div class="num">03</div><h3>Usa un gestore di password</h3><p>Una password unica per ogni sito, ricordata al posto tuo. Bitwarden è gratuito ed eccellente.</p></div>
+          <div class="card tip"><div class="icon-badge c-amber"><i data-icon="hook"></i></div><div class="num">04</div><h3>Fermati prima di cliccare</h3><p>I messaggi urgenti su pagamenti, pacchi o account bloccati sono la truffa classica. Vai tu stesso nell'app o sul sito ufficiale.</p></div>
+          <div class="card tip"><div class="icon-badge c-pink"><i data-icon="save"></i></div><div class="num">05</div><h3>Fai il backup dei file</h3><p>Tieni una copia di foto e documenti nel cloud o su un disco esterno, così un ransomware o un telefono perso non diventano un disastro.</p></div>
+          <div class="card tip"><div class="icon-badge c-blue"><i data-icon="wifi"></i></div><div class="num">06</div><h3>Proteggi il Wi Fi</h3><p>Cambia la password di amministrazione predefinita del router, usa WPA2 o WPA3 e aggiorna il firmware.</p></div>
+          <div class="card tip"><div class="icon-badge c-orange"><i data-icon="package"></i></div><div class="num">07</div><h3>Installa dagli store ufficiali</h3><p>Scarica app solo da App Store, Google Play o dal vero sito dello sviluppatore. Evita i software "craccati".</p></div>
+          <div class="card tip"><div class="icon-badge c-red"><i data-icon="phoneCall"></i></div><div class="num">08</div><h3>Non condividere mai i codici</h3><p>Nessuna vera banca, azienda di consegne o società tecnologica ti chiederà mai di leggere un codice di verifica. Riattacca.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="reveal" id="faq">
+      <div class="container" style="max-width:900px">
+        <div class="section-head center">
+          <span class="eyebrow"><i data-icon="message"></i>Domande</span>
+          <h2 style="margin-top:14px">Domande frequenti</h2>
+        </div>
+        <div class="faq">
+          <details><summary>È pericoloso che i siti vedano il mio indirizzo IP?</summary><p>Di solito no. Ogni sito che visiti ha bisogno del tuo indirizzo IP per inviarti la pagina. Mostra il tuo provider e la zona approssimativa, non il tuo nome né la tua casa esatta. Il rischio sta nella combinazione: gli inserzionisti lo collegano ad altri dati per creare un profilo, e i truffatori possono usare la tua città o il tuo provider per rendere credibili i messaggi falsi.</p></details>
+          <details><summary>Qualcuno può trovare il mio indirizzo di casa dal mio IP?</summary><p>Non dal solo indirizzo IP. La localizzazione di solito indica la rete del tuo provider nella tua città, che può trovarsi a chilometri di distanza. Solo il tuo provider può collegare un indirizzo IP a un cliente, e normalmente lo comunica solo alla polizia su richiesta legale.</p></details>
+          <details><summary>ExposedYet salva ciò che scrivo?</summary><p>No. Non ci sono account né database. Gli strumenti per le password funzionano interamente nel tuo browser. Il controllo delle password trapelate invia solo i primi 5 caratteri di un'impronta cifrata (hash) della tua password, mai la password stessa. Consulta la nostra <a href="privacy.html">pagina sulla privacy</a> per ogni servizio con cui il sito comunica.</p></details>
+          <details><summary>Mi serve una VPN?</summary><p>Per la maggior parte delle persone a casa, una VPN è facoltativa. Nasconde il tuo indirizzo IP ai siti e ti protegge sul Wi Fi pubblico, ma non ferma phishing, malware o password deboli. Aggiornamenti, autenticazione a due fattori e un gestore di password ti proteggono molto di più. Se ne vuoi una, scegli un fornitore affidabile con una politica no log; Proton VPN ha un piano gratuito.</p></details>
+          <details><summary>Il controllo dei link è preciso al 100%?</summary><p>Nessuno strumento può esserlo. Controlliamo il link alla ricerca dei trucchi usati dai truffatori e lo cerchiamo in database gratuiti di minacce, ma un sito truffa appena creato potrebbe non essere ancora elencato. Considera un buon risultato come "nessun evidente segnale d'allarme" e vai sempre tu nell'app o sul sito ufficiale quando ci sono di mezzo soldi o password.</p></details>
+          <details><summary>ExposedYet è davvero gratuito?</summary><p>Sì. Niente pubblicità, niente piani a pagamento e nessuna vendita di dati. È un progetto indipendente creato da <a href="about.html">Diego Valente</a> per aiutare le persone a restare al sicuro online.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <div class="container">
+        <div class="card glow cta-band">
+          <h2>Quanto sei davvero al sicuro?</h2>
+          <p class="lead" style="margin:0 auto 22px">Completa la nostra checklist interattiva e ottieni il tuo punteggio di sicurezza personale in circa 5 minuti.</p>
+          <a class="btn btn-primary" href="checklist.html"><i data-icon="listCheck"></i>Ottieni il mio punteggio di sicurezza</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="../assets/js/i18n-it.js?v=8"></script>
+  <script src="../assets/js/common.js?v=8"></script>
+  <script src="../assets/vendor/leaflet/leaflet.js"></script>
+  <script src="../assets/js/home.js?v=8"></script>
+  <script src="../assets/js/scam-alerts.js?v=8" defer></script>
+  <script src="../assets/js/scams.js?v=8" defer></script>
+</body>
+</html>

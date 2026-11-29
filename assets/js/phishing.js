@@ -71,7 +71,7 @@
         '<div class="hero-cta" style="justify-content:center"><button class="btn btn-primary" id="q-again">' + SS.icon("refresh") + 'Try again</button><button class="btn btn-ghost" id="q-share">' + SS.icon("users") + "Share with family</button></div></div>";
       $("q-again").onclick = () => { i = 0; answers = []; newDeck(); render(); };
       $("q-share").onclick = async () => {
-        const data = { title: "Scam or legit quiz", text: "I scored " + score + "/" + deck.length + " on this scam spotting quiz. Can you beat me?", url: location.href.split("#")[0] + "#quiz" };
+        const data = { title: SS.tr("Scam or legit quiz"), text: SS.tr("I scored " + score + "/" + deck.length + " on this scam spotting quiz. Can you beat me?"), url: location.href.split("#")[0] + "#quiz" };
         if (navigator.share) { try { await navigator.share(data); } catch (e) {} } else SS.copyText(data.text + " " + data.url);
       };
       return;
@@ -109,6 +109,7 @@
     const tz = (Intl.DateTimeFormat().resolvedOptions().timeZone || "");
     let c = "other";
     if (/^Australia\//.test(tz)) c = "au";
+    else if (/^Europe\/(Rome|Vatican|San_Marino)$/.test(tz)) c = "it";
     else if (/^Europe\/(London|Belfast)$/.test(tz)) c = "uk";
     else if (/^Pacific\/(Auckland|Chatham)$/.test(tz)) c = "nz";
     else if (/^America\/(Toronto|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Montreal|Moncton|Whitehorse|Yellowknife|Iqaluit)$/.test(tz)) c = "ca";

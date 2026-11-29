@@ -61,39 +61,39 @@
   // ================= MESSAGE ANALYSER =================
   const RULES = [
     { level: "bad", pts: 35, title: "\"Hi Mum / Hi Dad\" impersonation", text: "A message claiming to be a family member on a new number is one of the most common scams. Call them on their old number before doing anything.",
-      re: [/\b(hi|hey|hello)\s+(mum|mom|mam|mummy|dad|daddy)\b/gi, /\bnew (phone )?number\b/gi, /\b(lost|broke|dropped|smashed|broken)\s+(my\s+)?phone\b/gi] },
+      re: [/\b(hi|hey|hello)\s+(mum|mom|mam|mummy|dad|daddy)\b/gi, /\bnew (phone )?number\b/gi, /\b(lost|broke|dropped|smashed|broken)\s+(my\s+)?phone\b/gi, /\b(ciao|ehi)\s+(mamma|mami|papà|papa|babbo)\b/gi, /\bnuovo\s+numero\b/gi, /\b(perso|rotto|caduto|rubato)\s+(il\s+)?(mio\s+)?(telefono|cellulare)\b/gi, /\bmi è caduto il telefono\b/gi] },
     { level: "bad", pts: 30, title: "Asks for gift cards, crypto or money transfers", text: "Real companies and government agencies never ask to be paid in gift cards, cryptocurrency or wire transfers. This is a scammer's favourite because it cannot be reversed.",
-      re: [/\bgift\s?cards?\b/gi, /\b(itunes|google play|steam|apple)\s+(gift\s+)?cards?\b/gi, /\b(bitcoin|btc|crypto(currency)?|usdt|tether|ethereum)\b/gi, /\b(western union|moneygram)\b/gi] },
+      re: [/\bgift\s?cards?\b/gi, /\b(itunes|google play|steam|apple)\s+(gift\s+)?cards?\b/gi, /\b(bitcoin|btc|crypto(currency)?|usdt|tether|ethereum)\b/gi, /\b(western union|moneygram)\b/gi, /\b(carte?|buoni?)\s+regalo\b/gi, /\bcriptovalut[ae]\b/gi, /\bricarica\s+(postepay|paysafecard)\b/gi, /\bpaysafecard\b/gi] },
     { level: "bad", pts: 35, title: "Asks you to share a code or PIN", text: "Verification codes are the keys to your accounts. Nobody legitimate will ever ask you to share, read out or forward one.",
-      re: [/\b(share|send|read out|tell|give|forward|provide)\b[^.\n]{0,30}\b(code|pin|passcode|otp)\b/gi], skipIf: /\b(never|do not|don't|dont)\s+share\b/i },
+      re: [/\b(share|send|read out|tell|give|forward|provide)\b[^.\n]{0,30}\b(code|pin|passcode|otp)\b/gi, /\b(comunica|comunicami|dimmi|leggimi|mi legga|inoltra|invia|inviami|condividi|fornisci)\b[^.\n]{0,30}\b(codice|pin|otp|password)\b/gi], skipIf: /\b(never|do not|don't|dont)\s+share\b|\bnon\s+(condividere|comunicare|dare)\b|\bnon condividerlo\b/i },
     { level: "bad", pts: 30, title: "Tech support or remote access request", text: "Scammers pose as Microsoft, Apple, your bank or your internet provider and ask you to install AnyDesk or TeamViewer so they can take over your device.",
-      re: [/\b(anydesk|teamviewer|ultraviewer|rustdesk|quick\s?assist|remote (access|control|desktop))\b/gi, /\b(virus|malware|infected|hacked|compromised)\b[^.\n]{0,30}\b(computer|device|phone|pc|laptop|account)\b/gi, /\b(microsoft|apple|windows|amazon|telstra|nbn|bt|norton|mcafee)\s+(support|technician|security team|helpdesk)\b/gi] },
+      re: [/\b(anydesk|teamviewer|ultraviewer|rustdesk|quick\s?assist|remote (access|control|desktop))\b/gi, /\b(virus|malware|infected|hacked|compromised)\b[^.\n]{0,30}\b(computer|device|phone|pc|laptop|account)\b/gi, /\b(microsoft|apple|windows|amazon|telstra|nbn|bt|norton|mcafee)\s+(support|technician|security team|helpdesk)\b/gi, /\b(accesso remoto|assistenza remota|controllo remoto)\b/gi, /\b(virus|malware|infetto|hackerato|compromesso)\b[^.\n]{0,30}\b(computer|dispositivo|telefono|pc|account|conto)\b/gi, /\b(assistenza|supporto|tecnico)\s+(microsoft|apple|windows|tim|vodafone)\b/gi] },
     { level: "bad", pts: 25, title: "Prize, reward or too good to be true", text: "Unexpected winnings, rewards and refunds are bait. If you did not enter, you did not win.",
-      re: [/\b(congratulations|congrats)\b/gi, /\byou('ve| have)?\s+(won|been selected|been chosen)\b/gi, /\b(winner|prize|lottery|jackpot|free gift|claim your (reward|prize|gift|refund)|inheritance)\b/gi] },
+      re: [/\b(congratulations|congrats)\b/gi, /\byou('ve| have)?\s+(won|been selected|been chosen)\b/gi, /\b(winner|prize|lottery|jackpot|free gift|claim your (reward|prize|gift|refund)|inheritance)\b/gi, /\b(congratulazioni|complimenti)\b/gi, /\b(hai vinto|sei stato selezionato|sei stata selezionata|vincitore|vincitrice)\b/gi, /\b(premio|lotteria|omaggio|regalo gratuito|riscatta il tuo|eredità)\b/gi] },
     { level: "bad", pts: 25, title: "Investment pitch", text: "Investment scams cause the biggest losses of any scam type in Australia (about $838 million reported in 2025). Guaranteed returns do not exist.",
-      re: [/\b(guaranteed|risk[- ]free)\s+(returns?|profits?|income)\b/gi, /\b(double|triple)\s+your\s+(money|investment|crypto)\b/gi, /\b(investment|trading|forex|crypto)\s+(opportunity|platform|signals?|group|mentor|coach)\b/gi, /\bpassive income\b/gi] },
+      re: [/\b(guaranteed|risk[- ]free)\s+(returns?|profits?|income)\b/gi, /\b(double|triple)\s+your\s+(money|investment|crypto)\b/gi, /\b(investment|trading|forex|crypto)\s+(opportunity|platform|signals?|group|mentor|coach)\b/gi, /\bpassive income\b/gi, /\b(rendimenti?|guadagni|profitti)\s+garantit[ie]\b/gi, /\b(raddoppia|triplica)\s+(i tuoi\s+)?(soldi|risparmi|investimenti?)\b/gi, /\b(opportunità|piattaforma)\s+di\s+(investimento|trading)\b/gi, /\breddito passivo\b/gi] },
     { level: "bad", pts: 20, title: "Asks you to keep it secret", text: "Scammers tell you not to talk to family or your bank because those people would spot the scam.",
-      re: [/\b(don't|do not|dont)\s+tell\s+(anyone|anybody|your|my|mum|mom|dad|the bank|family)\b/gi, /\bkeep (this|it) (between us|secret|confidential|private)\b/gi] },
+      re: [/\b(don't|do not|dont)\s+tell\s+(anyone|anybody|your|my|mum|mom|dad|the bank|family)\b/gi, /\bkeep (this|it) (between us|secret|confidential|private)\b/gi, /\bnon\s+(dirlo|dire niente|dirglielo|parlarne)\b[^.\n]{0,20}/gi, /\b(resti|rimanga)\s+tra\s+(noi|di noi)\b/gi] },
     { level: "warn", pts: 20, title: "Asks you to verify or update your details", text: "\"Verify your account\" and \"update your payment details\" are the most common phishing lines. Open the official app instead.",
-      re: [/\b(verify|confirm|update|validate|re-?activate|unlock|restore|secure)\s+(your\s+)?(account|identity|details|information|info|payment( details| method)?|billing|card|login)\b/gi, /\b(log\s?in|sign\s?in)\s+(details|credentials)\b/gi, /\bpassword\b/gi] },
+      re: [/\b(verify|confirm|update|validate|re-?activate|unlock|restore|secure)\s+(your\s+)?(account|identity|details|information|info|payment( details| method)?|billing|card|login)\b/gi, /\b(log\s?in|sign\s?in)\s+(details|credentials)\b/gi, /\bpassword\b/gi, /\b(verifica|conferma|aggiorna|convalida|riattiva|sblocca|ripristina)\s+(i tuoi\s+|il tuo\s+|la tua\s+)?(dati|account|conto|identità|carta|accesso|credenziali|informazioni)\b/gi, /\bcredenziali\b/gi] },
     { level: "warn", pts: 20, title: "Asks for a payment or fee", text: "Small \"unpaid\" fees for tolls, parcels or fines are a classic trick to steal your full card details.",
-      re: [/\b(unpaid|outstanding|overdue|pending)\s+(toll|fee|fine|balance|payment|invoice|bill|charge|amount)s?\b/gi, /\b(small|delivery|shipping|redelivery|customs|admin|processing|release)\s+(fee|charge|payment)\b/gi, /\b(bank|card)\s+details\b/gi, /\bpay\b[^.\n]{0,25}\b(now|today|immediately|within)\b/gi, /\b(send|transfer|lend|pay)\b[^.\n]{0,20}[$£€]\s?\d+/gi] },
+      re: [/\b(unpaid|outstanding|overdue|pending)\s+(toll|fee|fine|balance|payment|invoice|bill|charge|amount)s?\b/gi, /\b(small|delivery|shipping|redelivery|customs|admin|processing|release)\s+(fee|charge|payment)\b/gi, /\b(bank|card)\s+details\b/gi, /\bpay\b[^.\n]{0,25}\b(now|today|immediately|within)\b/gi, /\b(send|transfer|lend|pay)\b[^.\n]{0,20}[$£€]\s?\d+/gi, /\b(pedaggio|multa|fattura|bolletta|importo|spese|tassa)\s+(non pagat[aoe]|insolut[aoe]|scadut[aoe]|in sospeso)\b/gi, /\bspese\s+di\s+(spedizione|consegna|sdoganamento|giacenza)\b/gi, /\b(dati della carta|coordinate bancarie)\b/gi, /\b(paga|pagare|saldare)\b[^.\n]{0,25}\b(subito|oggi|entro|ora)\b/gi, /\b(invia|inviami|invii|mandami|mandi|manda|mandare|inviare|presta|prestami|fai un bonifico)\b[^.\n]{0,20}\d+\s?(€|euro)/gi] },
     { level: "warn", pts: 20, title: "Job offer out of the blue", text: "Unsolicited job offers paying a lot for simple online \"tasks\" usually end with you paying money to \"unlock\" earnings.",
-      re: [/\b(work from home|part[- ]time (job|role|position|work)|earn\s+\$?\d+|daily (pay|income|salary)|task[- ]based|remote job offer|recruiter|hiring manager|flexible hours)\b/gi] },
+      re: [/\b(work from home|part[- ]time (job|role|position|work)|earn\s+\$?\d+|daily (pay|income|salary)|task[- ]based|remote job offer|recruiter|hiring manager|flexible hours)\b/gi, /\b(lavoro da casa|lavoro part[- ]time|offerta di lavoro|guadagn[ai]\s+(da|fino a)?\s*\d+|al giorno da casa|selezionatore|selezionatrice|recruiter)\b/gi] },
     { level: "warn", pts: 15, title: "Urgency or threats", text: "Pressure to act within hours, or threats that your account will be closed, are designed to stop you thinking clearly.",
-      re: [/\b(urgent(ly)?|immediately|right away|asap|act now|final (notice|warning|reminder)|last (chance|warning|notice)|today only|before midnight)\b/gi, /\bwithin\s+(24|48|12|2|1)\s*(hours|hrs|h)\b/gi, /\b(suspended|locked|deactivated|terminated|restricted|frozen|on hold)\b/gi, /\bwill be\s+(closed|suspended|cancelled|canceled|deleted|charged|blocked)\b/gi] },
+      re: [/\b(urgent(ly)?|immediately|right away|asap|act now|final (notice|warning|reminder)|last (chance|warning|notice)|today only|before midnight)\b/gi, /\bwithin\s+(24|48|12|2|1)\s*(hours|hrs|h)\b/gi, /\b(suspended|locked|deactivated|terminated|restricted|frozen|on hold)\b/gi, /\bwill be\s+(closed|suspended|cancelled|canceled|deleted|charged|blocked)\b/gi, /\b(urgente|urgentemente|immediatamente|subito|ultimo avviso|ultima possibilità|scade oggi|entro mezzanotte)\b/gi, /\bentro\s+(24|48|12|2|1)\s*(ore|h)\b/gi, /\b(sospes[oa]|bloccat[oa]|disattivat[oa]|limitat[oa]|congelat[oa])\b/gi, /\bsarà\s+(chius[oa]|sospes[oa]|bloccat[oa]|cancellat[oa]|addebitat[oa])\b/gi] },
     { level: "warn", pts: 15, title: "Delivery problem story", text: "Fake \"we could not deliver your parcel\" messages are among the most common scam texts. Track parcels only in the official courier app.",
-      re: [/\b(parcel|package|delivery|shipment|courier)\b[^.\n]{0,60}\b(failed|unable|could not|couldn't|held|on hold|pending|missed|waiting|suspended|address)\b/gi, /\bredeliver(y)?\b/gi, /\b(update|confirm)\s+(your\s+)?(delivery\s+|shipping\s+)?address\b/gi] },
+      re: [/\b(parcel|package|delivery|shipment|courier)\b[^.\n]{0,60}\b(failed|unable|could not|couldn't|held|on hold|pending|missed|waiting|suspended|address)\b/gi, /\bredeliver(y)?\b/gi, /\b(update|confirm)\s+(your\s+)?(delivery\s+|shipping\s+)?address\b/gi, /\b(pacco|spedizione|consegna|corriere)\b[^.\n]{0,60}\b(non riuscit[ao]|impossibile|in giacenza|in attesa|sospes[ao]|bloccat[ao]|indirizzo)\b/gi, /\b(aggiorna|conferma)\s+(il tuo\s+)?indirizzo\b/gi] },
     { level: "warn", pts: 10, title: "Mentions a government agency, tax or toll", text: "Scammers love pretending to be the tax office, myGov, Medicare, toll roads or the police. These organisations do not send links asking you to pay or log in.",
-      re: [/\b(tax refund|tax return|ato|hmrc|irs|mygov|my gov|medicare|centrelink|services australia|dvla|linkt|e-?toll|e-?zpass|toll road|road toll|speeding fine|penalty notice|infringement|police)\b/gi] },
+      re: [/\b(tax refund|tax return|ato|hmrc|irs|mygov|my gov|medicare|centrelink|services australia|dvla|linkt|e-?toll|e-?zpass|toll road|road toll|speeding fine|penalty notice|infringement|police)\b/gi, /\b(agenzia delle entrate|rimborso fiscale|inps|inail|spid|autostrade|telepass|equitalia|agenzia riscossione|polizia|carabinieri|guardia di finanza|multa|pedaggio)\b/gi] },
     { level: "warn", pts: 10, title: "Generic greeting", text: "Companies you deal with usually know your name.",
-      re: [/\bdear\s+(customer|user|client|member|valued customer|sir|madam|sir\/madam|account holder)\b/gi] },
+      re: [/\bdear\s+(customer|user|client|member|valued customer|sir|madam|sir\/madam|account holder)\b/gi, /\b(gentile|caro|cara)\s+(cliente|utente|titolare|correntista|signore|signora)\b/gi] },
     { level: "warn", pts: 10, title: "Asks you to reply \"YES\"", text: "Replying confirms your number is active and, on iPhones, makes links from unknown senders clickable. Do not reply.",
-      re: [/\breply\s+(with\s+)?["']?(yes|y|1|ok)\b/gi] },
+      re: [/\breply\s+(with\s+)?["']?(yes|y|1|ok)\b/gi, /\brispondi\s+(con\s+)?["\']?(si|sì|ok|1)\b/gi] },
     { level: "warn", pts: 10, title: "Asks you to call a number", text: "Never call a number given in an unexpected message. Look up the official number yourself.",
-      re: [/\b(call|ring|phone|contact)(\s+us)?(\s+now|\s+immediately|\s+on|\s+at)?\s*[:]?\s*\(?\+?\d[\d\s()-]{7,}\d/gi] },
+      re: [/\b(call|ring|phone|contact)(\s+us)?(\s+now|\s+immediately|\s+on|\s+at)?\s*[:]?\s*\(?\+?\d[\d\s()-]{7,}\d/gi, /\b(chiama|chiamaci|contatta|contattaci|telefona)(\s+subito|\s+il|\s+al|\s+allo)?\s*(numero)?\s*[:]?\s*\(?\+?\d[\d\s()-]{7,}\d/gi] },
   ];
-  const LINK_RE = /\b(https?:\/\/[^\s<>"')\]]+|(?:www\.)?(?:[a-z0-9-]+\.)+(?:com|net|org|info|xyz|top|online|site|io|co|me|app|link|click|live|shop|store|icu|cc|ly|gl|gd|to|au|uk|us|ca|nz|de|fr|ru|cn|in|biz|vip|cfd|sbs|bond|buzz|lol|rest|support|help|pay|zip|mov)(?:\.[a-z]{2})?(?:\/[^\s<>"')\]]*)?)/gi;
+  const LINK_RE = /\b(https?:\/\/[^\s<>"')\]]+|(?:www\.)?(?:[a-z0-9-]+\.)+(?:com|net|org|info|xyz|top|online|site|io|co|me|app|link|click|live|shop|store|icu|cc|ly|gl|gd|to|au|uk|us|ca|nz|de|fr|ru|cn|in|biz|vip|cfd|sbs|bond|buzz|lol|rest|support|help|pay|zip|mov|it|eu|ch|es|nl|be)(?:\.[a-z]{2})?(?:\/[^\s<>"')\]]*)?)/gi;
 
   function analyseMessage(text) {
     const marks = [];
@@ -113,7 +113,7 @@
       }
       if (found.length) {
         score += r.pts;
-        findings.push({ level: r.level, pts: r.pts, title: r.title, html: true, text: esc(r.text) + '<span class="found">Found: ' + found.map((f) => "<q>" + esc(f.trim()) + "</q>").join(" ") + "</span>" });
+        findings.push({ level: r.level, pts: r.pts, title: r.title, html: true, text: esc(r.text) + '<span class="found">Found: ' + found.map((f) => '<q translate="no">' + esc(f.trim()) + "</q>").join(" ") + "</span>" });
       }
     }
     // links
@@ -167,7 +167,7 @@
         res.linkResults.map((x) => {
           const sc = x.r ? x.r.score : null;
           const host = x.r ? x.r.a.host : x.link;
-          return '<div class="msg-link"><span class="score-pill" style="--c:' + (sc == null ? "var(--dim)" : color(sc)) + '">' + (sc == null ? "?" : sc) + '</span><div class="ml-txt"><div class="mono">' + esc(host) + '</div><div class="muted" style="font-size:12px;word-break:break-all">' + esc(x.link.slice(0, 120)) + "</div></div>" +
+          return '<div class="msg-link"><span class="score-pill" style="--c:' + (sc == null ? "var(--dim)" : color(sc)) + '">' + (sc == null ? "?" : sc) + '</span><div class="ml-txt" translate="no"><div class="mono">' + esc(host) + '</div><div class="muted" style="font-size:12px;word-break:break-all">' + esc(x.link.slice(0, 120)) + "</div></div>" +
             '<button type="button" class="btn btn-ghost btn-sm" data-check="' + esc(x.link) + '">' + SS.icon("radar") + "Full check</button></div>";
         }).join("") + '<p class="muted" style="font-size:12px;margin-top:8px">The number is a quick risk score from the link text alone. "Full check" also looks up domain age and threat databases.</p>';
     } else lb.innerHTML = "";
@@ -179,7 +179,7 @@
   let stream = null, scanning = false;
   function loadJsQR() {
     if (window.jsQR) return Promise.resolve();
-    return new Promise((res, rej) => { const s = document.createElement("script"); s.src = "assets/vendor/jsQR.js"; s.onload = res; s.onerror = rej; document.head.appendChild(s); });
+    return new Promise((res, rej) => { const s = document.createElement("script"); s.src = SS.root + "assets/vendor/jsQR.js"; s.onload = res; s.onerror = rej; document.head.appendChild(s); });
   }
   function stopCamera() {
     scanning = false;
@@ -256,7 +256,7 @@
     } else {
       const r = linkScore(d);
       if (r && !/\s/.test(d)) {
-        html = '<div class="qr-link"><div class="ip-label">This QR code opens</div><div class="url-break" style="margin-top:6px">' + esc(d.slice(0, 400)) + "</div>" +
+        html = '<div class="qr-link"><div class="ip-label">This QR code opens</div><div class="url-break" style="margin-top:6px" translate="no">' + esc(d.slice(0, 400)) + "</div>" +
           '<div class="qr-link-row"><span class="score-pill big" style="--c:' + color(r.score) + '">' + r.score + '</span><div><b style="color:' + color(r.score) + '">' + (r.score >= 60 ? "High risk" : r.score >= 30 ? "Suspicious" : r.score >= 10 ? "Some caution" : "No obvious red flags") + "</b><div class='muted' style='font-size:13px'>Quick score from the link text. Run the full check for domain age and threat databases.</div></div></div>" +
           '<div class="tool-actions"><button type="button" class="btn btn-primary" data-check="' + esc(d) + '">' + SS.icon("radar") + 'Run full scam check</button><button type="button" class="btn btn-ghost" data-copy="' + esc(d) + '">' + SS.icon("copy") + "Copy link</button></div></div>";
       } else {
@@ -376,7 +376,7 @@
     const cls = v === "pass" ? "good" : /fail/.test(v) ? "bad" : "warn";
     return '<span class="auth-chip ' + cls + '">' + label + ": " + esc(v.toUpperCase()) + "</span>";
   }
-  function fmtTime(t) { return t ? new Date(t).toLocaleString(undefined, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", second: "2-digit" }) : ""; }
+  function fmtTime(t) { return t ? new Date(t).toLocaleString(SS.locale, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", second: "2-digit" }) : ""; }
   async function runHeaders() {
     const raw = $("eh-input").value;
     if (!raw.trim()) { $("eh-input").focus(); return; }
@@ -500,7 +500,7 @@
     window.addEventListener("hashchange", () => { const x = location.hash.replace("#", ""); if (TABS.includes(x)) { show(x, false); document.querySelector(".tabs").scrollIntoView({ behavior: "smooth", block: "start" }); } });
 
     $("msg-form").addEventListener("submit", (e) => { e.preventDefault(); runMessage(); });
-    $("msg-example").addEventListener("click", () => { $("msg-input").value = MSG_EXAMPLE; runMessage(); });
+    $("msg-example").addEventListener("click", () => { $("msg-input").value = SS.tr(MSG_EXAMPLE); runMessage(); });
     $("eh-form").addEventListener("submit", (e) => { e.preventDefault(); runHeaders(); });
     $("eh-example").addEventListener("click", () => { $("eh-input").value = EH_EXAMPLE; runHeaders(); });
     $("sp-form").addEventListener("submit", (e) => { e.preventDefault(); runSpoof(); });

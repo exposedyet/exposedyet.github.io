@@ -87,7 +87,7 @@
   }
   function fmtDate(d) {
     const t = Date.parse(d);
-    return isNaN(t) ? d : new Date(t).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" });
+    return isNaN(t) ? d : new Date(t).toLocaleDateString(SS.locale, { year: "numeric", month: "short", day: "numeric" });
   }
   const SENSITIVE = /password|credit card|bank|financial|security questions|passport|government issued|social security|health|biometric|partial credit/i;
   function card(b) {
@@ -97,8 +97,8 @@
     return '<article class="breach">' +
       '<div class="br-head">' + logo + '<div style="min-width:0"><h4>' + esc(b.Title) + (b.IsVerified ? "" : ' <span class="tag paid">Unverified</span>') + '</h4><div class="muted" style="font-size:13px">' + esc(b.Domain || "No website") + "</div></div></div>" +
       '<div class="br-stats"><div><b>' + esc(fmtCount(b.PwnCount || 0)) + '</b><span>accounts</span></div><div><b>' + esc(fmtDate(b.BreachDate)) + '</b><span>breach date</span></div></div>' +
-      '<p class="br-desc">' + esc(desc.length > 260 ? desc.slice(0, 260) + "…" : desc) + "</p>" +
-      '<div class="dcs">' + classes + "</div></article>";
+      '<p class="br-desc" translate="no">' + esc(desc.length > 260 ? desc.slice(0, 260) + "…" : desc) + "</p>" +
+      '<div class="dcs" translate="no">' + classes + "</div></article>";
   }
   function search(q) {
     q = q.trim().toLowerCase();

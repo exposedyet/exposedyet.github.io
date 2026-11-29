@@ -144,6 +144,6 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     render();
-    $("reset").addEventListener("click", () => { if (confirm("Clear all ticks?")) { state = {}; SS.store(KEY, state); render(); } });
+    $("reset").addEventListener("click", () => { if (confirm(SS.tr("Clear all ticks?"))) { state = {}; SS.store(KEY, state); render(); } });
   });
 })();

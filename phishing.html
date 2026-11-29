@@ -11,17 +11,21 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <!-- seo -->
   <link rel="canonical" href="https://exposedyet.github.io/phishing.html">
+  <link rel="alternate" hreflang="en" href="https://exposedyet.github.io/phishing.html">
+  <link rel="alternate" hreflang="it" href="https://exposedyet.github.io/it/phishing.html">
+  <link rel="alternate" hreflang="x-default" href="https://exposedyet.github.io/phishing.html">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ExposedYet?">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="it_IT">
   <meta property="og:title" content="How to Spot Phishing Emails &amp; Scam Texts · ExposedYet">
   <meta property="og:description" content="Learn the 8 red flags of phishing emails, scam texts and fake calls. Interactive examples, a spot the scam quiz, and what to do if you clicked.">
   <meta property="og:url" content="https://exposedyet.github.io/phishing.html">
   <meta property="og:image" content="https://exposedyet.github.io/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="ExposedYet: see what websites know about you">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="How to Spot Phishing Emails &amp; Scam Texts · ExposedYet">
   <meta name="twitter:description" content="Learn the 8 red flags of phishing emails, scam texts and fake calls. Interactive examples, a spot the scam quiz, and what to do if you clicked.">
@@ -30,7 +34,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=7">
+  <link rel="stylesheet" href="assets/css/style.css?v=8">
 </head>
 <body>
   <header id="site-header"></header>
@@ -167,7 +171,7 @@
             <div class="card">
               <h3 style="display:flex;align-items:center;gap:8px"><i data-icon="flag"></i>Where to report it</h3>
               <div class="seg country-seg" id="report-seg" role="tablist" aria-label="Choose your country">
-                <button data-c="au">Australia</button><button data-c="uk">UK</button><button data-c="us">USA</button><button data-c="ca">Canada</button><button data-c="nz">NZ</button><button data-c="other">Other</button>
+                <button data-c="au">Australia</button><button data-c="it">Italy</button><button data-c="uk">UK</button><button data-c="us">USA</button><button data-c="ca">Canada</button><button data-c="nz">NZ</button><button data-c="other">Other</button>
               </div>
               <p class="muted" id="report-hint" style="font-size:12px;margin:8px 0 0"></p>
               <div class="report-panel" data-c="au">
@@ -176,6 +180,13 @@
                   <li><b>Lost money or personal information:</b> <a href="https://www.cyber.gov.au/report-and-recover" target="_blank" rel="noopener">ReportCyber</a> at cyber.gov.au, or call the cyber hotline <span class="mono">1300 CYBER1</span> (1300 292 371), 24/7.</li>
                   <li><b>Identity stolen or ID documents exposed:</b> <a href="https://www.idcare.org" target="_blank" rel="noopener">IDCARE</a>, free support on <span class="mono">1800 595 160</span>.</li>
                   <li><b>Scams pretending to be myGov, Medicare or Centrelink:</b> contact Services Australia on <span class="mono">1800 941 126</span>.</li>
+                </ul>
+              </div>
+              <div class="report-panel" data-c="it" hidden>
+                <ul>
+                  <li><b>Any online scam or phishing:</b> report it to the Postal Police (Polizia Postale) at <a href="https://www.commissariatodips.it" target="_blank" rel="noopener">commissariatodips.it</a>.</li>
+                  <li><b>Lost money:</b> call your bank straight away to block your cards and any transfers, then file a formal report with the Polizia Postale or the Carabinieri.</li>
+                  <li><b>Emergency:</b> call <span class="mono">112</span>.</li>
                 </ul>
               </div>
               <div class="report-panel" data-c="uk" hidden>
@@ -225,7 +236,7 @@
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="assets/js/common.js?v=7"></script>
-  <script src="assets/js/phishing.js?v=7" defer></script>
+  <script src="assets/js/common.js?v=8"></script>
+  <script src="assets/js/phishing.js?v=8" defer></script>
 </body>
 </html>

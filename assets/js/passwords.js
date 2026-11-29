@@ -235,7 +235,7 @@
     if (zxReady) return zxReady;
     zxReady = new Promise((res, rej) => {
       const s = document.createElement("script");
-      s.src = "assets/vendor/zxcvbn.js";
+      s.src = SS.root + "assets/vendor/zxcvbn.js";
       s.onload = res; s.onerror = rej;
       document.head.appendChild(s);
     });
@@ -291,7 +291,7 @@
         if (m.reversed) label += " (reversed)";
       }
       const token = showing ? SS.esc(m.token) : "•".repeat(m.token.length);
-      return '<span class="pat ' + m.pattern + '"><small>' + label + "</small>" + token + "</span>";
+      return '<span class="pat ' + m.pattern + '"><small>' + label + '</small><span translate="no">' + token + "</span></span>";
     }).join("");
   }
   function renderFeedback(result, pw) {

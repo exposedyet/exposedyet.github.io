@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Checklist e punteggio di sicurezza informatica personale · ExposedYet</title>
+  <meta name="description" content="An interactive security checklist with step by step instructions: updates, two factor authentication, passwords, backups, Wi Fi and phone security. Get your security score.">
+  <meta name="theme-color" content="#050912">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <!-- seo -->
+  <link rel="canonical" href="https://exposedyet.github.io/it/checklist.html">
+  <link rel="alternate" hreflang="en" href="https://exposedyet.github.io/checklist.html">
+  <link rel="alternate" hreflang="it" href="https://exposedyet.github.io/it/checklist.html">
+  <link rel="alternate" hreflang="x-default" href="https://exposedyet.github.io/checklist.html">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ExposedYet?">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:title" content="Checklist e punteggio di sicurezza informatica personale · ExposedYet">
+  <meta property="og:description" content="An interactive security checklist with step by step instructions: updates, two factor authentication, passwords, backups, Wi Fi and phone security. Get your security score.">
+  <meta property="og:url" content="https://exposedyet.github.io/it/checklist.html">
+  <meta property="og:image" content="https://exposedyet.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Checklist e punteggio di sicurezza informatica personale · ExposedYet">
+  <meta name="twitter:description" content="An interactive security checklist with step by step instructions: updates, two factor authentication, passwords, backups, Wi Fi and phone security. Get your security score.">
+  <meta name="twitter:image" content="https://exposedyet.github.io/og-image.png">
+  <!-- /seo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css?v=8">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow"><i data-icon="listCheck"></i>Checklist di sicurezza</span>
+        <h1>Il tuo punteggio <span class="grad">di sicurezza personale</span></h1>
+        <p class="lead">Spunta ciò che fai già. Tocca "Come?" per istruzioni semplici passo dopo passo. I tuoi progressi vengono salvati solo su questo dispositivo.</p>
+      </div>
+    </section>
+    <section style="padding-top:20px">
+      <div class="container check-layout">
+        <aside class="card glow score-panel">
+          <div class="ring">
+            <svg viewBox="0 0 200 200"><circle class="track" cx="100" cy="100" r="86"/><circle class="val" id="ring-val" cx="100" cy="100" r="86" stroke-dasharray="540.35" stroke-dashoffset="540.35"/></svg>
+            <div class="c"><div class="n" id="score-n">0</div><div class="l">su 100</div></div>
+          </div>
+          <div class="grade" id="grade">Iniziamo</div>
+          <p class="muted" style="font-size:14px" id="grade-sub">Spunta i passi che hai già fatto.</p>
+          <div class="cat-bars" id="cat-bars"></div>
+          <button class="btn btn-ghost btn-sm" id="reset" style="margin-top:18px">Azzera i progressi</button>
+        </aside>
+        <div id="cats"></div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="../assets/js/i18n-it.js?v=8"></script>
+  <script src="../assets/js/common.js?v=8"></script>
+  <script src="../assets/js/checklist.js?v=8" defer></script>
+</body>
+</html>

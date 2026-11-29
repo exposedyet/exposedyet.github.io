@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Come riconoscere email di phishing e SMS truffa · ExposedYet</title>
+  <meta name="description" content="Learn the 8 red flags of phishing emails, scam texts and fake calls. Interactive examples, a spot the scam quiz, and what to do if you clicked.">
+  <meta name="theme-color" content="#050912">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <!-- seo -->
+  <link rel="canonical" href="https://exposedyet.github.io/it/phishing.html">
+  <link rel="alternate" hreflang="en" href="https://exposedyet.github.io/phishing.html">
+  <link rel="alternate" hreflang="it" href="https://exposedyet.github.io/it/phishing.html">
+  <link rel="alternate" hreflang="x-default" href="https://exposedyet.github.io/phishing.html">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ExposedYet?">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:title" content="Come riconoscere email di phishing e SMS truffa · ExposedYet">
+  <meta property="og:description" content="Learn the 8 red flags of phishing emails, scam texts and fake calls. Interactive examples, a spot the scam quiz, and what to do if you clicked.">
+  <meta property="og:url" content="https://exposedyet.github.io/it/phishing.html">
+  <meta property="og:image" content="https://exposedyet.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Come riconoscere email di phishing e SMS truffa · ExposedYet">
+  <meta name="twitter:description" content="Learn the 8 red flags of phishing emails, scam texts and fake calls. Interactive examples, a spot the scam quiz, and what to do if you clicked.">
+  <meta name="twitter:image" content="https://exposedyet.github.io/og-image.png">
+  <!-- /seo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css?v=8">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow"><i data-icon="hook"></i>Riconoscere il phishing</span>
+        <h1>Non abboccare <span class="grad">all'amo</span></h1>
+        <p class="lead">Il phishing è quando i criminali fingono di essere qualcuno di cui ti fidi per rubarti password, soldi o dati personali. È il modo numero uno con cui le persone vengono violate. Ecco come riconoscerlo in pochi secondi.</p>
+        <div class="hero-cta"><a class="btn btn-primary" href="#quiz"><i data-icon="zap"></i>Mettiti alla prova</a><a class="btn btn-ghost" href="#clicked"><i data-icon="alert"></i>Ho già cliccato. Aiuto!</a></div>
+      </div>
+    </section>
+
+    <!-- ANATOMY -->
+    <section id="anatomy">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i data-icon="search"></i>Anatomia di una truffa</span>
+          <h2 style="margin-top:14px">8 campanelli d'allarme in un'email falsa</h2>
+          <p class="lead">Tocca i numeri rossi sull'email, o l'elenco, per vedere spiegato ogni trucco.</p>
+        </div>
+        <div class="grid grid-2" style="align-items:start">
+          <div class="mail reveal">
+            <div class="mail-bar"><i></i><i></i><i></i></div>
+            <div class="mail-head">
+              <div class="row"><b>Da:</b> <span class="hot" data-f="1">PayPal Security &lt;service@paypa1-support.com&gt;<em class="pin">1</em></span></div>
+              <div class="row"><b>A:</b> <span class="hot" data-f="2">destinatari-nascosti<em class="pin">2</em></span></div>
+              <div class="row"><b>Oggetto:</b> <span class="hot" data-f="3">⚠ URGENTE: il tuo conto sarà sospeso entro 24 ore<em class="pin">3</em></span></div>
+            </div>
+            <div class="mail-body">
+              <div class="logo">PayPal</div>
+              <p><span class="hot" data-f="4">Gentile Cliente,<em class="pin">4</em></span></p>
+              <p>Abbiamo notato attività insolite sul tuo acount. <span class="hot" data-f="5">Per evitare la sospensione definitiva devi verificare la tua identita immediatamente.<em class="pin">5</em></span></p>
+              <span class="hot" data-f="6" style="display:inline-block"><span class="fake-btn">Verifica il mio conto</span><em class="pin">6</em></span>
+              <p><span class="hot" data-f="7">Conferma il numero completo della carta, la data di scadenza e il codice di sicurezza per ripristinare l'accesso.<em class="pin">7</em></span></p>
+              <p style="font-size:13px;color:#6b7385">Allegato: <span class="hot" data-f="8">Estratto_Conto.pdf.exe<em class="pin">8</em></span></p>
+            </div>
+          </div>
+          <div class="flag-list" id="flag-list">
+            <div class="flag-item" data-f="1"><span class="n">1</span><div><h4>Indirizzo del mittente falso</h4><p>Il nome dice PayPal, ma l'indirizzo è paypa<b>1</b>-support.com con il numero uno. Controlla sempre l'indirizzo email reale, non solo il nome visualizzato.</p></div></div>
+            <div class="flag-item" data-f="2"><span class="n">2</span><div><h4>Inviata a molte persone</h4><p>"Destinatari nascosti" indica un invio di massa. I veri avvisi sul conto sono indirizzati a te.</p></div></div>
+            <div class="flag-item" data-f="3"><span class="n">3</span><div><h4>Urgenza e minacce</h4><p>"24 ore", "sospeso", "ultimo avviso". Il panico ti impedisce di ragionare. Le aziende vere ti danno tempo e ti permettono di controllare nell'app.</p></div></div>
+            <div class="flag-item" data-f="4"><span class="n">4</span><div><h4>Saluto generico</h4><p>Le aziende di cui sei cliente conoscono il tuo nome. "Gentile Cliente" o "Caro utente" fa pensare che non lo conoscano.</p></div></div>
+            <div class="flag-item" data-f="5"><span class="n">5</span><div><h4>Errori di ortografia e grammatica</h4><p>"acount", "identita" senza accento. I grandi marchi rileggono i testi. (L'intelligenza artificiale rende le truffe più curate, quindi non affidarti solo a questo.)</p></div></div>
+            <div class="flag-item" data-f="6"><span class="n">6</span><div><h4>Un pulsante verso un sito falso</h4><p>Al computer, passa il mouse sul link per vedere dove porta davvero. Sul telefono, tieni premuto. Oppure incollalo nel nostro <a href="link-checker.html">controllo dei link</a>.</p></div></div>
+            <div class="flag-item" data-f="7"><span class="n">7</span><div><h4>Chiede dati sensibili</h4><p>Nessuna azienda vera ti chiederà via email il numero completo della carta, il PIN, la password o i codici di verifica.</p></div></div>
+            <div class="flag-item" data-f="8"><span class="n">8</span><div><h4>Allegato pericoloso</h4><p>".pdf.exe" è un programma che finge di essere un documento. Non aprire mai allegati inattesi, soprattutto .exe, .zip, .html, .iso o file Office che chiedono di "abilitare il contenuto".</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TYPES -->
+    <section class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i data-icon="alert"></i>Conosci le varianti</span>
+          <h2 style="margin-top:14px">Il phishing non è solo email</h2>
+        </div>
+        <div class="grid grid-3">
+          <div class="card"><div class="icon-badge c-cyan"><i data-icon="mail"></i></div><h3>Phishing via email</h3><p class="muted">Fatture false, avvisi sul conto, documenti condivisi, reimpostazioni della password. Il classico.</p></div>
+          <div class="card"><div class="icon-badge c-violet"><i data-icon="message"></i></div><h3>Smishing (SMS)</h3><p class="muted">"Non è stato possibile consegnare il tuo pacco", "pedaggio non pagato", "avviso della banca: rispondi SI". Brevi messaggi con un link.</p></div>
+          <div class="card"><div class="icon-badge c-pink"><i data-icon="phoneCall"></i></div><h3>Vishing (chiamate)</h3><p class="muted">Qualcuno che chiama dall'"ufficio antifrode della tua banca" o dal "supporto Microsoft". Sempre più spesso con voci clonate dall'intelligenza artificiale di persone che conosci.</p></div>
+          <div class="card"><div class="icon-badge c-amber"><i data-icon="qr"></i></div><h3>Quishing (codici QR)</h3><p class="muted">Adesivi QR falsi su parchimetri, tavoli di ristoranti o nelle email che portano a pagine di pagamento.</p></div>
+          <div class="card"><div class="icon-badge c-green"><i data-icon="users"></i></div><h3>Social e messaggistica</h3><p class="muted">"Ciao mamma, nuovo numero", finti concorsi, guru degli investimenti, amici con l'account violato che inviano link.</p></div>
+          <div class="card"><div class="icon-badge c-red"><i data-icon="monitor"></i></div><h3>Finti pop up</h3><p class="muted">"Il tuo computer è infetto, chiama questo numero." Il browser non può rilevare virus in questo modo. Chiudi la scheda.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GOLDEN RULE -->
+    <section class="reveal">
+      <div class="container">
+        <div class="card glow cta-band">
+          <div class="icon-badge c-cyan" style="margin:0 auto 16px;width:60px;height:60px"><i data-icon="shieldCheck"></i></div>
+          <h2>L'unica regola che batte ogni truffa</h2>
+          <p class="lead" style="margin:0 auto">Non usare mai il link, il numero di telefono o l'allegato di un messaggio inatteso. <b style="color:var(--text)">Contatta tu stesso l'azienda</b>, usando la loro app ufficiale, il sito che digiti tu o il numero sul retro della carta.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- BIGGEST SCAMS -->
+    <section class="reveal" id="scams">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i data-icon="alert"></i>Numeri reali</span>
+          <h2 style="margin-top:14px">Le truffe che costano di più</h2>
+          <p class="lead">Gli australiani hanno denunciato <b style="color:var(--text)">2,18 miliardi di dollari</b> di perdite per truffe nel 2025. Questi cinque tipi ne hanno causato il 60%. Le stesse truffe colpiscono le persone in Italia, nel Regno Unito, negli Stati Uniti e ovunque.</p>
+        </div>
+        <div class="grid grid-3 scam-cards">
+          <div class="card"><div class="scam-amt">$837.7m</div><div class="icon-badge c-red"><i data-icon="zap"></i></div><h3>Truffe sugli investimenti</h3><p class="muted">Finte piattaforme di trading, "opportunità" in criptovalute e pubblicità deepfake con personaggi famosi. Spesso all'inizio le vittime vedono profitti finti, poi non riescono a prelevare.</p><p class="flagline"><b>Campanello d'allarme:</b> rendimenti garantiti o molto alti, pressioni per investire di più.</p></div>
+          <div class="card"><div class="scam-amt">$166.8m</div><div class="icon-badge c-orange"><i data-icon="mail"></i></div><h3>Deviazione dei pagamenti</h3><p class="muted">Un'email violata o falsa di un'impresa edile, un avvocato, un fornitore o un'agenzia immobiliare dice che le coordinate bancarie sono cambiate.</p><p class="flagline"><b>Campanello d'allarme:</b> "nuove coordinate bancarie". Chiama sempre per conferma a un numero che hai già.</p></div>
+          <div class="card"><div class="scam-amt">$139.9m</div><div class="icon-badge c-pink"><i data-icon="users"></i></div><h3>Truffe sentimentali</h3><p class="muted">Una persona conosciuta online costruisce fiducia per settimane o mesi, poi ha un'emergenza, un problema con il visto o un consiglio d'investimento.</p><p class="flagline"><b>Campanello d'allarme:</b> non fanno mai videochiamate e alla fine chiedono soldi.</p></div>
+          <div class="card"><div class="scam-amt">$97.6m</div><div class="icon-badge c-amber"><i data-icon="hook"></i></div><h3>Phishing</h3><p class="muted">La truffa più segnalata in assoluto: SMS ed email falsi da banche, autostrade, corrieri ed enti pubblici.</p><p class="flagline"><b>Campanello d'allarme:</b> un link più l'urgenza. Controllalo con il nostro <a href="link-checker.html#message">strumento di verifica truffe</a>.</p></div>
+          <div class="card"><div class="scam-amt">$69.9m</div><div class="icon-badge c-violet"><i data-icon="monitor"></i></div><h3>Truffe di accesso remoto</h3><p class="muted">Un "tecnico" della tua banca, del tuo provider internet o di Microsoft ti chiede di installare un'app per "risolvere" un problema.</p><p class="flagline"><b>Campanello d'allarme:</b> chiunque ti chieda di installare AnyDesk o TeamViewer.</p></div>
+          <div class="card"><div class="scam-amt">26.5%</div><div class="icon-badge c-cyan"><i data-icon="users"></i></div><h3>Gli anziani sono i più colpiti</h3><p class="muted">Gli australiani con 65 anni o più sono circa il 17% della popolazione ma hanno denunciato il 26,5% delle perdite a Scamwatch.</p><p class="flagline"><b>Fai così:</b> condividi questa pagina e concorda una parola d'ordine in famiglia.</p></div>
+        </div>
+        <p class="muted" style="font-size:12px;margin-top:14px">Fonte: National Anti-Scam Centre, Targeting Scams Report 2025 (pubblicato a marzo 2026), che combina dati di Scamwatch, ReportCyber, IDCARE, AFCX e ASIC. Importi in dollari australiani.</p>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="quiz" class="reveal">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow"><i data-icon="zap"></i>Quiz interattivo</span>
+          <h2 style="margin-top:14px">Truffa o autentico?</h2>
+          <p class="lead">10 esempi reali, in un ordine casuale diverso ogni volta. Sai riconoscere la differenza?</p>
+        </div>
+        <div class="card glow quiz-card" id="quiz-card"></div>
+      </div>
+    </section>
+
+    <!-- CLICKED -->
+    <section id="clicked" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" style="color:var(--red);border-color:rgba(248,113,113,.4);background:rgba(248,113,113,.08)"><i data-icon="alert"></i>Passi di emergenza</span>
+          <h2 style="margin-top:14px">Ho cliccato un link o ho dato i miei dati. E adesso?</h2>
+          <p class="lead">Niente panico e niente imbarazzo. Queste truffe ingannano ogni giorno persone intelligenti. Agire in fretta fa una grande differenza.</p>
+        </div>
+        <div class="grid grid-2" style="align-items:start">
+          <div class="card">
+            <div class="steps">
+              <div class="step"><div><h4>Hai dato i dati della banca o della carta? Chiama subito la banca</h4><p>Usa il numero sul retro della carta. Chiedi di bloccarla e di controllare eventuali frodi. La maggior parte delle banche ha un numero attivo 24 ore su 24.</p></div></div>
+              <div class="step"><div><h4>Cambia la password</h4><p>Cambia la password dell'account coinvolto da un dispositivo sicuro, e ovunque tu abbia usato la stessa password.</p></div></div>
+              <div class="step"><div><h4>Attiva l'autenticazione a due fattori</h4><p>Così il truffatore non può accedere anche se ha la tua password.</p></div></div>
+              <div class="step"><div><h4>Disconnetti le altre sessioni</h4><p>La maggior parte dei servizi (Google, Microsoft, Apple, Facebook) ti permette di vedere i dispositivi collegati e disconnetterli.</p></div></div>
+              <div class="step"><div><h4>Hai scaricato qualcosa? Analizza il dispositivo</h4><p>Esegui un'analisi completa con Microsoft Defender (integrato in Windows) o Malwarebytes Free. Nel dubbio, fatti aiutare.</p></div></div>
+              <div class="step"><div><h4>Segnalalo</h4><p>Le segnalazioni aiutano a far chiudere i siti truffa. Guarda dove segnalarlo nel tuo paese.</p></div></div>
+            </div>
+          </div>
+          <div class="grid" style="gap:14px">
+            <div class="card">
+              <h3 style="display:flex;align-items:center;gap:8px"><i data-icon="flag"></i>Dove segnalarlo</h3>
+              <div class="seg country-seg" id="report-seg" role="tablist" aria-label="Scegli il tuo paese">
+                <button data-c="au">Australia</button><button data-c="it">Italia</button><button data-c="uk">Regno Unito</button><button data-c="us">USA</button><button data-c="ca">Canada</button><button data-c="nz">Nuova Zelanda</button><button data-c="other">Altro</button>
+              </div>
+              <p class="muted" id="report-hint" style="font-size:12px;margin:8px 0 0"></p>
+              <div class="report-panel" data-c="au">
+                <ul>
+                  <li><b>Qualsiasi truffa, anche se non hai perso nulla:</b> <a href="https://www.scamwatch.gov.au/report-a-scam" target="_blank" rel="noopener">Scamwatch</a> (National Anti-Scam Centre). Le segnalazioni aiutano a far chiudere i siti truffa.</li>
+                  <li><b>Hai perso soldi o dati personali:</b> <a href="https://www.cyber.gov.au/report-and-recover" target="_blank" rel="noopener">ReportCyber</a> su cyber.gov.au, oppure chiama la linea per i crimini informatici <span class="mono">1300 CYBER1</span> (1300 292 371), 24/7.</li>
+                  <li><b>Identità rubata o documenti esposti:</b> <a href="https://www.idcare.org" target="_blank" rel="noopener">IDCARE</a>, supporto gratuito al numero <span class="mono">1800 595 160</span>.</li>
+                  <li><b>Truffe che fingono di essere myGov, Medicare o Centrelink:</b> contatta Services Australia al numero <span class="mono">1800 941 126</span>.</li>
+                </ul>
+              </div>
+              <div class="report-panel" data-c="it" hidden>
+                <ul>
+                  <li><b>Qualsiasi truffa online o phishing:</b> segnalalo alla Polizia Postale su <a href="https://www.commissariatodips.it" target="_blank" rel="noopener">commissariatodips.it</a>.</li>
+                  <li><b>Soldi persi:</b> chiama subito la tua banca per bloccare le carte e gli eventuali bonifici, poi presenta denuncia alla Polizia Postale o ai Carabinieri.</li>
+                  <li><b>Emergenza:</b> chiama <span class="mono">112</span>.</li>
+                </ul>
+              </div>
+              <div class="report-panel" data-c="uk" hidden>
+                <ul>
+                  <li><b>Email truffa:</b> inoltrale a <span class="mono">report@phishing.gov.uk</span>.</li>
+                  <li><b>SMS truffa:</b> inoltrale a <span class="mono">7726</span> (gratis).</li>
+                  <li><b>Soldi persi o frode:</b> <a href="https://www.reportfraud.police.uk" target="_blank" rel="noopener">Report Fraud</a> (ha sostituito Action Fraud a dicembre 2025) oppure chiama <span class="mono">0300 123 2040</span>. In Scozia, chiama Police Scotland al <span class="mono">101</span>.</li>
+                </ul>
+              </div>
+              <div class="report-panel" data-c="us" hidden>
+                <ul>
+                  <li><b>Truffe e frodi:</b> <a href="https://reportfraud.ftc.gov" target="_blank" rel="noopener">reportfraud.ftc.gov</a> (Federal Trade Commission).</li>
+                  <li><b>Email di phishing:</b> inoltrale a <span class="mono">reportphishing@apwg.org</span>.</li>
+                  <li><b>SMS truffa:</b> inoltrale a <span class="mono">7726</span> (SPAM) con la maggior parte degli operatori.</li>
+                  <li><b>Crimini online con perdite:</b> il servizio dell'FBI <a href="https://www.ic3.gov" target="_blank" rel="noopener">IC3</a>.</li>
+                </ul>
+              </div>
+              <div class="report-panel" data-c="ca" hidden>
+                <ul>
+                  <li><b>Truffe e frodi:</b> il <a href="https://antifraudcentre-centreantifraude.ca" target="_blank" rel="noopener">Canadian Anti-Fraud Centre</a>.</li>
+                  <li><b>SMS truffa:</b> inoltrale a <span class="mono">7726</span> (SPAM).</li>
+                  <li><b>Soldi persi:</b> contatta la tua banca e la polizia locale.</li>
+                </ul>
+              </div>
+              <div class="report-panel" data-c="nz" hidden>
+                <ul>
+                  <li><b>Truffe e danni online:</b> <a href="https://netsafe.org.nz" target="_blank" rel="noopener">Netsafe</a>.</li>
+                  <li><b>SMS truffa:</b> inoltrali gratis al <span class="mono">7726</span> (Department of Internal Affairs).</li>
+                  <li><b>Soldi persi:</b> contatta la tua banca e la polizia.</li>
+                </ul>
+              </div>
+              <div class="report-panel" data-c="other" hidden>
+                <ul>
+                  <li><b>Soldi persi:</b> chiama prima la tua banca, poi il servizio nazionale di polizia per le segnalazioni di frode.</li>
+                  <li><b>In qualsiasi paese:</b> segnala il sito a Google <a href="https://safebrowsing.google.com/safebrowsing/report_phish/" target="_blank" rel="noopener">Safe Browsing</a>e usa "Segnala phishing" in Gmail o Outlook.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="card">
+              <h3 style="display:flex;align-items:center;gap:8px"><i data-icon="link"></i>Non sei sicuro di un link?</h3>
+              <p class="muted">Incollalo nel nostro controllo gratuito prima di cliccare.</p>
+              <a class="btn btn-primary" href="link-checker.html"><i data-icon="radar"></i>Apri il controllo dei link</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="../assets/js/i18n-it.js?v=8"></script>
+  <script src="../assets/js/common.js?v=8"></script>
+  <script src="../assets/js/phishing.js?v=8" defer></script>
+</body>
+</html>

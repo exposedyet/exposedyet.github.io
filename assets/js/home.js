@@ -242,7 +242,8 @@
     const share = $("x-share");
     share.disabled = false;
     share.onclick = async () => {
-      const data = { title: "ExposedYet?", text: "My privacy exposure score on ExposedYet is " + total + "/100 (" + v.textContent.toLowerCase() + "). What is yours?", url: location.origin + location.pathname };
+      const verdictEn = total >= 70 ? "highly exposed" : total >= 40 ? "partly exposed" : "well protected";
+      const data = { title: "ExposedYet?", text: SS.tr("My privacy exposure score on ExposedYet is " + total + "/100 (" + verdictEn + "). What is yours?"), url: location.origin + location.pathname };
       if (navigator.share) { try { await navigator.share(data); } catch (e) {} } else SS.copyText(data.text + " " + data.url);
     };
   }
@@ -265,6 +266,7 @@
       items.push({ level: "good", pts: 0, title: "Your IP lookup was blocked", text: "A privacy tool stopped us looking up your IP location. Most websites will still see your IP address itself." });
     } else {
       $("ip").textContent = info.ip;
+      try { if (info.cc) info.country = new Intl.DisplayNames([SS.locale || navigator.language || "en"], { type: "region" }).of(info.cc.toUpperCase()) || info.country; } catch (e) {}
       const isV6 = info.ip.includes(":");
       $("ip-sub").innerHTML = flagImg(info.cc, 24) + esc([info.city, info.country].filter(Boolean).join(", ")) +
         ' <span class="tag" style="margin-left:4px">' + (isV6 ? "IPv6" : "IPv4") + "</span>" +
