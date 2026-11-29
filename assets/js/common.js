@@ -181,7 +181,7 @@
     host.className = "site-header";
     host.innerHTML =
       '<div class="container nav">' +
-      '<a class="brand" href="index.html" aria-label="' + SITE.name + ' home"><span class="brand-logo">' + icon("shieldCheck") + "</span><span>Exposed<b>Yet?</b></span></a>" +
+      '<a class="brand" href="index.html" aria-label="' + SITE.name + ' home"><span class="brand-logo">' + icon("shieldCheck") + "</span><span>Exposed<b>Yet?</b><sup class='tm'>™</sup></span></a>" +
       langSwitch() +
       '<button class="nav-toggle" aria-label="Open menu" aria-expanded="false">' + icon("menu") + "</button>" +
       '<ul class="nav-links">' +
@@ -201,7 +201,7 @@
     host.className = "site-footer";
     host.innerHTML =
       '<div class="container"><div class="foot-grid">' +
-      '<div><a class="brand" href="index.html"><span class="brand-logo">' + icon("shieldCheck") + "</span><span>Exposed<b>Yet?</b></span></a>" +
+      '<div><a class="brand" href="index.html"><span class="brand-logo">' + icon("shieldCheck") + "</span><span>Exposed<b>Yet?</b><sup class='tm'>™</sup></span></a>" +
       '<p style="margin-top:12px;max-width:420px">Free tools and plain English guides to help you stay safe online. Everything runs in your browser. No accounts, no cookies, no ads, and we never store anything you type.</p></div>' +
       "<div><h4>Tools</h4><ul>" +
       '<li><a href="passwords.html">Password generator</a></li><li><a href="passwords.html#checker">How long to crack?</a></li>' +
@@ -209,9 +209,9 @@
       '<li><a href="link-checker.html#email">Email header analyser</a></li><li><a href="footprint.html#companies">Has a company been hacked?</a></li><li><a href="index.html#exposure">Privacy exposure score</a></li></ul></div>' +
       "<div><h4>Learn</h4><ul>" +
       '<li><a href="phishing.html">Spot phishing</a></li><li><a href="phishing.html#quiz">Phishing quiz</a></li>' +
-      '<li><a href="footprint.html">Your digital footprint</a></li><li><a href="scams.html">Scam of the week</a></li><li><a href="checklist.html">Security checklist</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="#" data-feedback>Send feedback</a></li><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy &amp; disclaimer</a></li></ul></div>' +
+      '<li><a href="footprint.html">Your digital footprint</a></li><li><a href="scams.html">Scam of the week</a></li><li><a href="checklist.html">Security checklist</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="#" data-feedback>Send feedback</a></li><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy &amp; disclaimer</a></li><li><a href="terms.html">Terms &amp; copyright</a></li></ul></div>' +
       "</div>" +
-      '<div class="foot-bottom"><span>&copy; ' + new Date().getFullYear() + " " + SITE.name + ". Information only. No tool can guarantee a site or message is safe.</span>" +
+      '<div class="foot-bottom"><span>&copy; ' + new Date().getFullYear() + " " + SITE.name + "™. " + tr("All rights reserved.") + ' <a href="terms.html">' + tr("Terms") + "</a>. " + tr("Information only. No tool can guarantee a site or message is safe.") + "</span>" +
       '<span>Created by <a href="about.html">Diego Valente</a> · <a href="https://www.linkedin.com/in/diego-valente-cyber" target="_blank" rel="noopener">LinkedIn</a> · <a href="mailto:hello@exposedyet.com">hello@exposedyet.com</a> · No cookies. No ads.</span></div></div>';
   }
 

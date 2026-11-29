@@ -710,3 +710,4 @@ mark { color: inherit; border-radius: 4px; padding: 0 2px; }
 .lang-bar .icon-btn { width: 32px; height: 32px; }
 
 .nav-links a { white-space: nowrap; }
+.tm { font-size: 0.45em; font-weight: 600; color: var(--muted); margin-left: 2px; vertical-align: super; letter-spacing: 0; }

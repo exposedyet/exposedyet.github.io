@@ -1,8 +1,8 @@
 /* ExposedYet service worker: network first (always fresh when online), cached copy when offline. Same-origin only. */
-const CACHE = "exposedyet-v11";
-const CORE = ["./", "index.html", "passwords.html", "link-checker.html", "phishing.html", "footprint.html", "checklist.html", "glossary.html", "about.html", "privacy.html", "404.html",
-  "assets/css/style.css?v=11", "assets/js/common.js?v=11", "assets/js/passwords.js?v=11", "assets/js/wordlist.js?v=11", "assets/js/linkcheck.js?v=11", "assets/js/scamtools.js?v=11",
-  "assets/js/phishing.js?v=11", "assets/js/checklist.js?v=11", "assets/js/footprint.js?v=11", "assets/js/glossary.js?v=11", "assets/js/home.js?v=11", "scams.html", "assets/js/scams.js?v=11", "assets/js/scam-alerts.js?v=11", "favicon.svg", "icon-192.png", "assets/js/i18n-it.js?v=11", "it/", "it/index.html", "it/passwords.html", "it/link-checker.html", "it/phishing.html", "it/scams.html", "it/footprint.html", "it/checklist.html", "it/glossary.html", "it/about.html", "it/privacy.html"];
+const CACHE = "exposedyet-v12";
+const CORE = ["./", "index.html", "passwords.html", "link-checker.html", "phishing.html", "footprint.html", "checklist.html", "glossary.html", "about.html", "privacy.html", "terms.html", "404.html",
+  "assets/css/style.css?v=12", "assets/js/common.js?v=12", "assets/js/passwords.js?v=12", "assets/js/wordlist.js?v=12", "assets/js/linkcheck.js?v=12", "assets/js/scamtools.js?v=12",
+  "assets/js/phishing.js?v=12", "assets/js/checklist.js?v=12", "assets/js/footprint.js?v=12", "assets/js/glossary.js?v=12", "assets/js/home.js?v=12", "scams.html", "assets/js/scams.js?v=12", "assets/js/scam-alerts.js?v=12", "favicon.svg", "icon-192.png", "assets/js/i18n-it.js?v=12", "it/", "it/index.html", "it/passwords.html", "it/link-checker.html", "it/phishing.html", "it/scams.html", "it/footprint.html", "it/checklist.html", "it/glossary.html", "it/about.html", "it/privacy.html", "it/terms.html"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).catch(() => {}).then(() => self.skipWaiting()));
 });
