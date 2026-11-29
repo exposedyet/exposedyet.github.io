@@ -7,6 +7,7 @@
     // Paste the Google Form (or other form) link here to switch the feedback button to it.
     feedbackUrl: "https://docs.google.com/forms/d/e/1FAIpQLSdag-HoBq2LaZSp-GGNF0OM_zr8a6IGC31mvU4JV9nSH3GiIw/viewform",
     linkedin: "https://www.linkedin.com/in/diego-valente-cyber",
+    email: "hello@exposedyet.com",
     // Cookie-free visit counter. Create the site "exposedyet" on goatcounter.com for this to start counting.
     goatcounter: "https://exposedyet.goatcounter.com/count",
   };
@@ -211,7 +212,7 @@
       '<li><a href="footprint.html">Your digital footprint</a></li><li><a href="scams.html">Scam of the week</a></li><li><a href="checklist.html">Security checklist</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="#" data-feedback>Send feedback</a></li><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy &amp; disclaimer</a></li></ul></div>' +
       "</div>" +
       '<div class="foot-bottom"><span>&copy; ' + new Date().getFullYear() + " " + SITE.name + ". Information only. No tool can guarantee a site or message is safe.</span>" +
-      '<span>Created by <a href="about.html">Diego Valente</a> · <a href="https://www.linkedin.com/in/diego-valente-cyber" target="_blank" rel="noopener">LinkedIn</a> · No cookies. No ads.</span></div></div>';
+      '<span>Created by <a href="about.html">Diego Valente</a> · <a href="https://www.linkedin.com/in/diego-valente-cyber" target="_blank" rel="noopener">LinkedIn</a> · <a href="mailto:hello@exposedyet.com">hello@exposedyet.com</a> · No cookies. No ads.</span></div></div>';
   }
 
   // ---------- Animated network background ----------
@@ -332,6 +333,7 @@
       '<a class="fb-opt" href="' + url + '" target="_blank" rel="noopener">' + icon("sparkles") + "<span><b>" + tr("Suggest a tool or topic") + "</b><small>" + tr("What should we build or explain next?") + "</small></span></a>" +
       '<a class="fb-opt" href="' + url + '" target="_blank" rel="noopener">' + icon("bug") + "<span><b>" + tr("Report a problem") + "</b><small>" + tr("Something broken, wrong or confusing?") + "</small></span></a>" +
       '<a class="fb-opt" href="' + url + '" target="_blank" rel="noopener">' + icon("alert") + "<span><b>" + tr("Share a scam you received") + "</b><small>" + tr("Remove personal details first.") + "</small></span></a>" +
+      '<a class="fb-opt" href="mailto:' + SITE.email + '">' + icon("mail") + "<span><b>" + tr("Prefer email?") + "</b><small>" + SITE.email + "</small></span></a>" +
       '<p class="fb-note">' + via + "</p>";
     document.body.appendChild(btn); document.body.appendChild(panel);
     const toggle = (open) => { panel.hidden = !open; btn.setAttribute("aria-expanded", open ? "true" : "false"); if (open) panel.querySelector(".fb-opt").focus(); };

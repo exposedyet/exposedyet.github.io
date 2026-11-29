@@ -1477,3 +1477,4 @@ RE: ^([\d.,]+) billion$ ||| $1 miliardi
 Linkt: Our records show you have an unpaid toll of $3.95. To avoid a $150 penalty, please pay within 24 hours: https://linkt-au-tollpay.com/pay Reply YES if the link is not clickable. ||| Autostrade: risulta un pedaggio non pagato di 3,95 € a tuo nome. Per evitare una penale di 150 €, paga entro 24 ore: https://autostrade-pedaggi-it.com/paga Rispondi SI se il link non è cliccabile.
 Scam Alerts ||| Allerte
 Footprint ||| Impronta
+Prefer email? ||| Preferisci l'email?
