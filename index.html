@@ -32,7 +32,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="assets/css/style.css?v=6">
+  <link rel="stylesheet" href="assets/css/style.css?v=7">
 </head>
 <body>
   <header id="site-header"></header>
@@ -121,6 +121,8 @@
       </div>
     </section>
 
+    <section style="padding:0 0 10px"><div class="container" id="alert-banner"></div></section>
+
     <!-- WHAT IT MEANS -->
     <section class="reveal">
       <div class="container">
@@ -153,7 +155,7 @@
         <div class="section-head center">
           <span class="eyebrow"><i data-icon="zap"></i>Free tools</span>
           <h2 style="margin-top:14px">Everything you need to stay safe</h2>
-          <p class="lead">No sign up, no tracking. Our tools run inside your browser, so what you type stays on your device.</p>
+          <p class="lead">No sign up, no tracking cookies. Our tools run inside your browser, so what you type stays on your device.</p>
         </div>
         <div class="grid grid-3">
           <a class="card tool-card c-cyan" href="passwords.html"><span class="shine"></span><div class="icon-badge c-cyan"><i data-icon="key"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Password &amp; PIN generator</h3><p>Create uncrackable passwords, easy to remember passphrases or safe PINs in one click.</p><span class="go">Generate now <i data-icon="arrow"></i></span></a>
@@ -232,8 +234,10 @@
   </main>
 
   <footer id="site-footer"></footer>
-  <script src="assets/js/common.js?v=6"></script>
+  <script src="assets/js/common.js?v=7"></script>
   <script src="assets/vendor/leaflet/leaflet.js"></script>
-  <script src="assets/js/home.js?v=6"></script>
+  <script src="assets/js/home.js?v=7"></script>
+  <script src="assets/js/scam-alerts.js?v=7" defer></script>
+  <script src="assets/js/scams.js?v=7" defer></script>
 </body>
 </html>

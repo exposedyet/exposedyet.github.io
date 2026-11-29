@@ -1,8 +1,8 @@
 /* ExposedYet service worker: network first (always fresh when online), cached copy when offline. Same-origin only. */
-const CACHE = "exposedyet-v6";
+const CACHE = "exposedyet-v7";
 const CORE = ["./", "index.html", "passwords.html", "link-checker.html", "phishing.html", "footprint.html", "checklist.html", "glossary.html", "about.html", "privacy.html", "404.html",
-  "assets/css/style.css?v=6", "assets/js/common.js?v=6", "assets/js/passwords.js?v=6", "assets/js/wordlist.js?v=6", "assets/js/linkcheck.js?v=6", "assets/js/scamtools.js?v=6",
-  "assets/js/phishing.js?v=6", "assets/js/checklist.js?v=6", "assets/js/footprint.js?v=6", "assets/js/glossary.js?v=6", "assets/js/home.js?v=6", "favicon.svg", "icon-192.png"];
+  "assets/css/style.css?v=7", "assets/js/common.js?v=7", "assets/js/passwords.js?v=7", "assets/js/wordlist.js?v=7", "assets/js/linkcheck.js?v=7", "assets/js/scamtools.js?v=7",
+  "assets/js/phishing.js?v=7", "assets/js/checklist.js?v=7", "assets/js/footprint.js?v=7", "assets/js/glossary.js?v=7", "assets/js/home.js?v=7", "scams.html", "assets/js/scams.js?v=7", "assets/js/scam-alerts.js?v=7", "favicon.svg", "icon-192.png"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).catch(() => {}).then(() => self.skipWaiting()));
 });

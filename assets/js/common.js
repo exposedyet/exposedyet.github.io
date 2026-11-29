@@ -2,7 +2,21 @@
 (function () {
   "use strict";
 
-  const SITE = { name: "ExposedYet" };
+  const SITE = {
+    name: "ExposedYet",
+    // Paste the Google Form (or other form) link here to switch the feedback button to it.
+    feedbackUrl: "",
+    linkedin: "https://www.linkedin.com/in/diego-valente-cyber",
+    // Cookie-free visit counter. Create the site "exposedyet" on goatcounter.com for this to start counting.
+    goatcounter: "https://exposedyet.goatcounter.com/count",
+  };
+  const LANG = (document.documentElement.lang || "en").slice(0, 2).toLowerCase();
+  // translation helper: English text in, Italian out when the page is Italian and a translation exists
+  function tr(en, vars) {
+    let out = (LANG === "it" && window.I18N_IT && window.I18N_IT[en]) || en;
+    if (vars) out = out.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k] : m));
+    return out;
+  }
 
   // ---------- Icon set (24px stroke icons) ----------
   const P = {
@@ -77,7 +91,8 @@
     { href: "passwords.html", label: "Passwords", icon: "key" },
     { href: "link-checker.html", label: "Scam Checker", icon: "radar" },
     { href: "phishing.html", label: "Phishing", icon: "hook" },
-    { href: "footprint.html", label: "Your Footprint", icon: "userSearch" },
+    { href: "scams.html", label: "Scam Alerts", icon: "alert" },
+    { href: "footprint.html", label: "Footprint", icon: "userSearch" },
     { href: "checklist.html", label: "Checklist", icon: "listCheck" },
     { href: "about.html", label: "About", icon: "user" },
   ];
@@ -112,17 +127,17 @@
     host.innerHTML =
       '<div class="container"><div class="foot-grid">' +
       '<div><a class="brand" href="index.html"><span class="brand-logo">' + icon("shieldCheck") + "</span><span>Exposed<b>Yet?</b></span></a>" +
-      '<p style="margin-top:12px;max-width:420px">Free tools and plain English guides to help you stay safe online. Everything runs in your browser. We do not have accounts, we do not track you, and we do not store anything you type.</p></div>' +
+      '<p style="margin-top:12px;max-width:420px">Free tools and plain English guides to help you stay safe online. Everything runs in your browser. No accounts, no cookies, no ads, and we never store anything you type.</p></div>' +
       "<div><h4>Tools</h4><ul>" +
       '<li><a href="passwords.html">Password generator</a></li><li><a href="passwords.html#checker">How long to crack?</a></li>' +
       '<li><a href="link-checker.html">Is this link safe?</a></li><li><a href="link-checker.html#message">Check a message</a></li><li><a href="link-checker.html#qr">Scan a QR code</a></li>' +
       '<li><a href="link-checker.html#email">Email header analyser</a></li><li><a href="footprint.html#companies">Has a company been hacked?</a></li><li><a href="index.html#exposure">Privacy exposure score</a></li></ul></div>' +
       "<div><h4>Learn</h4><ul>" +
       '<li><a href="phishing.html">Spot phishing</a></li><li><a href="phishing.html#quiz">Phishing quiz</a></li>' +
-      '<li><a href="footprint.html">Your digital footprint</a></li><li><a href="checklist.html">Security checklist</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy &amp; disclaimer</a></li></ul></div>' +
+      '<li><a href="footprint.html">Your digital footprint</a></li><li><a href="scams.html">Scam of the week</a></li><li><a href="checklist.html">Security checklist</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="#" data-feedback>Send feedback</a></li><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy &amp; disclaimer</a></li></ul></div>' +
       "</div>" +
       '<div class="foot-bottom"><span>&copy; ' + new Date().getFullYear() + " " + SITE.name + ". Information only. No tool can guarantee a site or message is safe.</span>" +
-      '<span>Created by <a href="about.html">Diego Valente</a> · <a href="https://www.linkedin.com/in/diego-valente-cyber" target="_blank" rel="noopener">LinkedIn</a> · No cookies. No trackers.</span></div></div>';
+      '<span>Created by <a href="about.html">Diego Valente</a> · <a href="https://www.linkedin.com/in/diego-valente-cyber" target="_blank" rel="noopener">LinkedIn</a> · No cookies. No ads.</span></div></div>';
   }
 
   // ---------- Animated network background ----------
@@ -228,7 +243,47 @@
     requestAnimationFrame(step);
   }
 
-  window.SS = { icon, hydrateIcons, toast, copyText, esc, fetchTimeout, store, countUp, SITE };
+  window.SS = { icon, hydrateIcons, toast, copyText, esc, fetchTimeout, store, countUp, SITE, tr, lang: LANG };
+
+  // ---------- Feedback button ----------
+  function renderFeedback() {
+    const btn = document.createElement("button");
+    btn.className = "fb-btn"; btn.type = "button"; btn.setAttribute("aria-haspopup", "dialog");
+    btn.innerHTML = icon("message") + "<span>" + tr("Feedback") + "</span>";
+    const panel = document.createElement("div");
+    panel.className = "fb-panel"; panel.hidden = true; panel.setAttribute("role", "dialog"); panel.setAttribute("aria-label", tr("Send feedback"));
+    const url = SITE.feedbackUrl || SITE.linkedin;
+    const via = SITE.feedbackUrl ? tr("Opens a short form. Takes 30 seconds.") : tr("Opens Diego's LinkedIn profile, where you can send a message.");
+    panel.innerHTML = '<div class="fb-head"><b>' + tr("Help make ExposedYet better") + '</b><button type="button" class="icon-btn fb-x" aria-label="' + tr("Close") + '">' + icon("x") + "</button></div>" +
+      '<a class="fb-opt" href="' + url + '" target="_blank" rel="noopener">' + icon("sparkles") + "<span><b>" + tr("Suggest a tool or topic") + "</b><small>" + tr("What should we build or explain next?") + "</small></span></a>" +
+      '<a class="fb-opt" href="' + url + '" target="_blank" rel="noopener">' + icon("bug") + "<span><b>" + tr("Report a problem") + "</b><small>" + tr("Something broken, wrong or confusing?") + "</small></span></a>" +
+      '<a class="fb-opt" href="' + url + '" target="_blank" rel="noopener">' + icon("alert") + "<span><b>" + tr("Share a scam you received") + "</b><small>" + tr("Remove personal details first.") + "</small></span></a>" +
+      '<p class="fb-note">' + via + "</p>";
+    document.body.appendChild(btn); document.body.appendChild(panel);
+    const toggle = (open) => { panel.hidden = !open; btn.setAttribute("aria-expanded", open ? "true" : "false"); if (open) panel.querySelector(".fb-opt").focus(); };
+    btn.addEventListener("click", () => toggle(panel.hidden));
+    panel.querySelector(".fb-x").addEventListener("click", () => { toggle(false); btn.focus(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !panel.hidden) { toggle(false); btn.focus(); } });
+    document.addEventListener("click", (e) => {
+      if (e.target.closest("[data-feedback]")) { e.preventDefault(); toggle(true); return; }
+      if (!panel.hidden && !panel.contains(e.target) && !btn.contains(e.target)) toggle(false);
+    });
+  }
+
+  // ---------- Cookie-free visit counter (GoatCounter), no third party script ----------
+  function countVisit() {
+    try {
+      if (!SITE.goatcounter || location.protocol !== "https:") return;
+      if (navigator.globalPrivacyControl === true || navigator.doNotTrack === "1" || window.doNotTrack === "1") return; // respect privacy signals
+      if (navigator.webdriver) return;
+      let ref = "";
+      try { const r = new URL(document.referrer); if (r.host !== location.host) ref = r.origin + r.pathname; } catch (e) {}
+      const q = new URLSearchParams({ p: location.pathname, t: document.title, r: ref, s: screen.width + "," + screen.height + "," + (window.devicePixelRatio || 1), rnd: Math.random().toString(36).slice(2) });
+      const img = new Image();
+      img.referrerPolicy = "no-referrer-when-downgrade";
+      img.src = SITE.goatcounter + "?" + q.toString();
+    } catch (e) {}
+  }
 
   // hide images that fail to load (flags, breach logos) instead of showing a broken icon
   document.addEventListener("error", (e) => {
@@ -249,6 +304,8 @@
     document.body.prepend(skip);
     renderHeader();
     renderFooter();
+    renderFeedback();
+    countVisit();
     hydrateIcons();
     startBackground();
     startReveal();

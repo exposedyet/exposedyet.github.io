@@ -495,6 +495,8 @@
     });
     const h = location.hash.replace("#", "");
     if (TABS.includes(h)) show(h, false);
+    const pre = new URLSearchParams(location.search).get("msg");
+    if (pre) { show("message", false); $("msg-input").value = pre.slice(0, 5000); setTimeout(runMessage, 50); }
     window.addEventListener("hashchange", () => { const x = location.hash.replace("#", ""); if (TABS.includes(x)) { show(x, false); document.querySelector(".tabs").scrollIntoView({ behavior: "smooth", block: "start" }); } });
 
     $("msg-form").addEventListener("submit", (e) => { e.preventDefault(); runMessage(); });
