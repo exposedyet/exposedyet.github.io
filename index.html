@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SafeScope · Free Online Security Tools</title>
+  <meta name="description" content="See what websites know about you, generate strong passwords, test how long a password takes to crack, check if a link is a scam and learn to spot phishing. Free, private, no sign up.">
+  <meta name="theme-color" content="#050912">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow"><span class="dot"></span>Live security check</span>
+        <h1>See what every website<br><span class="grad">already knows about you</span></h1>
+        <p class="lead">The moment you open a web page, it can see your IP address, rough location, internet provider, device and browser. Here is exactly what we can see right now, and free tools to lock down the rest.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#scan"><i data-icon="radar"></i>Show me my exposure</a>
+          <a class="btn btn-ghost" href="#tools"><i data-icon="sparkles"></i>Browse free tools</a>
+        </div>
+
+        <!-- LIVE SCAN -->
+        <div class="card glow scan" id="scan">
+          <div class="scan-top">
+            <div class="scan-dots"><i></i><i></i><i></i></div>
+            <span id="scan-text">safescope://scan --target=you</span>
+            <span class="scan-status" id="scan-status"><span class="dot"></span><span>SCANNING</span></span>
+          </div>
+          <div class="scan-body">
+            <div class="scan-left">
+              <div class="ip-label">Your public IP address</div>
+              <div class="ip-big" id="ip"><span class="skeleton" style="width:60%"></span></div>
+              <div class="ip-sub" id="ip-sub"><span class="skeleton" style="width:200px"></span></div>
+              <div class="kv-grid">
+                <div class="kv"><div class="k"><i data-icon="pin"></i>City / Region</div><div class="v" id="v-city"><span class="skeleton"></span></div></div>
+                <div class="kv"><div class="k"><i data-icon="globe"></i>Country</div><div class="v" id="v-country"><span class="skeleton"></span></div></div>
+                <div class="kv"><div class="k"><i data-icon="server"></i>Internet provider</div><div class="v" id="v-isp"><span class="skeleton"></span></div></div>
+                <div class="kv"><div class="k"><i data-icon="hash"></i>Network (ASN)</div><div class="v" id="v-asn"><span class="skeleton"></span></div></div>
+                <div class="kv"><div class="k"><i data-icon="pin"></i>Coordinates</div><div class="v" id="v-coords"><span class="skeleton"></span></div></div>
+                <div class="kv" id="kv-vpn"><div class="k"><i data-icon="shield"></i>VPN / Proxy</div><div class="v" id="v-vpn"><span class="skeleton"></span></div></div>
+                <div class="kv" id="kv-webrtc"><div class="k"><i data-icon="wifi"></i>WebRTC leak test</div><div class="v" id="v-webrtc"><span class="skeleton"></span></div></div>
+                <div class="kv" id="kv-tz"><div class="k"><i data-icon="clock"></i>Time zone check</div><div class="v" id="v-tz"><span class="skeleton"></span></div></div>
+              </div>
+            </div>
+            <div class="scan-right">
+              <div class="scan-lines"></div>
+              <div class="scan-beam" id="beam"></div>
+              <div id="map" aria-label="Map of your approximate location"></div>
+              <div class="map-note">Location is estimated from your IP address. It is often accurate to the city, sometimes off by much more. With a VPN you will see the VPN server's location.</div>
+            </div>
+          </div>
+          <div class="device-grid">
+            <div class="kv"><div class="k"><i data-icon="monitor"></i>Operating system</div><div class="v" id="d-os">…</div></div>
+            <div class="kv"><div class="k"><i data-icon="globe"></i>Browser</div><div class="v" id="d-browser">…</div></div>
+            <div class="kv"><div class="k"><i data-icon="smartphone"></i>Screen</div><div class="v" id="d-screen">…</div></div>
+            <div class="kv"><div class="k"><i data-icon="cpu"></i>CPU cores / RAM</div><div class="v" id="d-cpu">…</div></div>
+            <div class="kv"><div class="k"><i data-icon="gpu"></i>Graphics card</div><div class="v" id="d-gpu">…</div></div>
+            <div class="kv"><div class="k"><i data-icon="message"></i>Languages</div><div class="v" id="d-lang">…</div></div>
+            <div class="kv"><div class="k"><i data-icon="clock"></i>Device time zone</div><div class="v" id="d-tz">…</div></div>
+            <div class="kv" id="kv-dnt"><div class="k"><i data-icon="eyeOff"></i>Do Not Track / GPC</div><div class="v" id="d-dnt">…</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT IT MEANS -->
+    <section class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i data-icon="info"></i>What this means</span>
+          <h2 style="margin-top:14px">Should you be worried?</h2>
+          <p class="lead">Not really, but it is useful to know. Every site you visit gets this information automatically. Advertisers combine it to build a profile of you, and scammers use your city and provider to make fake messages look believable.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card"><div class="icon-badge c-cyan"><i data-icon="globe"></i></div><h3>Your IP address</h3><p class="muted">Like a return address for your internet connection. It reveals your provider and rough area, not your exact home. Your provider can link it to you, so police can request it.</p></div>
+          <div class="card"><div class="icon-badge c-violet"><i data-icon="fingerprint"></i></div><h3>Browser fingerprint</h3><p class="muted">Your screen size, graphics card, fonts and settings combine into a fingerprint that can follow you across sites, even without cookies. Privacy browsers like Firefox, Brave and Safari reduce this.</p></div>
+          <div class="card"><div class="icon-badge c-green"><i data-icon="shieldCheck"></i></div><h3>How to hide it</h3><p class="muted">A reputable VPN hides your IP from websites (it does not make you anonymous). A privacy focused browser and an ad blocker like uBlock Origin cut tracking a lot.</p></div>
+        </div>
+        <div class="card" style="margin-top:20px">
+          <h3 style="display:flex;align-items:center;gap:10px"><i data-icon="search"></i>Go deeper with these free scanners</h3>
+          <div class="search-buttons" id="deep-links">
+            <a href="https://coveryourtracks.eff.org" target="_blank" rel="noopener"><i data-icon="fingerprint"></i>EFF Cover Your Tracks: how unique is your browser?</a>
+            <a href="https://browserleaks.com" target="_blank" rel="noopener"><i data-icon="eye"></i>BrowserLeaks: every detail your browser leaks</a>
+            <a href="https://ipleak.net" target="_blank" rel="noopener"><i data-icon="wifi"></i>ipleak.net: VPN and DNS leak test</a>
+            <a href="https://www.dnsleaktest.com" target="_blank" rel="noopener"><i data-icon="server"></i>DNS Leak Test: who sees the sites you visit</a>
+            <a id="shodan-link" href="https://www.shodan.io" target="_blank" rel="noopener"><i data-icon="radar"></i>Shodan: is anything on your network exposed?</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOOLS -->
+    <section id="tools" class="reveal">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow"><i data-icon="zap"></i>Free tools</span>
+          <h2 style="margin-top:14px">Everything you need to stay safe</h2>
+          <p class="lead">No sign up, no tracking. Our tools run inside your browser, so what you type stays on your device.</p>
+        </div>
+        <div class="grid grid-3">
+          <a class="card tool-card c-cyan" href="passwords.html"><span class="shine"></span><div class="icon-badge c-cyan"><i data-icon="key"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Password generator</h3><p>Create uncrackable passwords or easy to remember passphrases in one click.</p><span class="go">Generate now <i data-icon="arrow"></i></span></a>
+          <a class="card tool-card c-violet" href="passwords.html#checker"><span class="shine"></span><div class="icon-badge c-violet"><i data-icon="clock"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>How long to crack?</h3><p>See how fast a hacker could guess your password, and whether it has leaked in a data breach.</p><span class="go">Test a password <i data-icon="arrow"></i></span></a>
+          <a class="card tool-card c-amber" href="link-checker.html"><span class="shine"></span><div class="icon-badge c-amber"><i data-icon="link"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Is this link safe?</h3><p>Paste a link and we check it for scam signs: fake brand names, brand new domains, known threats.</p><span class="go">Check a link <i data-icon="arrow"></i></span></a>
+          <a class="card tool-card c-red" href="footprint.html#breach"><span class="shine"></span><div class="icon-badge c-red"><i data-icon="mail"></i></div><div class="tags"><span class="tag ext"><i data-icon="external"></i>Trusted partner sites</span></div><h3>Has my email been hacked?</h3><p>Check if your email appeared in a data breach using the most trusted free services.</p><span class="go">Check my email <i data-icon="arrow"></i></span></a>
+          <a class="card tool-card c-pink" href="phishing.html"><span class="shine"></span><div class="icon-badge c-pink"><i data-icon="hook"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Interactive</span></div><h3>Spot the phish</h3><p>Learn the 8 red flags of scam emails and texts, then test yourself with our quiz.</p><span class="go">Take the quiz <i data-icon="arrow"></i></span></a>
+          <a class="card tool-card c-green" href="footprint.html"><span class="shine"></span><div class="icon-badge c-green"><i data-icon="userSearch"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span><span class="tag ext"><i data-icon="external"></i>Links</span></div><h3>What is online about me?</h3><p>Search yourself like a stalker would, then remove your data from people search sites.</p><span class="go">Scan my footprint <i data-icon="arrow"></i></span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="reveal">
+      <div class="container">
+        <div class="stats">
+          <div class="card stat"><div class="num grad"><span data-count="68" data-suffix="%">68%</span></div><div class="lbl">of data breaches involve a human mistake, like clicking a phishing link</div><div class="src">Verizon Data Breach Investigations Report 2024</div></div>
+          <div class="card stat"><div class="num grad">$<span data-count="16" data-suffix=".6B">16.6B</span></div><div class="lbl">lost to reported cybercrime in the US in a single year</div><div class="src">FBI Internet Crime Report 2024</div></div>
+          <div class="card stat"><div class="num grad"><span data-count="99" data-suffix=".9%">99.9%</span></div><div class="lbl">of automated account attacks are stopped by two factor authentication</div><div class="src">Microsoft Security</div></div>
+          <div class="card stat"><div class="num grad"><span data-count="15" data-suffix="B+">15B+</span></div><div class="lbl">breached accounts listed on Have I Been Pwned</div><div class="src">haveibeenpwned.com</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOP TIPS -->
+    <section class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i data-icon="shieldCheck"></i>The essentials</span>
+          <h2 style="margin-top:14px">8 habits that stop most attacks</h2>
+          <p class="lead">You do not need to be an expert. These simple steps protect you from the vast majority of real world hacks and scams.</p>
+        </div>
+        <div class="grid grid-4">
+          <div class="card tip"><div class="icon-badge c-cyan"><i data-icon="refresh"></i></div><div class="num">01</div><h3>Update everything</h3><p>Turn on automatic updates for your phone, computer, browser and apps. Most hacks use holes that were already fixed.</p></div>
+          <div class="card tip"><div class="icon-badge c-violet"><i data-icon="smartphone"></i></div><div class="num">02</div><h3>Turn on 2FA</h3><p>Add a second step (an app code or passkey) to email, banking and social media. A stolen password alone is then useless.</p></div>
+          <div class="card tip"><div class="icon-badge c-green"><i data-icon="key"></i></div><div class="num">03</div><h3>Use a password manager</h3><p>A unique password for every site, remembered for you. Bitwarden is free and excellent.</p></div>
+          <div class="card tip"><div class="icon-badge c-amber"><i data-icon="hook"></i></div><div class="num">04</div><h3>Pause before clicking</h3><p>Urgent messages about payments, parcels or locked accounts are the classic scam. Go to the official app or site yourself.</p></div>
+          <div class="card tip"><div class="icon-badge c-pink"><i data-icon="save"></i></div><div class="num">05</div><h3>Back up your files</h3><p>Keep a copy of photos and documents in the cloud or on an external drive, so ransomware or a lost phone is not a disaster.</p></div>
+          <div class="card tip"><div class="icon-badge c-blue"><i data-icon="wifi"></i></div><div class="num">06</div><h3>Secure your Wi Fi</h3><p>Change the router's default admin password, use WPA2 or WPA3, and update its firmware.</p></div>
+          <div class="card tip"><div class="icon-badge c-orange"><i data-icon="package"></i></div><div class="num">07</div><h3>Install from official stores</h3><p>Only download apps from the App Store, Google Play or the developer's real website. Avoid "cracked" software.</p></div>
+          <div class="card tip"><div class="icon-badge c-red"><i data-icon="phoneCall"></i></div><div class="num">08</div><h3>Never share codes</h3><p>No real bank, delivery firm or tech company will ever ask you to read out a verification code. Hang up.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <div class="container">
+        <div class="card glow cta-band">
+          <h2>How secure are you, really?</h2>
+          <p class="lead" style="margin:0 auto 22px">Work through our interactive checklist and get your personal security score in about 5 minutes.</p>
+          <a class="btn btn-primary" href="checklist.html"><i data-icon="listCheck"></i>Get my security score</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/vendor/leaflet/leaflet.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>

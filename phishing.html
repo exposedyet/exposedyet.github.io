@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Spot Phishing Emails &amp; Scam Texts · SafeScope</title>
+  <meta name="description" content="Learn the 8 red flags of phishing emails, scam texts and fake calls. Interactive examples, a spot the scam quiz, and what to do if you clicked.">
+  <meta name="theme-color" content="#050912">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow"><i data-icon="hook"></i>Phishing awareness</span>
+        <h1>Do not take <span class="grad">the bait</span></h1>
+        <p class="lead">Phishing is when criminals pretend to be someone you trust to steal your passwords, money or personal details. It is the number one way people get hacked. Here is how to spot it in seconds.</p>
+        <div class="hero-cta"><a class="btn btn-primary" href="#quiz"><i data-icon="zap"></i>Test yourself</a><a class="btn btn-ghost" href="#clicked"><i data-icon="alert"></i>I already clicked. Help!</a></div>
+      </div>
+    </section>
+
+    <!-- ANATOMY -->
+    <section id="anatomy">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i data-icon="search"></i>Anatomy of a scam</span>
+          <h2 style="margin-top:14px">8 red flags in one fake email</h2>
+          <p class="lead">Tap the red numbers on the email, or the list, to see each trick explained.</p>
+        </div>
+        <div class="grid grid-2" style="align-items:start">
+          <div class="mail reveal">
+            <div class="mail-bar"><i></i><i></i><i></i></div>
+            <div class="mail-head">
+              <div class="row"><b>From:</b> <span class="hot" data-f="1">PayPal Security &lt;service@paypa1-support.com&gt;<em class="pin">1</em></span></div>
+              <div class="row"><b>To:</b> <span class="hot" data-f="2">undisclosed-recipients<em class="pin">2</em></span></div>
+              <div class="row"><b>Subject:</b> <span class="hot" data-f="3">⚠ URGENT: Your account will be suspended in 24 hours<em class="pin">3</em></span></div>
+            </div>
+            <div class="mail-body">
+              <div class="logo">PayPal</div>
+              <p><span class="hot" data-f="4">Dear Valued Customer,<em class="pin">4</em></span></p>
+              <p>We noticed unusual activity on you're account. <span class="hot" data-f="5">To avoid permanent suspension you must verify you identity immediately.<em class="pin">5</em></span></p>
+              <span class="hot" data-f="6" style="display:inline-block"><span class="fake-btn">Verify My Account</span><em class="pin">6</em></span>
+              <p><span class="hot" data-f="7">Please confirm your full card number, expiry date and security code to restore access.<em class="pin">7</em></span></p>
+              <p style="font-size:13px;color:#6b7385">Attached: <span class="hot" data-f="8">Account_Statement.pdf.exe<em class="pin">8</em></span></p>
+            </div>
+          </div>
+          <div class="flag-list" id="flag-list">
+            <div class="flag-item" data-f="1"><span class="n">1</span><div><h4>Fake sender address</h4><p>The name says PayPal, but the address is paypa<b>1</b>-support.com with a number one. Always check the actual email address, not just the display name.</p></div></div>
+            <div class="flag-item" data-f="2"><span class="n">2</span><div><h4>Sent to lots of people</h4><p>"Undisclosed recipients" means a mass mailing. Real account alerts are addressed to you.</p></div></div>
+            <div class="flag-item" data-f="3"><span class="n">3</span><div><h4>Urgency and threats</h4><p>"24 hours", "suspended", "final notice". Panic stops you thinking. Real companies give you time and let you check in the app.</p></div></div>
+            <div class="flag-item" data-f="4"><span class="n">4</span><div><h4>Generic greeting</h4><p>Companies you use know your name. "Dear Customer" or "Dear User" suggests they do not.</p></div></div>
+            <div class="flag-item" data-f="5"><span class="n">5</span><div><h4>Spelling and grammar mistakes</h4><p>"you're account", "verify you identity". Big brands proofread. (AI is making scams more polished, so do not rely on this alone.)</p></div></div>
+            <div class="flag-item" data-f="6"><span class="n">6</span><div><h4>A button to a fake site</h4><p>On a computer, hover over a link to see where it really goes. On a phone, press and hold. Or paste it into our <a href="link-checker.html">link checker</a>.</p></div></div>
+            <div class="flag-item" data-f="7"><span class="n">7</span><div><h4>Asks for sensitive details</h4><p>No real company will ask for your full card number, PIN, password or verification codes by email.</p></div></div>
+            <div class="flag-item" data-f="8"><span class="n">8</span><div><h4>Dangerous attachment</h4><p>".pdf.exe" is a program pretending to be a document. Never open unexpected attachments, especially .exe, .zip, .html, .iso or Office files asking to "enable content".</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TYPES -->
+    <section class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i data-icon="alert"></i>Know the variants</span>
+          <h2 style="margin-top:14px">Phishing is not just email</h2>
+        </div>
+        <div class="grid grid-3">
+          <div class="card"><div class="icon-badge c-cyan"><i data-icon="mail"></i></div><h3>Email phishing</h3><p class="muted">Fake invoices, account alerts, shared documents, password resets. The classic.</p></div>
+          <div class="card"><div class="icon-badge c-violet"><i data-icon="message"></i></div><h3>Smishing (texts)</h3><p class="muted">"Your parcel could not be delivered", "unpaid toll", "bank alert: reply YES". Short texts with a link.</p></div>
+          <div class="card"><div class="icon-badge c-pink"><i data-icon="phoneCall"></i></div><h3>Vishing (calls)</h3><p class="muted">A caller from "your bank's fraud team" or "Microsoft support". Increasingly with AI cloned voices of people you know.</p></div>
+          <div class="card"><div class="icon-badge c-amber"><i data-icon="qr"></i></div><h3>Quishing (QR codes)</h3><p class="muted">Fake QR stickers on parking meters, restaurant tables or in emails that lead to payment pages.</p></div>
+          <div class="card"><div class="icon-badge c-green"><i data-icon="users"></i></div><h3>Social media &amp; messaging</h3><p class="muted">"Hi Mum, new number", fake giveaways, investment gurus, hacked friends sending links.</p></div>
+          <div class="card"><div class="icon-badge c-red"><i data-icon="monitor"></i></div><h3>Fake pop ups</h3><p class="muted">"Your computer is infected, call this number." Your browser cannot detect viruses this way. Close the tab.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GOLDEN RULE -->
+    <section class="reveal">
+      <div class="container">
+        <div class="card glow cta-band">
+          <div class="icon-badge c-cyan" style="margin:0 auto 16px;width:60px;height:60px"><i data-icon="shieldCheck"></i></div>
+          <h2>The one rule that beats every scam</h2>
+          <p class="lead" style="margin:0 auto">Never use the link, phone number or attachment in an unexpected message. <b style="color:var(--text)">Contact the company yourself</b>, using their official app, the website you type in, or the number on the back of your card.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="quiz" class="reveal">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow"><i data-icon="zap"></i>Interactive quiz</span>
+          <h2 style="margin-top:14px">Scam or legit?</h2>
+          <p class="lead">Real world examples. Can you tell the difference?</p>
+        </div>
+        <div class="card glow quiz-card" id="quiz-card"></div>
+      </div>
+    </section>
+
+    <!-- CLICKED -->
+    <section id="clicked" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" style="color:var(--red);border-color:rgba(248,113,113,.4);background:rgba(248,113,113,.08)"><i data-icon="alert"></i>Emergency steps</span>
+          <h2 style="margin-top:14px">I clicked a link or gave my details. What now?</h2>
+          <p class="lead">Do not panic, and do not feel embarrassed. These scams fool smart people every day. Acting fast makes a big difference.</p>
+        </div>
+        <div class="grid grid-2" style="align-items:start">
+          <div class="card">
+            <div class="steps">
+              <div class="step"><div><h4>Gave bank or card details? Call your bank now</h4><p>Use the number on the back of your card. Ask them to freeze the card and watch for fraud. Most banks have a 24/7 line.</p></div></div>
+              <div class="step"><div><h4>Change the password</h4><p>Change the password of the affected account from a safe device, and anywhere else you used the same password.</p></div></div>
+              <div class="step"><div><h4>Turn on two factor authentication</h4><p>So the scammer cannot log in even if they have your password.</p></div></div>
+              <div class="step"><div><h4>Sign out other sessions</h4><p>Most services (Google, Microsoft, Apple, Facebook) let you see logged in devices and sign them out.</p></div></div>
+              <div class="step"><div><h4>Downloaded something? Scan your device</h4><p>Run a full scan with Microsoft Defender (built into Windows) or Malwarebytes Free. If in doubt, get help.</p></div></div>
+              <div class="step"><div><h4>Report it</h4><p>Reporting helps get scam sites taken down. See the options on the right.</p></div></div>
+            </div>
+          </div>
+          <div class="grid" style="gap:14px">
+            <div class="card">
+              <h3 style="display:flex;align-items:center;gap:8px"><i data-icon="flag"></i>Report phishing</h3>
+              <ul class="muted" style="padding-left:18px;margin:10px 0 0;font-size:15px;display:grid;gap:8px">
+                <li><b style="color:var(--text)">UK:</b> forward scam emails to <span class="mono" style="color:var(--cyan)">report@phishing.gov.uk</span> and scam texts to <span class="mono" style="color:var(--cyan)">7726</span> (free).</li>
+                <li><b style="color:var(--text)">USA:</b> report at <a href="https://reportfraud.ftc.gov" target="_blank" rel="noopener">reportfraud.ftc.gov</a> and forward emails to <span class="mono" style="color:var(--cyan)">reportphishing@apwg.org</span>.</li>
+                <li><b style="color:var(--text)">Anywhere:</b> report the site to Google at <a href="https://safebrowsing.google.com/safebrowsing/report_phish/" target="_blank" rel="noopener">Safe Browsing</a>, and use "Report phishing" in Gmail or Outlook.</li>
+                <li><b style="color:var(--text)">Lost money:</b> contact your bank first, then your national police fraud reporting service.</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3 style="display:flex;align-items:center;gap:8px"><i data-icon="link"></i>Not sure about a link?</h3>
+              <p class="muted">Paste it into our free checker before you click.</p>
+              <a class="btn btn-primary" href="link-checker.html"><i data-icon="radar"></i>Open link checker</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/phishing.js" defer></script>
+</body>
+</html>

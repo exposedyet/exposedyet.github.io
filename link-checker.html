@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Is This Link Safe? Free Scam Website Checker · SafeScope</title>
+  <meta name="description" content="Paste a link and check it for scam and phishing warning signs: fake brand names, lookalike domains, brand new websites and known threats. Free, instant, no sign up.">
+  <meta name="theme-color" content="#050912">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <section class="page-hero">
+      <div class="container center">
+        <span class="eyebrow"><i data-icon="link"></i>Link scanner</span>
+        <h1>Is this link <span class="grad">safe or a scam?</span></h1>
+        <p class="lead">Got a strange link in an email, text or social media message? Paste it below. We check for the tricks scammers use and look the domain up in live threat databases. We never open the site itself.</p>
+      </div>
+    </section>
+
+    <section style="padding-top:20px">
+      <div class="container">
+        <form class="card glow" id="lc-form" style="max-width:900px;margin:0 auto" autocomplete="off">
+          <div class="field">
+            <i data-icon="link"></i>
+            <input type="text" id="lc-input" placeholder="Paste a link, e.g. paypa1-secure-login.com/verify" inputmode="url" spellcheck="false" autocapitalize="off" aria-label="Link to check">
+            <button class="btn btn-primary" type="submit" id="lc-btn"><i data-icon="radar"></i>Scan</button>
+          </div>
+          <div class="privacy-note"><i data-icon="shieldCheck"></i>Safe to paste: we only analyse the text of the link. We never visit the website.</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;font-size:13px" class="muted">Try an example:
+            <button type="button" class="how-btn" data-ex="http://paypa1-account-verify.com/login">paypa1-account-verify.com</button>
+            <button type="button" class="how-btn" data-ex="https://www.amazon.co.uk.order-help.top/track?id=8812">amazon.co.uk.order-help.top</button>
+            <button type="button" class="how-btn" data-ex="https://www.wikipedia.org">wikipedia.org</button>
+          </div>
+        </form>
+
+        <div id="lc-result" style="max-width:900px;margin:24px auto 0" hidden>
+          <div class="card">
+            <div class="gauge-wrap">
+              <div class="gauge">
+                <svg viewBox="0 0 220 220"><circle class="track" cx="110" cy="110" r="94"/><circle class="val" id="g-val" cx="110" cy="110" r="94" stroke-dasharray="590.6" stroke-dashoffset="590.6"/></svg>
+                <div class="center-txt"><div class="n" id="g-num">0</div><div class="l">Risk score</div></div>
+              </div>
+              <div>
+                <div class="verdict" id="verdict">Scanning…</div>
+                <p class="muted" id="verdict-sub"></p>
+                <div class="url-break" id="url-break"></div>
+                <div id="live-status" class="muted" style="font-size:13px;margin-top:10px"></div>
+              </div>
+            </div>
+            <div class="findings" id="findings"></div>
+          </div>
+
+          <div class="card" style="margin-top:20px">
+            <h3 style="display:flex;align-items:center;gap:10px"><i data-icon="search"></i>Get a second opinion</h3>
+            <p class="muted" style="font-size:14px">These trusted free scanners check the link against even more threat databases. Each opens in a new tab with your link filled in.</p>
+            <div class="search-buttons" id="second-opinion"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i data-icon="eye"></i>Learn the tricks</span>
+          <h2 style="margin-top:14px">How to read a link like a pro</h2>
+          <p class="lead">The only part of a web address that tells you who owns the site is the main domain: the part just before the first single slash. Everything before it can be faked.</p>
+        </div>
+        <div class="grid grid-2">
+          <div class="card">
+            <div class="url-break" style="margin-top:0"><span class="scheme">https://</span><span class="sub">paypal.com.secure-</span><span class="reg">account-help.net</span><span class="path">/login</span></div>
+            <p class="muted" style="margin-top:12px;font-size:14px">The real owner is <b style="color:var(--cyan)">account-help.net</b>. "paypal.com" is just a decoration at the front. This is a scam.</p>
+            <div class="url-break"><span class="scheme">https://</span><span class="sub">www.</span><span class="reg">paypal.com</span><span class="path">/signin</span></div>
+            <p class="muted" style="margin-top:12px;font-size:14px">The real owner is <b style="color:var(--cyan)">paypal.com</b>. This one is genuine.</p>
+          </div>
+          <div class="grid" style="gap:12px">
+            <div class="alert info"><i data-icon="alert"></i><div><h4>Lookalike letters</h4><p>paypa<b>1</b>.com, a<b>rn</b>azon.com (r n looks like m), micr<b>0</b>soft.com. Read slowly.</p></div></div>
+            <div class="alert info"><i data-icon="clock"></i><div><h4>Brand new domains</h4><p>Most scam sites are only days or weeks old. Real banks and shops have had their domain for years.</p></div></div>
+            <div class="alert info"><i data-icon="lock"></i><div><h4>The padlock is not enough</h4><p>HTTPS only means the connection is encrypted. Scammers get free padlocks too. It says nothing about who runs the site.</p></div></div>
+            <div class="alert info"><i data-icon="link"></i><div><h4>Shortened links hide the destination</h4><p>bit.ly and similar can point anywhere. Use a link expander or a scanner below before clicking.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/linkcheck.js" defer></script>
+</body>
+</html>
