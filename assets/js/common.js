@@ -58,6 +58,7 @@
     flag: '<path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><path d="M4 22v-7"/>',
     radar: '<path d="M19.07 4.93A10 10 0 0 0 6.99 3.34"/><path d="M4 6h.01"/><path d="M2.29 9.62A10 10 0 1 0 21.31 8.35"/><path d="M16.24 7.76A6 6 0 1 0 8.23 16.67"/><path d="M12 18h.01"/><path d="M17.99 11.66A6 6 0 0 1 15.77 16.67"/><circle cx="12" cy="12" r="2"/><path d="m13.41 10.59 5.66-5.66"/>',
     home: '<path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/>',
+    linkedin: '<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>',
     hash: '<path d="M4 9h16M4 15h16M10 3 8 21M16 3l-2 18"/>',
   };
   function icon(name, cls) {
@@ -78,6 +79,7 @@
     { href: "phishing.html", label: "Phishing", icon: "hook" },
     { href: "footprint.html", label: "Your Footprint", icon: "userSearch" },
     { href: "checklist.html", label: "Checklist", icon: "listCheck" },
+    { href: "about.html", label: "About", icon: "user" },
   ];
   function currentPage() {
     const p = location.pathname.split("/").pop();
@@ -116,10 +118,10 @@
       '<li><a href="link-checker.html">Is this link safe?</a></li><li><a href="index.html#scan">What sites see about you</a></li></ul></div>' +
       "<div><h4>Learn</h4><ul>" +
       '<li><a href="phishing.html">Spot phishing</a></li><li><a href="phishing.html#quiz">Phishing quiz</a></li>' +
-      '<li><a href="footprint.html">Your digital footprint</a></li><li><a href="checklist.html">Security checklist</a></li><li><a href="privacy.html">Privacy &amp; disclaimer</a></li></ul></div>' +
+      '<li><a href="footprint.html">Your digital footprint</a></li><li><a href="checklist.html">Security checklist</a></li><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy &amp; disclaimer</a></li></ul></div>' +
       "</div>" +
       '<div class="foot-bottom"><span>&copy; ' + new Date().getFullYear() + " " + SITE.name + ". Information only. No tool can guarantee a site or message is safe.</span>" +
-      '<span>Made with care. No cookies. No trackers.</span></div></div>';
+      '<span>Created by <a href="about.html">Diego Valente</a> · <a href="https://www.linkedin.com/in/diego-valente-cyber" target="_blank" rel="noopener">LinkedIn</a> · No cookies. No trackers.</span></div></div>';
   }
 
   // ---------- Animated network background ----------
