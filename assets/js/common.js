@@ -1,8 +1,8 @@
-/* SafeScope shared script: icons, header, footer, background, helpers */
+/* ExposedYet shared script: icons, header, footer, background, helpers */
 (function () {
   "use strict";
 
-  const SITE = { name: "SafeScope" };
+  const SITE = { name: "ExposedYet" };
 
   // ---------- Icon set (24px stroke icons) ----------
   const P = {
@@ -90,7 +90,7 @@
     host.className = "site-header";
     host.innerHTML =
       '<div class="container nav">' +
-      '<a class="brand" href="index.html" aria-label="' + SITE.name + ' home"><span class="brand-logo">' + icon("shieldCheck") + "</span><span>Safe<b>Scope</b></span></a>" +
+      '<a class="brand" href="index.html" aria-label="' + SITE.name + ' home"><span class="brand-logo">' + icon("shieldCheck") + "</span><span>Exposed<b>Yet?</b></span></a>" +
       '<button class="nav-toggle" aria-label="Open menu" aria-expanded="false">' + icon("menu") + "</button>" +
       '<ul class="nav-links">' +
       NAV.map((n) => '<li><a href="' + n.href + '"' + (n.href === cur ? ' class="active" aria-current="page"' : "") + ">" + icon(n.icon) + n.label + "</a></li>").join("") +
@@ -109,7 +109,7 @@
     host.className = "site-footer";
     host.innerHTML =
       '<div class="container"><div class="foot-grid">' +
-      '<div><a class="brand" href="index.html"><span class="brand-logo">' + icon("shieldCheck") + "</span><span>Safe<b>Scope</b></span></a>" +
+      '<div><a class="brand" href="index.html"><span class="brand-logo">' + icon("shieldCheck") + "</span><span>Exposed<b>Yet?</b></span></a>" +
       '<p style="margin-top:12px;max-width:420px">Free tools and plain English guides to help you stay safe online. Everything runs in your browser. We do not have accounts, we do not track you, and we do not store anything you type.</p></div>' +
       "<div><h4>Tools</h4><ul>" +
       '<li><a href="passwords.html">Password generator</a></li><li><a href="passwords.html#checker">How long to crack?</a></li>' +

@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   const $ = (id) => document.getElementById(id);
-  const KEY = "safescope-checklist-v1";
+  const KEY = "exposedyet-checklist-v1";
 
   // weight: 3 = high priority, 2 = medium, 1 = nice to have
   const CATS = [

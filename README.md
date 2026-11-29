@@ -1,4 +1,4 @@
-# SafeScope
+# ExposedYet
 
 Free cybersecurity tools and guides. A fully static website: no server, no database, no cost to host.
 
