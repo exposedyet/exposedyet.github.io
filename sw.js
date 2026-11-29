@@ -1,8 +1,8 @@
 /* ExposedYet service worker: network first (always fresh when online), cached copy when offline. Same-origin only. */
-const CACHE = "exposedyet-v5";
+const CACHE = "exposedyet-v6";
 const CORE = ["./", "index.html", "passwords.html", "link-checker.html", "phishing.html", "footprint.html", "checklist.html", "glossary.html", "about.html", "privacy.html", "404.html",
-  "assets/css/style.css?v=5", "assets/js/common.js?v=5", "assets/js/passwords.js?v=5", "assets/js/wordlist.js?v=5", "assets/js/linkcheck.js?v=5", "assets/js/scamtools.js?v=5",
-  "assets/js/phishing.js?v=5", "assets/js/checklist.js?v=5", "assets/js/footprint.js?v=5", "assets/js/glossary.js?v=5", "assets/js/home.js?v=5", "favicon.svg", "icon-192.png"];
+  "assets/css/style.css?v=6", "assets/js/common.js?v=6", "assets/js/passwords.js?v=6", "assets/js/wordlist.js?v=6", "assets/js/linkcheck.js?v=6", "assets/js/scamtools.js?v=6",
+  "assets/js/phishing.js?v=6", "assets/js/checklist.js?v=6", "assets/js/footprint.js?v=6", "assets/js/glossary.js?v=6", "assets/js/home.js?v=6", "favicon.svg", "icon-192.png"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).catch(() => {}).then(() => self.skipWaiting()));
 });

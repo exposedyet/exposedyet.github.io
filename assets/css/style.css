@@ -638,3 +638,7 @@ mark { color: inherit; border-radius: 4px; padding: 0 2px; }
 }
 .findings > * { min-width: 0; }
 .finding > div { min-width: 0; overflow-wrap: anywhere; }
+.hibp-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 14px; }
+.hibp-badge { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 700; padding: 6px 12px; border-radius: 999px; color: var(--text); background: rgba(34, 211, 238, 0.08); border: 1px solid rgba(34, 211, 238, 0.35); }
+.hibp-badge:hover { text-decoration: none; border-color: var(--cyan); }
+.hibp-badge .ico { width: 14px; height: 14px; color: var(--cyan); }

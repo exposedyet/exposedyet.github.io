@@ -306,7 +306,7 @@
   function analyse() {
     const pw = $("pw-input").value;
     $("breach-btn").disabled = !pw;
-    $("breach-result").innerHTML = "";
+    if (!pw) { clearTimeout(breachTimer); $("breach-result").innerHTML = ""; } else scheduleBreachCheck();
     charChecks(pw);
     highlightTable(pw);
     if (!pw) {
@@ -342,25 +342,40 @@
     const buf = await crypto.subtle.digest("SHA-1", new TextEncoder().encode(str));
     return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("").toUpperCase();
   }
+  const rangeCache = new Map();
+  async function pwnedCount(pw) {
+    const h = await sha1Hex(pw);
+    const prefix = h.slice(0, 5), suffix = h.slice(5);
+    let text = rangeCache.get(prefix);
+    if (!text) {
+      const r = await SS.fetchTimeout("https://api.pwnedpasswords.com/range/" + prefix, { headers: { "Add-Padding": "true" } }, 8000);
+      if (!r.ok) throw new Error("bad status");
+      text = await r.text();
+      rangeCache.set(prefix, text);
+    }
+    for (const line of text.split("\n")) {
+      const [suf, c] = line.trim().split(":");
+      if (suf === suffix) return parseInt(c, 10) || 0; // padding rows have a count of 0
+    }
+    return 0;
+  }
+  let breachTimer = null;
+  function scheduleBreachCheck() {
+    clearTimeout(breachTimer);
+    if (!$("pw-input").value) return;
+    $("breach-result").innerHTML = '<p class="muted" style="font-size:13px;margin:0">' + SS.icon("refresh", "spin").replace("<svg", '<svg style="width:14px;height:14px;display:inline;vertical-align:-2px;margin-right:6px"') + "Checking known breaches…</p>";
+    breachTimer = setTimeout(breachCheck, 650);
+  }
   async function breachCheck() {
     const pw = $("pw-input").value;
     if (!pw) return;
     const out = $("breach-result"), btn = $("breach-btn");
     btn.disabled = true;
-    btn.innerHTML = SS.icon("refresh", "spin") + "Checking…";
     try {
-      const h = await sha1Hex(pw);
-      const prefix = h.slice(0, 5), suffix = h.slice(5);
-      const r = await SS.fetchTimeout("https://api.pwnedpasswords.com/range/" + prefix, { headers: { "Add-Padding": "true" } }, 8000);
-      if (!r.ok) throw new Error("bad status");
-      const text = await r.text();
-      let count = 0;
-      for (const line of text.split("\n")) {
-        const [suf, c] = line.trim().split(":");
-        if (suf === suffix) { count = parseInt(c, 10); break; }
-      }
+      const count = await pwnedCount(pw);
+      if ($("pw-input").value !== pw) return; // the user kept typing; a newer check will run
       if (count > 0) {
-        out.innerHTML = '<div class="alert bad">' + SS.icon("alert") + "<div><h4>Leaked! Seen " + count.toLocaleString() + " times in data breaches</h4><p>Hackers already have this password in their lists, so it would be guessed almost instantly no matter how complex it looks. Stop using it everywhere and change it on any account that uses it.</p></div></div>";
+        out.innerHTML = '<div class="alert bad">' + SS.icon("alert") + "<div><h4>Leaked! Seen " + count.toLocaleString() + (count === 1 ? " time" : " times") + " in data breaches</h4><p>Hackers already have this password in their lists, so it would be guessed almost instantly no matter how complex it looks. Stop using it everywhere and change it on any account that uses it.</p></div></div>";
         $("crack-time").textContent = "Instantly (already leaked)";
         $("crack-time").style.color = "var(--red)";
       } else {
@@ -369,8 +384,7 @@
     } catch (e) {
       out.innerHTML = '<div class="alert warn">' + SS.icon("alert") + "<div><h4>Could not reach the breach database</h4><p>Your network or an extension may be blocking it. Try again later, or check directly at <a href=\"https://haveibeenpwned.com/Passwords\" target=\"_blank\" rel=\"noopener\">haveibeenpwned.com/Passwords</a>.</p></div></div>";
     }
-    btn.disabled = false;
-    btn.innerHTML = SS.icon("search") + "Check breaches";
+    btn.disabled = !$("pw-input").value;
   }
 
   function initChecker() {
