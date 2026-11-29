@@ -5,7 +5,7 @@
   const SITE = {
     name: "ExposedYet",
     // Paste the Google Form (or other form) link here to switch the feedback button to it.
-    feedbackUrl: "",
+    feedbackUrl: "https://docs.google.com/forms/d/e/1FAIpQLSdag-HoBq2LaZSp-GGNF0OM_zr8a6IGC31mvU4JV9nSH3GiIw/viewform",
     linkedin: "https://www.linkedin.com/in/diego-valente-cyber",
     // Cookie-free visit counter. Create the site "exposedyet" on goatcounter.com for this to start counting.
     goatcounter: "https://exposedyet.goatcounter.com/count",
