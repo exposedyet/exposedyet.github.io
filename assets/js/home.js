@@ -15,9 +15,11 @@
       kv.classList.add(cls);
     }
   }
-  function flagEmoji(cc) {
-    if (!cc || cc.length !== 2) return "";
-    return String.fromCodePoint(...cc.toUpperCase().split("").map((c) => 127397 + c.charCodeAt(0)));
+  function flagImg(cc, w) {
+    if (!cc || !/^[a-z]{2}$/i.test(cc)) return "";
+    const c = cc.toLowerCase();
+    w = w || 20;
+    return '<img class="flag-img" src="https://flagcdn.com/w40/' + c + '.png" width="' + w + '" height="' + Math.round(w * 0.75) + '" alt="" loading="lazy" onerror="this.remove()">';
   }
 
   // ---------- Terminal text animation ----------
@@ -113,9 +115,10 @@
   function showMap(lat, lon) {
     if (typeof L === "undefined" || !isFinite(lat) || !isFinite(lon)) { $("map").innerHTML = '<div style="display:grid;place-items:center;height:100%;color:var(--dim)">Map unavailable</div>'; return; }
     const map = L.map("map", { zoomControl: true, attributionControl: true, scrollWheelZoom: false }).setView([lat, lon], 4);
-    L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
-      maxZoom: 18, subdomains: "abcd",
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
+    // Free OpenStreetMap tiles (no API key), darkened with a CSS filter to match the theme
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 19, className: "dark-tiles",
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
     }).addTo(map);
     L.circle([lat, lon], { radius: 20000, color: "#22d3ee", weight: 1, fillColor: "#22d3ee", fillOpacity: 0.12 }).addTo(map);
     L.marker([lat, lon], { icon: L.divIcon({ className: "", html: '<div class="pulse-marker"></div>', iconSize: [18, 18], iconAnchor: [9, 9] }) }).addTo(map);
@@ -157,12 +160,12 @@
     } else {
       $("ip").textContent = info.ip;
       const isV6 = info.ip.includes(":");
-      $("ip-sub").innerHTML = '<span class="flag">' + flagEmoji(info.cc) + "</span>" + esc([info.city, info.country].filter(Boolean).join(", ")) +
+      $("ip-sub").innerHTML = flagImg(info.cc, 24) + esc([info.city, info.country].filter(Boolean).join(", ")) +
         ' <span class="tag" style="margin-left:4px">' + (isV6 ? "IPv6" : "IPv4") + "</span>" +
         ' <button class="btn btn-ghost btn-sm" id="copy-ip">' + SS.icon("copy") + "Copy</button>";
       $("copy-ip").addEventListener("click", () => SS.copyText(info.ip));
       setV("v-city", esc([info.city, info.region].filter(Boolean).join(", ") || "Unknown"));
-      setV("v-country", esc((flagEmoji(info.cc) + " " + (info.country || "Unknown")).trim()));
+      setV("v-country", flagImg(info.cc, 18) + esc(info.country || "Unknown"));
       setV("v-isp", esc(info.isp || "Unknown"));
       setV("v-asn", esc(info.asn ? (String(info.asn).startsWith("AS") ? info.asn : "AS" + info.asn) : "Unknown"));
       setV("v-coords", isFinite(info.lat) ? (+info.lat).toFixed(2) + ", " + (+info.lon).toFixed(2) : "Unknown");
