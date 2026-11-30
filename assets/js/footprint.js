@@ -46,7 +46,7 @@
       bindHibp(e); return;
     }
     if (!list.length) {
-      box.innerHTML = '<div class="alert good">' + SS.icon("checkCircle") + "<div><h4>" + esc(T("Good news: no known breaches found")) + "</h4><p>" + esc(T("This email is not in the breaches this database knows about. That is not a guarantee, because some breaches are never made public. Keep using unique passwords.")) + '</p><div class="tool-actions" style="margin-top:10px">' + hibpButton(e) + "</div></div></div>";
+      box.innerHTML = '<div class="alert good">' + SS.icon("checkCircle") + "<div><h4>" + esc(T("Good news: no known breaches found")) + "</h4><p>" + esc(T("This email is not in the breaches this database knows about. That is not a guarantee: Have I Been Pwned is larger and may know breaches this one does not, and some breaches are never made public. Press Double check to be sure.")) + '</p><div class="tool-actions" style="margin-top:10px">' + hibpButton(e) + "</div></div></div>";
       bindHibp(e); return;
     }
     // enrich with Have I Been Pwned details where the names match
@@ -62,8 +62,9 @@
     matched.forEach((b) => (b.DataClasses || []).forEach((c) => { leaked[c] = 1; }));
     const hot = Object.keys(leaked).filter((c) => /password|phone|physical address|dates\? of birth|credit card|bank|security questions|government issued|passport/i.test(c));
     const n = list.length;
-    let html = '<div class="alert bad">' + SS.icon("alert") + "<div><h4>" + esc(T(n === 1 ? "Found in 1 data breach" : "Found in {n} data breaches").replace("{n}", n)) + "</h4><p>" +
+    let html = '<div class="alert bad">' + SS.icon("alert") + "<div><h4>" + esc(T(n === 1 ? "Found in at least 1 data breach" : "Found in at least {n} data breaches").replace("{n}", n)) + "</h4><p>" +
       esc(T("Your email appeared in these leaks. Change the password on these sites and anywhere you used the same one, and turn on two factor authentication.")) + "</p>" +
+      '<p class="em-note">' + SS.icon("info") + "<span>" + esc(T("No database knows every breach. Have I Been Pwned is the largest and often finds more, so press Double check to see the full list.")) + "</span></p>" +
       (hot.length ? '<p class="em-hot"><b>' + esc(T("Leaked data includes:")) + '</b> <span translate="no">' + hot.map(esc).join(", ") + "</span></p>" : "") +
       '<div class="tool-actions" style="margin-top:10px"><a class="btn btn-primary btn-sm" href="help.html#password">' + SS.icon("listCheck") + esc(T("What to do now")) + "</a>" + hibpButton(e) + "</div></div></div>";
     if (matched.length) html += '<div class="breach-grid">' + matched.map(window.Breaches.card).join("") + "</div>";

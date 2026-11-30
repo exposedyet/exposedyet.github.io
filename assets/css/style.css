@@ -910,3 +910,5 @@ mark { color: inherit; border-radius: 4px; padding: 0 2px; }
 .em-loading svg { width: 20px; height: 20px; animation: spin 1.2s linear infinite; }
 .em-hot { margin-top: 8px; }
 .em-other { margin-top: 12px; font-size: 14px; }
+.em-note { display: flex; gap: 8px; align-items: flex-start; margin-top: 8px; font-size: 14px; color: var(--amber); }
+.em-note svg { width: 16px; height: 16px; flex: none; margin-top: 3px; }
