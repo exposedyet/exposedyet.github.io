@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Questo numero è una truffa? Controllo gratuito dei numeri di telefono · ExposedYet</title>
+  <meta name="description" content="Hai ricevuto una chiamata o un SMS da un numero sconosciuto? Controlla gratis paese, tipo di numero e segnali di truffa (numeri a pagamento, squillo singolo, internazionali), poi guarda cosa segnalano gli altri.">
+  <meta name="theme-color" content="#050912">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <!-- seo -->
+  <link rel="canonical" href="https://exposedyet.com/it/phone-check.html">
+  <link rel="alternate" hreflang="en" href="https://exposedyet.com/phone-check.html">
+  <link rel="alternate" hreflang="it" href="https://exposedyet.com/it/phone-check.html">
+  <link rel="alternate" hreflang="x-default" href="https://exposedyet.com/phone-check.html">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ExposedYet?">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:title" content="Questo numero è una truffa? Controllo gratuito dei numeri di telefono · ExposedYet">
+  <meta property="og:description" content="Hai ricevuto una chiamata o un SMS da un numero sconosciuto? Controlla gratis paese, tipo di numero e segnali di truffa (numeri a pagamento, squillo singolo, internazionali), poi guarda cosa segnalano gli altri.">
+  <meta property="og:url" content="https://exposedyet.com/it/phone-check.html">
+  <meta property="og:image" content="https://exposedyet.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Questo numero è una truffa? Controllo gratuito dei numeri di telefono · ExposedYet">
+  <meta name="twitter:description" content="Hai ricevuto una chiamata o un SMS da un numero sconosciuto? Controlla gratis paese, tipo di numero e segnali di truffa (numeri a pagamento, squillo singolo, internazionali), poi guarda cosa segnalano gli altri.">
+  <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
+  <!-- /seo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="../assets/js/theme.js?v=17"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=17">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow"><i data-icon="phoneCall"></i>Controllo numeri di telefono</span>
+        <h1>Questo numero di telefono è una <span class="grad">truffa?</span></h1>
+        <p class="lead">Una chiamata persa da un numero strano? Un SMS da un cellulare che dice di essere la tua banca? Incolla il numero per scoprire da dove arriva, che tipo di numero è e i segnali d'allarme.</p>
+      </div>
+    </section>
+    <section style="padding-top:20px">
+      <div class="container">
+        <form class="card glow tool-box" id="pn-form" autocomplete="off">
+          <div class="field">
+            <i data-icon="phoneCall"></i>
+            <input type="tel" id="pn-input" placeholder="e.g. +1 876 555 0123 or 0412 345 678" inputmode="tel" spellcheck="false" aria-label="Numero di telefono da controllare">
+            <button class="btn btn-primary" type="submit"><i data-icon="radar"></i>Controlla</button>
+          </div>
+          <div class="pn-row">
+            <label for="pn-home" class="muted">I numeri senza prefisso internazionale sono letti come:</label>
+            <select id="pn-home" class="pn-select">
+              <option value="AU">Australia</option><option value="IT">Italia</option><option value="GB">Regno Unito</option><option value="US">Stati Uniti</option><option value="CA">Canada</option><option value="NZ">Nuova Zelanda</option>
+            </select>
+          </div>
+          <div class="examples muted">Prova un esempio:
+            <button type="button" class="how-btn" data-pn="+1 876 555 0123">+1 876 (squillo singolo)</button>
+            <button type="button" class="how-btn" data-pn="+44 7020 123456">+44 70 (UK)</button>
+            <button type="button" class="how-btn" data-pn="+882 1600 1234">+882</button>
+            <button type="button" class="how-btn" data-pn="+39 899 123 456">+39 899 (Italia)</button>
+            <button type="button" class="how-btn" data-pn="+61 412 345 678">+61 4 (Australia)</button>
+          </div>
+          <div class="privacy-note"><i data-icon="shieldCheck"></i>Controllato interamente nel tuo browser. Il numero non viene mai inviato a noi né salvato.</div>
+        </form>
+        <div id="pn-result" class="tool-box" style="margin-top:24px" hidden aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i data-icon="alert"></i>Conosci i trucchi</span>
+          <h2 style="margin-top:14px">Le truffe telefoniche più comuni</h2>
+        </div>
+        <div class="grid grid-3">
+          <div class="card"><div class="icon-badge c-red"><i data-icon="phoneCall"></i></div><h3>Truffa dello squillo singolo (chiamata persa)</h3><p class="muted">Il telefono squilla una volta da un numero internazionale. Se richiami, paghi tariffe internazionali altissime mentre ti tengono in attesa.</p></div>
+          <div class="card"><div class="icon-badge c-orange"><i data-icon="lock"></i></div><h3>Finto ufficio antifrode della banca</h3><p class="muted">Qualcuno della "tua banca" dice che il conto è sotto attacco e ti chiede di spostare i soldi su un "conto sicuro" o di leggere un codice. Le banche non lo fanno mai.</p></div>
+          <div class="card"><div class="icon-badge c-violet"><i data-icon="user"></i></div><h3>Finti enti pubblici</h3><p class="muted">Chi chiama dice di essere il fisco, la polizia o l'immigrazione e minaccia arresto o multe se non paghi subito, spesso con carte regalo o cripto.</p></div>
+          <div class="card"><div class="icon-badge c-blue"><i data-icon="monitor"></i></div><h3>Finta assistenza tecnica</h3><p class="muted">"Microsoft" o "il tuo provider internet" dice che il computer è infetto e ti chiede di installare un'app per sistemarlo. Prendono il controllo e rubano soldi.</p></div>
+          <div class="card"><div class="icon-badge c-green"><i data-icon="message"></i></div><h3>Chiamate registrate e "premi 1"</h3><p class="muted">Una voce registrata dice che c'è un problema con un pacco, un ordine o un abbonamento e ti chiede di premere 1. Così parli con un truffatore e confermi che il numero è attivo.</p></div>
+          <div class="card"><div class="icon-badge c-red"><i data-icon="users"></i></div><h3>Emergenze in famiglia e voci clonate</h3><p class="muted">Un "parente" nel panico ha bisogno di soldi subito. L'intelligenza artificiale può copiare una voce da un breve video. Riattacca e richiamalo sul suo solito numero.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <div class="container grid grid-2" style="align-items:start">
+        <div class="card">
+          <h3 style="display:flex;align-items:center;gap:8px"><i data-icon="xCircle"></i>Come bloccare un numero</h3>
+          <ul class="pn-list">
+            <li><b>iPhone, chiamate:</b> app Telefono, Recenti, tocca la (i) accanto al numero, poi Blocca contatto.</li>
+            <li><b>iPhone, SMS:</b> apri il messaggio, tocca il nome o il numero in alto, poi Blocca contatto.</li>
+            <li><b>iPhone, silenzia gli sconosciuti:</b> Impostazioni, App, Telefono, attiva Silenzia numeri sconosciuti.</li>
+            <li><b>Android:</b> app Telefono, Recenti, tieni premuto il numero, poi Blocca o Segnala come spam.</li>
+            <li><b>Android, SMS:</b> apri la conversazione, tocca i tre puntini, poi Blocca e segnala come spam.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 style="display:flex;align-items:center;gap:8px"><i data-icon="flag"></i>Dove segnalare chiamate e SMS truffa</h3>
+          <ul class="pn-list">
+            <li><b>Australia:</b> <a href="https://www.scamwatch.gov.au/report-a-scam" target="_blank" rel="noopener">Scamwatch</a>. Hai perso soldi? Chiama prima la banca.</li>
+            <li><b>Regno Unito:</b> inoltra gli SMS truffa al <span class="mono">7726</span>. Per una chiamata truffa, manda un SMS al <span class="mono">7726</span> con la parola Call e il numero.</li>
+            <li><b>USA:</b> <a href="https://reportfraud.ftc.gov" target="_blank" rel="noopener">reportfraud.ftc.gov</a>. Inoltra gli SMS truffa al <span class="mono">7726</span>.</li>
+            <li><b>Italia:</b> <a href="https://www.commissariatodips.it" target="_blank" rel="noopener">Polizia Postale</a>. Hai perso soldi? Chiama la banca e sporgi denuncia.</li>
+            <li><b>Canada e Nuova Zelanda:</b> inoltra gli SMS truffa al <span class="mono">7726</span>.</li>
+            <li><b>Hai già dato dati o soldi?</b> <a href="help.html">Ricevi un piano di recupero passo dopo passo</a>.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="../assets/js/i18n-it.js?v=17"></script>
+  <script src="../assets/js/common.js?v=17"></script>
+  <script src="../assets/js/phone.js?v=17" defer></script>
+</body>
+</html>

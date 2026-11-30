@@ -36,8 +36,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
-  <script src="assets/js/theme.js?v=16"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=16">
+  <script src="assets/js/theme.js?v=17"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=17">
 </head>
 <body>
   <header id="site-header"></header>
@@ -133,6 +133,7 @@
     </section>
 
     <section style="padding:0 0 10px"><div class="container" id="alert-banner"></div></section>
+    <section style="padding:0 0 10px"><div class="container"><div class="card guides-strip"><div class="gs-head"><h2><i data-icon="alert"></i>Got a strange message? Common scams explained</h2><a href="scam-guides.html">All scam guides <i data-icon="arrow"></i></a></div><div class="gs-list" id="guides-strip"></div></div></div></section>
 
     <!-- WHAT IT MEANS -->
     <section class="reveal">
@@ -172,12 +173,15 @@
           <a class="card tool-card c-cyan" href="passwords.html"><span class="shine"></span><div class="icon-badge c-cyan"><i data-icon="key"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Password &amp; PIN generator</h3><p>Create uncrackable passwords, easy to remember passphrases or safe PINs in one click.</p><span class="go">Generate now <i data-icon="arrow"></i></span></a>
           <a class="card tool-card c-violet" href="passwords.html#checker"><span class="shine"></span><div class="icon-badge c-violet"><i data-icon="clock"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>How long to crack?</h3><p>See how fast a hacker could guess your password, and whether it has leaked in a data breach.</p><span class="go">Test a password <i data-icon="arrow"></i></span></a>
           <a class="card tool-card c-amber" href="link-checker.html"><span class="shine"></span><div class="icon-badge c-amber"><i data-icon="link"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Is this link safe?</h3><p>Paste a link and we check it for scam signs: fake brand names, fake letters, brand new domains, known threats.</p><span class="go">Check a link <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-orange" href="link-checker.html#message"><span class="shine"></span><div class="icon-badge c-orange"><i data-icon="message"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span><span class="tag">New</span></div><h3>Is this text a scam?</h3><p>Paste a suspicious text, email or WhatsApp message. We highlight every scam trick and check its links.</p><span class="go">Check a message <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-blue" href="link-checker.html#qr"><span class="shine"></span><div class="icon-badge c-blue"><i data-icon="qr"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span><span class="tag">New</span></div><h3>Scan a QR code safely</h3><p>See where a QR code really goes before you open it. Works with your camera or a screenshot.</p><span class="go">Scan a code <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-red" href="footprint.html#breach"><span class="shine"></span><div class="icon-badge c-red"><i data-icon="mail"></i></div><div class="tags"><span class="tag ext"><i data-icon="external"></i>Trusted partner sites</span></div><h3>Has my email been hacked?</h3><p>Check if your email appeared in a data breach using the most trusted free services.</p><span class="go">Check my email <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-pink" href="footprint.html#companies"><span class="shine"></span><div class="icon-badge c-pink"><i data-icon="database"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span><span class="tag">New</span></div><h3>Has this company been hacked?</h3><p>Search 900+ known data breaches by company name and see exactly what data leaked.</p><span class="go">Search breaches <i data-icon="arrow"></i></span></a>
+          <a class="card tool-card c-orange" href="link-checker.html#message"><span class="shine"></span><div class="icon-badge c-orange"><i data-icon="message"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Is this text a scam?</h3><p>Paste a suspicious text, email or WhatsApp message. We highlight every scam trick and check its links.</p><span class="go">Check a message <i data-icon="arrow"></i></span></a>
+          <a class="card tool-card c-blue" href="link-checker.html#qr"><span class="shine"></span><div class="icon-badge c-blue"><i data-icon="qr"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Scan a QR code safely</h3><p>See where a QR code really goes before you open it. Works with your camera or a screenshot.</p><span class="go">Scan a code <i data-icon="arrow"></i></span></a>
+          <a class="card tool-card c-red" href="footprint.html#breach"><span class="shine"></span><div class="icon-badge c-red"><i data-icon="mail"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Has my email been hacked?</h3><p>See which data breaches your email appears in and exactly what leaked, then double check on Have I Been Pwned.</p><span class="go">Check my email <i data-icon="arrow"></i></span></a>
+          <a class="card tool-card c-pink" href="footprint.html#companies"><span class="shine"></span><div class="icon-badge c-pink"><i data-icon="database"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Has this company been hacked?</h3><p>Search 900+ known data breaches by company name and see exactly what data leaked.</p><span class="go">Search breaches <i data-icon="arrow"></i></span></a>
           <a class="card tool-card c-green" href="phishing.html"><span class="shine"></span><div class="icon-badge c-green"><i data-icon="hook"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Interactive</span></div><h3>Spot the phish</h3><p>Learn the 8 red flags of scam emails and texts, then test yourself with our quiz.</p><span class="go">Take the quiz <i data-icon="arrow"></i></span></a>
           <a class="card tool-card c-violet" href="footprint.html"><span class="shine"></span><div class="icon-badge c-violet"><i data-icon="userSearch"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span><span class="tag ext"><i data-icon="external"></i>Links</span></div><h3>What is online about me?</h3><p>Search yourself like a stalker would, then remove your data from people search sites.</p><span class="go">Scan my footprint <i data-icon="arrow"></i></span></a>
+          <a class="card tool-card c-amber" href="phone-check.html"><span class="shine"></span><div class="icon-badge c-amber"><i data-icon="phoneCall"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span><span class="tag">New</span></div><h3>Is this number a scam?</h3><p>Check a phone number that called or texted you: country, type, premium rates and one ring scam warnings.</p><span class="go">Check a number <i data-icon="arrow"></i></span></a>
+          <a class="card tool-card c-cyan" href="scam-simulator.html"><span class="shine"></span><div class="icon-badge c-cyan"><i data-icon="message"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Interactive</span><span class="tag">New</span></div><h3>Scam chat simulator</h3><p>A scammer texts you and you choose the replies. Can you stop the scam before it is too late?</p><span class="go">Play now <i data-icon="arrow"></i></span></a>
+          <a class="card tool-card c-green" href="remove-my-data.html"><span class="shine"></span><div class="icon-badge c-green"><i data-icon="eyeOff"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Step by step</span><span class="tag">New</span></div><h3>Remove my data</h3><p>Opt out of people search sites and Google results, and send a ready made deletion request to any company.</p><span class="go">Start removing <i data-icon="arrow"></i></span></a>
         </div>
       </div>
     </section>
@@ -245,10 +249,11 @@
   </main>
 
   <footer id="site-footer"></footer>
-  <script src="assets/js/common.js?v=16"></script>
+  <script src="assets/js/common.js?v=17"></script>
   <script src="assets/vendor/leaflet/leaflet.js"></script>
-  <script src="assets/js/home.js?v=16"></script>
-  <script src="assets/js/scam-alerts.js?v=16" defer></script>
-  <script src="assets/js/scams.js?v=16" defer></script>
+  <script src="assets/js/home.js?v=17"></script>
+  <script src="assets/js/scam-alerts.js?v=17" defer></script>
+  <script src="assets/js/guides-list.js?v=17" defer></script>
+  <script src="assets/js/scams.js?v=17" defer></script>
 </body>
 </html>

@@ -1765,3 +1765,301 @@ Found in at least {n} data breaches ||| Trovata in almeno {n} violazioni di dati
 No database knows every breach. Have I Been Pwned is the largest and often finds more, so press Double check to see the full list. ||| Nessun database conosce tutte le violazioni. Have I Been Pwned è il più grande e spesso ne trova di più, quindi premi Ricontrolla per vedere l'elenco completo.
 This email is not in the breaches this database knows about. That is not a guarantee: Have I Been Pwned is larger and may know breaches this one does not, and some breaches are never made public. Press Double check to be sure. ||| Questa email non compare nelle violazioni conosciute da questo database. Non è una garanzia: Have I Been Pwned è più grande e potrebbe conoscere violazioni che questo non ha, e alcune violazioni non vengono mai rese pubbliche. Premi Ricontrolla per esserne sicuro.
 The largest breach database. Your email is copied, just paste it. ||| Il database di violazioni più grande. La tua email è già copiata, basta incollarla.
+See what websites know about you, generate strong passwords, test how long a password takes to crack, check if a link is a scam and learn to spot phishing. Free, private, no sign up. ||| Scopri cosa sanno di te i siti web, genera password sicure, verifica in quanto tempo si può craccare una password, controlla se un link è una truffa e impara a riconoscere il phishing. Gratis, privato, senza registrazione.
+Generate strong passwords and passphrases, see how long your password would take a hacker to crack, and check if it has leaked in a data breach. 100% private, runs in your browser. ||| Genera password e passphrase sicure, scopri quanto tempo servirebbe a un hacker per craccare la tua password e verifica se è trapelata in una violazione di dati. Privato al 100%, funziona nel tuo browser.
+Free scam checker: paste a suspicious link, text message or email, scan a QR code safely, or analyse email headers. Spots fake brands, lookalike domains, brand new websites and scam wording. ||| Verifica truffe gratuita: incolla un link, un SMS o un'email sospetti, scansiona un codice QR in sicurezza o analizza le intestazioni email. Riconosce marchi falsi, domini sosia, siti appena creati e linguaggio da truffa.
+Learn the 8 red flags of phishing emails, scam texts and fake calls. Interactive examples, a spot the scam quiz, and what to do if you clicked. ||| Impara gli 8 campanelli d'allarme di email di phishing, SMS truffa e finte telefonate. Esempi interattivi, un quiz per riconoscere le truffe e cosa fare se hai cliccato.
+A new real world scam explained every week: how it works, an example message, the red flags and what to do. Toll texts, fake shops, voice clones, job scams and more. ||| Ogni settimana una truffa reale spiegata: come funziona, un messaggio di esempio, i campanelli d'allarme e cosa fare. SMS dei pedaggi, negozi falsi, voci clonate, finte offerte di lavoro e altro.
+Find out if your email was hacked in a data breach, search yourself like a stalker would, and remove your personal data from people search sites. Free tools and trusted links. ||| Scopri se la tua email è finita in una violazione di dati, cerca te stesso come farebbe uno stalker e rimuovi i tuoi dati personali dai siti di ricerca persone. Strumenti gratuiti e link affidabili.
+An interactive security checklist with step by step instructions: updates, two factor authentication, passwords, backups, Wi Fi and phone security. Get your security score. ||| Una checklist di sicurezza interattiva con istruzioni passo dopo passo: aggiornamenti, autenticazione a due fattori, password, backup, Wi Fi e sicurezza del telefono. Ottieni il tuo punteggio di sicurezza.
+50 cybersecurity and scam terms explained in plain English: phishing, smishing, ransomware, 2FA, passkeys, VPN, data breach, DMARC and more. ||| 50 termini di sicurezza informatica e truffe spiegati in modo semplice: phishing, smishing, ransomware, 2FA, passkey, VPN, violazione di dati, DMARC e altro.
+Why I created ExposedYet: free, simple cybersecurity tools and guides for everyone. By Diego Valente. ||| Perché ho creato ExposedYet: strumenti e guide di sicurezza informatica gratuiti e semplici per tutti. Di Diego Valente.
+The page you were looking for does not exist. ||| La pagina che cercavi non esiste.
+Got a call or text from an unknown number? Check the country, number type and scam warning signs (premium, one ring, international) for free, then see what others report. ||| Hai ricevuto una chiamata o un SMS da un numero sconosciuto? Controlla gratis paese, tipo di numero e segnali di truffa (numeri a pagamento, squillo singolo, internazionali), poi guarda cosa segnalano gli altri.
+Free step by step guide to remove your name, address and phone number from Google, people search sites and data brokers in the USA, UK, Australia and Italy, plus a ready made deletion request letter. ||| Guida gratuita passo dopo passo per rimuovere nome, indirizzo e numero di telefono da Google, dai siti di ricerca persone e dai data broker in Italia, USA, Regno Unito e Australia, più una lettera pronta per chiedere la cancellazione.
+Play through realistic scam texts and calls (parcel, Hi Mum, bank fraud, job offer) and choose your replies. Learn the red flags safely and share your score. Free. ||| Gioca con SMS e chiamate truffa realistici (pacco, Ciao mamma, finta banca, offerta di lavoro) e scegli cosa rispondere. Impara i campanelli d'allarme in sicurezza e condividi il tuo punteggio. Gratis.
+Is This Phone Number a Scam? Free Phone Number Checker · ExposedYet ||| Questo numero è una truffa? Controllo gratuito dei numeri di telefono · ExposedYet
+Phone number checker ||| Controllo numeri di telefono
+Is this phone number a ||| Questo numero di telefono è una
+scam? ||| truffa?
+Missed call from a strange number? A text from a mobile claiming to be your bank? Paste the number to see where it is from, what type of number it is, and the warning signs. ||| Una chiamata persa da un numero strano? Un SMS da un cellulare che dice di essere la tua banca? Incolla il numero per scoprire da dove arriva, che tipo di numero è e i segnali d'allarme.
+Phone number to check ||| Numero di telefono da controllare
+Numbers without a country code are read as: ||| I numeri senza prefisso internazionale sono letti come:
+Australia ||| Australia
+United Kingdom ||| Regno Unito
+United States ||| Stati Uniti
+New Zealand ||| Nuova Zelanda
++1 876 (one ring) ||| +1 876 (squillo singolo)
++39 899 (Italy) ||| +39 899 (Italia)
++61 4 (Australia) ||| +61 4 (Australia)
+Checked entirely in your browser. The number is never sent to us or stored. ||| Controllato interamente nel tuo browser. Il numero non viene mai inviato a noi né salvato.
+Know the tricks ||| Conosci i trucchi
+The most common phone scams ||| Le truffe telefoniche più comuni
+One ring (missed call) scam ||| Truffa dello squillo singolo (chiamata persa)
+Your phone rings once from an international number. If you call back, you pay premium international rates while they keep you on hold. ||| Il telefono squilla una volta da un numero internazionale. Se richiami, paghi tariffe internazionali altissime mentre ti tengono in attesa.
+Fake bank fraud team ||| Finto ufficio antifrode della banca
+Someone from "your bank" says your account is under attack and asks you to move money to a "safe account" or read out a code. Banks never do this. ||| Qualcuno della "tua banca" dice che il conto è sotto attacco e ti chiede di spostare i soldi su un "conto sicuro" o di leggere un codice. Le banche non lo fanno mai.
+Government impersonation ||| Finti enti pubblici
+A caller claims to be the tax office, police or immigration and threatens arrest or fines unless you pay now, often with gift cards or crypto. ||| Chi chiama dice di essere il fisco, la polizia o l'immigrazione e minaccia arresto o multe se non paghi subito, spesso con carte regalo o cripto.
+Tech support scam ||| Finta assistenza tecnica
+"Microsoft" or "your internet provider" says your computer is infected and asks you to install an app so they can fix it. They take control and steal money. ||| "Microsoft" o "il tuo provider internet" dice che il computer è infetto e ti chiede di installare un'app per sistemarlo. Prendono il controllo e rubano soldi.
+Robocalls and press 1 ||| Chiamate registrate e "premi 1"
+A recorded voice says your parcel, order or subscription has a problem and asks you to press 1. That connects you to a scammer and confirms your number is active. ||| Una voce registrata dice che c'è un problema con un pacco, un ordine o un abbonamento e ti chiede di premere 1. Così parli con un truffatore e confermi che il numero è attivo.
+Family emergency and voice clones ||| Emergenze in famiglia e voci clonate
+A panicked "relative" needs money now. AI can copy a voice from a short video. Hang up and call them back on their usual number. ||| Un "parente" nel panico ha bisogno di soldi subito. L'intelligenza artificiale può copiare una voce da un breve video. Riattacca e richiamalo sul suo solito numero.
+How to block a number ||| Come bloccare un numero
+iPhone, calls: ||| iPhone, chiamate:
+Phone app, Recents, tap the (i) next to the number, then Block Caller. ||| app Telefono, Recenti, tocca la (i) accanto al numero, poi Blocca contatto.
+iPhone, texts: ||| iPhone, SMS:
+open the message, tap the name or number at the top, then Block Caller. ||| apri il messaggio, tocca il nome o il numero in alto, poi Blocca contatto.
+iPhone, silence strangers: ||| iPhone, silenzia gli sconosciuti:
+Settings, Apps, Phone, turn on Silence Unknown Callers. ||| Impostazioni, App, Telefono, attiva Silenzia numeri sconosciuti.
+Android: ||| Android:
+Phone app, Recents, press and hold the number, then Block or Report spam. ||| app Telefono, Recenti, tieni premuto il numero, poi Blocca o Segnala come spam.
+Android texts: ||| Android, SMS:
+open the conversation, tap the three dots, then Block and report spam. ||| apri la conversazione, tocca i tre puntini, poi Blocca e segnala come spam.
+Where to report scam calls and texts ||| Dove segnalare chiamate e SMS truffa
+Australia: ||| Australia:
+. Lost money? Call your bank first. ||| . Hai perso soldi? Chiama prima la banca.
+UK: ||| Regno Unito:
+forward scam texts to ||| inoltra gli SMS truffa al
+. For a scam call, text ||| . Per una chiamata truffa, manda un SMS al
+with the word Call and the number. ||| con la parola Call e il numero.
+USA: ||| USA:
+. Forward scam texts to ||| . Inoltra gli SMS truffa al
+Italy: ||| Italia:
+. Lost money? Call your bank and file a report. ||| . Hai perso soldi? Chiama la banca e sporgi denuncia.
+Canada and New Zealand: ||| Canada e Nuova Zelanda:
+Already gave details or money? ||| Hai già dato dati o soldi?
+Get a step by step recovery plan ||| Ricevi un piano di recupero passo dopo passo
+Enter a phone number ||| Inserisci un numero di telefono
+Type or paste the number that called or texted you. ||| Scrivi o incolla il numero che ti ha chiamato o scritto.
+That is a sender name, not a number ||| Questo è un nome mittente, non un numero
+Texts can show a name like "AusPost" or "Poste" instead of a number. Scammers can fake these names too, and their messages can even appear in the same thread as real ones. Never trust a link because of the sender name. ||| Gli SMS possono mostrare un nome come "Poste" o "INPS" al posto del numero. I truffatori possono falsificare anche questi nomi, e i loro messaggi possono comparire nella stessa conversazione di quelli veri. Non fidarti mai di un link per il nome del mittente.
+That number is too short ||| Il numero è troppo corto
+Paste the full number, including the area code. ||| Incolla il numero completo, compreso il prefisso.
+That number is too long ||| Il numero è troppo lungo
+Phone numbers have at most 15 digits. Check for extra digits. ||| I numeri di telefono hanno al massimo 15 cifre. Controlla che non ci siano cifre in più.
+Unknown country code ||| Prefisso internazionale sconosciuto
+We could not find this country code. Check the number, or search it on Google below. ||| Non abbiamo trovato questo prefisso. Controlla il numero o cercalo su Google qui sotto.
+High risk: do not call back ||| Rischio alto: non richiamare
+Be careful with this number ||| Attenzione a questo numero
+No warning signs in the number itself ||| Nessun segnale d'allarme nel numero in sé
+This type of number is commonly used in scams or costs a lot to call. ||| Questo tipo di numero è usato spesso nelle truffe o costa molto chiamarlo.
+Not necessarily a scam, but there are reasons to be careful. ||| Non è per forza una truffa, ma ci sono motivi per fare attenzione.
+That does not prove it is safe. Scammers often use normal numbers and can fake caller ID. ||| Non prova che sia sicuro. I truffatori usano spesso numeri normali e possono falsificare il numero che appare.
+Caller ID can be faked ||| Il numero che appare si può falsificare
+Scammers can make any number appear on your screen, even your bank's real number. If someone calls about money or your accounts, hang up and call back on the number from the official website or the back of your card. ||| I truffatori possono far apparire qualsiasi numero sul tuo schermo, anche quello vero della tua banca. Se qualcuno ti chiama per soldi o per i tuoi conti, riattacca e richiama il numero del sito ufficiale o sul retro della carta.
+See what others say about this number ||| Guarda cosa dicono gli altri di questo numero
+Search the number on Google ||| Cerca il numero su Google
+Search for scam reports ||| Cerca segnalazioni di truffe
+Check community report sites ||| Controlla i siti di segnalazioni
+Phone number ||| Numero di telefono
+Satellite phone ||| Telefono satellitare
+Satellite number: very expensive to call ||| Numero satellitare: chiamarlo costa moltissimo
+Calls to satellite numbers can cost several dollars per minute. Scammers use them in missed call scams. Do not call back. ||| Le chiamate ai numeri satellitari possono costare diversi euro al minuto. I truffatori li usano nelle truffe delle chiamate perse. Non richiamare.
+International network number ||| Numero di rete internazionale
+International network number: very expensive to call ||| Numero di rete internazionale: chiamarlo costa moltissimo
+These numbers belong to global networks, not a country. They are rarely used by real people and are common in missed call scams. Do not call back. ||| Questi numeri appartengono a reti globali, non a un paese. Le persone vere li usano raramente e sono comuni nelle truffe delle chiamate perse. Non richiamare.
+International premium number ||| Numero internazionale a pagamento
+International premium rate number ||| Numero internazionale a tariffa maggiorata
+Calling this number can be charged at a very high rate. Do not call back. ||| Chiamare questo numero può costare moltissimo. Non richiamare.
+Caribbean number (looks like a US number) ||| Numero caraibico (sembra statunitense)
+This looks like a US number, but it is international ||| Sembra un numero degli Stati Uniti, ma è internazionale
+Numbers with area code {ac} are in {country}. In the "one ring" scam, they call once and hang up, hoping you call back and pay international premium rates. ||| I numeri con prefisso {ac} sono in {country}. Nella truffa dello "squillo singolo" chiamano una volta e riattaccano, sperando che tu richiami e paghi tariffe internazionali altissime.
+US territory number ||| Numero di un territorio USA
+Canadian phone number ||| Numero canadese
+Toll free number (US and Canada) ||| Numero verde (USA e Canada)
+Toll free numbers are easy to get ||| I numeri verdi sono facili da ottenere
+Anyone can rent an 800 number in minutes, so it does not prove a real company. Scam "support lines" often use them. ||| Chiunque può affittare un numero 800 in pochi minuti, quindi non prova che sia un'azienda vera. Le finte "assistenze clienti" li usano spesso.
+Premium rate number ||| Numero a tariffa maggiorata
+Calls to 900 numbers are charged at a high rate. Do not call back. ||| Le chiamate ai numeri 900 costano molto. Non richiamare.
+US phone number ||| Numero statunitense
+Unusual length ||| Lunghezza insolita
+Numbers in the US and Canada have 10 digits after +1. This one has {n}. ||| I numeri di USA e Canada hanno 10 cifre dopo il +1. Questo ne ha {n}.
+Australian mobile ||| Cellulare australiano
+Australian landline ||| Fisso australiano
+Australian free call number (1800) ||| Numero verde australiano (1800)
+Australian business number (13 or 1300) ||| Numero aziendale australiano (13 o 1300)
+Australian premium number (19) ||| Numero australiano a pagamento (19)
+Calls and texts to 19 numbers can cost a lot. Do not call or reply. ||| Chiamate e SMS ai numeri 19 possono costare molto. Non chiamare e non rispondere.
+Australian personal number (05) ||| Numero personale australiano (05)
+Australian phone and mobile numbers have 9 digits after +61 (or 10 starting with 0). This one does not. ||| I numeri australiani hanno 9 cifre dopo il +61 (o 10 iniziando con 0). Questo no.
+Italian mobile ||| Cellulare italiano
+Italian landline ||| Fisso italiano
+Italian free call number (800 or 803) ||| Numero verde italiano (800 o 803)
+Italian premium number ||| Numero italiano a pagamento
+Calls to numbers starting with 89 or 178 are charged at a high rate. Do not call back. ||| Le chiamate ai numeri che iniziano con 89 o 178 costano molto. Non richiamare.
+Italian shared cost number (199) ||| Numero italiano a costo condiviso (199)
+This number can cost more than a normal call ||| Questo numero può costare più di una chiamata normale
+199 numbers are charged at a special rate. ||| I numeri 199 hanno una tariffa speciale.
+Italian service number ||| Numero di servizio italiano
+UK personal number (070) ||| Numero personale britannico (070)
+070 numbers look like mobiles but are not ||| I numeri 070 sembrano cellulari ma non lo sono
+UK numbers starting 070 are "personal numbers" that forward calls anywhere in the world and can cost a lot. Scammers use them because they look like mobile numbers. ||| I numeri britannici che iniziano con 070 sono "numeri personali" che inoltrano le chiamate ovunque nel mondo e possono costare molto. I truffatori li usano perché sembrano cellulari.
+UK pager number ||| Numero cercapersone britannico
+UK mobile ||| Cellulare britannico
+UK landline ||| Fisso britannico
+UK non geographic number (03) ||| Numero britannico non geografico (03)
+UK free call number ||| Numero verde britannico
+UK business rate number (084 or 087) ||| Numero britannico a tariffa aziendale (084 o 087)
+084 and 087 numbers include a service charge. ||| I numeri 084 e 087 includono un costo di servizio.
+UK premium number (09) ||| Numero britannico a pagamento (09)
+Calls to 09 numbers are charged at a high rate. Do not call back. ||| Le chiamate ai numeri 09 costano molto. Non richiamare.
+New Zealand mobile ||| Cellulare neozelandese
+New Zealand landline ||| Fisso neozelandese
+New Zealand free call number ||| Numero verde neozelandese
+New Zealand premium number ||| Numero neozelandese a pagamento
+Calls to 0900 numbers are charged at a high rate. Do not call back. ||| Le chiamate ai numeri 0900 costano molto. Non richiamare.
+Often used in missed call scams ||| Usato spesso nelle truffe delle chiamate perse
+Numbers from this country code are frequently reported in "missed call" scams: one ring, then they hang up so you call back at a high international rate. If you do not know anyone there, do not call back. ||| I numeri con questo prefisso sono segnalati spesso nelle truffe delle "chiamate perse": uno squillo, poi riattaccano così richiami a una tariffa internazionale altissima. Se non conosci nessuno in quel paese, non richiamare.
+International number ||| Numero internazionale
+This number is from another country. If you were not expecting a call or text from {country}, be careful and do not call back. ||| Questo numero è di un altro paese. Se non aspettavi chiamate o SMS da {country}, fai attenzione e non richiamare.
+Companies rarely text from personal mobiles ||| Le aziende raramente scrivono da cellulari personali
+Banks, delivery companies and government agencies usually text from a short number or their name. A message from a regular mobile number that claims to be a company is a red flag. ||| Banche, corrieri ed enti pubblici di solito scrivono da un numero breve o col loro nome. Un messaggio da un normale cellulare che dice di essere un'azienda è un campanello d'allarme.
+Remove Yourself From People Search Sites: Free Opt Out Guide · ExposedYet ||| Come rimuovere i tuoi dati da Google e dai siti di ricerca persone: guida gratuita · ExposedYet
+Data removal ||| Rimozione dei dati
+Remove yourself from ||| Rimuovi i tuoi dati dai
+people search sites ||| siti di ricerca persone
+Websites called data brokers collect your name, address, phone number and relatives, and show or sell them to anyone. You can ask them to remove you for free. Tick each one as you go: your progress is saved on this device only. ||| Alcuni siti, chiamati data broker, raccolgono nome, indirizzo, numero di telefono e parenti, e li mostrano o li vendono a chiunque. Puoi chiedere gratis di essere rimosso. Spunta ogni voce man mano: i progressi restano solo su questo dispositivo.
+Tip: search your name in quotes on Google first, so you know which sites list you. Come back every few months, because some sites add people again. ||| Consiglio: prima cerca il tuo nome tra virgolette su Google, così sai quali siti ti mostrano. Ricontrolla ogni qualche mese, perché alcuni siti aggiungono di nuovo le persone.
+Reset this list ||| Azzera questo elenco
+Letter generator ||| Generatore di lettere
+Ask any company to delete your data ||| Chiedi a qualsiasi azienda di cancellare i tuoi dati
+Fill in your details and we will write a formal deletion request based on the privacy law where you live. Send it to the company's privacy email (usually in their privacy policy). ||| Inserisci i tuoi dati e scriveremo una richiesta formale di cancellazione basata sulla legge sulla privacy del tuo paese. Inviala all'email privacy dell'azienda (di solito si trova nell'informativa privacy).
+Your full name ||| Nome e cognome
+Jane Citizen ||| Mario Rossi
+Your email ||| La tua email
+Other details to find you (optional) ||| Altri dati per trovarti (facoltativo)
+Old address, phone number or profile link ||| Vecchio indirizzo, numero di telefono o link al profilo
+Privacy law ||| Legge sulla privacy
+Europe and UK (GDPR) ||| Europa e Regno Unito (GDPR, in inglese)
+Italia (GDPR, in italiano) ||| Italia (GDPR, in italiano)
+USA (CCPA and general) ||| USA (CCPA e generale, in inglese)
+Australia (Privacy Act) ||| Australia (Privacy Act, in inglese)
+The letter is written in your browser. Nothing you type is sent or saved. ||| La lettera viene scritta nel tuo browser. Niente di ciò che scrivi viene inviato o salvato.
+Copy letter ||| Copia la lettera
+Open in my email app ||| Apri nella mia app email
+Do not want to do it yourself? ||| Non vuoi farlo da solo?
+Paid services such as Incogni, DeleteMe and Optery send these requests for you and repeat them over time. They mostly cover the USA and Europe. Doing it yourself with this list is free and covers the biggest sites. See them on our ||| Servizi a pagamento come Incogni, DeleteMe e Optery inviano queste richieste al posto tuo e le ripetono nel tempo. Coprono soprattutto USA ed Europa. Farlo da solo con questo elenco è gratis e copre i siti principali. Li trovi nella nostra
+Footprint page ||| pagina Impronta digitale
+Everywhere ||| Ovunque
+Done ||| Fatto
+Open ||| Apri
+[Your full name] ||| [Nome e cognome]
+[Your email] ||| [La tua email]
+Ask Google to remove search results that show your phone number, home address or email, and get alerts when new ones appear. ||| Chiedi a Google di rimuovere i risultati che mostrano il tuo numero, l'indirizzo di casa o l'email, e ricevi un avviso quando ne compaiono di nuovi.
+Sign in, add your contact details, then review the results Google finds and request removal. ||| Accedi, aggiungi i tuoi recapiti, poi controlla i risultati trovati da Google e chiedi la rimozione.
+After a site deletes your details, Google can still show the old page for a while. This tool clears it. ||| Dopo che un sito cancella i tuoi dati, Google può mostrare ancora la vecchia pagina per un po'. Questo strumento la elimina.
+Paste the address of the page that no longer shows your details. ||| Incolla l'indirizzo della pagina che non mostra più i tuoi dati.
+The same for Bing, which also powers DuckDuckGo and Yahoo results. ||| Lo stesso per Bing, che fornisce anche i risultati di DuckDuckGo e Yahoo.
+Paste the address of the page that changed or was removed. ||| Incolla l'indirizzo della pagina modificata o rimossa.
+Limit who can see your phone number, email, friends list and old posts, and stop search engines linking to your profile. ||| Limita chi vede numero, email, lista amici e vecchi post, e impedisci ai motori di ricerca di collegarsi al tuo profilo.
+Go through each topic. Set your phone and email to Only me. ||| Segui ogni sezione. Imposta numero ed email su Solo io.
+Choose what people who are not signed in can see, including your photo and job history. ||| Scegli cosa possono vedere le persone non collegate, comprese foto ed esperienze lavorative.
+Turn off the parts of your public profile you do not need visible. ||| Disattiva le parti del profilo pubblico che non servono visibili.
+Old accounts you no longer use are a privacy and security risk. JustDeleteMe has direct delete links for hundreds of sites. ||| I vecchi account che non usi più sono un rischio per privacy e sicurezza. JustDeleteMe ha i link diretti per cancellarli su centinaia di siti.
+Search for each service you no longer use and follow its delete link. ||| Cerca ogni servizio che non usi più e segui il link per cancellarti.
+One of the biggest people search sites. ||| Uno dei più grandi siti di ricerca persone.
+Find your listing, copy its address into the opt out form and confirm by email. ||| Trova la tua scheda, copia il suo indirizzo nel modulo di rimozione e conferma via email.
+Shows names, addresses, phone numbers and relatives. ||| Mostra nomi, indirizzi, numeri di telefono e parenti.
+Paste your listing address and confirm with a phone call code. ||| Incolla l'indirizzo della tua scheda e conferma con il codice ricevuto per telefono.
+Background check site. Also covers PeopleLooker. ||| Sito di controlli sulle persone. Copre anche PeopleLooker.
+Search your name, select your record and confirm by email. ||| Cerca il tuo nome, seleziona la tua scheda e conferma via email.
+All owned by PeopleConnect: one request covers them. ||| Tutti di proprietà di PeopleConnect: una sola richiesta li copre.
+Verify your email, then search for and suppress your records. ||| Verifica la tua email, poi cerca e nascondi le tue schede.
+People search and background reports. ||| Ricerca persone e report sui precedenti.
+Search your name and request removal of your record. ||| Cerca il tuo nome e chiedi la rimozione della tua scheda.
+Free people search that shows addresses and phone numbers. ||| Ricerca persone gratuita che mostra indirizzi e numeri di telefono.
+Enter your email, find your record and click Remove This Record. ||| Inserisci la tua email, trova la tua scheda e clicca Remove This Record.
+Similar free people search site. ||| Sito simile di ricerca persone gratuito.
+Enter your email, find your record and remove it. ||| Inserisci la tua email, trova la tua scheda e rimuovila.
+Collects public records and social profiles. ||| Raccoglie registri pubblici e profili social.
+Find your profile and choose Control Information, then remove it. ||| Trova il tuo profilo, scegli Control Information e poi rimuovilo.
+People search with addresses and relatives. ||| Ricerca persone con indirizzi e parenti.
+Paste the address of your profile and confirm by email. ||| Incolla l'indirizzo del tuo profilo e conferma via email.
+Free people and phone search. ||| Ricerca gratuita di persone e numeri.
+Fill in the details as they appear on your listing. ||| Inserisci i dati come compaiono nella tua scheda.
+Reverse phone lookup site. ||| Sito di ricerca inversa dei numeri.
+Search your name, find your listing and remove it. ||| Cerca il tuo nome, trova la tua scheda e rimuovila.
+Genealogy site that shows living people and relatives. ||| Sito di genealogia che mostra persone viventi e parenti.
+Search your record and click Opt Out. ||| Cerca la tua scheda e clicca Opt Out.
+A large marketing data broker that sells data to advertisers. ||| Un grande data broker di marketing che vende dati agli inserzionisti.
+Fill in the form for each address and email you use. ||| Compila il modulo per ogni indirizzo ed email che usi.
+Stops companies using your credit file to send you offers. Official site of the credit bureaus. ||| Impedisce alle aziende di usare i tuoi dati creditizi per mandarti offerte. Sito ufficiale delle agenzie di credito.
+Choose the 5 year opt out online. ||| Scegli l'esclusione online per 5 anni.
+Cuts legitimate telemarketing calls, so the ones you still get are more likely to be scams. ||| Riduce il telemarketing legale, così le chiamate che ricevi ancora sono più probabilmente truffe.
+Register your home and mobile numbers. ||| Registra il numero fisso e il cellulare.
+California's Delete Act lets residents ask every registered data broker to delete their data in one go. ||| Il Delete Act della California permette ai residenti di chiedere a tutti i data broker registrati di cancellare i loro dati in un colpo solo.
+On the California Privacy Protection Agency site, look for the data broker deletion platform (DROP). ||| Sul sito della California Privacy Protection Agency cerca la piattaforma di cancellazione dai data broker (DROP).
+Your council can sell the open version of the electoral register to anyone. Opting out keeps you on the vote list. ||| Il comune può vendere a chiunque la versione aperta delle liste elettorali. Uscirne non ti toglie il diritto di voto.
+Find your council and ask to be removed from the open register. ||| Trova il tuo comune e chiedi di essere tolto dal registro aperto.
+The best known UK people search site, using the open register and other sources. ||| Il sito di ricerca persone più noto nel Regno Unito, basato sul registro aperto e altre fonti.
+Use the privacy or remove my details link at the bottom of the site and follow the steps. ||| Usa il link privacy o rimozione dati in fondo al sito e segui i passaggi.
+Free official register to stop unwanted sales calls. ||| Registro ufficiale gratuito per fermare le chiamate commerciali indesiderate.
+Register your landline and mobile numbers. ||| Registra il numero fisso e il cellulare.
+Reduces addressed junk mail from companies you have not dealt with. ||| Riduce la pubblicità per posta da aziende con cui non hai mai avuto rapporti.
+Register your name and address. ||| Registra nome e indirizzo.
+Under UK GDPR you can ask any company to delete your data. Use the letter generator below. ||| Con il GDPR britannico puoi chiedere a qualsiasi azienda di cancellare i tuoi dati. Usa il generatore di lettere qui sotto.
+If a company ignores you for over a month, you can complain to the ICO. ||| Se un'azienda ti ignora per oltre un mese, puoi fare reclamo all'ICO.
+Free official register that blocks most telemarketing calls to your numbers. ||| Registro ufficiale gratuito che blocca gran parte del telemarketing verso i tuoi numeri.
+Register your landline and mobile. It lasts indefinitely. ||| Registra fisso e cellulare. Vale a tempo indeterminato.
+Stops your landline appearing in the White Pages and directory assistance. ||| Impedisce che il tuo fisso compaia sulle Pagine Bianche australiane e negli elenchi.
+Ask your phone provider for an unlisted or silent number. Some providers charge a small fee. ||| Chiedi al tuo operatore un numero riservato. Alcuni operatori chiedono un piccolo costo.
+If being on the public electoral roll puts you or your family at risk, you can ask for your address to be hidden. ||| Se comparire nelle liste elettorali pubbliche mette a rischio te o la tua famiglia, puoi chiedere di nascondere l'indirizzo.
+Search the AEC site for silent elector and apply with the form. ||| Cerca silent elector sul sito dell'AEC e fai domanda con il modulo.
+Under the Privacy Act, any business must stop using your details for marketing if you ask. Use the letter generator below. ||| Con il Privacy Act australiano, qualsiasi azienda deve smettere di usare i tuoi dati per il marketing se lo chiedi. Usa il generatore di lettere qui sotto.
+Send the letter to each company that keeps contacting you. ||| Invia la lettera a ogni azienda che continua a contattarti.
+If a company refuses to stop, the privacy regulator can step in for free. ||| Se un'azienda si rifiuta, l'autorità per la privacy può intervenire gratis.
+Complain to the company first, wait 30 days, then lodge a complaint. ||| Prima reclama con l'azienda, aspetta 30 giorni, poi presenta un reclamo.
+The free official register that stops telemarketing on landlines and mobiles, and cancels consents you gave in the past. ||| Il registro ufficiale gratuito che blocca il telemarketing su fissi e cellulari e annulla i consensi dati in passato.
+Register your numbers online. You can renew it any time to cancel old consents again. ||| Iscrivi i tuoi numeri online. Puoi rinnovare l'iscrizione quando vuoi per annullare di nuovo i vecchi consensi.
+Your landline can appear in public directories unless you ask not to. ||| Il tuo fisso può comparire negli elenchi pubblici se non chiedi di toglierlo.
+Ask your phone operator to remove your number from public directories (the elenchi telefonici form). ||| Chiedi al tuo operatore di togliere il numero dagli elenchi pubblici (modulo per gli elenchi telefonici).
+You can ask any company to delete your data. Use the letter generator below, in Italian. ||| Puoi chiedere a qualsiasi azienda di cancellare i tuoi dati. Usa il generatore di lettere qui sotto, in italiano.
+If a company does not reply within a month, you can complain to the Garante. ||| Se un'azienda non risponde entro un mese, puoi fare reclamo al Garante.
+The Italian privacy authority handles complaints about companies that ignore your requests. ||| L'autorità italiana per la privacy gestisce i reclami contro le aziende che ignorano le tue richieste.
+Search the site for reclamo to find the complaint form. ||| Cerca reclamo sul sito per trovare il modulo.
+Scam Chat Simulator: Would You Fall for It? · ExposedYet ||| Simulatore di truffe in chat: ci cascheresti? · ExposedYet
+Scam chat simulator ||| Simulatore di truffe in chat
+Would you ||| Ci
+fall for it? ||| cascheresti?
+Real scams, safely. A scammer messages you and you choose how to reply. Stop the scam as early as you can. Everything here is fictional: no real numbers, links or people. ||| Truffe vere, in sicurezza. Un truffatore ti scrive e tu scegli come rispondere. Ferma la truffa il prima possibile. Qui è tutto inventato: nessun numero, link o persona reale.
+Choose a scam ||| Scegli una truffa
+The golden rule ||| La regola d'oro
+Never trust the link, phone number or bank details inside an unexpected message. Stop, then check using the official app, the website you type yourself, or a number you already know. Want more practice? Try the ||| Non fidarti mai di link, numeri di telefono o coordinate bancarie dentro un messaggio inaspettato. Fermati e verifica con l'app ufficiale, il sito che scrivi tu o un numero che conosci già. Vuoi allenarti ancora? Prova il
+scam or legit quiz ||| quiz truffa o no
+Stopped ||| Fermata
+Scammed ||| Truffato
+{n} of {t} scams stopped ||| {n} di {t} truffe fermate
+Messages ||| Messaggi
+What do you do? ||| Cosa fai?
+You spotted it at the first message! ||| L'hai capito al primo messaggio!
+You stopped the scam at message {n} ||| Hai fermato la truffa al messaggio {n}
+You got scammed ||| Sei stato truffato
+Message {n} ||| Messaggio {n}
+The red flags in this scam ||| I campanelli d'allarme di questa truffa
+Try another scam ||| Prova un'altra truffa
+Real life? Get help now ||| Ti è successo davvero? Fatti aiutare
+I played the scam chat simulator on ExposedYet. Would you fall for it? ||| Ho giocato al simulatore di truffe di ExposedYet. Tu ci cascheresti?
+A scammer texts you and you choose the replies. Can you stop the scam before it is too late? ||| Un truffatore ti scrive e tu scegli le risposte. Riesci a fermare la truffa prima che sia troppo tardi?
+All scam guides ||| Tutte le guide
+Check a number ||| Controlla un numero
+Check a phone number that called or texted you: country, type, premium rates and one ring scam warnings. ||| Controlla un numero che ti ha chiamato o scritto: paese, tipo di numero, tariffe a pagamento e truffa dello squillo singolo.
+Got a strange message? Common scams explained ||| Hai ricevuto un messaggio strano? Le truffe più comuni spiegate
+Is this number a scam? ||| Questo numero è una truffa?
+Opt out of people search sites and Google results, and send a ready made deletion request to any company. ||| Togliti dai siti di ricerca persone e dai risultati di Google, e invia a qualsiasi azienda una richiesta di cancellazione già pronta.
+Play now ||| Gioca ora
+Remove my data ||| Rimuovi i miei dati
+See which data breaches your email appears in and exactly what leaked, then double check on Have I Been Pwned. ||| Scopri in quali violazioni di dati compare la tua email e cosa è trapelato, poi ricontrolla su Have I Been Pwned.
+Start removing ||| Inizia a rimuovere
+Step by step ||| Passo dopo passo
+, where a scammer messages you live. ||| , dove un truffatore ti scrive in diretta.
+10 real world examples, in a new random order every time. Can you tell the difference? Then try the ||| 10 esempi reali, in ordine casuale ogni volta. Sai riconoscere la differenza? Poi prova il
+scam chat simulator ||| simulatore di truffe in chat
+All common scams explained ||| Tutte le truffe più comuni spiegate
+Try the scam chat simulator ||| Prova il simulatore di truffe in chat
+Fill in what you want to check. We build expert Google searches for you. Each button opens a new tab. Nothing is sent to us. Found yourself on people search sites? ||| Inserisci cosa vuoi controllare. Creiamo per te ricerche Google avanzate. Ogni pulsante apre una nuova scheda. Non ci viene inviato nulla. Ti sei trovato sui siti di ricerca persone?
+Remove your data step by step ||| Rimuovi i tuoi dati passo dopo passo
+Scam guides ||| Guide alle truffe
+Is this number a scam? ||| Questo numero è una truffa?

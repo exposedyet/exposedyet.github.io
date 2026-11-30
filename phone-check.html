@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Is This Phone Number a Scam? Free Phone Number Checker · ExposedYet</title>
+  <meta name="description" content="Got a call or text from an unknown number? Check the country, number type and scam warning signs (premium, one ring, international) for free, then see what others report.">
+  <meta name="theme-color" content="#050912">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <!-- seo -->
+  <link rel="canonical" href="https://exposedyet.com/phone-check.html">
+  <link rel="alternate" hreflang="en" href="https://exposedyet.com/phone-check.html">
+  <link rel="alternate" hreflang="it" href="https://exposedyet.com/it/phone-check.html">
+  <link rel="alternate" hreflang="x-default" href="https://exposedyet.com/phone-check.html">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ExposedYet?">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:title" content="Is This Phone Number a Scam? Free Phone Number Checker · ExposedYet">
+  <meta property="og:description" content="Got a call or text from an unknown number? Check the country, number type and scam warning signs (premium, one ring, international) for free, then see what others report.">
+  <meta property="og:url" content="https://exposedyet.com/phone-check.html">
+  <meta property="og:image" content="https://exposedyet.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Is This Phone Number a Scam? Free Phone Number Checker · ExposedYet">
+  <meta name="twitter:description" content="Got a call or text from an unknown number? Check the country, number type and scam warning signs (premium, one ring, international) for free, then see what others report.">
+  <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
+  <!-- /seo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="assets/js/theme.js?v=17"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=17">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow"><i data-icon="phoneCall"></i>Phone number checker</span>
+        <h1>Is this phone number a <span class="grad">scam?</span></h1>
+        <p class="lead">Missed call from a strange number? A text from a mobile claiming to be your bank? Paste the number to see where it is from, what type of number it is, and the warning signs.</p>
+      </div>
+    </section>
+    <section style="padding-top:20px">
+      <div class="container">
+        <form class="card glow tool-box" id="pn-form" autocomplete="off">
+          <div class="field">
+            <i data-icon="phoneCall"></i>
+            <input type="tel" id="pn-input" placeholder="e.g. +1 876 555 0123 or 0412 345 678" inputmode="tel" spellcheck="false" aria-label="Phone number to check">
+            <button class="btn btn-primary" type="submit"><i data-icon="radar"></i>Check</button>
+          </div>
+          <div class="pn-row">
+            <label for="pn-home" class="muted">Numbers without a country code are read as:</label>
+            <select id="pn-home" class="pn-select">
+              <option value="AU">Australia</option><option value="IT">Italy</option><option value="GB">United Kingdom</option><option value="US">United States</option><option value="CA">Canada</option><option value="NZ">New Zealand</option>
+            </select>
+          </div>
+          <div class="examples muted">Try an example:
+            <button type="button" class="how-btn" data-pn="+1 876 555 0123">+1 876 (one ring)</button>
+            <button type="button" class="how-btn" data-pn="+44 7020 123456">+44 70 (UK)</button>
+            <button type="button" class="how-btn" data-pn="+882 1600 1234">+882</button>
+            <button type="button" class="how-btn" data-pn="+39 899 123 456">+39 899 (Italy)</button>
+            <button type="button" class="how-btn" data-pn="+61 412 345 678">+61 4 (Australia)</button>
+          </div>
+          <div class="privacy-note"><i data-icon="shieldCheck"></i>Checked entirely in your browser. The number is never sent to us or stored.</div>
+        </form>
+        <div id="pn-result" class="tool-box" style="margin-top:24px" hidden aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i data-icon="alert"></i>Know the tricks</span>
+          <h2 style="margin-top:14px">The most common phone scams</h2>
+        </div>
+        <div class="grid grid-3">
+          <div class="card"><div class="icon-badge c-red"><i data-icon="phoneCall"></i></div><h3>One ring (missed call) scam</h3><p class="muted">Your phone rings once from an international number. If you call back, you pay premium international rates while they keep you on hold.</p></div>
+          <div class="card"><div class="icon-badge c-orange"><i data-icon="lock"></i></div><h3>Fake bank fraud team</h3><p class="muted">Someone from "your bank" says your account is under attack and asks you to move money to a "safe account" or read out a code. Banks never do this.</p></div>
+          <div class="card"><div class="icon-badge c-violet"><i data-icon="user"></i></div><h3>Government impersonation</h3><p class="muted">A caller claims to be the tax office, police or immigration and threatens arrest or fines unless you pay now, often with gift cards or crypto.</p></div>
+          <div class="card"><div class="icon-badge c-blue"><i data-icon="monitor"></i></div><h3>Tech support scam</h3><p class="muted">"Microsoft" or "your internet provider" says your computer is infected and asks you to install an app so they can fix it. They take control and steal money.</p></div>
+          <div class="card"><div class="icon-badge c-green"><i data-icon="message"></i></div><h3>Robocalls and press 1</h3><p class="muted">A recorded voice says your parcel, order or subscription has a problem and asks you to press 1. That connects you to a scammer and confirms your number is active.</p></div>
+          <div class="card"><div class="icon-badge c-red"><i data-icon="users"></i></div><h3>Family emergency and voice clones</h3><p class="muted">A panicked "relative" needs money now. AI can copy a voice from a short video. Hang up and call them back on their usual number.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <div class="container grid grid-2" style="align-items:start">
+        <div class="card">
+          <h3 style="display:flex;align-items:center;gap:8px"><i data-icon="xCircle"></i>How to block a number</h3>
+          <ul class="pn-list">
+            <li><b>iPhone, calls:</b> Phone app, Recents, tap the (i) next to the number, then Block Caller.</li>
+            <li><b>iPhone, texts:</b> open the message, tap the name or number at the top, then Block Caller.</li>
+            <li><b>iPhone, silence strangers:</b> Settings, Apps, Phone, turn on Silence Unknown Callers.</li>
+            <li><b>Android:</b> Phone app, Recents, press and hold the number, then Block or Report spam.</li>
+            <li><b>Android texts:</b> open the conversation, tap the three dots, then Block and report spam.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 style="display:flex;align-items:center;gap:8px"><i data-icon="flag"></i>Where to report scam calls and texts</h3>
+          <ul class="pn-list">
+            <li><b>Australia:</b> <a href="https://www.scamwatch.gov.au/report-a-scam" target="_blank" rel="noopener">Scamwatch</a>. Lost money? Call your bank first.</li>
+            <li><b>UK:</b> forward scam texts to <span class="mono">7726</span>. For a scam call, text <span class="mono">7726</span> with the word Call and the number.</li>
+            <li><b>USA:</b> <a href="https://reportfraud.ftc.gov" target="_blank" rel="noopener">reportfraud.ftc.gov</a>. Forward scam texts to <span class="mono">7726</span>.</li>
+            <li><b>Italy:</b> <a href="https://www.commissariatodips.it" target="_blank" rel="noopener">Polizia Postale</a>. Lost money? Call your bank and file a report.</li>
+            <li><b>Canada and New Zealand:</b> forward scam texts to <span class="mono">7726</span>.</li>
+            <li><b>Already gave details or money?</b> <a href="help.html">Get a step by step recovery plan</a>.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="assets/js/common.js?v=17"></script>
+  <script src="assets/js/phone.js?v=17" defer></script>
+</body>
+</html>

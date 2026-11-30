@@ -12,11 +12,13 @@ It does four things:
 4. Writes sitemap.xml and prints any Italian text that is still missing a translation.
 """
 import glob, html, json, os, re, sys, unicodedata
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://exposedyet.com/"
 PAGES = ["index.html", "passwords.html", "link-checker.html", "phishing.html", "scams.html", "footprint.html",
-         "checklist.html", "help.html", "glossary.html", "about.html", "privacy.html", "terms.html", "404.html"]
+         "checklist.html", "help.html", "phone-check.html", "remove-my-data.html", "scam-simulator.html",
+         "glossary.html", "about.html", "privacy.html", "terms.html", "404.html"]
 CSP = ("default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
        "font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; "
        "media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'")
@@ -183,8 +185,16 @@ def build():
         s = s.replace('<html lang="en">', '<html lang="it">', 1)
         miss = set()
         s = translate_html(s, exact, miss)
+        dm = re.search(r'<meta name="description" content="(.*?)">', s)
+        if dm:
+            dkey = html.unescape(dm.group(1))
+            if dkey in exact:
+                s = s.replace(dm.group(0), '<meta name="description" content="' + html.escape(exact[dkey], quote=True) + '">', 1)
+            else:
+                miss.add(("description", dkey))
         missing[name] = miss
         s = re.sub(r'\b(href|src)="(assets/|favicon\.svg|manifest\.webmanifest|apple-touch-icon\.png)', r'\1="../\2', s)
+        s = s.replace('href="scam-guides.html"', 'href="guide-truffe.html"')
         s = re.sub(r'(<script src="\.\./assets/js/common\.js\?v=(\d+)"></script>)', r'<script src="../assets/js/i18n-it.js?v=\2"></script>\n  \1', s, count=1)
         if name == "glossary.html":
             s = resort_glossary(s)
@@ -200,6 +210,14 @@ def build():
             xml.append("  <url><loc>" + loc + "</loc>"
                        '<xhtml:link rel="alternate" hreflang="en" href="' + BASE + p + '"/>'
                        '<xhtml:link rel="alternate" hreflang="it" href="' + BASE + "it/" + p + '"/></url>')
+    # scam guides (each exists in one language) and their two hubs (a language pair)
+    import guides
+    for u in guides.build_guides():
+        xml.append("  <url><loc>" + u + "</loc></url>")
+    for loc in (BASE + "scam-guides.html", BASE + "it/guide-truffe.html"):
+        xml.append("  <url><loc>" + loc + "</loc>"
+                   '<xhtml:link rel="alternate" hreflang="en" href="' + BASE + 'scam-guides.html"/>'
+                   '<xhtml:link rel="alternate" hreflang="it" href="' + BASE + 'it/guide-truffe.html"/></url>')
     xml.append("</urlset>")
     open(os.path.join(ROOT, "sitemap.xml"), "w").write("\n".join(xml) + "\n")
     total = 0

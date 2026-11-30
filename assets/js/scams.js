@@ -86,5 +86,11 @@
     const sum = T(a.summary);
     host.innerHTML = '<a class="card alert-banner" href="scams.html"><span class="ab-icon">' + SS.icon("alert") + '</span><span class="ab-txt"><span class="ab-k">' + T("Scam of the week") + " · " + esc(fmtDate(a.date)) + '</span><b>' + esc(T(a.title)) + '</b><span class="muted">' + esc(sum.length > 150 ? sum.slice(0, 150) + "…" : sum) + '</span></span><span class="go">' + T("Read the alert") + " " + SS.icon("arrow") + "</span></a>";
   }
-  document.addEventListener("DOMContentLoaded", () => { renderPage(); renderBanner(); });
+  function renderGuides() {
+    const host = document.getElementById("guides-strip");
+    const all = window.SCAM_GUIDES && window.SCAM_GUIDES[SS.lang === "it" ? "it" : "en"];
+    if (!host || !all) return;
+    host.innerHTML = all.slice(0, 8).map((g) => '<a href="' + esc(g.f) + '"><span>' + esc(g.t) + "</span>" + SS.icon("arrow") + "</a>").join("");
+  }
+  document.addEventListener("DOMContentLoaded", () => { renderPage(); renderBanner(); renderGuides(); });
 })();

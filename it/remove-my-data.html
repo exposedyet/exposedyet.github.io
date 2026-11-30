@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Come rimuovere i tuoi dati da Google e dai siti di ricerca persone: guida gratuita · ExposedYet</title>
+  <meta name="description" content="Guida gratuita passo dopo passo per rimuovere nome, indirizzo e numero di telefono da Google, dai siti di ricerca persone e dai data broker in Italia, USA, Regno Unito e Australia, più una lettera pronta per chiedere la cancellazione.">
+  <meta name="theme-color" content="#050912">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <!-- seo -->
+  <link rel="canonical" href="https://exposedyet.com/it/remove-my-data.html">
+  <link rel="alternate" hreflang="en" href="https://exposedyet.com/remove-my-data.html">
+  <link rel="alternate" hreflang="it" href="https://exposedyet.com/it/remove-my-data.html">
+  <link rel="alternate" hreflang="x-default" href="https://exposedyet.com/remove-my-data.html">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ExposedYet?">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:title" content="Come rimuovere i tuoi dati da Google e dai siti di ricerca persone: guida gratuita · ExposedYet">
+  <meta property="og:description" content="Guida gratuita passo dopo passo per rimuovere nome, indirizzo e numero di telefono da Google, dai siti di ricerca persone e dai data broker in Italia, USA, Regno Unito e Australia, più una lettera pronta per chiedere la cancellazione.">
+  <meta property="og:url" content="https://exposedyet.com/it/remove-my-data.html">
+  <meta property="og:image" content="https://exposedyet.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Come rimuovere i tuoi dati da Google e dai siti di ricerca persone: guida gratuita · ExposedYet">
+  <meta name="twitter:description" content="Guida gratuita passo dopo passo per rimuovere nome, indirizzo e numero di telefono da Google, dai siti di ricerca persone e dai data broker in Italia, USA, Regno Unito e Australia, più una lettera pronta per chiedere la cancellazione.">
+  <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
+  <!-- /seo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="../assets/js/theme.js?v=17"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=17">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow"><i data-icon="eyeOff"></i>Rimozione dei dati</span>
+        <h1>Rimuovi i tuoi dati dai <span class="grad">siti di ricerca persone</span></h1>
+        <p class="lead">Alcuni siti, chiamati data broker, raccolgono nome, indirizzo, numero di telefono e parenti, e li mostrano o li vendono a chiunque. Puoi chiedere gratis di essere rimosso. Spunta ogni voce man mano: i progressi restano solo su questo dispositivo.</p>
+      </div>
+    </section>
+    <section style="padding-top:20px">
+      <div class="container">
+        <div class="card glow">
+          <div class="rm-top">
+            <div class="seg country-seg" id="rm-tabs" role="tablist" aria-label="Scegli il tuo paese"></div>
+            <div class="rm-prog" id="rm-prog"></div>
+          </div>
+          <div id="rm-list" class="rm-list"></div>
+          <div class="rm-foot">
+            <p class="muted">Consiglio: prima cerca il tuo nome tra virgolette su Google, così sai quali siti ti mostrano. Ricontrolla ogni qualche mese, perché alcuni siti aggiungono di nuovo le persone.</p>
+            <button type="button" class="btn btn-ghost btn-sm" id="rm-reset"><i data-icon="refresh"></i>Azzera questo elenco</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reveal" id="letter">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i data-icon="mail"></i>Generatore di lettere</span>
+          <h2 style="margin-top:14px">Chiedi a qualsiasi azienda di cancellare i tuoi dati</h2>
+          <p class="lead">Inserisci i tuoi dati e scriveremo una richiesta formale di cancellazione basata sulla legge sulla privacy del tuo paese. Inviala all'email privacy dell'azienda (di solito si trova nell'informativa privacy).</p>
+        </div>
+        <div class="grid grid-2" style="align-items:start">
+          <div class="card">
+            <label class="tool-label" for="rm-name">Nome e cognome</label>
+            <input class="rm-input" id="rm-name" type="text" autocomplete="name" placeholder="Mario Rossi">
+            <label class="tool-label" for="rm-email" style="margin-top:12px">La tua email</label>
+            <input class="rm-input" id="rm-email" type="email" autocomplete="email" placeholder="you@example.com">
+            <label class="tool-label" for="rm-extra" style="margin-top:12px">Altri dati per trovarti (facoltativo)</label>
+            <input class="rm-input" id="rm-extra" type="text" placeholder="Vecchio indirizzo, numero di telefono o link al profilo">
+            <label class="tool-label" for="rm-law" style="margin-top:12px">Legge sulla privacy</label>
+            <select class="rm-input" id="rm-law">
+              <option value="gdpr">Europa e Regno Unito (GDPR, in inglese)</option>
+              <option value="it">Italia (GDPR, in italiano)</option>
+              <option value="ccpa">USA (CCPA e generale, in inglese)</option>
+              <option value="au">Australia (Privacy Act, in inglese)</option>
+            </select>
+            <div class="privacy-note"><i data-icon="lock"></i>La lettera viene scritta nel tuo browser. Niente di ciò che scrivi viene inviato o salvato.</div>
+          </div>
+          <div class="card">
+            <div class="muted" style="font-size:13px">Oggetto</div>
+            <div class="rm-subject" id="rm-subject" translate="no"></div>
+            <pre class="rm-letter" id="rm-letter" translate="no"></pre>
+            <div class="tool-actions">
+              <button type="button" class="btn btn-primary btn-sm" id="rm-copy"><i data-icon="copy"></i>Copia la lettera</button>
+              <a class="btn btn-ghost btn-sm" id="rm-mail" href="#"><i data-icon="mail"></i>Apri nella mia app email</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <div class="container">
+        <div class="alert info"><i data-icon="info"></i><div><h4>Non vuoi farlo da solo?</h4><p>Servizi a pagamento come Incogni, DeleteMe e Optery inviano queste richieste al posto tuo e le ripetono nel tempo. Coprono soprattutto USA ed Europa. Farlo da solo con questo elenco è gratis e copre i siti principali. Li trovi nella nostra <a href="footprint.html">pagina Impronta digitale</a>.</p></div></div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="../assets/js/i18n-it.js?v=17"></script>
+  <script src="../assets/js/common.js?v=17"></script>
+  <script src="../assets/js/removal.js?v=17" defer></script>
+</body>
+</html>

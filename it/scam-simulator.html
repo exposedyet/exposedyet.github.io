@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Simulatore di truffe in chat: ci cascheresti? · ExposedYet</title>
+  <meta name="description" content="Gioca con SMS e chiamate truffa realistici (pacco, Ciao mamma, finta banca, offerta di lavoro) e scegli cosa rispondere. Impara i campanelli d&#x27;allarme in sicurezza e condividi il tuo punteggio. Gratis.">
+  <meta name="theme-color" content="#050912">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <!-- seo -->
+  <link rel="canonical" href="https://exposedyet.com/it/scam-simulator.html">
+  <link rel="alternate" hreflang="en" href="https://exposedyet.com/scam-simulator.html">
+  <link rel="alternate" hreflang="it" href="https://exposedyet.com/it/scam-simulator.html">
+  <link rel="alternate" hreflang="x-default" href="https://exposedyet.com/scam-simulator.html">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ExposedYet?">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:title" content="Simulatore di truffe in chat: ci cascheresti? · ExposedYet">
+  <meta property="og:description" content="Gioca con SMS e chiamate truffa realistici (pacco, Ciao mamma, finta banca, offerta di lavoro) e scegli cosa rispondere. Impara i campanelli d&#x27;allarme in sicurezza e condividi il tuo punteggio. Gratis.">
+  <meta property="og:url" content="https://exposedyet.com/it/scam-simulator.html">
+  <meta property="og:image" content="https://exposedyet.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Simulatore di truffe in chat: ci cascheresti? · ExposedYet">
+  <meta name="twitter:description" content="Gioca con SMS e chiamate truffa realistici (pacco, Ciao mamma, finta banca, offerta di lavoro) e scegli cosa rispondere. Impara i campanelli d&#x27;allarme in sicurezza e condividi il tuo punteggio. Gratis.">
+  <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
+  <!-- /seo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="../assets/js/theme.js?v=17"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=17">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow"><i data-icon="message"></i>Simulatore di truffe in chat</span>
+        <h1>Ci <span class="grad">cascheresti?</span></h1>
+        <p class="lead">Truffe vere, in sicurezza. Un truffatore ti scrive e tu scegli come rispondere. Ferma la truffa il prima possibile. Qui è tutto inventato: nessun numero, link o persona reale.</p>
+      </div>
+    </section>
+    <section style="padding-top:20px">
+      <div class="container">
+        <div class="sim-head"><h2>Scegli una truffa</h2><span class="muted mono" id="sim-total"></span></div>
+        <div class="sim-pick" id="sim-pick"></div>
+        <div class="sim-play" id="sim-play" hidden>
+          <div class="sim-phone" id="sim-phone">
+            <div class="sim-bar"><span class="sim-av"><i data-icon="user"></i></span><div><b id="sim-name" translate="no"></b><small id="sim-app"></small></div></div>
+            <div class="sim-chat" id="sim-chat" aria-live="polite"></div>
+            <div class="sim-opts" id="sim-opts"></div>
+          </div>
+          <div id="sim-result" hidden aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+    <section class="reveal">
+      <div class="container">
+        <div class="alert info"><i data-icon="info"></i><div><h4>La regola d'oro</h4><p>Non fidarti mai di link, numeri di telefono o coordinate bancarie dentro un messaggio inaspettato. Fermati e verifica con l'app ufficiale, il sito che scrivi tu o un numero che conosci già. Vuoi allenarti ancora? Prova il <a href="phishing.html#quiz">quiz truffa o no</a>.</p></div></div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="../assets/js/i18n-it.js?v=17"></script>
+  <script src="../assets/js/common.js?v=17"></script>
+  <script src="../assets/js/simulator.js?v=17" defer></script>
+</body>
+</html>
