@@ -912,3 +912,13 @@ mark { color: inherit; border-radius: 4px; padding: 0 2px; }
 .em-other { margin-top: 12px; font-size: 14px; }
 .em-note { display: flex; gap: 8px; align-items: flex-start; margin-top: 8px; font-size: 14px; color: var(--amber); }
 .em-note svg { width: 16px; height: 16px; flex: none; margin-top: 3px; }
+.btn-hibp { display: inline-flex; align-items: center; gap: 12px; padding: 12px 18px; border-radius: 14px; border: 0; cursor: pointer; text-align: left; font: inherit; color: #fff;
+  background: linear-gradient(135deg, #f59e0b, #ef4444 55%, #db2777); box-shadow: 0 10px 30px -10px rgba(239, 68, 68, 0.8); animation: hibp-glow 2.4s ease-in-out infinite; transition: transform .15s; }
+.btn-hibp:hover { transform: translateY(-2px); }
+.btn-hibp > svg { width: 22px; height: 22px; flex: none; }
+.btn-hibp > svg:last-child { width: 16px; height: 16px; opacity: .85; }
+.btn-hibp span { display: grid; gap: 2px; font-weight: 800; font-size: 15px; line-height: 1.25; }
+.btn-hibp small { font-weight: 500; font-size: 12.5px; opacity: .92; }
+@keyframes hibp-glow { 0%, 100% { box-shadow: 0 10px 30px -10px rgba(239, 68, 68, 0.75); } 50% { box-shadow: 0 10px 38px -6px rgba(245, 158, 11, 0.9); } }
+@media (prefers-reduced-motion: reduce) { .btn-hibp { animation: none; } }
+@media (max-width: 560px) { .btn-hibp { width: 100%; } }

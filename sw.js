@@ -1,8 +1,8 @@
 /* ExposedYet service worker: network first (always fresh when online), cached copy when offline. Same-origin only. */
-const CACHE = "exposedyet-v15";
+const CACHE = "exposedyet-v16";
 const CORE = ["./", "index.html", "passwords.html", "link-checker.html", "phishing.html", "footprint.html", "checklist.html", "glossary.html", "about.html", "privacy.html", "terms.html", "help.html", "404.html",
-  "assets/css/style.css?v=15", "assets/js/common.js?v=15", "assets/js/passwords.js?v=15", "assets/js/wordlist.js?v=15", "assets/js/linkcheck.js?v=15", "assets/js/scamtools.js?v=15",
-  "assets/js/phishing.js?v=15", "assets/js/checklist.js?v=15", "assets/js/footprint.js?v=15", "assets/js/glossary.js?v=15", "assets/js/home.js?v=15", "scams.html", "assets/js/scams.js?v=15", "assets/js/scam-alerts.js?v=15", "assets/js/help.js?v=15", "assets/js/cleanlink.js?v=15", "assets/js/photo.js?v=15", "assets/js/theme.js?v=15", "assets/img/sample-photo.jpg", "favicon.svg", "icon-192.png", "assets/js/i18n-it.js?v=15", "it/", "it/index.html", "it/passwords.html", "it/link-checker.html", "it/phishing.html", "it/scams.html", "it/footprint.html", "it/checklist.html", "it/glossary.html", "it/about.html", "it/privacy.html", "it/terms.html", "it/help.html"];
+  "assets/css/style.css?v=16", "assets/js/common.js?v=16", "assets/js/passwords.js?v=16", "assets/js/wordlist.js?v=16", "assets/js/linkcheck.js?v=16", "assets/js/scamtools.js?v=16",
+  "assets/js/phishing.js?v=16", "assets/js/checklist.js?v=16", "assets/js/footprint.js?v=16", "assets/js/glossary.js?v=16", "assets/js/home.js?v=16", "scams.html", "assets/js/scams.js?v=16", "assets/js/scam-alerts.js?v=16", "assets/js/help.js?v=16", "assets/js/cleanlink.js?v=16", "assets/js/photo.js?v=16", "assets/js/theme.js?v=16", "assets/img/sample-photo.jpg", "favicon.svg", "icon-192.png", "assets/js/i18n-it.js?v=16", "it/", "it/index.html", "it/passwords.html", "it/link-checker.html", "it/phishing.html", "it/scams.html", "it/footprint.html", "it/checklist.html", "it/glossary.html", "it/about.html", "it/privacy.html", "it/terms.html", "it/help.html"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).catch(() => {}).then(() => self.skipWaiting()));
 });

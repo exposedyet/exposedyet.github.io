@@ -8,7 +8,7 @@
   // Email breach check: XposedOrNot free API (no key), details enriched from Have I Been Pwned's public breach list
   const T = (s) => SS.tr(s);
   function hibpButton(e) {
-    return '<button type="button" class="btn btn-ghost btn-sm" id="em-hibp">' + SS.icon("external") + esc(T("Double check on Have I Been Pwned")) + "</button>";
+    return '<button type="button" class="btn btn-hibp" id="em-hibp">' + SS.icon("shieldCheck") + "<span>" + esc(T("Double check on Have I Been Pwned")) + "<small>" + esc(T("The largest breach database. Your email is copied, just paste it.")) + "</small></span>" + SS.icon("external") + "</button>";
   }
   function bindHibp(e) {
     const b = $("em-hibp");
@@ -66,7 +66,7 @@
       esc(T("Your email appeared in these leaks. Change the password on these sites and anywhere you used the same one, and turn on two factor authentication.")) + "</p>" +
       '<p class="em-note">' + SS.icon("info") + "<span>" + esc(T("No database knows every breach. Have I Been Pwned is the largest and often finds more, so press Double check to see the full list.")) + "</span></p>" +
       (hot.length ? '<p class="em-hot"><b>' + esc(T("Leaked data includes:")) + '</b> <span translate="no">' + hot.map(esc).join(", ") + "</span></p>" : "") +
-      '<div class="tool-actions" style="margin-top:10px"><a class="btn btn-primary btn-sm" href="help.html#password">' + SS.icon("listCheck") + esc(T("What to do now")) + "</a>" + hibpButton(e) + "</div></div></div>";
+      '<div class="tool-actions" style="margin-top:12px">' + hibpButton(e) + '<a class="btn btn-ghost btn-sm" href="help.html#password">' + SS.icon("listCheck") + esc(T("What to do now")) + "</a></div></div></div>";
     if (matched.length) html += '<div class="breach-grid">' + matched.map(window.Breaches.card).join("") + "</div>";
     if (other.length) html += '<p class="muted em-other">' + esc(T("Also found in:")) + ' <span translate="no">' + other.map(esc).join(", ") + "</span></p>";
     box.innerHTML = html;
