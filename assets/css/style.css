@@ -902,3 +902,11 @@ mark { color: inherit; border-radius: 4px; padding: 0 2px; }
 .brand > span:last-child { white-space: nowrap; }
 .brand { flex-shrink: 0; }
 [data-theme="light"] .fb-btn, [data-theme="light"] .fb-panel { background: rgba(255, 255, 255, 0.96); }
+
+/* ---------- Email breach result ---------- */
+#email-result { margin-top: 20px; }
+#email-result .breach-grid { margin-top: 14px; }
+.em-loading { display: flex; align-items: center; gap: 10px; padding: 14px 16px; border-radius: 12px; border: 1px solid var(--line-strong); color: var(--cyan); font-family: var(--mono); font-size: 14px; }
+.em-loading svg { width: 20px; height: 20px; animation: spin 1.2s linear infinite; }
+.em-hot { margin-top: 8px; }
+.em-other { margin-top: 12px; font-size: 14px; }

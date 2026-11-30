@@ -34,8 +34,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <script src="assets/js/theme.js?v=13"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=13">
+  <script src="assets/js/theme.js?v=14"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=14">
 </head>
 <body>
   <header id="site-header"></header>
@@ -57,6 +57,7 @@
             <li><b>Reverse DNS, link checks and email security checks</b>: Cloudflare DNS over HTTPS (cloudflare-dns.com) receives the domain or IP address being looked up. Domain age comes from rdap.org and the domain registries it points to.</li>
             <li><b>WebRTC leak test</b>: public STUN servers from Google and Cloudflare.</li>
             <li><b>Password breach check</b>: api.pwnedpasswords.com receives only the first 5 characters of a SHA-1 hash of your password (k-anonymity). Your password is never sent.</li>
+            <li><b>Email breach check</b>: when you press Check, your email address is sent securely (HTTPS) to api.xposedornot.com, a free breach database, so it can tell you which breaches it appears in. ExposedYet never receives or stores it. If you choose "Double check on Have I Been Pwned", the email is only copied to your clipboard.</li>
             <li><b>Company breach search</b>: the public breach list from haveibeenpwned.com, with company logos from logos.haveibeenpwned.com. Your searches stay in your browser.</li>
             <li><b>Email header analyser</b>: only the sending server's IP address is sent to ipwho.is to show its country. The headers themselves are analysed in your browser.</li>
             <li><b>Message checker, QR scanner, fingerprint demo and exposure score</b>: run entirely on your device. Camera images and photos are never uploaded.</li>
@@ -71,6 +72,6 @@
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="assets/js/common.js?v=13"></script>
+  <script src="assets/js/common.js?v=14"></script>
 </body>
 </html>

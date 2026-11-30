@@ -34,8 +34,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <script src="../assets/js/theme.js?v=13"></script>
-  <link rel="stylesheet" href="../assets/css/style.css?v=13">
+  <script src="../assets/js/theme.js?v=14"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=14">
 </head>
 <body>
   <header id="site-header"></header>
@@ -56,13 +56,13 @@
             <div>
               <div class="icon-badge c-red"><i data-icon="mail"></i></div>
               <h2 style="font-size:30px">La mia email è stata violata?</h2>
-              <p class="muted">Le violazioni di dati avvengono quando un'azienda viene violata e l'elenco dei clienti trapela. Inserisci la tua email e ti porteremo al servizio gratuito più affidabile, con l'email pronta da incollare.</p>
+              <p class="muted">Le violazioni di dati avvengono quando un'azienda viene hackerata e la lista dei clienti finisce online. Inserisci la tua email per vedere in quali violazioni note compare e cosa è trapelato esattamente.</p>
               <div class="field" style="margin-top:16px">
                 <i data-icon="mail"></i>
                 <input type="email" id="email" placeholder="you@example.com" autocomplete="email" aria-label="Indirizzo email">
-                <button class="btn btn-primary" id="email-go"><i data-icon="search"></i>Controlla</button>
+                <button class="btn btn-primary" id="email-go" type="button"><i data-icon="search"></i>Controlla</button>
               </div>
-              <div class="privacy-note"><i data-icon="lock"></i>Non vediamo né salviamo la tua email. Viene copiata negli appunti e controllata su haveibeenpwned.com.</div>
+              <div class="privacy-note"><i data-icon="lock"></i>Non vediamo e non salviamo mai la tua email. Viene controllata in modo sicuro da XposedOrNot, un database gratuito di violazioni.</div>
             </div>
             <div class="grid" style="gap:12px">
               <a class="card link-card" href="https://haveibeenpwned.com" target="_blank" rel="noopener"><div class="icon-badge c-red"><i data-icon="database"></i></div><div><h4>Have I Been Pwned <i data-icon="external"></i></h4><p>Il punto di riferimento. Gestito dall'esperto di sicurezza Troy Hunt, copre miliardi di account violati. Iscriviti agli avvisi gratuiti.</p><div class="tags"><span class="tag">Gratis</span></div></div></a>
@@ -71,6 +71,7 @@
               <a class="card link-card" href="https://passwords.google.com" target="_blank" rel="noopener"><div class="icon-badge c-blue"><i data-icon="key"></i></div><div><h4>Google Password Checkup <i data-icon="external"></i></h4><p>Controlla ogni password salvata nel tuo account Google per verificare se è trapelata, riutilizzata o debole.</p><div class="tags"><span class="tag">Gratis</span></div></div></a>
             </div>
           </div>
+          <div id="email-result" aria-live="polite" hidden></div>
           <div class="alert info" style="margin-top:20px"><i data-icon="info"></i><div><h4>Trovato in una violazione? Niente panico.</h4><p>Quasi tutti compaiono in almeno una. Cambia la password su quel sito e ovunque l'hai riutilizzata, attiva l'autenticazione a due fattori e prova la nuova password nel nostro <a href="passwords.html#checker">laboratorio password</a>.</p></div></div>
         </div>
       </div>
@@ -178,9 +179,9 @@
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="../assets/js/i18n-it.js?v=13"></script>
-  <script src="../assets/js/common.js?v=13"></script>
-  <script src="../assets/js/footprint.js?v=13" defer></script>
-  <script src="../assets/js/photo.js?v=13" defer></script>
+  <script src="../assets/js/i18n-it.js?v=14"></script>
+  <script src="../assets/js/common.js?v=14"></script>
+  <script src="../assets/js/footprint.js?v=14" defer></script>
+  <script src="../assets/js/photo.js?v=14" defer></script>
 </body>
 </html>

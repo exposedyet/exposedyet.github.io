@@ -5,10 +5,71 @@
   const esc = (s) => SS.esc(s);
   const g = (q) => "https://www.google.com/search?q=" + encodeURIComponent(q);
 
-  function emailGo() {
+  // Email breach check: XposedOrNot free API (no key), details enriched from Have I Been Pwned's public breach list
+  const T = (s) => SS.tr(s);
+  function hibpButton(e) {
+    return '<button type="button" class="btn btn-ghost btn-sm" id="em-hibp">' + SS.icon("external") + esc(T("Double check on Have I Been Pwned")) + "</button>";
+  }
+  function bindHibp(e) {
+    const b = $("em-hibp");
+    if (b) b.addEventListener("click", () => { if (e) SS.copyText(e); window.open("https://haveibeenpwned.com/", "_blank", "noopener"); });
+  }
+  function names(d) {
+    let b = d && d.breaches;
+    if (!b) return [];
+    if (Array.isArray(b) && Array.isArray(b[0])) b = b[0];
+    if (typeof b === "string") b = b.split(/[;,]/);
+    return (Array.isArray(b) ? b : []).map((x) => String(x).trim()).filter(Boolean);
+  }
+  let busy = false;
+  async function emailGo() {
     const e = $("email").value.trim();
-    if (e && /\S+@\S+\.\S+/.test(e)) SS.copyText(e);
-    window.open("https://haveibeenpwned.com/", "_blank", "noopener");
+    const box = $("email-result");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e)) { $("email").focus(); SS.toast(T("Enter a valid email address")); return; }
+    if (busy) return;
+    busy = true;
+    const btn = $("email-go"); btn.disabled = true;
+    box.hidden = false;
+    box.innerHTML = '<div class="em-loading">' + SS.icon("radar") + "<span>" + esc(T("Searching known data breaches…")) + "</span></div>";
+    let list = null, status = 0;
+    try {
+      const r = await SS.fetchTimeout("https://api.xposedornot.com/v1/check-email/" + encodeURIComponent(e), {}, 15000);
+      status = r.status;
+      if (r.status === 404) list = [];
+      else if (r.ok) { const d = await r.json(); list = d && d.Error ? [] : names(d); }
+    } catch (x) { status = -1; }
+    btn.disabled = false; busy = false;
+    if (list === null) {
+      const msg = status === 429 ? T("Too many checks from your connection right now. Wait a few minutes and try again, or use Have I Been Pwned.")
+        : T("The breach database could not be reached from your browser. An ad blocker or network filter may be blocking it. You can still check on Have I Been Pwned.");
+      box.innerHTML = '<div class="alert warn">' + SS.icon("alert") + "<div><h4>" + esc(T("Could not check right now")) + "</h4><p>" + esc(msg) + '</p><div class="tool-actions" style="margin-top:10px">' + hibpButton(e) + "</div></div></div>";
+      bindHibp(e); return;
+    }
+    if (!list.length) {
+      box.innerHTML = '<div class="alert good">' + SS.icon("checkCircle") + "<div><h4>" + esc(T("Good news: no known breaches found")) + "</h4><p>" + esc(T("This email is not in the breaches this database knows about. That is not a guarantee, because some breaches are never made public. Keep using unique passwords.")) + '</p><div class="tool-actions" style="margin-top:10px">' + hibpButton(e) + "</div></div></div>";
+      bindHibp(e); return;
+    }
+    // enrich with Have I Been Pwned details where the names match
+    let all = [];
+    try { all = await window.Breaches.load(); } catch (x) { all = []; }
+    const key = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+    const idx = {};
+    all.forEach((b) => { idx[key(b.Name)] = b; idx[key(b.Title)] = idx[key(b.Title)] || b; });
+    const matched = [], other = [];
+    list.forEach((n) => { const b = idx[key(n)]; if (b && !matched.includes(b)) matched.push(b); else if (!b) other.push(n); });
+    matched.sort((a, b) => Date.parse(b.BreachDate) - Date.parse(a.BreachDate));
+    const leaked = {};
+    matched.forEach((b) => (b.DataClasses || []).forEach((c) => { leaked[c] = 1; }));
+    const hot = Object.keys(leaked).filter((c) => /password|phone|physical address|dates\? of birth|credit card|bank|security questions|government issued|passport/i.test(c));
+    const n = list.length;
+    let html = '<div class="alert bad">' + SS.icon("alert") + "<div><h4>" + esc(T(n === 1 ? "Found in 1 data breach" : "Found in {n} data breaches").replace("{n}", n)) + "</h4><p>" +
+      esc(T("Your email appeared in these leaks. Change the password on these sites and anywhere you used the same one, and turn on two factor authentication.")) + "</p>" +
+      (hot.length ? '<p class="em-hot"><b>' + esc(T("Leaked data includes:")) + '</b> <span translate="no">' + hot.map(esc).join(", ") + "</span></p>" : "") +
+      '<div class="tool-actions" style="margin-top:10px"><a class="btn btn-primary btn-sm" href="help.html#password">' + SS.icon("listCheck") + esc(T("What to do now")) + "</a>" + hibpButton(e) + "</div></div></div>";
+    if (matched.length) html += '<div class="breach-grid">' + matched.map(window.Breaches.card).join("") + "</div>";
+    if (other.length) html += '<p class="muted em-other">' + esc(T("Also found in:")) + ' <span translate="no">' + other.map(esc).join(", ") + "</span></p>";
+    box.innerHTML = html;
+    bindHibp(e);
   }
 
   function build() {
@@ -116,6 +177,7 @@
         '<div class="alert good" style="grid-column:1/-1">' + SS.icon("checkCircle") + "<div><h4>No breach found for \"" + esc(q) + "\"</h4><p>It is not in Have I Been Pwned's list. That is good news, but not a guarantee: some breaches are never made public.</p></div></div>";
     }).catch(() => {});
   }
+  window.Breaches = { load, card };
   function latest() {
     load().then((list) => {
       const top = list.slice().sort((a, b) => Date.parse(b.AddedDate) - Date.parse(a.AddedDate)).slice(0, 6);

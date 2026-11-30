@@ -1742,3 +1742,21 @@ Image saved and message copied. Paste it with the image. ||| Immagine salvata e 
 Image saved ||| Immagine salvata
 1 tracking item removed ||| 1 elemento di tracciamento rimosso
 1 redirect unwrapped ||| 1 reindirizzamento svelato
+Data breaches happen when a company gets hacked and its customer list leaks. Enter your email to see which known breaches it appears in, and exactly what leaked. ||| Le violazioni di dati avvengono quando un'azienda viene hackerata e la lista dei clienti finisce online. Inserisci la tua email per vedere in quali violazioni note compare e cosa è trapelato esattamente.
+We never see or store your email. It is checked securely by XposedOrNot, a free breach database. ||| Non vediamo e non salviamo mai la tua email. Viene controllata in modo sicuro da XposedOrNot, un database gratuito di violazioni.
+Double check on Have I Been Pwned ||| Ricontrolla su Have I Been Pwned
+Enter a valid email address ||| Inserisci un indirizzo email valido
+Searching known data breaches… ||| Ricerca nelle violazioni di dati note…
+Too many checks from your connection right now. Wait a few minutes and try again, or use Have I Been Pwned. ||| Troppi controlli dalla tua connessione in questo momento. Aspetta qualche minuto e riprova, oppure usa Have I Been Pwned.
+The breach database could not be reached from your browser. An ad blocker or network filter may be blocking it. You can still check on Have I Been Pwned. ||| Non è stato possibile raggiungere il database delle violazioni dal tuo browser. Forse un ad blocker o un filtro di rete lo blocca. Puoi comunque controllare su Have I Been Pwned.
+Could not check right now ||| Impossibile controllare adesso
+Good news: no known breaches found ||| Buone notizie: nessuna violazione nota trovata
+This email is not in the breaches this database knows about. That is not a guarantee, because some breaches are never made public. Keep using unique passwords. ||| Questa email non compare nelle violazioni conosciute da questo database. Non è una garanzia, perché alcune violazioni non vengono mai rese pubbliche. Continua a usare password diverse per ogni sito.
+Found in 1 data breach ||| Trovata in 1 violazione di dati
+Found in {n} data breaches ||| Trovata in {n} violazioni di dati
+Your email appeared in these leaks. Change the password on these sites and anywhere you used the same one, and turn on two factor authentication. ||| La tua email è comparsa in queste fughe di dati. Cambia la password su questi siti e ovunque tu abbia usato la stessa, e attiva l'autenticazione a due fattori.
+Leaked data includes: ||| Dati trapelati:
+What to do now ||| Cosa fare adesso
+Also found in: ||| Trovata anche in:
+Email breach check ||| Controllo violazioni email
+: when you press Check, your email address is sent securely (HTTPS) to api.xposedornot.com, a free breach database, so it can tell you which breaches it appears in. ExposedYet never receives or stores it. If you choose "Double check on Have I Been Pwned", the email is only copied to your clipboard. ||| : quando premi Controlla, il tuo indirizzo email viene inviato in modo sicuro (HTTPS) ad api.xposedornot.com, un database gratuito di violazioni, per sapere in quali violazioni compare. ExposedYet non lo riceve e non lo salva mai. Se scegli "Ricontrolla su Have I Been Pwned", l'email viene solo copiata negli appunti.
