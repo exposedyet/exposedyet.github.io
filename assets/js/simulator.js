@@ -169,6 +169,7 @@
   }
 
   async function start(id) {
+    SS.event("tool-simulator-play", true);
     sc = SCENARIOS.find((s) => s.id === id);
     step = 0;
     $("sim-play").hidden = false;
@@ -227,11 +228,11 @@
       '<button type="button" class="btn btn-ghost" id="sim-share">' + SS.icon("users") + esc(T("Share my score")) + "</button>" +
       (won ? "" : '<a class="btn btn-ghost" href="help.html">' + SS.icon("alert") + esc(T("Real life? Get help now")) + "</a>") + "</div></div>";
     $("sim-again").addEventListener("click", () => { $("sim-play").hidden = true; $("sim-result").hidden = true; pickList(); $("sim-pick").scrollIntoView({ behavior: "smooth", block: "center" }); });
-    $("sim-share").addEventListener("click", () => SS.shareCard({
+    $("sim-share").addEventListener("click", () => { SS.event("simulator-share"); SS.shareCard({
       kicker: T("Scam chat simulator"), big: score, small: T("out of 100"), frac: score / 100,
       color: won ? (step === 0 ? "#34d399" : "#fbbf24") : "#f87171", title: L(sc.title).replace(/"/g, ""), sub: title, file: "exposedyet-simulator",
       text: T("I played the scam chat simulator on ExposedYet. Would you fall for it?"), url: location.origin + location.pathname,
-    }));
+    }); });
     pickList();
     setTimeout(() => $("sim-result").scrollIntoView({ behavior: "smooth", block: "center" }), 200);
   }

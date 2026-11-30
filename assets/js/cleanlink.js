@@ -94,6 +94,7 @@
   }
 
   function render(r) {
+    SS.event("tool-clean-link", true);
     const box = $("cl-result");
     box.hidden = false;
     if (!r) { box.innerHTML = '<div class="alert warn">' + SS.icon("alert") + "<div><h4>" + esc(T("That does not look like a web link")) + "</h4><p>" + esc(T("Paste a full link starting with http:// or https://")) + "</p></div></div>"; return; }

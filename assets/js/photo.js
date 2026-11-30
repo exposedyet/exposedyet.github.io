@@ -106,6 +106,7 @@
   }
 
   async function analyse(file, name) {
+    SS.event("tool-photo-check", true);
     const box = $("ph-result");
     box.hidden = false;
     if (current && current.url) URL.revokeObjectURL(current.url);

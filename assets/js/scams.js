@@ -43,7 +43,7 @@
       if (spot) reveal(spot.dataset.i); else game.querySelectorAll(".spot").forEach((b) => reveal(b.dataset.i));
       const total = +game.dataset.total, found = game.querySelectorAll(".spot.found").length;
       game.querySelector(".spot-count").textContent = T("{n} of {t} red flags found").replace("{n}", found).replace("{t}", total);
-      if (found === total && !game.dataset.done) { game.dataset.done = "1"; game.classList.add("done"); if (spot) SS.toast(T("Well spotted! You found every red flag.")); }
+      if (found === total && !game.dataset.done) { game.dataset.done = "1"; SS.event("scam-spot-complete"); game.classList.add("done"); if (spot) SS.toast(T("Well spotted! You found every red flag.")); }
     });
   }
   async function shareAlert(date, title) {

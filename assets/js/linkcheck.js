@@ -424,6 +424,7 @@
 
   let runId = 0;
   async function run(raw) {
+    SS.event("tool-link-check", true);
     const myRun = ++runId;
     const out = $("lc-result");
     const a = analyse(raw);

@@ -150,6 +150,7 @@
   function runMessage() {
     const text = $("msg-input").value.trim();
     if (!text) { $("msg-input").focus(); return; }
+    SS.event("tool-message-check", true);
     const res = analyseMessage(text.slice(0, 20000));
     $("msg-result").hidden = false;
     const v = gaugeSet("m-val", "m-num", res.score);
@@ -242,6 +243,7 @@
     } catch (e) { qrStatus("Could not read that image. Try a different photo or screenshot."); }
   }
   function handleQR(data) {
+    SS.event("tool-qr-scan", true);
     qrStatus(SS.icon("checkCircle").replace("<svg", '<svg style="width:15px;height:15px;display:inline;vertical-align:-2px;margin-right:6px;color:var(--green)"') + "QR code found. Nothing has been opened.");
     const box = $("qr-result");
     const d = data.trim();
@@ -380,6 +382,7 @@
   async function runHeaders() {
     const raw = $("eh-input").value;
     if (!raw.trim()) { $("eh-input").focus(); return; }
+    SS.event("tool-email-headers", true);
     const out = $("eh-result");
     out.hidden = false;
     out.innerHTML = '<div class="card"><p class="muted">' + SS.icon("refresh", "spin").replace("<svg", '<svg style="width:15px;height:15px;display:inline;vertical-align:-2px;margin-right:6px"') + "Analysing…</p></div>";

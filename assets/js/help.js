@@ -114,7 +114,7 @@
       const on = () => state.sel.includes(k);
       b.setAttribute("aria-pressed", on() ? "true" : "false");
       b.addEventListener("click", () => {
-        if (on()) state.sel = state.sel.filter((x) => x !== k); else state.sel.push(k);
+        if (on()) state.sel = state.sel.filter((x) => x !== k); else { state.sel.push(k); SS.event("tool-help-wizard", true); }
         b.setAttribute("aria-pressed", on() ? "true" : "false");
         save(); render();
         if (state.sel.length === 1 && on() && window.innerWidth < 900) document.getElementById("plan-card").scrollIntoView({ behavior: "smooth", block: "start" });
@@ -147,6 +147,6 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     initChips(); initReport(); render();
-    document.getElementById("plan-print").addEventListener("click", () => window.print());
+    document.getElementById("plan-print").addEventListener("click", () => { SS.event("help-plan-print"); window.print(); });
   });
 })();

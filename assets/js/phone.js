@@ -139,6 +139,7 @@
   }
 
   function render(raw) {
+    SS.event("tool-phone-check", true);
     const box = $("pn-result");
     const home = $("pn-home").value;
     const p = parse(raw, home);

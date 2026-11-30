@@ -394,7 +394,7 @@
     try { await navigator.clipboard.writeText(o.text + " " + o.url); toast(tr("Image saved and message copied. Paste it with the image.")); } catch (e) { toast(tr("Image saved")); }
   }
 
-  window.SS = { icon, hydrateIcons, toast, copyText, esc, fetchTimeout, store, countUp, SITE, tr, lang: LANG, locale: LOCALE, root: ROOT, shareCard };
+  window.SS = { icon, hydrateIcons, toast, copyText, esc, fetchTimeout, store, countUp, SITE, tr, lang: LANG, locale: LOCALE, root: ROOT, shareCard, event: countEvent };
 
   // ---------- Feedback button ----------
   function renderFeedback() {
@@ -436,6 +436,23 @@
       img.src = SITE.goatcounter + "?" + q.toString();
     } catch (e) {}
   }
+
+  // ---------- Cookie-free event counter (which tools and buttons people use) ----------
+  const EV_SENT = {};
+  function countEvent(name, once) {
+    try {
+      if (!name || !SITE.goatcounter || location.protocol !== "https:") return;
+      if (navigator.globalPrivacyControl === true || navigator.doNotTrack === "1" || window.doNotTrack === "1") return;
+      if (navigator.webdriver) return;
+      if (once) { if (EV_SENT[name]) return; EV_SENT[name] = 1; }
+      const q = new URLSearchParams({ p: name, t: "event: " + name, e: "true", rnd: Math.random().toString(36).slice(2) });
+      const img = new Image();
+      img.referrerPolicy = "no-referrer-when-downgrade";
+      img.src = SITE.goatcounter + "?" + q.toString();
+    } catch (e) {}
+  }
+  // Any element with data-ev="name" sends an event when clicked
+  document.addEventListener("click", (e) => { const el = e.target.closest("[data-ev]"); if (el) countEvent(el.getAttribute("data-ev")); }, true);
 
   document.addEventListener("click", (e) => { const a = e.target.closest("[data-lang]"); if (a) store("ey-lang-dismissed", 1); });
 

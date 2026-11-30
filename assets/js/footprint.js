@@ -8,7 +8,7 @@
   // Email breach check: XposedOrNot free API (no key), details enriched from Have I Been Pwned's public breach list
   const T = (s) => SS.tr(s);
   function hibpButton(e) {
-    return '<button type="button" class="btn btn-hibp" id="em-hibp">' + SS.icon("shieldCheck") + "<span>" + esc(T("Double check on Have I Been Pwned")) + "<small>" + esc(T("The largest breach database. Your email is copied, just paste it.")) + "</small></span>" + SS.icon("external") + "</button>";
+    return '<button type="button" class="btn btn-hibp" data-ev="email-hibp-doublecheck" id="em-hibp">' + SS.icon("shieldCheck") + "<span>" + esc(T("Double check on Have I Been Pwned")) + "<small>" + esc(T("The largest breach database. Your email is copied, just paste it.")) + "</small></span>" + SS.icon("external") + "</button>";
   }
   function bindHibp(e) {
     const b = $("em-hibp");

@@ -118,6 +118,7 @@
     return { pw: pin, bits: n * Math.log2(10), pin: true };
   }
   function generate() {
+    SS.event("tool-password-generate", true);
     const r = mode === "random" ? genRandom() : mode === "phrase" ? genPhrase() : genPin();
     current = r.pw;
     $("gen-pw").innerHTML = colorize(r.pw);

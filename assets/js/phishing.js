@@ -63,6 +63,7 @@
     const box = $("quiz-card");
     const prog = '<div class="quiz-progress">' + deck.map((_, k) => '<i class="' + (k < answers.length ? (answers[k] ? "done-ok" : "done-bad") : k === i ? "cur" : "") + '"></i>').join("") + "</div>";
     if (i >= deck.length) {
+      SS.event("quiz-complete", true);
       const score = answers.filter(Boolean).length;
       const pct = score / deck.length;
       const color = pct >= 0.9 ? "var(--green)" : pct >= 0.6 ? "var(--amber)" : "var(--red)";
@@ -71,6 +72,7 @@
         '<div class="hero-cta" style="justify-content:center"><button class="btn btn-primary" id="q-again">' + SS.icon("refresh") + 'Try again</button><button class="btn btn-ghost" id="q-share">' + SS.icon("users") + "Share with family</button></div></div>";
       $("q-again").onclick = () => { i = 0; answers = []; newDeck(); render(); };
       $("q-share").onclick = async () => {
+        SS.event("quiz-share");
         const col = pct >= 0.9 ? "#34d399" : pct >= 0.6 ? "#fbbf24" : "#f87171";
         await SS.shareCard({ kicker: SS.tr("Scam or legit quiz"), big: score + "/" + deck.length, small: SS.tr("scams spotted"), frac: pct, color: col, title: SS.tr(title),
           sub: SS.tr("Can you spot a scam better than me? Take the free quiz."), file: "exposedyet-quiz-score",

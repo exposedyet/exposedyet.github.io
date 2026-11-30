@@ -77,7 +77,7 @@
     $("rm-list").innerHTML = list.map(([id, name, what, url, how]) =>
       '<div class="rm-item' + (done[id] ? " done" : "") + '"><label class="rm-check"><input type="checkbox" data-id="' + id + '"' + (done[id] ? " checked" : "") + '><span class="sr-only">' + esc(T("Done")) + "</span></label>" +
       '<div class="rm-body"><h4 translate="no">' + esc(name) + "</h4><p>" + esc(T(what)) + '</p><p class="rm-how">' + SS.icon("listCheck") + "<span>" + esc(T(how)) + "</span></p></div>" +
-      '<a class="btn btn-ghost btn-sm rm-go" href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(T("Open")) + SS.icon("external") + "</a></div>").join("");
+      '<a class="btn btn-ghost btn-sm rm-go" data-ev="removal-optout-open" href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(T("Open")) + SS.icon("external") + "</a></div>").join("");
     $("rm-list").querySelectorAll("input[type=checkbox]").forEach((c) => c.addEventListener("change", () => {
       if (c.checked) done[c.dataset.id] = 1; else delete done[c.dataset.id];
       save(); render();
@@ -120,7 +120,7 @@
     tabs.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => { cur = b.dataset.t; render(); }));
     ["rm-name", "rm-email", "rm-extra"].forEach((id) => $(id).addEventListener("input", letter));
     $("rm-law").addEventListener("change", () => { $("rm-law").dataset.touched = "1"; letter(); });
-    $("rm-copy").addEventListener("click", () => SS.copyText($("rm-subject").textContent + "\n\n" + $("rm-letter").textContent));
+    $("rm-copy").addEventListener("click", () => { SS.event("removal-letter-copy"); SS.copyText($("rm-subject").textContent + "\n\n" + $("rm-letter").textContent); });
     $("rm-reset").addEventListener("click", () => { LISTS[cur].forEach((x) => delete done[x[0]]); save(); render(); });
     const h = location.hash.replace("#", "");
     cur = LISTS[h] ? h : defaultTab();

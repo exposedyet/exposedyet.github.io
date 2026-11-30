@@ -242,6 +242,7 @@
     const share = $("x-share");
     share.disabled = false;
     share.onclick = async () => {
+      SS.event("exposure-share");
       const verdictEn = total >= 70 ? "highly exposed" : total >= 40 ? "partly exposed" : "well protected";
       const verdict = total >= 70 ? "Highly exposed" : total >= 40 ? "Partly exposed" : "Well protected";
       const col = total >= 70 ? "#f87171" : total >= 40 ? "#fbbf24" : "#34d399";
@@ -275,6 +276,7 @@
   }
 
   async function run() {
+    SS.event("tool-exposure-scan", true);
     demoUi();
     deviceInfo();
     const gpu = gpuName();
