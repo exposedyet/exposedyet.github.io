@@ -36,8 +36,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/vendor/leaflet/leaflet.css">
-  <script src="../assets/js/theme.js?v=19"></script>
-  <link rel="stylesheet" href="../assets/css/style.css?v=19">
+  <script src="../assets/js/theme.js?v=20"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=20">
 </head>
 <body>
   <header id="site-header"></header>
@@ -90,6 +90,11 @@
               <div class="scan-beam" id="beam"></div>
               <div id="map" aria-label="Mappa della tua posizione approssimativa"></div>
               <div class="map-note">La posizione è stimata dal tuo indirizzo IP. Spesso è precisa a livello di città, a volte sbaglia di molto. Con una VPN vedrai la posizione del server VPN.</div>
+              <div class="geo-row">
+                <button type="button" class="btn btn-ghost btn-sm" id="geo-btn"><i data-icon="pin"></i>Guarda cosa succede se clicchi Consenti</button>
+                <span class="geo-hint">Facoltativo. Il browser ti chiede prima il permesso. Non ci viene inviato nulla.</span>
+              </div>
+              <div class="geo-result" id="geo-result" hidden aria-live="polite"></div>
             </div>
           </div>
           <div class="device-grid">
@@ -134,6 +139,16 @@
               <p class="muted" style="font-size:13px;margin:0">Creato solo dai dettagli del tuo dispositivo, senza cookie. Apri questa pagina in una finestra privata o in incognito: di solito l'ID resta lo stesso. Ecco come i tracker possono riconoscerti anche dopo che hai cancellato i cookie.</p>
             </div>
           </div>
+        </div>
+
+        <!-- SECURITY HEALTH -->
+        <div class="card health" id="health">
+          <div class="health-head">
+            <h3><i data-icon="shieldCheck"></i>La tua salute digitale</h3>
+            <span class="health-chip" id="health-chip">Controllo in corso…</span>
+          </div>
+          <p class="muted" style="font-size:14px;margin:0">Il tuo browser e il tuo sistema ricevono ancora gli aggiornamenti di sicurezza? Il software non aggiornato è uno dei modi più facili per gli attaccanti di entrare.</p>
+          <div class="findings" id="health-list"></div>
         </div>
       </div>
     </section>
@@ -255,12 +270,12 @@
   </main>
 
   <footer id="site-footer"></footer>
-  <script src="../assets/js/i18n-it.js?v=19"></script>
-  <script src="../assets/js/common.js?v=19"></script>
+  <script src="../assets/js/i18n-it.js?v=20"></script>
+  <script src="../assets/js/common.js?v=20"></script>
   <script src="../assets/vendor/leaflet/leaflet.js"></script>
-  <script src="../assets/js/home.js?v=19"></script>
-  <script src="../assets/js/scam-alerts.js?v=19" defer></script>
-  <script src="../assets/js/guides-list.js?v=19" defer></script>
-  <script src="../assets/js/scams.js?v=19" defer></script>
+  <script src="../assets/js/home.js?v=20"></script>
+  <script src="../assets/js/scam-alerts.js?v=20" defer></script>
+  <script src="../assets/js/guides-list.js?v=20" defer></script>
+  <script src="../assets/js/scams.js?v=20" defer></script>
 </body>
 </html>

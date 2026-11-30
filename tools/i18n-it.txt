@@ -2115,3 +2115,116 @@ Firefox and Safari do not share this. Chrome and Edge do. ||| Firefox e Safari n
 Websites can count your cameras and microphones ||| I siti possono contare fotocamere e microfoni
 Before asking any permission, a site can see you have {c} camera(s) and {m} microphone(s). It cannot see or hear anything, but the count helps identify your device. ||| Prima di chiedere qualsiasi permesso, un sito può vedere che hai {c} fotocamere e {m} microfoni. Non può vedere né sentire nulla, ma il numero aiuta a identificare il dispositivo.
 This is hard to avoid. Privacy browsers report fewer devices. ||| È difficile da evitare. I browser attenti alla privacy mostrano meno dispositivi.
+See what happens if you click Allow ||| Guarda cosa succede se clicchi Consenti
+Optional. Your browser asks first. Nothing is sent to us. ||| Facoltativo. Il browser ti chiede prima il permesso. Non ci viene inviato nulla.
+Your security health ||| La tua salute digitale
+Checking… ||| Controllo in corso…
+Is your browser and system still getting security fixes? Out of date software is one of the easiest ways for attackers to get in. ||| Il tuo browser e il tuo sistema ricevono ancora gli aggiornamenti di sicurezza? Il software non aggiornato è uno dei modi più facili per gli attaccanti di entrare.
+Browser update check ||| Controllo aggiornamenti del browser
+: to tell you if your browser is out of date, your browser asks Google (versionhistory.googleapis.com) or Mozilla (product-details.mozilla.org) for the latest version number. Nothing about you is included. ||| : per dirti se il browser non è aggiornato, il tuo browser chiede a Google (versionhistory.googleapis.com) o a Mozilla (product-details.mozilla.org) il numero dell'ultima versione. Non viene incluso nulla su di te.
+Precise location demo ||| Dimostrazione della posizione precisa
+: only if you press the button on the home page and click Allow, your browser shares your position with the page. It is shown on the map and never sent to us. ||| : solo se premi il pulsante nella home page e clicchi Consenti, il browser condivide la tua posizione con la pagina. Viene mostrata sulla mappa e non ci viene mai inviata.
+1 thing to fix ||| 1 cosa da sistemare
+{n} things to fix ||| {n} cose da sistemare
+Looks good ||| Tutto a posto
+How: ||| Come:
+Window type ||| Tipo di finestra
+Likely a private window ||| Probabilmente una finestra in incognito
+Normal window ||| Finestra normale
+Extensions we can see ||| Estensioni che possiamo vedere
+None we can see ||| Nessuna visibile
+a crypto wallet ||| un portafoglio di criptovalute
+Websites can see you have a crypto wallet ||| I siti possono vedere che hai un portafoglio di criptovalute
+Any site can detect {w} in your browser. Scam sites look for wallets to target you with fake giveaways and "wallet drainer" pages that empty your account. ||| Qualsiasi sito può rilevare {w} nel tuo browser. I siti truffa cercano i portafogli per colpirti con finti regali e pagine "wallet drainer" che svuotano il conto.
+Never approve a transaction or signature you did not expect, and keep crypto in a separate browser profile you only use for that. ||| Non approvare mai transazioni o firme che non ti aspettavi, e tieni le criptovalute in un profilo del browser separato, usato solo per quello.
+Some of your extensions are visible ||| Alcune delle tue estensioni sono visibili
+Websites can tell you use {e}, because these extensions change the page. Each one makes your browser more recognisable. ||| I siti possono capire che usi {e}, perché queste estensioni modificano la pagina. Ognuna rende il tuo browser più riconoscibile.
+Keep only the extensions you really use, and remove ones you have forgotten about. ||| Tieni solo le estensioni che usi davvero e rimuovi quelle che hai dimenticato.
+A private window does not hide you from websites ||| Una finestra in incognito non ti nasconde dai siti
+Private mode only stops your history and cookies being saved on this device. Websites still see your IP address, your location and everything on this page, and your fingerprint ID below usually stays the same. ||| La modalità in incognito evita solo che cronologia e cookie vengano salvati su questo dispositivo. I siti vedono comunque il tuo indirizzo IP, la tua posizione e tutto ciò che c'è in questa pagina, e il tuo ID impronta qui sotto di solito resta lo stesso.
+To hide your IP address use a VPN. To reduce fingerprinting use Brave, Firefox or Safari. ||| Per nascondere l'indirizzo IP usa una VPN. Per ridurre l'impronta digitale usa Brave, Firefox o Safari.
+Your browser does not support location. ||| Il tuo browser non supporta la posizione.
+Waiting for your answer in the browser prompt… ||| In attesa della tua risposta nella richiesta del browser…
+With one click on Allow, this page knows where you are to within {m} metres. ||| Con un clic su Consenti, questa pagina sa dove ti trovi con una precisione di {m} metri.
+Your IP address alone only placed you about {d} km away. ||| Il solo indirizzo IP ti collocava a circa {d} km di distanza.
+It stays on this page and is never sent to us. Only allow location for apps that truly need it, like maps or deliveries. ||| Resta su questa pagina e non ci viene mai inviata. Consenti la posizione solo alle app che ne hanno davvero bisogno, come mappe o consegne.
+You clicked Block. Good choice: a website only gets your exact location if you allow it, so say no unless it really needs it. ||| Hai cliccato Blocca. Ottima scelta: un sito ottiene la tua posizione esatta solo se lo consenti, quindi di' di no a meno che non ne abbia davvero bisogno.
+Your browser could not find your location right now. ||| Il tuo browser non è riuscito a trovare la tua posizione in questo momento.
+Safari updates with your system ||| Safari si aggiorna insieme al sistema
+Safari gets its security fixes through system updates, so keeping your system updated (see below) also keeps Safari safe. ||| Safari riceve le correzioni di sicurezza con gli aggiornamenti di sistema, quindi tenere aggiornato il sistema (vedi sotto) protegge anche Safari.
+Keep Samsung Internet updated ||| Tieni aggiornato Samsung Internet
+Update it from the Galaxy Store or Google Play when updates are offered. ||| Aggiornalo dal Galaxy Store o da Google Play quando ci sono aggiornamenti.
+Update it from Google Play or the App Store. ||| Aggiornalo da Google Play o dall'App Store.
+Check for updates in your browser's menu, then restart it. ||| Cerca gli aggiornamenti nel menu del browser, poi riavvialo.
+Open the menu (three dots), then Help, About Google Chrome. It updates by itself; click Relaunch when it is done. ||| Apri il menu (tre puntini), poi Guida, Informazioni su Google Chrome. Si aggiorna da solo; al termine clicca Riavvia.
+Open the menu (three dots), then Help and feedback, About Microsoft Edge. Restart it when asked. ||| Apri il menu (tre puntini), poi Guida e feedback, Informazioni su Microsoft Edge. Riavvialo quando richiesto.
+Open the menu (three lines), then Help, About Firefox. Restart it when asked. ||| Apri il menu (tre linee), poi Aiuto, Informazioni su Firefox. Riavvialo quando richiesto.
+Open the menu, then Update & Recovery, and check for updates. ||| Apri il menu, poi Aggiornamento e ripristino, e cerca gli aggiornamenti.
+Open the menu, then Help, About Brave. Restart it when asked. ||| Apri il menu, poi Guida, Informazioni su Brave. Riavvialo quando richiesto.
+Your browser is up to date ||| Il tuo browser è aggiornato
+{b} {v} is an extended support version that still gets security fixes. ||| {b} {v} è una versione a supporto esteso che riceve ancora le correzioni di sicurezza.
+{b} {v} is the latest version. ||| {b} {v} è l'ultima versione.
+Your browser is nearly up to date ||| Il tuo browser è quasi aggiornato
+You have {b} {v} and the latest is {l}. Updates roll out over a few days: restart your browser to finish updating. ||| Hai {b} {v} e l'ultima è la {l}. Gli aggiornamenti arrivano nell'arco di qualche giorno: riavvia il browser per completare l'aggiornamento.
+Your browser is out of date ||| Il tuo browser non è aggiornato
+You have {b} {v} but the latest is {l}. Old versions have known security holes that scam websites use to attack you. ||| Hai {b} {v} ma l'ultima è la {l}. Le vecchie versioni hanno falle di sicurezza note che i siti truffa usano per attaccarti.
+Your browser looks out of date ||| Il tuo browser sembra non aggiornato
+{b} {v} looks several months old. Old versions have known security holes that scam websites use to attack you. ||| {b} {v} sembra vecchio di diversi mesi. Le vecchie versioni hanno falle di sicurezza note che i siti truffa usano per attaccarti.
+No sign your browser is out of date ||| Nessun segno che il browser non sia aggiornato
+{b} {v}. Browsers update by themselves, but only finish after a restart, so close and reopen yours now and then. ||| {b} {v}. I browser si aggiornano da soli, ma completano l'aggiornamento solo dopo il riavvio, quindi chiudi e riapri il tuo ogni tanto.
+Your version of Windows is no longer supported ||| La tua versione di Windows non è più supportata
+Windows 7 and 8 stopped getting security updates years ago. Websites and files can use known security holes on your computer. ||| Windows 7 e 8 non ricevono aggiornamenti di sicurezza da anni. Siti e file possono sfruttare falle note sul tuo computer.
+Move to a supported system as soon as you can, or put ChromeOS Flex or Linux on older hardware. ||| Passa a un sistema supportato appena puoi, oppure installa ChromeOS Flex o Linux sui computer più vecchi.
+Windows 11 gets security updates ||| Windows 11 riceve gli aggiornamenti di sicurezza
+Microsoft still fixes security holes in your version of Windows. ||| Microsoft corregge ancora le falle di sicurezza nella tua versione di Windows.
+Keep Windows Update turned on and restart when it asks. ||| Tieni attivo Windows Update e riavvia quando te lo chiede.
+Windows 10 no longer gets security updates ||| Windows 10 non riceve più aggiornamenti di sicurezza
+Microsoft ended support for Windows 10 in October 2025. Unless your workplace pays for extended updates, new security holes are not fixed, so your computer gets less safe every month. ||| Microsoft ha terminato il supporto a Windows 10 a ottobre 2025. A meno che la tua azienda paghi gli aggiornamenti estesi, le nuove falle di sicurezza non vengono corrette, quindi il computer diventa meno sicuro ogni mese.
+Upgrade to Windows 11 for free if your computer supports it: Settings, Windows Update. If it does not, consider a newer computer, or ChromeOS Flex or Linux on the old one. ||| Passa gratis a Windows 11 se il computer lo supporta: Impostazioni, Windows Update. Se non lo supporta, valuta un computer più nuovo, oppure ChromeOS Flex o Linux su quello vecchio.
+Are you on Windows 10 or 11? ||| Usi Windows 10 o 11?
+Your browser hides which version of Windows you use. If it is Windows 10, it stopped getting security updates in October 2025. ||| Il tuo browser nasconde quale versione di Windows usi. Se è Windows 10, non riceve più aggiornamenti di sicurezza da ottobre 2025.
+To check: press the Windows key, type winver and press Enter. ||| Per controllare: premi il tasto Windows, scrivi winver e premi Invio.
+Your iPhone or iPad system is recent ||| Il sistema del tuo iPhone o iPad è recente
+Apple still sends security fixes for your version. ||| Apple invia ancora correzioni di sicurezza per la tua versione.
+Settings, General, Software Update. Turn on Automatic Updates. ||| Impostazioni, Generali, Aggiornamento software. Attiva gli aggiornamenti automatici.
+Your iPhone or iPad system is getting old ||| Il sistema del tuo iPhone o iPad sta invecchiando
+iOS 17 now gets fewer security fixes than newer versions. ||| iOS 17 ora riceve meno correzioni di sicurezza delle versioni più recenti.
+Settings, General, Software Update. If no update is offered, your device may be too old for newer versions. ||| Impostazioni, Generali, Aggiornamento software. Se non c'è nessun aggiornamento, il dispositivo potrebbe essere troppo vecchio per le versioni nuove.
+Your iPhone or iPad no longer gets security updates ||| Il tuo iPhone o iPad non riceve più aggiornamenti di sicurezza
+iOS {v} is no longer updated by Apple, so known security holes stay open. ||| iOS {v} non viene più aggiornato da Apple, quindi le falle di sicurezza note restano aperte.
+Settings, General, Software Update. If nothing newer is offered, it may be time for a newer device. ||| Impostazioni, Generali, Aggiornamento software. Se non c'è nulla di più recente, forse è il momento di un dispositivo più nuovo.
+Check your Android version ||| Controlla la tua versione di Android
+Your browser hides your Android version. Phones that no longer get updates are an easy target. ||| Il tuo browser nasconde la versione di Android. I telefoni che non ricevono più aggiornamenti sono un bersaglio facile.
+Settings, About phone, Android version. Then Settings, System, Software update. ||| Impostazioni, Informazioni sul telefono, Versione Android. Poi Impostazioni, Sistema, Aggiornamento software.
+Your Android version is recent ||| La tua versione di Android è recente
+Android {v} still gets security fixes. ||| Android {v} riceve ancora correzioni di sicurezza.
+Settings, System, Software update. Install updates when your phone offers them. ||| Impostazioni, Sistema, Aggiornamento software. Installa gli aggiornamenti quando il telefono li propone.
+Your Android version is getting old ||| La tua versione di Android sta invecchiando
+Android {v} gets fewer security fixes, and many phone makers have stopped updating it. ||| Android {v} riceve meno correzioni di sicurezza, e molti produttori hanno smesso di aggiornarlo.
+Settings, System, Software update. If nothing is offered, your phone may no longer be supported. ||| Impostazioni, Sistema, Aggiornamento software. Se non c'è nulla, il telefono potrebbe non essere più supportato.
+Your Android version no longer gets security updates ||| La tua versione di Android non riceve più aggiornamenti di sicurezza
+Android {v} is no longer updated, so known security holes stay open. ||| Android {v} non viene più aggiornato, quindi le falle di sicurezza note restano aperte.
+Check Settings, System, Software update. If nothing newer is offered, consider a newer phone. ||| Controlla Impostazioni, Sistema, Aggiornamento software. Se non c'è nulla di più recente, valuta un telefono più nuovo.
+Your macOS version is recent ||| La tua versione di macOS è recente
+System Settings, General, Software Update. ||| Impostazioni di Sistema, Generali, Aggiornamento software.
+Your macOS version is getting old ||| La tua versione di macOS sta invecchiando
+Apple fully supports only the latest versions and gives older ones fewer security fixes. ||| Apple supporta completamente solo le versioni più recenti e dà meno correzioni di sicurezza a quelle vecchie.
+System Settings, General, Software Update. Install the newest version your Mac supports. ||| Impostazioni di Sistema, Generali, Aggiornamento software. Installa la versione più recente supportata dal tuo Mac.
+Your macOS version no longer gets security updates ||| La tua versione di macOS non riceve più aggiornamenti di sicurezza
+Apple no longer fixes security holes in your version of macOS. ||| Apple non corregge più le falle di sicurezza nella tua versione di macOS.
+Check your macOS version ||| Controlla la tua versione di macOS
+Your browser hides your exact macOS version. Apple fully supports only the latest versions. ||| Il tuo browser nasconde la versione esatta di macOS. Apple supporta completamente solo le versioni più recenti.
+Apple menu, About This Mac. Then System Settings, General, Software Update. ||| Menu Apple, Informazioni su questo Mac. Poi Impostazioni di Sistema, Generali, Aggiornamento software.
+ChromeOS updates itself ||| ChromeOS si aggiorna da solo
+ChromeOS installs security updates automatically. Restart your device now and then to finish them. ||| ChromeOS installa gli aggiornamenti di sicurezza automaticamente. Riavvia il dispositivo ogni tanto per completarli.
+Keep your Linux system updated ||| Tieni aggiornato il tuo sistema Linux
+Install your distribution's security updates regularly. ||| Installa regolarmente gli aggiornamenti di sicurezza della tua distribuzione.
+This browser cannot use passkeys ||| Questo browser non può usare le passkey
+Passkeys are the safest way to sign in, but this browser does not support them. ||| Le passkey sono il modo più sicuro per accedere, ma questo browser non le supporta.
+Your device is ready for passkeys ||| Il tuo dispositivo è pronto per le passkey
+Passkeys let you sign in with your fingerprint, face or PIN instead of a password, and fake login pages cannot steal them. ||| Le passkey ti permettono di accedere con impronta, volto o PIN al posto della password, e le finte pagine di accesso non possono rubarle.
+Turn them on for your Google, Apple and Microsoft accounts and your bank, where offered. ||| Attivale per i tuoi account Google, Apple e Microsoft e per la banca, dove disponibili.
+This device has no built in passkey unlock ||| Questo dispositivo non ha uno sblocco integrato per le passkey
+Passkeys are the safest way to sign in. This device has no fingerprint, face or PIN unlock for them, but you can store passkeys on your phone or in a password manager. ||| Le passkey sono il modo più sicuro per accedere. Questo dispositivo non ha uno sblocco con impronta, volto o PIN, ma puoi salvare le passkey sul telefono o in un gestore di password.
+Password manager detected ||| Gestore di password rilevato
+{p} helps you use a different strong password for every site. That is one of the best things you can do. ||| {p} ti aiuta a usare una password forte e diversa per ogni sito. È una delle cose migliori che puoi fare.

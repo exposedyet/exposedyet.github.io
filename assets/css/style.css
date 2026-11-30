@@ -1066,3 +1066,22 @@ mark { color: inherit; border-radius: 4px; padding: 0 2px; }
 .more-note { margin: 0; padding: 0 26px; font-size: 13px; color: var(--dim); }
 #more-grid { border-top: 0; padding-top: 14px; }
 #more-grid .v { white-space: normal; overflow: visible; text-overflow: clip; overflow-wrap: anywhere; }
+
+/* ---------- Precise location demo ---------- */
+.geo-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 0 16px 14px; }
+.geo-hint { font-size: 12px; color: var(--dim); }
+.geo-result { margin: 0 16px 16px; padding: 12px 14px; border-radius: 12px; font-size: 14px; line-height: 1.5; color: var(--muted); border: 1px solid var(--line); background: rgba(var(--ink), .5); }
+.geo-result b { color: var(--text); }
+.geo-result.bad { border-color: rgba(248, 113, 113, .45); background: rgba(248, 113, 113, .08); }
+.geo-result.good { border-color: rgba(52, 211, 153, .45); background: rgba(52, 211, 153, .08); }
+.pulse-marker.exact { background: var(--red); box-shadow: 0 0 0 0 rgba(248, 113, 113, .8); }
+
+/* ---------- Security health ---------- */
+.health { margin-top: 24px; }
+.health-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 6px; }
+.health-head h3 { display: flex; align-items: center; gap: 10px; margin: 0; }
+.health-head h3 svg { color: var(--cyan); }
+.health-chip { font-size: 13px; font-weight: 700; border-radius: 99px; padding: 4px 12px; border: 1px solid var(--line-strong); color: var(--muted); }
+.health-chip.good { color: var(--green); border-color: rgba(52, 211, 153, .5); background: rgba(52, 211, 153, .1); }
+.health-chip.warn { color: var(--amber); border-color: rgba(251, 191, 36, .5); background: rgba(251, 191, 36, .1); }
+.health-chip.bad { color: var(--red); border-color: rgba(248, 113, 113, .5); background: rgba(248, 113, 113, .1); }

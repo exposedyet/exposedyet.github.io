@@ -90,10 +90,10 @@
   // ---------- Extra signals: everything else a website can read without asking ----------
   const SIG = [];
   let sigTried = 0;
-  function sig(icon, label, value, cls) {
-    sigTried++;
+  function sig(icon, label, value, cls, free) {
+    if (!free) sigTried++;
     if (value === null || value === undefined || value === "") return;
-    SIG.push({ icon: icon, label: label, value: String(value), cls: cls });
+    SIG.push({ icon: icon, label: label, value: String(value), cls: cls, free: !!free });
   }
   function mq(q) { try { return window.matchMedia(q).matches; } catch (e) { return false; } }
 
@@ -233,16 +233,60 @@
     } catch (e) { return null; }
   }
 
+  // Private window: each browser leaves a different clue (storage limits in Chrome, missing features in Firefox and Safari)
+  async function privateWindow() {
+    try {
+      const ua = navigator.userAgent;
+      if (/Firefox\//.test(ua)) {
+        if (navigator.serviceWorker === undefined) return true;
+        if (navigator.storage && navigator.storage.getDirectory) { try { await navigator.storage.getDirectory(); return false; } catch (e) { return /security/i.test(String((e && e.name) || "") + String((e && e.message) || "")); } }
+        return null;
+      }
+      if (/Safari\//.test(ua) && !/Chrome|Chromium|CriOS|FxiOS|Edg|OPR/.test(ua)) {
+        if (!navigator.storage || !navigator.storage.getDirectory) return null;
+        try { await navigator.storage.getDirectory(); return false; } catch (e) { return String((e && e.message) || e).indexOf("unknown transient reason") >= 0; }
+      }
+      if (navigator.storage && navigator.storage.estimate) {
+        const est = await navigator.storage.estimate();
+        const limit = (performance.memory && performance.memory.jsHeapSizeLimit) || 1073741824;
+        if (est && est.quota) return est.quota < limit * 2;
+      }
+      return null;
+    } catch (e) { return null; }
+  }
+  // Extensions that change the page or add something to it, so any website can notice them
+  function detectExtensions() {
+    const found = [];
+    try {
+      const d = document, b = d.body, h = d.documentElement;
+      const has = (sel) => { try { return !!d.querySelector(sel); } catch (e) { return false; } };
+      if (b.hasAttribute("data-gr-ext-installed") || b.hasAttribute("data-new-gr-c-s-check-loaded") || has("grammarly-desktop-integration")) found.push(["Grammarly", ""]);
+      if (has('meta[name="darkreader"]') || h.hasAttribute("data-darkreader-mode") || h.hasAttribute("data-darkreader-scheme")) found.push(["Dark Reader", ""]);
+      if (/\btranslated-(ltr|rtl)\b/.test(h.className)) found.push(["Google Translate", ""]);
+      const eth = window.ethereum;
+      if (eth && !eth.isBraveWallet) found.push([eth.isMetaMask ? "MetaMask" : eth.isCoinbaseWallet ? "Coinbase Wallet" : "a crypto wallet", "wallet"]);
+      if (window.phantom || (window.solana && window.solana.isPhantom)) found.push(["Phantom", "wallet"]);
+      if (has("com-1password-button, com-1password-menu, [data-com-onepassword-filled]")) found.push(["1Password", "pm"]);
+      if (has("[data-lastpass-icon-root], [data-lastpass-root]")) found.push(["LastPass", "pm"]);
+      if (has("[data-dashlane-rid], [data-dashlanecreated]")) found.push(["Dashlane", "pm"]);
+      if (window.__REACT_DEVTOOLS_GLOBAL_HOOK__) found.push(["React Developer Tools", "dev"]);
+      if (window.__REDUX_DEVTOOLS_EXTENSION__) found.push(["Redux DevTools", "dev"]);
+      if (window.__VUE_DEVTOOLS_GLOBAL_HOOK__) found.push(["Vue.js devtools", "dev"]);
+    } catch (e) {}
+    return found;
+  }
+
   let EXTRA = {};
   async function extraSignals() {
     const grid = $("more-grid");
     if (!grid) return;
-    const [hz, ua, media, batt, kb, voices, quota] = await Promise.all([
-      refreshRate(), uaHigh(), mediaCount(), batteryInfo(), keyboardLayout(), voiceList(), storageQuota(),
+    const [hz, ua, media, batt, kb, voices, quota, priv] = await Promise.all([
+      refreshRate(), uaHigh(), mediaCount(), batteryInfo(), keyboardLayout(), voiceList(), storageQuota(), privateWindow(),
     ]);
     const fonts = detectFonts();
     const hints = softwareHints(fonts);
-    EXTRA = { hz: hz, ua: ua, media: media, batt: batt, fonts: fonts, hints: hints };
+    const exts = detectExtensions();
+    EXTRA = { hz: hz, ua: ua, media: media, batt: batt, fonts: fonts, hints: hints, priv: priv, exts: exts };
 
     // battery
     sig("zap", "Battery", batt ? SS.tr(batt.charging ? "{n}% · charging" : "{n}% · on battery", { n: batt.pct }) : null, batt && batt.pct <= 25 ? "warn" : null);
@@ -283,7 +327,7 @@
     sig("hash", "Keyboard layout", kb);
     sig("message", "Installed voices", voices ? SS.tr("{n} voices · {l}", { n: voices.n, l: voices.langs.slice(0, 4).join(", ") }) : null);
     sig("fingerprint", "Installed fonts", fonts ? SS.tr("{n} of {t} known fonts", { n: fonts.found.length, t: fonts.total }) : null, fonts && fonts.found.length >= 25 ? "warn" : null);
-    if (hints) sig("search", "Software we can guess", hints.map((h) => SS.tr(h)).join(", "), "warn");
+    if (hints) sig("search", "Software we can guess", hints.map((h) => SS.tr(h)).join(", "), "warn", true);
     sig("database", "Storage this site could use", quota);
     const from = cameFrom();
     sig("external", "You arrived from", from ? from : SS.tr("Typed or bookmarked"));
@@ -293,13 +337,16 @@
     if (mq("(prefers-contrast: more)")) prefs.push(SS.tr("high contrast"));
     if (navigator.pdfViewerEnabled === false) prefs.push(SS.tr("no built in PDF viewer"));
     sig("eyeOff", "Browser settings", prefs.join(" · "));
+    sig("eyeOff", "Window type", priv === null ? null : SS.tr(priv ? "Likely a private window" : "Normal window"), priv ? "warn" : null);
+    sig("package", "Extensions we can see", exts.length ? exts.map((x) => SS.tr(x[0])).join(", ") : SS.tr("None we can see"), exts.length ? "warn" : null, !exts.length);
 
     grid.innerHTML = SIG.map((x) =>
       '<div class="kv' + (x.cls ? " " + x.cls : "") + '"><div class="k">' + SS.icon(x.icon) + SS.tr(x.label) + '</div><div class="v" translate="no">' + esc(x.value) + "</div></div>").join("");
     const cnt = $("more-count");
-    if (cnt) cnt.textContent = SS.tr("{n} of {t} answered", { n: SIG.length, t: sigTried });
+    const answered = SIG.filter((x) => !x.free).length;
+    if (cnt) cnt.textContent = SS.tr("{n} of {t} answered", { n: answered, t: sigTried });
     const bar = $("more-bar");
-    if (bar) bar.style.width = Math.round((SIG.length / sigTried) * 100) + "%";
+    if (bar) bar.style.width = Math.round((answered / sigTried) * 100) + "%";
   }
 
   // ---------- IP lookup with fallbacks ----------
@@ -327,9 +374,11 @@
   }
 
   // ---------- Map ----------
+  let MAP = null, IPLL = null;
   function showMap(lat, lon) {
     if (typeof L === "undefined" || !isFinite(lat) || !isFinite(lon)) { $("map").innerHTML = '<div style="display:grid;place-items:center;height:100%;color:var(--dim)">Map unavailable</div>'; return; }
     const map = L.map("map", { zoomControl: true, attributionControl: true, scrollWheelZoom: false }).setView([lat, lon], 4);
+    MAP = map; IPLL = [lat, lon];
     // Free OpenStreetMap tiles (no API key), darkened with a CSS filter to match the theme
     L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
       maxZoom: 19, className: "dark-tiles",
@@ -490,14 +539,204 @@
     }
   }
 
+  // ---------- Precise location demo (only when the visitor presses the button and clicks Allow) ----------
+  function distKm(a, b) {
+    const R = 6371, rad = (x) => (x * Math.PI) / 180;
+    const dLat = rad(b[0] - a[0]), dLon = rad(b[1] - a[1]);
+    const h = Math.sin(dLat / 2) ** 2 + Math.cos(rad(a[0])) * Math.cos(rad(b[0])) * Math.sin(dLon / 2) ** 2;
+    return 2 * R * Math.asin(Math.sqrt(h));
+  }
+  function geoDemo() {
+    const btn = $("geo-btn"), out = $("geo-result");
+    if (!btn || !out) return;
+    btn.addEventListener("click", () => {
+      SS.event("tool-geo-demo", true);
+      out.hidden = false;
+      out.className = "geo-result";
+      if (!navigator.geolocation) { out.textContent = SS.tr("Your browser does not support location."); return; }
+      btn.disabled = true;
+      out.textContent = SS.tr("Waiting for your answer in the browser prompt…");
+      navigator.geolocation.getCurrentPosition((pos) => {
+        btn.disabled = false;
+        const lat = pos.coords.latitude, lon = pos.coords.longitude, acc = Math.max(1, Math.round(pos.coords.accuracy || 0));
+        let html = "<b>" + esc(SS.tr("With one click on Allow, this page knows where you are to within {m} metres.", { m: acc.toLocaleString(SS.locale) })) + "</b>";
+        if (IPLL && !DEMO) {
+          const d = distKm(IPLL, [lat, lon]);
+          html += " " + esc(SS.tr("Your IP address alone only placed you about {d} km away.", { d: d < 10 ? d.toFixed(1) : String(Math.round(d)) }));
+        }
+        html += " " + esc(SS.tr("It stays on this page and is never sent to us. Only allow location for apps that truly need it, like maps or deliveries."));
+        out.className = "geo-result bad";
+        out.innerHTML = html;
+        if (MAP && typeof L !== "undefined") {
+          try {
+            L.circle([lat, lon], { radius: Math.max(acc, 15), color: "#f87171", weight: 1, fillColor: "#f87171", fillOpacity: 0.2 }).addTo(MAP);
+            L.marker([lat, lon], { icon: L.divIcon({ className: "", html: '<div class="pulse-marker exact"></div>', iconSize: [18, 18], iconAnchor: [9, 9] }) }).addTo(MAP);
+            if (IPLL) {
+              L.polyline([IPLL, [lat, lon]], { color: "#fbbf24", weight: 2, dashArray: "6 6" }).addTo(MAP);
+              MAP.fitBounds(L.latLngBounds([IPLL, [lat, lon]]).pad(0.3), { maxZoom: 13 });
+            } else MAP.setView([lat, lon], 13);
+          } catch (e) {}
+        }
+      }, (err) => {
+        btn.disabled = false;
+        out.className = "geo-result good";
+        out.textContent = err && err.code === 1
+          ? SS.tr("You clicked Block. Good choice: a website only gets your exact location if you allow it, so say no unless it really needs it.")
+          : SS.tr("Your browser could not find your location right now.");
+      }, { enableHighAccuracy: true, timeout: 15000, maximumAge: 0 });
+    });
+  }
+
+  // ---------- Security health: is your browser and system still getting security fixes? ----------
+  function engineInfo() {
+    const ua = navigator.userAgent;
+    let m;
+    if ((m = ua.match(/Firefox\/(\d+)/)) || (m = ua.match(/FxiOS\/(\d+)/))) return { kind: "firefox", v: +m[1], name: "Firefox" };
+    if (/SamsungBrowser/.test(ua)) return { kind: "samsung", name: "Samsung Internet" };
+    if ((m = ua.match(/CriOS\/(\d+)/))) return { kind: "chrome", v: +m[1], name: "Chrome" };
+    if ((m = ua.match(/Edg\/(\d+)/))) return { kind: "chrome", v: +m[1], name: "Edge" };
+    if ((m = ua.match(/Chrome\/(\d+)/))) return { kind: "chrome", v: +m[1], name: /OPR\//.test(ua) ? "Opera" : navigator.brave ? "Brave" : "Chrome" };
+    if (/Safari\//.test(ua)) return { kind: "safari", name: "Safari" };
+    return null;
+  }
+  async function latestVersion(kind) {
+    const key = "ey-latest-" + kind;
+    try { const c = JSON.parse(sessionStorage.getItem(key) || "null"); if (c && c.v) return c; } catch (e) {}
+    try {
+      let out = null;
+      if (kind === "chrome") {
+        const r = await SS.fetchTimeout("https://versionhistory.googleapis.com/v1/chrome/platforms/win/channels/stable/versions?pageSize=5", {}, 4000);
+        if (r.ok) {
+          const d = await r.json();
+          const majors = (d.versions || []).map((x) => parseInt(String(x.version), 10)).filter((n) => n > 0);
+          if (majors.length) out = { v: Math.max.apply(null, majors) };
+        }
+      } else if (kind === "firefox") {
+        const r = await SS.fetchTimeout("https://product-details.mozilla.org/1.0/firefox_versions.json", {}, 4000);
+        if (r.ok) {
+          const d = await r.json();
+          const v = parseInt(d.LATEST_FIREFOX_VERSION, 10);
+          if (v > 0) out = { v: v, esr: [parseInt(d.FIREFOX_ESR, 10), parseInt(d.FIREFOX_ESR_NEXT, 10)].filter((n) => n > 0) };
+        }
+      }
+      if (out) { try { sessionStorage.setItem(key, JSON.stringify(out)); } catch (e) {} }
+      return out;
+    } catch (e) { return null; }
+  }
+  // Deliberately low estimate (both browsers ship about every 4 weeks), used only when the live check is blocked
+  function estimatedLatest(kind) {
+    const base = kind === "firefox" ? Date.UTC(2022, 4, 3) : Date.UTC(2022, 2, 29);
+    return 100 + Math.floor((Date.now() - base) / (30 * 864e5));
+  }
+  const UPDATE_FIX = {
+    Chrome: "Open the menu (three dots), then Help, About Google Chrome. It updates by itself; click Relaunch when it is done.",
+    Edge: "Open the menu (three dots), then Help and feedback, About Microsoft Edge. Restart it when asked.",
+    Firefox: "Open the menu (three lines), then Help, About Firefox. Restart it when asked.",
+    Opera: "Open the menu, then Update & Recovery, and check for updates.",
+    Brave: "Open the menu, then Help, About Brave. Restart it when asked.",
+  };
+  async function browserHealth() {
+    const e = engineInfo();
+    if (!e) return null;
+    if (e.kind === "safari") return { s: "info", t: "Safari updates with your system", x: "Safari gets its security fixes through system updates, so keeping your system updated (see below) also keeps Safari safe." };
+    if (e.kind === "samsung") return { s: "info", t: "Keep Samsung Internet updated", x: "Update it from the Galaxy Store or Google Play when updates are offered." };
+    const mobile = /Android|iPhone|iPad|iPod/.test(navigator.userAgent);
+    const fix = mobile ? "Update it from Google Play or the App Store." : UPDATE_FIX[e.name] || "Check for updates in your browser's menu, then restart it.";
+    const vars = { b: e.name, v: e.v };
+    const live = await latestVersion(e.kind);
+    if (live) {
+      vars.l = live.v;
+      if (e.kind === "firefox" && live.esr && live.esr.indexOf(e.v) >= 0) return { s: "good", t: "Your browser is up to date", x: SS.tr("{b} {v} is an extended support version that still gets security fixes.", vars) };
+      const behind = live.v - e.v;
+      if (behind <= 0) return { s: "good", t: "Your browser is up to date", x: SS.tr("{b} {v} is the latest version.", vars) };
+      if (behind <= 2) return { s: "good", t: "Your browser is nearly up to date", x: SS.tr("You have {b} {v} and the latest is {l}. Updates roll out over a few days: restart your browser to finish updating.", vars), f: fix };
+      return { s: "bad", t: "Your browser is out of date", x: SS.tr("You have {b} {v} but the latest is {l}. Old versions have known security holes that scam websites use to attack you.", vars), f: fix };
+    }
+    if (estimatedLatest(e.kind) - e.v >= 8) return { s: "bad", t: "Your browser looks out of date", x: SS.tr("{b} {v} looks several months old. Old versions have known security holes that scam websites use to attack you.", vars), f: fix };
+    return { s: "good", t: "No sign your browser is out of date", x: SS.tr("{b} {v}. Browsers update by themselves, but only finish after a restart, so close and reopen yours now and then.", vars) };
+  }
+  function systemHealth() {
+    const ua = navigator.userAgent;
+    const plat = (navigator.userAgentData && navigator.userAgentData.platform) || "";
+    const hi = EXTRA.ua;
+    const pv = hi && hi.platformVersion ? parseFloat(hi.platformVersion) : NaN;
+    let m;
+    if (/Windows NT (5|6)\./.test(ua)) return { s: "bad", t: "Your version of Windows is no longer supported", x: "Windows 7 and 8 stopped getting security updates years ago. Websites and files can use known security holes on your computer.", f: "Move to a supported system as soon as you can, or put ChromeOS Flex or Linux on older hardware." };
+    if (/Windows/.test(ua)) {
+      if (/Windows/i.test(plat) && isFinite(pv)) {
+        if (pv >= 13) return { s: "good", t: "Windows 11 gets security updates", x: "Microsoft still fixes security holes in your version of Windows.", f: "Keep Windows Update turned on and restart when it asks." };
+        return { s: "bad", t: "Windows 10 no longer gets security updates", x: "Microsoft ended support for Windows 10 in October 2025. Unless your workplace pays for extended updates, new security holes are not fixed, so your computer gets less safe every month.", f: "Upgrade to Windows 11 for free if your computer supports it: Settings, Windows Update. If it does not, consider a newer computer, or ChromeOS Flex or Linux on the old one." };
+      }
+      return { s: "info", t: "Are you on Windows 10 or 11?", x: "Your browser hides which version of Windows you use. If it is Windows 10, it stopped getting security updates in October 2025.", f: "To check: press the Windows key, type winver and press Enter." };
+    }
+    if ((m = ua.match(/(?:iPhone|iPad|iPod).*? OS (\d+)_/))) {
+      const v = +m[1];
+      if (v >= 18) return { s: "good", t: "Your iPhone or iPad system is recent", x: "Apple still sends security fixes for your version.", f: "Settings, General, Software Update. Turn on Automatic Updates." };
+      if (v === 17) return { s: "warn", t: "Your iPhone or iPad system is getting old", x: "iOS 17 now gets fewer security fixes than newer versions.", f: "Settings, General, Software Update. If no update is offered, your device may be too old for newer versions." };
+      return { s: "bad", t: "Your iPhone or iPad no longer gets security updates", x: SS.tr("iOS {v} is no longer updated by Apple, so known security holes stay open.", { v: v }), f: "Settings, General, Software Update. If nothing newer is offered, it may be time for a newer device." };
+    }
+    if (/Android/.test(ua)) {
+      let v = /Android/i.test(plat) && isFinite(pv) ? Math.floor(pv) : NaN;
+      if (!isFinite(v)) { const a = ua.match(/Android (\d+)/); if (a && !(+a[1] === 10 && /Chrome\//.test(ua))) v = +a[1]; }
+      if (!isFinite(v)) return { s: "info", t: "Check your Android version", x: "Your browser hides your Android version. Phones that no longer get updates are an easy target.", f: "Settings, About phone, Android version. Then Settings, System, Software update." };
+      if (v >= 14) return { s: "good", t: "Your Android version is recent", x: SS.tr("Android {v} still gets security fixes.", { v: v }), f: "Settings, System, Software update. Install updates when your phone offers them." };
+      if (v >= 12) return { s: "warn", t: "Your Android version is getting old", x: SS.tr("Android {v} gets fewer security fixes, and many phone makers have stopped updating it.", { v: v }), f: "Settings, System, Software update. If nothing is offered, your phone may no longer be supported." };
+      return { s: "bad", t: "Your Android version no longer gets security updates", x: SS.tr("Android {v} is no longer updated, so known security holes stay open.", { v: v }), f: "Check Settings, System, Software update. If nothing newer is offered, consider a newer phone." };
+    }
+    if (/Macintosh|Mac OS X/.test(ua)) {
+      if (/macOS/i.test(plat) && isFinite(pv) && pv > 0) {
+        const v = Math.floor(pv);
+        if (v >= 15) return { s: "good", t: "Your macOS version is recent", x: "Apple still sends security fixes for your version.", f: "System Settings, General, Software Update." };
+        if (v === 14) return { s: "warn", t: "Your macOS version is getting old", x: "Apple fully supports only the latest versions and gives older ones fewer security fixes.", f: "System Settings, General, Software Update. Install the newest version your Mac supports." };
+        return { s: "bad", t: "Your macOS version no longer gets security updates", x: "Apple no longer fixes security holes in your version of macOS.", f: "System Settings, General, Software Update. Install the newest version your Mac supports." };
+      }
+      return { s: "info", t: "Check your macOS version", x: "Your browser hides your exact macOS version. Apple fully supports only the latest versions.", f: "Apple menu, About This Mac. Then System Settings, General, Software Update." };
+    }
+    if (/CrOS/.test(ua)) return { s: "good", t: "ChromeOS updates itself", x: "ChromeOS installs security updates automatically. Restart your device now and then to finish them." };
+    if (/Linux/.test(ua)) return { s: "info", t: "Keep your Linux system updated", x: "Install your distribution's security updates regularly." };
+    return null;
+  }
+  async function passkeyHealth() {
+    try {
+      if (!window.PublicKeyCredential || !PublicKeyCredential.isUserVerifyingPlatformAuthenticatorAvailable) return { s: "info", t: "This browser cannot use passkeys", x: "Passkeys are the safest way to sign in, but this browser does not support them." };
+      const ok = await PublicKeyCredential.isUserVerifyingPlatformAuthenticatorAvailable();
+      if (ok) return { s: "good", t: "Your device is ready for passkeys", x: "Passkeys let you sign in with your fingerprint, face or PIN instead of a password, and fake login pages cannot steal them.", f: "Turn them on for your Google, Apple and Microsoft accounts and your bank, where offered." };
+      return { s: "info", t: "This device has no built in passkey unlock", x: "Passkeys are the safest way to sign in. This device has no fingerprint, face or PIN unlock for them, but you can store passkeys on your phone or in a password manager." };
+    } catch (e) { return null; }
+  }
+  async function securityHealth() {
+    const list = $("health-list"), chip = $("health-chip");
+    if (!list) return;
+    const out = [];
+    const [br, pk] = await Promise.all([browserHealth().catch(() => null), passkeyHealth()]);
+    if (br) out.push(br);
+    const sys = systemHealth();
+    if (sys) out.push(sys);
+    const pm = (EXTRA.exts || []).filter((x) => x[1] === "pm").map((x) => x[0]);
+    if (pm.length) out.push({ s: "good", t: "Password manager detected", x: SS.tr("{p} helps you use a different strong password for every site. That is one of the best things you can do.", { p: pm.join(", ") }) });
+    if (pk) out.push(pk);
+    const order = { bad: 0, warn: 1, info: 2, good: 3 };
+    out.sort((a, b) => order[a.s] - order[b.s]);
+    list.innerHTML = out.map((i, k) =>
+      '<div class="finding ' + i.s + '" style="animation-delay:' + k * 60 + 'ms"><div class="fi">' + SS.icon(i.s === "good" ? "checkCircle" : i.s === "bad" ? "xCircle" : i.s === "warn" ? "alert" : "info") + "</div><div><h4>" + esc(SS.tr(i.t)) + "</h4><p>" + esc(SS.tr(i.x)) + "</p>" +
+      (i.f ? '<div class="fix"><b>' + esc(SS.tr("How:")) + "</b> " + esc(SS.tr(i.f)) + "</div>" : "") + "</div><div></div></div>").join("");
+    const issues = out.filter((i) => i.s === "bad" || i.s === "warn").length;
+    if (chip) {
+      chip.textContent = issues ? SS.tr(issues === 1 ? "1 thing to fix" : "{n} things to fix", { n: issues }) : SS.tr("Looks good");
+      chip.className = "health-chip " + (out.some((i) => i.s === "bad") ? "bad" : issues ? "warn" : "good");
+    }
+  }
+
   async function run() {
     SS.event("tool-exposure-scan", true);
+    geoDemo();
     demoUi();
     deviceInfo();
     const gpu = gpuName();
     const canvas = canvasData();
     const fpPromise = fingerprint(gpu, canvas).then((id) => { $("fp-id").textContent = id; });
     const extraPromise = extraSignals().catch(() => {});
+    extraPromise.then(() => securityHealth()).catch(() => {});
     const [info, rtc, blocked] = await Promise.all([lookupIP(), webrtcIPs(), detectBlocker()]);
     const items = [];
     let dc = false, leak = false;
@@ -588,6 +827,11 @@
       items.push({ level: "good", pts: 0, title: "Your browser limits font detection", text: SS.tr("We could only see {n} of {t} common fonts, so your font list does not single you out.", { n: EXTRA.fonts.found.length, t: EXTRA.fonts.total }) });
     }
     if (EXTRA.batt) items.push({ level: "warn", pts: 4, title: "Websites can read your battery level", text: SS.tr("Any site can see your battery is at {n}% and whether it is charging, with no permission. It has been used to follow people between private windows.", { n: EXTRA.batt.pct }), fix: SS.tr("Firefox and Safari do not share this. Chrome and Edge do.") });
+    const wallets = (EXTRA.exts || []).filter((x) => x[1] === "wallet").map((x) => SS.tr(x[0]));
+    if (wallets.length) items.push({ level: "bad", pts: 6, title: "Websites can see you have a crypto wallet", text: SS.tr("Any site can detect {w} in your browser. Scam sites look for wallets to target you with fake giveaways and \"wallet drainer\" pages that empty your account.", { w: wallets.join(", ") }), fix: SS.tr("Never approve a transaction or signature you did not expect, and keep crypto in a separate browser profile you only use for that.") });
+    const others = (EXTRA.exts || []).filter((x) => x[1] !== "wallet").map((x) => SS.tr(x[0]));
+    if (others.length) items.push({ level: "warn", pts: 3, title: "Some of your extensions are visible", text: SS.tr("Websites can tell you use {e}, because these extensions change the page. Each one makes your browser more recognisable.", { e: others.join(", ") }), fix: SS.tr("Keep only the extensions you really use, and remove ones you have forgotten about.") });
+    if (EXTRA.priv) items.push({ level: "warn", pts: 0, title: "A private window does not hide you from websites", text: SS.tr("Private mode only stops your history and cookies being saved on this device. Websites still see your IP address, your location and everything on this page, and your fingerprint ID below usually stays the same."), fix: SS.tr("To hide your IP address use a VPN. To reduce fingerprinting use Brave, Firefox or Safari.") });
     if (EXTRA.media && (EXTRA.media.cam || EXTRA.media.mic)) items.push({ level: "warn", pts: 4, title: "Websites can count your cameras and microphones", text: SS.tr("Before asking any permission, a site can see you have {c} camera(s) and {m} microphone(s). It cannot see or hear anything, but the count helps identify your device.", { c: EXTRA.media.cam, m: EXTRA.media.mic }), fix: SS.tr("This is hard to avoid. Privacy browsers report fewer devices.") });
 
     await fpPromise;

@@ -34,8 +34,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <script src="../assets/js/theme.js?v=19"></script>
-  <link rel="stylesheet" href="../assets/css/style.css?v=19">
+  <script src="../assets/js/theme.js?v=20"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=20">
 </head>
 <body>
   <header id="site-header"></header>
@@ -57,6 +57,8 @@
             <li><b>DNS inverso, controllo dei link e controlli di sicurezza email</b>: Cloudflare DNS over HTTPS (cloudflare-dns.com) riceve il dominio o l'indirizzo IP da verificare. L'età del dominio arriva da rdap.org e dai registri dei domini a cui rimanda.</li>
             <li><b>Test di fuga WebRTC</b>: server STUN pubblici di Google e Cloudflare.</li>
             <li><b>Controllo delle password trapelate</b>: api.pwnedpasswords.com riceve solo i primi 5 caratteri di un hash SHA-1 della tua password (k-anonimato). La password non viene mai inviata.</li>
+            <li><b>Controllo aggiornamenti del browser</b>: per dirti se il browser non è aggiornato, il tuo browser chiede a Google (versionhistory.googleapis.com) o a Mozilla (product-details.mozilla.org) il numero dell'ultima versione. Non viene incluso nulla su di te.</li>
+            <li><b>Dimostrazione della posizione precisa</b>: solo se premi il pulsante nella home page e clicchi Consenti, il browser condivide la tua posizione con la pagina. Viene mostrata sulla mappa e non ci viene mai inviata.</li>
             <li><b>Controllo violazioni email</b>: quando premi Controlla, il tuo indirizzo email viene inviato in modo sicuro (HTTPS) ad api.xposedornot.com, un database gratuito di violazioni, per sapere in quali violazioni compare. ExposedYet non lo riceve e non lo salva mai. Se scegli "Ricontrolla su Have I Been Pwned", l'email viene solo copiata negli appunti.</li>
             <li><b>Ricerca delle violazioni aziendali</b>: l'elenco pubblico delle violazioni di haveibeenpwned.com, con i loghi delle aziende da logos.haveibeenpwned.com. Le tue ricerche restano nel tuo browser.</li>
             <li><b>Analisi intestazioni email</b>: solo l'indirizzo IP del server mittente viene inviato a ipwho.is per mostrarne il paese. Le intestazioni vengono analizzate nel tuo browser.</li>
@@ -72,7 +74,7 @@
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="../assets/js/i18n-it.js?v=19"></script>
-  <script src="../assets/js/common.js?v=19"></script>
+  <script src="../assets/js/i18n-it.js?v=20"></script>
+  <script src="../assets/js/common.js?v=20"></script>
 </body>
 </html>
