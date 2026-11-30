@@ -11,6 +11,8 @@
     // Cookie-free visit counter. Create the site "exposedyet" on goatcounter.com for this to start counting.
     goatcounter: "https://exposedyet.goatcounter.com/count",
   };
+  let logoN = 0;
+  function logo() { logoN++; return '<svg class="logo-svg" aria-hidden="true" viewBox="0 0 64 64"><defs><linearGradient id="' + 'eyg' + logoN + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".55" stop-color="#3b82f6"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><path d="M32 4 L54 12 V30 C54 45 44 55 32 60 C20 55 10 45 10 30 V12 Z" fill="#06101c" stroke="url(#' + 'eyg' + logoN + ')" stroke-width="3.5" stroke-linejoin="round"/><g fill="none" stroke="url(#' + 'eyg' + logoN + ')" stroke-width="2.4" stroke-linecap="round"><path d="M22 26 a11 11 0 0 1 20 0"/><path d="M19.5 33 a13 13 0 0 1 3 -10"/><path d="M44.5 33 a13 13 0 0 0 -3 -10"/><path d="M25 33 c0-4 3-7 7-7 s7 3 7 7 c0 4 -1 8 -3 11"/><path d="M29 33 c0-1.7 1.3-3 3-3 s3 1.3 3 3 c0 5 -1 9 -4 13"/><path d="M32 33 c0 5 -1.5 9 -4.5 12.5"/><path d="M21 37 c1 4 3 7.5 6 10"/></g></svg>'; }
   const LANG = (document.documentElement.lang || "en").slice(0, 2).toLowerCase();
   const ROOT = LANG === "it" ? "../" : "";
   const LOCALE = LANG === "it" ? "it-IT" : undefined;
@@ -128,6 +130,8 @@
     home: '<path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/>',
     linkedin: '<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>',
     hash: '<path d="M4 9h16M4 15h16M10 3 8 21M16 3l-2 18"/>',
+    sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>',
+    moon: '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>',
   };
   function icon(name, cls) {
     const body = P[name] || P.info;
@@ -174,6 +178,21 @@
     const header = document.getElementById("site-header");
     header.after(bar);
   }
+  // ---------- Light / dark theme (dark by default, choice saved on this device) ----------
+  const isLight = () => document.documentElement.getAttribute("data-theme") === "light";
+  function themeBtn() {
+    const l = isLight();
+    return '<button type="button" class="theme-btn" aria-label="' + tr(l ? "Switch to dark mode" : "Switch to light mode") + '" title="' + tr(l ? "Switch to dark mode" : "Switch to light mode") + '">' + icon(l ? "moon" : "sun") + "</button>";
+  }
+  function setTheme(light) {
+    if (light) document.documentElement.setAttribute("data-theme", "light"); else document.documentElement.removeAttribute("data-theme");
+    try { localStorage.setItem("ey-theme", light ? "light" : "dark"); } catch (e) {}
+    const m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute("content", light ? "#f4f7fc" : "#050912");
+    const b = document.querySelector(".theme-btn"); if (b) b.outerHTML = themeBtn();
+    bindTheme();
+  }
+  function bindTheme() { const b = document.querySelector(".theme-btn"); if (b) b.addEventListener("click", () => setTheme(!isLight())); }
+
   function renderHeader() {
     const host = document.getElementById("site-header");
     if (!host) return;
@@ -181,12 +200,14 @@
     host.className = "site-header";
     host.innerHTML =
       '<div class="container nav">' +
-      '<a class="brand" href="index.html" aria-label="' + SITE.name + ' home"><span class="brand-logo">' + icon("shieldCheck") + "</span><span>Exposed<b>Yet?</b><sup class='tm'>™</sup></span></a>" +
-      langSwitch() +
+      '<a class="brand" href="index.html" aria-label="' + SITE.name + ' home"><span class="brand-logo">' + logo() + "</span><span>Exposed<b>Yet?</b><sup class='tm'>™</sup></span></a>" +
+      langSwitch() + themeBtn() +
       '<button class="nav-toggle" aria-label="Open menu" aria-expanded="false">' + icon("menu") + "</button>" +
       '<ul class="nav-links">' +
       NAV.map((n) => '<li><a href="' + n.href + '"' + (n.href === cur ? ' class="active" aria-current="page"' : "") + ">" + icon(n.icon) + n.label + "</a></li>").join("") +
       "</ul></div>";
+    bindTheme();
+    if (isLight()) { const m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute("content", "#f4f7fc"); }
     const btn = host.querySelector(".nav-toggle");
     const links = host.querySelector(".nav-links");
     btn.addEventListener("click", () => {
@@ -201,14 +222,14 @@
     host.className = "site-footer";
     host.innerHTML =
       '<div class="container"><div class="foot-grid">' +
-      '<div><a class="brand" href="index.html"><span class="brand-logo">' + icon("shieldCheck") + "</span><span>Exposed<b>Yet?</b><sup class='tm'>™</sup></span></a>" +
+      '<div><a class="brand" href="index.html"><span class="brand-logo">' + logo() + "</span><span>Exposed<b>Yet?</b><sup class='tm'>™</sup></span></a>" +
       '<p style="margin-top:12px;max-width:420px">Free tools and plain English guides to help you stay safe online. Everything runs in your browser. No accounts, no cookies, no ads, and we never store anything you type.</p></div>' +
       "<div><h4>Tools</h4><ul>" +
       '<li><a href="passwords.html">Password generator</a></li><li><a href="passwords.html#checker">How long to crack?</a></li>' +
       '<li><a href="link-checker.html">Is this link safe?</a></li><li><a href="link-checker.html#message">Check a message</a></li><li><a href="link-checker.html#qr">Scan a QR code</a></li>' +
-      '<li><a href="link-checker.html#email">Email header analyser</a></li><li><a href="footprint.html#companies">Has a company been hacked?</a></li><li><a href="index.html#exposure">Privacy exposure score</a></li></ul></div>' +
+      '<li><a href="link-checker.html#clean">Clean a tracking link</a></li><li><a href="footprint.html#photo">What does a photo reveal?</a></li><li><a href="link-checker.html#email">Email header analyser</a></li><li><a href="footprint.html#companies">Has a company been hacked?</a></li><li><a href="index.html#exposure">Privacy exposure score</a></li></ul></div>' +
       "<div><h4>Learn</h4><ul>" +
-      '<li><a href="phishing.html">Spot phishing</a></li><li><a href="phishing.html#quiz">Phishing quiz</a></li>' +
+      '<li><a href="help.html">I think I\'ve been scammed</a></li><li><a href="phishing.html">Spot phishing</a></li><li><a href="phishing.html#quiz">Phishing quiz</a></li>' +
       '<li><a href="footprint.html">Your digital footprint</a></li><li><a href="scams.html">Scam of the week</a></li><li><a href="checklist.html">Security checklist</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="#" data-feedback>Send feedback</a></li><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy &amp; disclaimer</a></li><li><a href="terms.html">Terms &amp; copyright</a></li></ul></div>' +
       "</div>" +
       '<div class="foot-bottom"><span>&copy; ' + new Date().getFullYear() + " " + SITE.name + "™. " + tr("All rights reserved.") + ' <a href="terms.html">' + tr("Terms") + "</a>. " + tr("Information only. No tool can guarantee a site or message is safe.") + "</span>" +
@@ -318,7 +339,59 @@
     requestAnimationFrame(step);
   }
 
-  window.SS = { icon, hydrateIcons, toast, copyText, esc, fetchTimeout, store, countUp, SITE, tr, lang: LANG, locale: LOCALE, root: ROOT };
+  // ---------- Shareable score image (drawn on the device, nothing uploaded) ----------
+  function wrapText(ctx, text, maxW) {
+    const words = String(text).split(" "); const lines = []; let line = "";
+    for (const w of words) { const t = line ? line + " " + w : w; if (ctx.measureText(t).width > maxW && line) { lines.push(line); line = w; } else line = t; }
+    if (line) lines.push(line);
+    return lines;
+  }
+  async function shareCard(o) {
+    // o: { big, small, title, sub, color, kicker, text, url, file }
+    try { if (document.fonts && document.fonts.ready) await document.fonts.ready; } catch (e) {}
+    const S = 1080, c = document.createElement("canvas"); c.width = S; c.height = S;
+    const x = c.getContext("2d");
+    const bg = x.createLinearGradient(0, 0, S, S); bg.addColorStop(0, "#071226"); bg.addColorStop(1, "#050912");
+    x.fillStyle = bg; x.fillRect(0, 0, S, S);
+    x.strokeStyle = "rgba(120,170,255,0.07)"; x.lineWidth = 1;
+    for (let i = 0; i <= S; i += 54) { x.beginPath(); x.moveTo(i, 0); x.lineTo(i, S); x.stroke(); x.beginPath(); x.moveTo(0, i); x.lineTo(S, i); x.stroke(); }
+    const glow = x.createRadialGradient(S / 2, 470, 40, S / 2, 470, 520); glow.addColorStop(0, "rgba(34,211,238,0.20)"); glow.addColorStop(1, "rgba(34,211,238,0)");
+    x.fillStyle = glow; x.fillRect(0, 0, S, S);
+    const F = "Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif";
+    // logo + name
+    try {
+      const svg = logo().replace('class="logo-svg" aria-hidden="true"', 'xmlns="http://www.w3.org/2000/svg" width="128" height="128"');
+      const img = new Image(); img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+      await img.decode(); x.drawImage(img, 80, 72, 92, 92);
+    } catch (e) {}
+    x.textBaseline = "middle"; x.font = "800 52px " + F; x.fillStyle = "#e6eefc"; x.fillText("Exposed", 192, 120);
+    const w1 = x.measureText("Exposed").width; x.fillStyle = "#22d3ee"; x.fillText("Yet?", 192 + w1, 120);
+    // kicker
+    x.textAlign = "center"; x.font = "700 34px " + F; x.fillStyle = "#8ea0c0"; x.fillText(String(o.kicker || "").toUpperCase(), S / 2, 270);
+    // ring
+    const cx = S / 2, cy = 500, r = 175;
+    x.lineWidth = 26; x.lineCap = "round"; x.strokeStyle = "rgba(120,170,255,0.14)"; x.beginPath(); x.arc(cx, cy, r, 0, Math.PI * 2); x.stroke();
+    x.strokeStyle = o.color; x.shadowColor = o.color; x.shadowBlur = 30; x.beginPath(); x.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * Math.max(0.02, Math.min(1, o.frac || 0))); x.stroke(); x.shadowBlur = 0;
+    x.fillStyle = o.color; x.font = "800 " + (String(o.big).length > 3 ? 120 : 140) + "px " + F; x.fillText(String(o.big), cx, cy - 18);
+    x.fillStyle = "#8ea0c0"; x.font = "600 28px " + F; x.fillText(o.small || "", cx, cy + 72);
+    // title + sub
+    x.fillStyle = o.color; x.font = "800 64px " + F; x.fillText(o.title, cx, 790);
+    x.fillStyle = "#c9d6ee"; x.font = "500 34px " + F;
+    wrapText(x, o.sub || "", 860).slice(0, 2).forEach((l, i) => x.fillText(l, cx, 865 + i * 46));
+    // footer
+    x.fillStyle = "#22d3ee"; x.font = "700 36px " + F; x.fillText("exposedyet.com", cx, 1010);
+    const blob = await new Promise((res) => c.toBlob(res, "image/png"));
+    if (!blob) { copyText(o.text + " " + o.url); return; }
+    const file = new File([blob], (o.file || "exposedyet-score") + ".png", { type: "image/png" });
+    if (navigator.canShare && navigator.canShare({ files: [file] })) {
+      try { await navigator.share({ files: [file], title: "ExposedYet?", text: o.text + " " + o.url }); return; } catch (e) { if (e && e.name === "AbortError") return; }
+    }
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = file.name;
+    document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    try { await navigator.clipboard.writeText(o.text + " " + o.url); toast(tr("Image saved and message copied. Paste it with the image.")); } catch (e) { toast(tr("Image saved")); }
+  }
+
+  window.SS = { icon, hydrateIcons, toast, copyText, esc, fetchTimeout, store, countUp, SITE, tr, lang: LANG, locale: LOCALE, root: ROOT, shareCard };
 
   // ---------- Feedback button ----------
   function renderFeedback() {

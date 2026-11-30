@@ -34,7 +34,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=12">
+  <script src="assets/js/theme.js?v=13"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=13">
 </head>
 <body>
   <header id="site-header"></header>
@@ -93,6 +94,27 @@
           <h3 style="margin:26px 0 4px;font-size:18px;display:flex;align-items:center;gap:8px"><i data-icon="clock"></i>Most recently added breaches</h3>
           <p class="muted" style="font-size:14px;margin:0 0 6px">The newest breaches loaded into Have I Been Pwned. If you use any of these services, change your password there.</p>
           <div class="breach-grid" id="br-latest"><p class="muted" style="font-size:14px">Loading…</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PHOTO METADATA -->
+    <section class="reveal" id="photo">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i data-icon="pin"></i>Built in tool</span>
+          <h2 style="margin-top:14px">What does this photo reveal?</h2>
+          <p class="lead">Photos taken on phones often hide the exact GPS location, the date and time, and the device. Check a photo before you post it or send it, and download a clean copy.</p>
+        </div>
+        <div class="card glow tool-box">
+          <label class="photo-drop" id="ph-drop" for="ph-input">
+            <i data-icon="download"></i>
+            <b>Choose a photo or drop it here</b>
+            <span class="muted">JPEG, PNG or WebP. Your photo never leaves your device.</span>
+            <input type="file" id="ph-input" accept="image/jpeg,image/png,image/webp,image/heic,image/heif" hidden>
+          </label>
+          <div class="examples muted" style="margin-top:12px">No photo handy? <button type="button" class="how-btn" id="ph-example">Try an example photo</button></div>
+          <div id="ph-result" style="margin-top:20px" hidden aria-live="polite"></div>
         </div>
       </div>
     </section>
@@ -156,7 +178,8 @@
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="assets/js/common.js?v=12"></script>
-  <script src="assets/js/footprint.js?v=12" defer></script>
+  <script src="assets/js/common.js?v=13"></script>
+  <script src="assets/js/footprint.js?v=13" defer></script>
+  <script src="assets/js/photo.js?v=13" defer></script>
 </body>
 </html>

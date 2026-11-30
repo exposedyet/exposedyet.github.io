@@ -39,7 +39,7 @@
   }
 
   // ================= TABS =================
-  const TABS = ["link", "message", "qr", "email"];
+  const TABS = ["link", "message", "qr", "email", "clean"];
   function show(name, push) {
     if (!TABS.includes(name)) name = "link";
     TABS.forEach((t) => {

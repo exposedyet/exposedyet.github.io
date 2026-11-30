@@ -34,7 +34,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/style.css?v=12">
+  <script src="../assets/js/theme.js?v=13"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=13">
 </head>
 <body>
   <header id="site-header"></header>
@@ -54,6 +55,7 @@
           <button class="tab" role="tab" aria-selected="false" data-tab="message" id="t-message"><i data-icon="message"></i><span>Messaggio</span></button>
           <button class="tab" role="tab" aria-selected="false" data-tab="qr" id="t-qr"><i data-icon="qr"></i><span>Codice QR</span></button>
           <button class="tab" role="tab" aria-selected="false" data-tab="email" id="t-email"><i data-icon="mail"></i><span>Intestazioni email</span></button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="clean" id="t-clean"><i data-icon="sparkles"></i><span>Pulisci link</span></button>
         </div>
 
         <!-- LINK -->
@@ -184,6 +186,24 @@
             <div id="sp-result" style="margin-top:16px" aria-live="polite"></div>
           </form>
         </div>
+
+        <!-- CLEAN LINK -->
+        <div class="tab-panel" id="p-clean" role="tabpanel" aria-labelledby="t-clean" hidden>
+          <form class="card glow tool-box" id="cl-form" autocomplete="off">
+            <label for="cl-input" class="tool-label"><i data-icon="sparkles"></i>Togli il tracciamento da un link prima di condividerlo</label>
+            <p class="muted" style="font-size:14px">I link copiati da social, email e pubblicità spesso contengono codici di tracciamento nascosti che dicono alle aziende chi ha cliccato e da dove. Li rimuoviamo e sveliamo i link di reindirizzamento, così vedi la vera destinazione.</p>
+            <div class="field">
+              <i data-icon="link"></i>
+              <input type="text" id="cl-input" placeholder="Incolla un link lungo con ?utm_source=... o fbclid=..." inputmode="url" spellcheck="false" autocapitalize="off" aria-label="Link da pulire">
+              <button class="btn btn-primary" type="submit"><i data-icon="sparkles"></i>Pulisci</button>
+            </div>
+            <div class="examples muted">Prova un esempio:
+              <button type="button" class="how-btn" id="cl-example">Un link di shopping tracciato</button>
+            </div>
+            <div class="privacy-note"><i data-icon="shieldCheck"></i>Tutto avviene nel tuo browser. Non apriamo mai il link.</div>
+          </form>
+          <div id="cl-result" class="tool-box" style="margin-top:24px" hidden aria-live="polite"></div>
+        </div>
       </div>
     </section>
 
@@ -212,9 +232,10 @@
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="../assets/js/i18n-it.js?v=12"></script>
-  <script src="../assets/js/common.js?v=12"></script>
-  <script src="../assets/js/linkcheck.js?v=12" defer></script>
-  <script src="../assets/js/scamtools.js?v=12" defer></script>
+  <script src="../assets/js/i18n-it.js?v=13"></script>
+  <script src="../assets/js/common.js?v=13"></script>
+  <script src="../assets/js/linkcheck.js?v=13" defer></script>
+  <script src="../assets/js/scamtools.js?v=13" defer></script>
+  <script src="../assets/js/cleanlink.js?v=13" defer></script>
 </body>
 </html>

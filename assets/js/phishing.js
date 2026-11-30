@@ -71,8 +71,10 @@
         '<div class="hero-cta" style="justify-content:center"><button class="btn btn-primary" id="q-again">' + SS.icon("refresh") + 'Try again</button><button class="btn btn-ghost" id="q-share">' + SS.icon("users") + "Share with family</button></div></div>";
       $("q-again").onclick = () => { i = 0; answers = []; newDeck(); render(); };
       $("q-share").onclick = async () => {
-        const data = { title: SS.tr("Scam or legit quiz"), text: SS.tr("I scored " + score + "/" + deck.length + " on this scam spotting quiz. Can you beat me?"), url: location.href.split("#")[0] + "#quiz" };
-        if (navigator.share) { try { await navigator.share(data); } catch (e) {} } else SS.copyText(data.text + " " + data.url);
+        const col = pct >= 0.9 ? "#34d399" : pct >= 0.6 ? "#fbbf24" : "#f87171";
+        await SS.shareCard({ kicker: SS.tr("Scam or legit quiz"), big: score + "/" + deck.length, small: SS.tr("scams spotted"), frac: pct, color: col, title: SS.tr(title),
+          sub: SS.tr("Can you spot a scam better than me? Take the free quiz."), file: "exposedyet-quiz-score",
+          text: SS.tr("I scored " + score + "/" + deck.length + " on this scam spotting quiz. Can you beat me?"), url: location.href.split("#")[0] + "#quiz" });
       };
       return;
     }

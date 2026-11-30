@@ -93,7 +93,7 @@
     { url: "https://ipapi.co/json/", map: (d) => d.error ? null : ({ ip: d.ip, city: d.city, region: d.region, country: d.country_name, cc: d.country_code, lat: d.latitude, lon: d.longitude, isp: d.org, org: d.org, asn: d.asn, tz: d.timezone }) },
     { url: "https://get.geojs.io/v1/ip/geo.json", map: (d) => ({ ip: d.ip, city: d.city, region: d.region, country: d.country, cc: d.country_code, lat: parseFloat(d.latitude), lon: parseFloat(d.longitude), isp: d.organization_name, org: d.organization, asn: d.asn, tz: d.timezone }) },
   ];
-  async function lookupIP() {
+  let lookupIP = async function () {
     for (const p of providers) {
       try {
         const r = await SS.fetchTimeout(p.url, {}, 5000);
@@ -126,7 +126,7 @@
   }
 
   // ---------- WebRTC leak ----------
-  function webrtcIPs() {
+  let webrtcIPs = function () {
     return new Promise((resolve) => {
       const RTC = window.RTCPeerConnection || window.webkitRTCPeerConnection;
       if (!RTC) return resolve(null);
@@ -156,7 +156,7 @@
     const fill = tail !== undefined ? Array(8 - h.length - t.length).fill("0") : [];
     return h.concat(fill, t).map((x) => x.padStart(4, "0")).join("");
   }
-  async function reverseDNS(ip) {
+  let reverseDNS = async function (ip) {
     try {
       let name;
       if (ip.includes(":")) name = expandV6(ip).split("").reverse().join(".") + ".ip6.arpa";
@@ -170,7 +170,7 @@
   }
 
   // ---------- Content blocker detection (no network request, uses a bait element) ----------
-  function detectBlocker() {
+  let detectBlocker = function () {
     return new Promise((resolve) => {
       const bait = document.createElement("div");
       bait.className = "adsbox ad-banner ad-placement pub_300x250 textads banner-ads sponsored-ad";
@@ -243,13 +243,39 @@
     share.disabled = false;
     share.onclick = async () => {
       const verdictEn = total >= 70 ? "highly exposed" : total >= 40 ? "partly exposed" : "well protected";
-      const data = { title: "ExposedYet?", text: SS.tr("My privacy exposure score on ExposedYet is " + total + "/100 (" + verdictEn + "). What is yours?"), url: location.origin + location.pathname };
-      if (navigator.share) { try { await navigator.share(data); } catch (e) {} } else SS.copyText(data.text + " " + data.url);
+      const verdict = total >= 70 ? "Highly exposed" : total >= 40 ? "Partly exposed" : "Well protected";
+      const col = total >= 70 ? "#f87171" : total >= 40 ? "#fbbf24" : "#34d399";
+      await SS.shareCard({ kicker: SS.tr("My privacy exposure score"), big: total, small: SS.tr("out of 100"), frac: total / 100, color: col, title: SS.tr(verdict),
+        sub: SS.tr("Lower is better. Check what every website can see about you, free."), file: "exposedyet-exposure-score",
+        text: SS.tr("My privacy exposure score on ExposedYet is " + total + "/100 (" + verdictEn + "). What is yours?"), url: location.origin + location.pathname.replace(/index\.html$/, "") });
     };
   }
 
   // ---------- Run ----------
+  // ---------- Example data mode (?demo=1): no lookups, safe to show friends ----------
+  const DEMO = new URLSearchParams(location.search).has("demo");
+  if (DEMO) {
+    const DEMO_INFO = { ip: "203.0.113.42", city: "Sydney", region: "New South Wales", country: "Australia", cc: "AU", lat: -33.87, lon: 151.21, isp: "Example Broadband Pty Ltd", org: "Example Broadband", asn: "AS64500", tz: browserTZ };
+    lookupIP = async () => DEMO_INFO;
+    webrtcIPs = async () => [];
+    detectBlocker = async () => false;
+    reverseDNS = async () => "203-0-113-42.example-broadband.net";
+  }
+  function demoUi() {
+    const a = $("demo-link");
+    if (!a) return;
+    if (DEMO) {
+      a.textContent = SS.tr("Show my real data");
+      a.href = location.pathname + "#scan";
+      const t = document.createElement("div");
+      t.className = "demo-banner";
+      t.innerHTML = SS.icon("info") + "<span>" + SS.tr("You are viewing example data. Nothing here is about you.") + "</span>";
+      $("scan").insertBefore(t, $("scan").children[1]);
+    }
+  }
+
   async function run() {
+    demoUi();
     deviceInfo();
     const gpu = gpuName();
     const canvas = canvasData();

@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>I Think I&#39;ve Been Scammed: What To Do Now · ExposedYet</title>
+  <meta name="description" content="Scammed, hacked or tricked into sharing details? Tick what happened and get a free step by step recovery plan, plus where to report it in your country.">
+  <meta name="theme-color" content="#050912">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <!-- seo -->
+  <link rel="canonical" href="https://exposedyet.com/help.html">
+  <link rel="alternate" hreflang="en" href="https://exposedyet.com/help.html">
+  <link rel="alternate" hreflang="it" href="https://exposedyet.com/it/help.html">
+  <link rel="alternate" hreflang="x-default" href="https://exposedyet.com/help.html">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ExposedYet?">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:title" content="I Think I&#x27;ve Been Scammed: What To Do Now · ExposedYet">
+  <meta property="og:description" content="Scammed, hacked or tricked into sharing details? Tick what happened and get a free step by step recovery plan, plus where to report it in your country.">
+  <meta property="og:url" content="https://exposedyet.com/help.html">
+  <meta property="og:image" content="https://exposedyet.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="I Think I&#x27;ve Been Scammed: What To Do Now · ExposedYet">
+  <meta name="twitter:description" content="Scammed, hacked or tricked into sharing details? Tick what happened and get a free step by step recovery plan, plus where to report it in your country.">
+  <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
+  <!-- /seo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="assets/js/theme.js?v=13"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=13">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow" style="color:var(--red);border-color:rgba(248,113,113,.4);background:rgba(248,113,113,.08)"><i data-icon="alert"></i>Scam recovery</span>
+        <h1>I think I've been <span class="grad">scammed</span></h1>
+        <p class="lead">Take a breath. This happens to smart, careful people every day, and acting quickly makes a real difference. Tick what happened and you will get a clear action plan.</p>
+      </div>
+    </section>
+    <section style="padding-top:20px">
+      <div class="container help-layout">
+        <div>
+          <div class="card glow">
+            <h2 class="help-h"><span class="step-n">1</span>What happened?</h2>
+            <p class="muted">Tick everything that applies. Nothing you tick leaves your device.</p>
+            <div class="chips" id="chips">
+              <button type="button" class="chip-btn" data-k="link" aria-pressed="false"><i data-icon="link"></i>I clicked a link or opened a file</button>
+              <button type="button" class="chip-btn" data-k="password" aria-pressed="false"><i data-icon="key"></i>I typed a password into a site</button>
+              <button type="button" class="chip-btn" data-k="card" aria-pressed="false"><i data-icon="lock"></i>I gave card or bank details</button>
+              <button type="button" class="chip-btn" data-k="money" aria-pressed="false"><i data-icon="zap"></i>I sent money, crypto or gift cards</button>
+              <button type="button" class="chip-btn" data-k="remote" aria-pressed="false"><i data-icon="monitor"></i>I installed an app or let someone control my device</button>
+              <button type="button" class="chip-btn" data-k="code" aria-pressed="false"><i data-icon="hash"></i>I shared a verification code</button>
+              <button type="button" class="chip-btn" data-k="id" aria-pressed="false"><i data-icon="user"></i>I shared ID documents or personal details</button>
+              <button type="button" class="chip-btn" data-k="account" aria-pressed="false"><i data-icon="userSearch"></i>Someone took over my account</button>
+            </div>
+          </div>
+          <div class="card help-plan" id="plan-card">
+            <div class="plan-top">
+              <h2 class="help-h"><span class="step-n">2</span>Your action plan</h2>
+              <div class="plan-tools">
+                <span class="plan-prog" id="plan-prog"></span>
+                <button class="btn btn-ghost btn-sm" id="plan-print" type="button"><i data-icon="download"></i>Print or save</button>
+              </div>
+            </div>
+            <p class="muted" id="plan-empty">Tick at least one option above to see your plan.</p>
+            <div id="plan"></div>
+          </div>
+        </div>
+        <aside class="grid help-side" style="gap:14px">
+          <div class="card warn-card">
+            <h3 style="display:flex;align-items:center;gap:8px"><i data-icon="shieldAlert"></i>Beware of recovery scams</h3>
+            <p class="muted">After a scam, victims are often contacted by people who promise to get the money back for a fee. They are scammers too. Real police and banks never charge you to recover money.</p>
+          </div>
+            <div class="card">
+              <h3 style="display:flex;align-items:center;gap:8px"><i data-icon="flag"></i>Where to report it</h3>
+              <div class="seg country-seg" id="report-seg" role="tablist" aria-label="Choose your country">
+                <button data-c="au">Australia</button><button data-c="it">Italy</button><button data-c="uk">UK</button><button data-c="us">USA</button><button data-c="ca">Canada</button><button data-c="nz">NZ</button><button data-c="other">Other</button>
+              </div>
+              <p class="muted" id="report-hint" style="font-size:12px;margin:8px 0 0"></p>
+              <div class="report-panel" data-c="au">
+                <ul>
+                  <li><b>Any scam, even if you lost nothing:</b> <a href="https://www.scamwatch.gov.au/report-a-scam" target="_blank" rel="noopener">Scamwatch</a> (National Anti-Scam Centre). Reports help take scam sites down.</li>
+                  <li><b>Lost money or personal information:</b> <a href="https://www.cyber.gov.au/report-and-recover" target="_blank" rel="noopener">ReportCyber</a> at cyber.gov.au, or call the cyber hotline <span class="mono">1300 CYBER1</span> (1300 292 371), 24/7.</li>
+                  <li><b>Identity stolen or ID documents exposed:</b> <a href="https://www.idcare.org" target="_blank" rel="noopener">IDCARE</a>, free support on <span class="mono">1800 595 160</span>.</li>
+                  <li><b>Scams pretending to be myGov, Medicare or Centrelink:</b> contact Services Australia on <span class="mono">1800 941 126</span>.</li>
+                </ul>
+              </div>
+              <div class="report-panel" data-c="it" hidden>
+                <ul>
+                  <li><b>Any online scam or phishing:</b> report it to the Postal Police (Polizia Postale) at <a href="https://www.commissariatodips.it" target="_blank" rel="noopener">commissariatodips.it</a>.</li>
+                  <li><b>Lost money:</b> call your bank straight away to block your cards and any transfers, then file a formal report with the Polizia Postale or the Carabinieri.</li>
+                  <li><b>Emergency:</b> call <span class="mono">112</span>.</li>
+                </ul>
+              </div>
+              <div class="report-panel" data-c="uk" hidden>
+                <ul>
+                  <li><b>Scam emails:</b> forward them to <span class="mono">report@phishing.gov.uk</span>.</li>
+                  <li><b>Scam texts:</b> forward them to <span class="mono">7726</span> (free).</li>
+                  <li><b>Lost money or fraud:</b> <a href="https://www.reportfraud.police.uk" target="_blank" rel="noopener">Report Fraud</a> (it replaced Action Fraud in December 2025) or call <span class="mono">0300 123 2040</span>. In Scotland, call Police Scotland on <span class="mono">101</span>.</li>
+                </ul>
+              </div>
+              <div class="report-panel" data-c="us" hidden>
+                <ul>
+                  <li><b>Scams and fraud:</b> <a href="https://reportfraud.ftc.gov" target="_blank" rel="noopener">reportfraud.ftc.gov</a> (Federal Trade Commission).</li>
+                  <li><b>Phishing emails:</b> forward them to <span class="mono">reportphishing@apwg.org</span>.</li>
+                  <li><b>Scam texts:</b> forward them to <span class="mono">7726</span> (SPAM) on most carriers.</li>
+                  <li><b>Online crime with losses:</b> the FBI's <a href="https://www.ic3.gov" target="_blank" rel="noopener">IC3</a>.</li>
+                </ul>
+              </div>
+              <div class="report-panel" data-c="ca" hidden>
+                <ul>
+                  <li><b>Scams and fraud:</b> the <a href="https://antifraudcentre-centreantifraude.ca" target="_blank" rel="noopener">Canadian Anti-Fraud Centre</a>.</li>
+                  <li><b>Scam texts:</b> forward them to <span class="mono">7726</span> (SPAM).</li>
+                  <li><b>Lost money:</b> contact your bank and your local police.</li>
+                </ul>
+              </div>
+              <div class="report-panel" data-c="nz" hidden>
+                <ul>
+                  <li><b>Scams and online harm:</b> <a href="https://netsafe.org.nz" target="_blank" rel="noopener">Netsafe</a>.</li>
+                  <li><b>Scam texts:</b> forward them free to <span class="mono">7726</span> (Department of Internal Affairs).</li>
+                  <li><b>Lost money:</b> contact your bank and the Police.</li>
+                </ul>
+              </div>
+              <div class="report-panel" data-c="other" hidden>
+                <ul>
+                  <li><b>Lost money:</b> call your bank first, then your national police fraud reporting service.</li>
+                  <li><b>Any country:</b> report the website to Google <a href="https://safebrowsing.google.com/safebrowsing/report_phish/" target="_blank" rel="noopener">Safe Browsing</a>, and use "Report phishing" in Gmail or Outlook.</li>
+                </ul>
+              </div>
+            </div>
+          <div class="card">
+            <h3 style="display:flex;align-items:center;gap:8px"><i data-icon="users"></i>It is not your fault</h3>
+            <p class="muted">Scammers are professionals who use pressure and fear. Talk to someone you trust, and tell friends and family what happened so they are not targeted next.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="assets/js/common.js?v=13"></script>
+  <script src="assets/js/help.js?v=13" defer></script>
+</body>
+</html>

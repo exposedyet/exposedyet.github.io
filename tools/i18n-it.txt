@@ -1513,3 +1513,232 @@ How the site handles your data is explained on our ||| Il modo in cui il sito tr
 Changes and contact ||| Modifiche e contatti
 These terms may be updated from time to time; the date at the top shows the latest version. For permission requests, questions or to report misuse of our content, email ||| Questi termini possono essere aggiornati di tanto in tanto; la data in alto indica la versione più recente. Per richieste di autorizzazione, domande o per segnalare un uso improprio dei nostri contenuti, scrivi a
 . These terms are governed by the laws of New South Wales, Australia. ||| . Questi termini sono regolati dalle leggi del Nuovo Galles del Sud, Australia.
+I think I've been scammed ||| Credo di aver subito una truffa
+Is this website a scam? ||| Questo sito è una truffa?
+Text, email or WhatsApp ||| SMS, email o WhatsApp
+See where it goes first ||| Scopri prima dove porta
+What to do right now ||| Cosa fare subito
+Try with example data ||| Prova con dati di esempio
+Show my real data ||| Mostra i miei dati reali
+You are viewing example data. Nothing here is about you. ||| Stai guardando dati di esempio. Niente di tutto questo riguarda te.
+I Think I've Been Scammed: What To Do Now · ExposedYet ||| Credo di aver subito una truffa: cosa fare subito · ExposedYet
+Scammed, hacked or tricked into sharing details? Tick what happened and get a free step by step recovery plan, plus where to report it in your country. ||| Truffato, hackerato o convinto a condividere i tuoi dati? Seleziona cosa è successo e ricevi un piano di recupero gratuito passo dopo passo, più dove denunciarlo nel tuo paese.
+Scam recovery ||| Recupero dopo una truffa
+I think I've been ||| Credo di aver subito una
+scammed ||| truffa
+Take a breath. This happens to smart, careful people every day, and acting quickly makes a real difference. Tick what happened and you will get a clear action plan. ||| Fai un respiro. Succede ogni giorno a persone intelligenti e attente, e agire in fretta fa davvero la differenza. Seleziona cosa è successo e riceverai un piano d'azione chiaro.
+What happened? ||| Cosa è successo?
+Tick everything that applies. Nothing you tick leaves your device. ||| Seleziona tutto ciò che ti riguarda. Niente di quello che selezioni lascia il tuo dispositivo.
+I clicked a link or opened a file ||| Ho cliccato un link o aperto un file
+I typed a password into a site ||| Ho inserito una password in un sito
+I gave card or bank details ||| Ho dato i dati della carta o del conto
+I sent money, crypto or gift cards ||| Ho inviato soldi, criptovalute o carte regalo
+I installed an app or let someone control my device ||| Ho installato un'app o lasciato che qualcuno controllasse il mio dispositivo
+I shared a verification code ||| Ho condiviso un codice di verifica
+I shared ID documents or personal details ||| Ho condiviso documenti d'identità o dati personali
+Someone took over my account ||| Qualcuno ha preso il controllo del mio account
+Your action plan ||| Il tuo piano d'azione
+Print or save ||| Stampa o salva
+Tick at least one option above to see your plan. ||| Seleziona almeno un'opzione qui sopra per vedere il tuo piano.
+Beware of recovery scams ||| Attenzione alle truffe di recupero
+After a scam, victims are often contacted by people who promise to get the money back for a fee. They are scammers too. Real police and banks never charge you to recover money. ||| Dopo una truffa, le vittime vengono spesso contattate da persone che promettono di recuperare i soldi in cambio di un compenso. Sono truffatori anche loro. La vera polizia e le vere banche non ti chiedono mai soldi per recuperare il denaro.
+It is not your fault ||| Non è colpa tua
+Scammers are professionals who use pressure and fear. Talk to someone you trust, and tell friends and family what happened so they are not targeted next. ||| I truffatori sono professionisti che usano pressione e paura. Parlane con qualcuno di cui ti fidi e racconta ad amici e familiari cosa è successo, così non saranno i prossimi bersagli.
+Do this now ||| Fallo subito
+Later today ||| Più tardi, oggi
+This week ||| Questa settimana
+{d} of {t} done ||| {d} di {t} completati
+Close the page and do not type anything else ||| Chiudi la pagina e non scrivere nient'altro
+If you only clicked, most of the time nothing has happened yet. Do not enter details or download anything from that page. ||| Se hai solo cliccato, nella maggior parte dei casi non è ancora successo nulla. Non inserire dati e non scaricare niente da quella pagina.
+Check the link or message with our free tools ||| Controlla il link o il messaggio con i nostri strumenti gratuiti
+Paste the link or message into the Scam Checker to see the red flags, so you know what you are dealing with. ||| Incolla il link o il messaggio nella Verifica truffe per vedere i segnali d'allarme e capire con cosa hai a che fare.
+Open Scam Checker ||| Apri Verifica truffe
+Scan your device for malware ||| Controlla il dispositivo per malware
+If you downloaded or opened a file, run a full scan with Microsoft Defender (built into Windows) or Malwarebytes Free. On phones, delete any app you do not recognise. ||| Se hai scaricato o aperto un file, fai una scansione completa con Microsoft Defender (incluso in Windows) o Malwarebytes Free. Sul telefono, elimina le app che non riconosci.
+Malwarebytes Free ||| Malwarebytes Free
+Expect follow up messages ||| Aspettati altri messaggi
+Scammers often try again with a new story. Be extra careful with calls, texts and emails for the next few weeks. ||| I truffatori spesso ci riprovano con una nuova storia. Fai molta attenzione a chiamate, SMS ed email nelle prossime settimane.
+Change that password from a fresh tab ||| Cambia quella password da una nuova scheda
+Go to the real website yourself (type the address, do not use the link) and change the password. Change it anywhere else you used the same one. ||| Vai tu sul sito vero (scrivi l'indirizzo, non usare il link) e cambia la password. Cambiala anche ovunque tu abbia usato la stessa.
+Sign out all other devices ||| Disconnetti tutti gli altri dispositivi
+In the account security settings, sign out every session you do not recognise, so the scammer is kicked out. ||| Nelle impostazioni di sicurezza dell'account, disconnetti ogni sessione che non riconosci, così il truffatore viene buttato fuori.
+Turn on two factor authentication ||| Attiva l'autenticazione a due fattori
+Even if a scammer has your password, they will not get in without the second step. ||| Anche se un truffatore ha la tua password, non potrà entrare senza il secondo passaggio.
+Which sites support 2FA ||| Quali siti supportano la 2FA
+Check recovery email, phone and forwarding rules ||| Controlla email e telefono di recupero e le regole di inoltro
+Scammers add their own recovery email or phone, or set up rules that forward your emails to them. Remove anything that is not yours. ||| I truffatori aggiungono la propria email o il proprio telefono di recupero, o creano regole che inoltrano a loro le tue email. Rimuovi tutto ciò che non è tuo.
+Check if your email is in known data breaches ||| Controlla se la tua email è in violazioni di dati note
+This shows which other accounts may also be at risk. ||| Così vedi quali altri account potrebbero essere a rischio.
+Search breaches ||| Cerca nelle violazioni
+Start using a password manager ||| Inizia a usare un gestore di password
+A unique password for every site means one mistake cannot unlock everything else. ||| Una password diversa per ogni sito significa che un solo errore non può aprire tutto il resto.
+Password tips ||| Consigli sulle password
+Call your bank now ||| Chiama subito la tua banca
+Use the number on the back of your card or on the bank's official website, never one from the message. Ask them to block the card and any pending payments. Most banks answer 24/7. ||| Usa il numero sul retro della carta o sul sito ufficiale della banca, mai quello del messaggio. Chiedi di bloccare la carta e gli eventuali pagamenti in sospeso. Quasi tutte le banche rispondono 24 ore su 24.
+Check your recent transactions ||| Controlla i movimenti recenti
+Look for small test payments too. Scammers often try a tiny amount first. Report anything you do not recognise to the bank. ||| Cerca anche piccoli pagamenti di prova. I truffatori spesso provano prima con una cifra minima. Segnala alla banca tutto ciò che non riconosci.
+Get a new card and watch your statements ||| Fatti dare una nuova carta e controlla gli estratti conto
+Ask for a replacement card with a new number, and check your statements closely for the next few months. ||| Chiedi una carta sostitutiva con un nuovo numero e controlla bene gli estratti conto nei prossimi mesi.
+Call your bank or payment app immediately ||| Chiama subito la banca o l'app di pagamento
+Ask them to stop or recall the payment. The sooner you call, the better the chance. Say clearly that it was a scam. ||| Chiedi di fermare o richiamare il pagamento. Prima chiami, più possibilità hai. Di' chiaramente che si tratta di una truffa.
+Paid with gift cards or crypto? Contact the company ||| Hai pagato con carte regalo o cripto? Contatta l'azienda
+Call the gift card company (for example Apple, Google Play, Steam, Amazon) with the card numbers and receipt, or the crypto exchange you used. Ask them to freeze the funds. ||| Chiama l'azienda della carta regalo (per esempio Apple, Google Play, Steam, Amazon) con i codici delle carte e lo scontrino, oppure l'exchange di cripto che hai usato. Chiedi di congelare i fondi.
+Keep all the evidence ||| Conserva tutte le prove
+Save screenshots of messages, phone numbers, website addresses, receipts and transaction numbers. Do not delete the conversation. ||| Salva screenshot di messaggi, numeri di telefono, indirizzi dei siti, ricevute e numeri delle transazioni. Non cancellare la conversazione.
+Report it officially ||| Denuncialo ufficialmente
+Report it to your national fraud service or the police. You often need a report number for the bank or insurer. See where to report in your country on this page. ||| Denuncialo al servizio antifrode nazionale o alla polizia. Spesso serve il numero della denuncia per la banca o l'assicurazione. Trovi dove denunciare nel tuo paese in questa pagina.
+Stop all contact with the scammer ||| Interrompi ogni contatto con il truffatore
+Do not reply, do not pay any "release fee" and do not send more money, whatever they say. ||| Non rispondere, non pagare nessuna "commissione di sblocco" e non inviare altri soldi, qualunque cosa ti dicano.
+Disconnect the device from the internet ||| Scollega il dispositivo da internet
+Turn off Wi Fi and mobile data so nobody can keep controlling it. ||| Spegni il Wi Fi e i dati mobili, così nessuno può continuare a controllarlo.
+Uninstall the app they asked you to install ||| Disinstalla l'app che ti hanno fatto installare
+Remote access apps like AnyDesk, TeamViewer, QuickSupport or similar. On phones, also check for unknown apps with special permissions. ||| App di accesso remoto come AnyDesk, TeamViewer, QuickSupport o simili. Sul telefono, controlla anche le app sconosciute con permessi speciali.
+Change your important passwords from another device ||| Cambia le password importanti da un altro dispositivo
+Start with your email and online banking, then everything else you used on that device. ||| Inizia da email e home banking, poi tutto il resto che hai usato su quel dispositivo.
+Not sure the device is clean? Get help or reset it ||| Non sei sicuro che il dispositivo sia pulito? Fatti aiutare o resettalo
+A local repair shop or a factory reset (after backing up photos and files) is the safest option if you are unsure. ||| Un tecnico di fiducia o un ripristino alle impostazioni di fabbrica (dopo aver salvato foto e file) è la scelta più sicura se hai dubbi.
+Secure the account the code was for ||| Metti al sicuro l'account a cui serviva il codice
+A verification code lets someone log in or approve something. Change the password, sign out other sessions and contact the provider if you see changes. ||| Un codice di verifica permette a qualcuno di accedere o di approvare qualcosa. Cambia la password, disconnetti le altre sessioni e contatta il servizio se noti modifiche.
+Was it a bank code? Call your bank ||| Era un codice della banca? Chiama la banca
+Bank codes approve payments or new devices. Call the bank straight away so they can block it. ||| I codici bancari approvano pagamenti o nuovi dispositivi. Chiama subito la banca così può bloccare tutto.
+WhatsApp code? Take your account back ||| Codice WhatsApp? Riprenditi l'account
+Open WhatsApp and register your number again to kick them out, then turn on two step verification in Settings, Account. ||| Apri WhatsApp e registra di nuovo il tuo numero per buttarli fuori, poi attiva la verifica in due passaggi in Impostazioni, Account.
+WhatsApp help ||| Assistenza WhatsApp
+Warn your friends and family ||| Avvisa amici e familiari
+Scammers use stolen accounts to message your contacts asking for money. A quick message from you stops that. ||| I truffatori usano gli account rubati per scrivere ai tuoi contatti chiedendo soldi. Un tuo messaggio veloce li ferma.
+Write down exactly what you shared ||| Annota esattamente cosa hai condiviso
+Which documents and details (passport, licence, tax number, date of birth, address). You will need this list for the next steps. ||| Quali documenti e dati (passaporto, patente, codice fiscale, data di nascita, indirizzo). Ti servirà questo elenco per i passi successivi.
+Get identity theft support ||| Chiedi aiuto per il furto d'identità
+In Australia, IDCARE helps for free. In other countries, contact your national identity theft or fraud service. ||| In Australia, IDCARE aiuta gratis. In altri paesi, contatta il servizio nazionale contro il furto d'identità o le frodi.
+IDCARE (Australia) ||| IDCARE (Australia)
+Ask for a credit ban or freeze ||| Chiedi un blocco del credito
+This stops anyone opening loans or accounts in your name. In Australia, contact the credit reporting bureaus. In the US, freeze your credit with Equifax, Experian and TransUnion. ||| Così nessuno può aprire prestiti o conti a tuo nome. In Italia puoi controllare la tua posizione presso il CRIF e la Centrale Rischi di Banca d'Italia. In Australia contatta le agenzie di credito, negli Stati Uniti blocca il credito presso Equifax, Experian e TransUnion.
+Report and replace the documents ||| Denuncia e sostituisci i documenti
+Contact the agency that issued the passport or licence. Many countries let you report it as compromised and get a new number. ||| Contatta l'ente che ha rilasciato il passaporto o la patente. In molti paesi puoi segnalarlo come compromesso e ottenere un nuovo numero.
+Check your credit report ||| Controlla la tua situazione creditizia
+Look for loans, phone plans or accounts you did not open. Check again in a few months. ||| Cerca prestiti, contratti telefonici o conti che non hai aperto tu. Ricontrolla tra qualche mese.
+Use the official account recovery page ||| Usa la pagina ufficiale di recupero account
+Only use the real recovery pages below, never someone who offers to "hack it back" for you. ||| Usa solo le vere pagine di recupero qui sotto, mai chi si offre di "riprendertelo con un hack".
+Once you are back in, lock it down ||| Quando rientri, mettilo in sicurezza
+Change the password, turn on two factor authentication, remove unknown devices and check the recovery email and phone. ||| Cambia la password, attiva l'autenticazione a due fattori, rimuovi i dispositivi sconosciuti e controlla email e telefono di recupero.
+Check accounts linked to it ||| Controlla gli account collegati
+Accounts that use "Sign in with Google" or "Sign in with Facebook", or that send password resets to that email, may also be at risk. ||| Anche gli account che usano "Accedi con Google" o "Accedi con Facebook", o che inviano il ripristino della password a quell'email, potrebbero essere a rischio.
+Report the scam ||| Segnala la truffa
+Even if you lost nothing, reporting helps take scam sites and numbers down. See where to report in your country on this page. ||| Anche se non hai perso nulla, segnalare aiuta a chiudere siti e numeri truffa. Trovi dove segnalare nel tuo paese in questa pagina.
+Clean link ||| Pulisci link
+Clean ||| Pulisci
+Clean a tracking link ||| Pulisci un link dal tracciamento
+Remove tracking from a link before you share it ||| Togli il tracciamento da un link prima di condividerlo
+Links copied from social media, emails and ads often carry hidden tracking codes that tell companies who clicked and where it came from. We strip them and unwrap redirect links so you see the real destination. ||| I link copiati da social, email e pubblicità spesso contengono codici di tracciamento nascosti che dicono alle aziende chi ha cliccato e da dove. Li rimuoviamo e sveliamo i link di reindirizzamento, così vedi la vera destinazione.
+Link to clean ||| Link da pulire
+Paste a long link with ?utm_source=... or fbclid=... ||| Incolla un link lungo con ?utm_source=... o fbclid=...
+A tracked shopping link ||| Un link di shopping tracciato
+Done entirely in your browser. We never open the link. ||| Tutto avviene nel tuo browser. Non apriamo mai il link.
+That does not look like a web link ||| Non sembra un link web
+Paste a full link starting with http:// or https:// ||| Incolla un link completo che inizi con http:// o https://
+No known tracking found ||| Nessun tracciamento noto trovato
+This link looks clean already. ||| Questo link sembra già pulito.
+Link cleaned ||| Link pulito
+{n} tracking items removed ||| {n} elementi di tracciamento rimossi
+{n} redirects unwrapped ||| {n} reindirizzamenti svelati
+{n} characters shorter ||| {n} caratteri in meno
+Copy clean link ||| Copia il link pulito
+Check it for scams ||| Controlla se è una truffa
+Redirects unwrapped ||| Reindirizzamenti svelati
+The link passed through these sites before reaching the real destination: ||| Il link passava da questi siti prima di arrivare alla vera destinazione:
+What we removed ||| Cosa abbiamo rimosso
+Facebook click ID ||| ID clic di Facebook
+Google Ads click ID ||| ID clic di Google Ads
+Google Shopping click ID ||| ID clic di Google Shopping
+Microsoft Ads click ID ||| ID clic di Microsoft Ads
+Yandex Ads click ID ||| ID clic di Yandex Ads
+X (Twitter) click ID ||| ID clic di X (Twitter)
+TikTok click ID ||| ID clic di TikTok
+LinkedIn click ID ||| ID clic di LinkedIn
+Pinterest click ID ||| ID clic di Pinterest
+Snapchat click ID ||| ID clic di Snapchat
+Reddit click ID ||| ID clic di Reddit
+Instagram share ID ||| ID condivisione di Instagram
+Share tracking ID ||| ID di tracciamento condivisione
+Share source tag ||| Tag di origine condivisione
+Mailchimp email tracking ||| Tracciamento email Mailchimp
+HubSpot email tracking ||| Tracciamento email HubSpot
+HubSpot tracking ||| Tracciamento HubSpot
+HubSpot ad tracking ||| Tracciamento pubblicità HubSpot
+Marketo email tracking ||| Tracciamento email Marketo
+MailerLite email tracking ||| Tracciamento email MailerLite
+Klaviyo email tracking ||| Tracciamento email Klaviyo
+Email tracking ||| Tracciamento email
+Ad tracking ||| Tracciamento pubblicitario
+Ad keyword tracking ||| Tracciamento parole chiave pubblicitarie
+Google Analytics ID ||| ID Google Analytics
+Google Analytics campaign tag ||| Tag campagna Google Analytics
+Campaign tag ||| Tag campagna
+Campaign tag (UTM) ||| Tag campagna (UTM)
+Matomo campaign tag ||| Tag campagna Matomo
+Shop tracking ID ||| ID tracciamento negozio
+Tracking tag ||| Tag di tracciamento
+Affiliate tracking ||| Tracciamento affiliazione
+Amazon tracking ||| Tracciamento Amazon
+What does a photo reveal? ||| Cosa rivela una foto?
+What does this photo reveal? ||| Cosa rivela questa foto?
+Photos taken on phones often hide the exact GPS location, the date and time, and the device. Check a photo before you post it or send it, and download a clean copy. ||| Le foto scattate col telefono spesso nascondono la posizione GPS esatta, la data e l'ora e il dispositivo. Controlla una foto prima di pubblicarla o inviarla, e scarica una copia pulita.
+Choose a photo or drop it here ||| Scegli una foto o trascinala qui
+JPEG, PNG or WebP. Your photo never leaves your device. ||| JPEG, PNG o WebP. La tua foto non lascia mai il tuo dispositivo.
+No photo handy? ||| Non hai una foto a portata di mano?
+Try an example photo ||| Prova con una foto di esempio
+Your photo ||| La tua foto
+Exact GPS location ||| Posizione GPS esatta
+See it on a map ||| Vedila sulla mappa
+Altitude ||| Altitudine
+Date and time taken ||| Data e ora dello scatto
+Device ||| Dispositivo
+Lens ||| Obiettivo
+Software ||| Software
+Owner name ||| Nome del proprietario
+Camera serial number ||| Numero di serie della fotocamera
+Copyright ||| Copyright
+This photo reveals where it was taken ||| Questa foto rivela dove è stata scattata
+Anyone you send the original file to can see the exact location, often your home. Share the cleaned copy instead. ||| Chiunque riceva il file originale può vedere la posizione esatta, spesso casa tua. Condividi invece la copia pulita.
+This photo carries some hidden details ||| Questa foto contiene alcuni dettagli nascosti
+No location, but it still shows when it was taken and with which device. ||| Nessuna posizione, ma mostra comunque quando è stata scattata e con quale dispositivo.
+HEIC photos cannot be read in the browser ||| Le foto HEIC non possono essere lette nel browser
+Most iPhone photos are HEIC. Share it to yourself by email or export it as JPEG, then try again. ||| Molte foto di iPhone sono HEIC. Inviala a te stesso via email o esportala come JPEG, poi riprova.
+No hidden details found ||| Nessun dettaglio nascosto trovato
+This file has no location, date or device information. It may have been removed already, for example by a messaging app. ||| Questo file non contiene posizione, data o dispositivo. Forse sono già stati rimossi, per esempio da un'app di messaggistica.
+Download a clean copy ||| Scarica una copia pulita
+The clean copy is redrawn on your device, which removes all metadata. Nothing is uploaded. ||| La copia pulita viene ridisegnata sul tuo dispositivo, il che rimuove tutti i metadati. Non viene caricato nulla.
+Could not create the clean copy ||| Impossibile creare la copia pulita
+Clean copy saved ||| Copia pulita salvata
+Could not load the example ||| Impossibile caricare l'esempio
+Spot the scam: tap the suspicious parts of the message. ||| Scova la truffa: tocca le parti sospette del messaggio.
+{n} of {t} red flags found ||| {n} di {t} segnali d'allarme trovati
+Show all ||| Mostra tutti
+Well spotted! You found every red flag. ||| Ottimo occhio! Hai trovato tutti i segnali d'allarme.
+Share this alert with family ||| Condividi questo avviso con la famiglia
+A tiny amount makes you think paying is harmless. The goal is your card details, not the $3.95. ||| Una cifra minima ti fa pensare che pagare sia innocuo. L'obiettivo sono i dati della tua carta, non i 3,95 €.
+A huge threatened fine creates fear so you act before you think. ||| La minaccia di una multa enorme crea paura, così agisci prima di pensare.
+A short deadline is a classic pressure trick. Real companies give you time and send letters. ||| Una scadenza breve è un classico trucco di pressione. Le aziende vere ti danno tempo e mandano lettere.
+This is not the company's real website. The brand name is just glued to a newly registered domain. ||| Questo non è il sito vero dell'azienda. Il nome del marchio è solo attaccato a un dominio registrato da poco.
+A discount of over 90% on a new brand name product is too good to be true. ||| Uno sconto di quasi il 90% su un prodotto di marca nuovo è troppo bello per essere vero.
+Fake scarcity pushes you to buy now instead of checking the shop. ||| La finta scarsità ti spinge a comprare subito invece di controllare il negozio.
+A countdown deadline is designed to stop you thinking it through. ||| Il conto alla rovescia serve a non farti riflettere.
+Not the brand's official website. Cheap new domains like .shop are popular with fake stores. ||| Non è il sito ufficiale del marchio. I domini nuovi ed economici come .shop sono molto usati dai negozi falsi.
+A sudden emergency triggers panic, so you skip checking who is really calling. ||| Un'emergenza improvvisa scatena il panico, così non controlli chi ti sta chiamando davvero.
+Asking for secrecy stops you from checking with anyone else. Scammers always do this. ||| Chiederti di mantenere il segreto ti impedisce di verificare con qualcun altro. I truffatori lo fanno sempre.
+An urgent request for money is the whole point of the call. ||| La richiesta urgente di soldi è il vero scopo della chiamata.
+A second "official" person makes the story feel real and usually asks for transfers, gift cards or crypto. ||| Una seconda persona "ufficiale" rende la storia credibile e di solito chiede bonifici, carte regalo o cripto.
+A recruiter you never contacted, from a vague company name you cannot verify. ||| Una selezionatrice che non hai mai contattato, di un'azienda dal nome vago che non puoi verificare.
+Very easy tasks with no skills needed. Real jobs do not work like this. ||| Compiti facilissimi senza competenze richieste. I lavori veri non funzionano così.
+Pay that is far too high for the work is the bait. ||| Una paga troppo alta per il lavoro richiesto è l'esca.
+A friendly open question to start a chat, then move you to WhatsApp or Telegram where the scam happens. ||| Una domanda aperta e amichevole per iniziare a chattare, poi ti spostano su WhatsApp o Telegram dove avviene la truffa.
+Switch to light mode ||| Passa alla modalità chiara
+Switch to dark mode ||| Passa alla modalità scura
+My privacy exposure score ||| Il mio punteggio di esposizione
+Lower is better. Check what every website can see about you, free. ||| Più basso è meglio. Scopri gratis cosa vede di te ogni sito.
+scams spotted ||| truffe riconosciute
+Can you spot a scam better than me? Take the free quiz. ||| Sai riconoscere una truffa meglio di me? Fai il quiz gratuito.
+Image saved and message copied. Paste it with the image. ||| Immagine salvata e messaggio copiato. Incollalo insieme all'immagine.
+Image saved ||| Immagine salvata
+1 tracking item removed ||| 1 elemento di tracciamento rimosso
+1 redirect unwrapped ||| 1 reindirizzamento svelato

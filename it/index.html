@@ -36,7 +36,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="../assets/css/style.css?v=12">
+  <script src="../assets/js/theme.js?v=13"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=13">
 </head>
 <body>
   <header id="site-header"></header>
@@ -48,6 +49,12 @@
         <span class="eyebrow"><span class="dot"></span>Controllo di sicurezza dal vivo</span>
         <h1>Scopri cosa ogni sito<br><span class="grad">sa già di te</span></h1>
         <p class="lead">Appena apri una pagina web, questa può vedere il tuo indirizzo IP, la tua posizione approssimativa, il tuo provider internet, il dispositivo e il browser. Ecco esattamente cosa vediamo in questo momento, più strumenti gratuiti per proteggere il resto.</p>
+        <div class="quick">
+          <a class="quick-btn" href="link-checker.html"><span class="qi"><i data-icon="link"></i></span><span><b>Controlla un link</b><small>Questo sito è una truffa?</small></span></a>
+          <a class="quick-btn" href="link-checker.html#message"><span class="qi"><i data-icon="message"></i></span><span><b>Controlla un messaggio</b><small>SMS, email o WhatsApp</small></span></a>
+          <a class="quick-btn" href="link-checker.html#qr"><span class="qi"><i data-icon="qr"></i></span><span><b>Scansiona un codice QR</b><small>Scopri prima dove porta</small></span></a>
+          <a class="quick-btn urgent" href="help.html"><span class="qi"><i data-icon="alert"></i></span><span><b>Credo di aver subito una truffa</b><small>Cosa fare subito</small></span></a>
+        </div>
         <div class="hero-cta">
           <a class="btn btn-primary" href="#scan"><i data-icon="radar"></i>Mostrami la mia esposizione</a>
           <a class="btn btn-ghost" href="#tools"><i data-icon="sparkles"></i>Scopri gli strumenti gratuiti</a>
@@ -58,7 +65,7 @@
           <div class="scan-top">
             <div class="scan-dots"><i></i><i></i><i></i></div>
             <span id="scan-text">exposedyet://scan --target=you</span>
-            <span class="scan-status" id="scan-status"><span class="dot"></span><span>SCANSIONE</span></span>
+            <span class="scan-right-top"><a class="demo-link" id="demo-link" href="?demo=1#scan">Prova con dati di esempio</a><span class="scan-status" id="scan-status"><span class="dot"></span><span>SCANSIONE</span></span></span>
           </div>
           <div class="scan-body">
             <div class="scan-left">
@@ -168,7 +175,7 @@
           <a class="card tool-card c-orange" href="link-checker.html#message"><span class="shine"></span><div class="icon-badge c-orange"><i data-icon="message"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Integrato</span><span class="tag">Nuovo</span></div><h3>Questo messaggio è una truffa?</h3><p>Incolla un SMS, un'email o un messaggio WhatsApp sospetto. Evidenziamo ogni trucco e controlliamo i link.</p><span class="go">Controlla un messaggio <i data-icon="arrow"></i></span></a>
           <a class="card tool-card c-blue" href="link-checker.html#qr"><span class="shine"></span><div class="icon-badge c-blue"><i data-icon="qr"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Integrato</span><span class="tag">Nuovo</span></div><h3>Scansiona un codice QR in sicurezza</h3><p>Scopri dove porta davvero un codice QR prima di aprirlo. Funziona con la fotocamera o con uno screenshot.</p><span class="go">Scansiona un codice <i data-icon="arrow"></i></span></a>
           <a class="card tool-card c-red" href="footprint.html#breach"><span class="shine"></span><div class="icon-badge c-red"><i data-icon="mail"></i></div><div class="tags"><span class="tag ext"><i data-icon="external"></i>Siti partner affidabili</span></div><h3>La mia email è stata violata?</h3><p>Verifica se la tua email è comparsa in una violazione di dati con i servizi gratuiti più affidabili.</p><span class="go">Controlla la mia email <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-pink" href="footprint.html#companies"><span class="shine"></span><div class="icon-badge c-pink"><i data-icon="database"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Integrato</span><span class="tag">Nuovo</span></div><h3>Questa azienda è stata violata?</h3><p>Cerca tra oltre 900 violazioni note per nome dell'azienda e scopri esattamente quali dati sono trapelati.</p><span class="go">Cerca violazioni <i data-icon="arrow"></i></span></a>
+          <a class="card tool-card c-pink" href="footprint.html#companies"><span class="shine"></span><div class="icon-badge c-pink"><i data-icon="database"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Integrato</span><span class="tag">Nuovo</span></div><h3>Questa azienda è stata violata?</h3><p>Cerca tra oltre 900 violazioni note per nome dell'azienda e scopri esattamente quali dati sono trapelati.</p><span class="go">Cerca nelle violazioni <i data-icon="arrow"></i></span></a>
           <a class="card tool-card c-green" href="phishing.html"><span class="shine"></span><div class="icon-badge c-green"><i data-icon="hook"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Interattivo</span></div><h3>Riconosci il phishing</h3><p>Impara gli 8 campanelli d'allarme di email e SMS truffa, poi mettiti alla prova con il nostro quiz.</p><span class="go">Fai il quiz <i data-icon="arrow"></i></span></a>
           <a class="card tool-card c-violet" href="footprint.html"><span class="shine"></span><div class="icon-badge c-violet"><i data-icon="userSearch"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Integrato</span><span class="tag ext"><i data-icon="external"></i>Link</span></div><h3>Cosa c'è online su di me?</h3><p>Cercati come farebbe uno stalker, poi rimuovi i tuoi dati dai siti di ricerca persone.</p><span class="go">Analizza la mia impronta <i data-icon="arrow"></i></span></a>
         </div>
@@ -238,11 +245,11 @@
   </main>
 
   <footer id="site-footer"></footer>
-  <script src="../assets/js/i18n-it.js?v=12"></script>
-  <script src="../assets/js/common.js?v=12"></script>
+  <script src="../assets/js/i18n-it.js?v=13"></script>
+  <script src="../assets/js/common.js?v=13"></script>
   <script src="../assets/vendor/leaflet/leaflet.js"></script>
-  <script src="../assets/js/home.js?v=12"></script>
-  <script src="../assets/js/scam-alerts.js?v=12" defer></script>
-  <script src="../assets/js/scams.js?v=12" defer></script>
+  <script src="../assets/js/home.js?v=13"></script>
+  <script src="../assets/js/scam-alerts.js?v=13" defer></script>
+  <script src="../assets/js/scams.js?v=13" defer></script>
 </body>
 </html>
