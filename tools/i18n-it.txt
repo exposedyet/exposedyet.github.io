@@ -2063,3 +2063,55 @@ Fill in what you want to check. We build expert Google searches for you. Each bu
 Remove your data step by step ||| Rimuovi i tuoi dati passo dopo passo
 Scam guides ||| Guide alle truffe
 Is this number a scam? ||| Questo numero è una truffa?
+What else your browser gives away ||| Cos'altro rivela il tuo browser
+Every item below is read silently, with no permission asked. A privacy focused browser answers fewer of them. ||| Ogni voce qui sotto viene letta in silenzio, senza chiedere alcun permesso. Un browser attento alla privacy ne rivela meno.
+{n} of {t} answered ||| {n} su {t} rivelati
+Battery ||| Batteria
+{n}% · charging ||| {n}% · in carica
+{n}% · on battery ||| {n}% · a batteria
+Connection speed ||| Velocità di connessione
+data saver ||| risparmio dati
+Screen refresh rate ||| Frequenza dello schermo
+Monitors ||| Schermi
+More than one screen ||| Più di uno schermo
+One screen ||| Un solo schermo
+Cameras and microphones ||| Fotocamere e microfoni
+{c} camera(s), {m} microphone(s) ||| {c} fotocamere, {m} microfoni
+How you point and click ||| Come punti e clicchi
+Touchscreen ||| Touchscreen
+Mouse or trackpad ||| Mouse o trackpad
+Display quality ||| Qualità dello schermo
+wide colour (P3) ||| colori estesi (P3)
+Exact system ||| Sistema esatto
+version ||| versione
+Keyboard layout ||| Layout della tastiera
+Installed voices ||| Voci installate
+{n} voices · {l} ||| {n} voci · {l}
+Installed fonts ||| Font installati
+{n} of {t} known fonts ||| {n} su {t} font noti
+Software we can guess ||| Software che possiamo indovinare
+Microsoft Office ||| Microsoft Office
+Adobe software ||| software Adobe
+developer tools ||| strumenti per sviluppatori
+Storage this site could use ||| Spazio che questo sito potrebbe usare
+You arrived from ||| Sei arrivato da
+Typed or bookmarked ||| Digitato o dai preferiti
+Browser settings ||| Impostazioni del browser
+Dark mode ||| Modalità scura
+Light mode ||| Modalità chiara
+reduced motion ||| animazioni ridotte
+high contrast ||| contrasto elevato
+no built in PDF viewer ||| nessun lettore PDF integrato
+Your installed fonts identify you ||| I font installati ti identificano
+Websites can tell which of {t} common fonts you have, and you have {n}. ||| I siti possono capire quali di {t} font comuni hai installato, e tu ne hai {n}.
+From them we can guess you have {s}. ||| Da questi possiamo indovinare che hai {s}.
+The exact set is close to unique, so it works like a name tag. ||| L'insieme esatto è quasi unico, quindi funziona come un cartellino con il tuo nome.
+Brave and Tor Browser limit font detection. Safari and Firefox only expose a standard set. ||| Brave e Tor Browser limitano il rilevamento dei font. Safari e Firefox mostrano solo un insieme standard.
+Your browser limits font detection ||| Il tuo browser limita il rilevamento dei font
+We could only see {n} of {t} common fonts, so your font list does not single you out. ||| Abbiamo visto solo {n} su {t} font comuni, quindi l'elenco dei tuoi font non ti distingue.
+Websites can read your battery level ||| I siti possono leggere il livello della batteria
+Any site can see your battery is at {n}% and whether it is charging, with no permission. It has been used to follow people between private windows. ||| Qualsiasi sito può vedere che la batteria è al {n}% e se è in carica, senza permesso. È stato usato per seguire le persone anche tra finestre in incognito.
+Firefox and Safari do not share this. Chrome and Edge do. ||| Firefox e Safari non lo condividono. Chrome ed Edge sì.
+Websites can count your cameras and microphones ||| I siti possono contare fotocamere e microfoni
+Before asking any permission, a site can see you have {c} camera(s) and {m} microphone(s). It cannot see or hear anything, but the count helps identify your device. ||| Prima di chiedere qualsiasi permesso, un sito può vedere che hai {c} fotocamere e {m} microfoni. Non può vedere né sentire nulla, ma il numero aiuta a identificare il dispositivo.
+This is hard to avoid. Privacy browsers report fewer devices. ||| È difficile da evitare. I browser attenti alla privacy mostrano meno dispositivi.

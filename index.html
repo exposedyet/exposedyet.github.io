@@ -36,8 +36,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
-  <script src="assets/js/theme.js?v=18"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=18">
+  <script src="assets/js/theme.js?v=19"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=19">
 </head>
 <body>
   <header id="site-header"></header>
@@ -102,6 +102,12 @@
             <div class="kv"><div class="k"><i data-icon="clock"></i>Device time zone</div><div class="v" id="d-tz">…</div></div>
             <div class="kv" id="kv-dnt"><div class="k"><i data-icon="eyeOff"></i>Do Not Track / GPC</div><div class="v" id="d-dnt">…</div></div>
           </div>
+          <div class="more-head">
+            <h3><i data-icon="radar"></i>What else your browser gives away</h3>
+            <div class="more-meter"><span class="more-bar"><i id="more-bar"></i></span><span class="more-count" id="more-count"></span></div>
+          </div>
+          <p class="more-note">Every item below is read silently, with no permission asked. A privacy focused browser answers fewer of them.</p>
+          <div class="device-grid" id="more-grid"></div>
         </div>
 
         <!-- EXPOSURE SCORE -->
@@ -249,11 +255,11 @@
   </main>
 
   <footer id="site-footer"></footer>
-  <script src="assets/js/common.js?v=18"></script>
+  <script src="assets/js/common.js?v=19"></script>
   <script src="assets/vendor/leaflet/leaflet.js"></script>
-  <script src="assets/js/home.js?v=18"></script>
-  <script src="assets/js/scam-alerts.js?v=18" defer></script>
-  <script src="assets/js/guides-list.js?v=18" defer></script>
-  <script src="assets/js/scams.js?v=18" defer></script>
+  <script src="assets/js/home.js?v=19"></script>
+  <script src="assets/js/scam-alerts.js?v=19" defer></script>
+  <script src="assets/js/guides-list.js?v=19" defer></script>
+  <script src="assets/js/scams.js?v=19" defer></script>
 </body>
 </html>

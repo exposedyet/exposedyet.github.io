@@ -87,6 +87,221 @@
     else setV("d-dnt", "Off", "warn");
   }
 
+  // ---------- Extra signals: everything else a website can read without asking ----------
+  const SIG = [];
+  let sigTried = 0;
+  function sig(icon, label, value, cls) {
+    sigTried++;
+    if (value === null || value === undefined || value === "") return;
+    SIG.push({ icon: icon, label: label, value: String(value), cls: cls });
+  }
+  function mq(q) { try { return window.matchMedia(q).matches; } catch (e) { return false; } }
+
+  function refreshRate() {
+    return new Promise((res) => {
+      if (!window.requestAnimationFrame) return res(null);
+      const gaps = [];
+      let last = 0, done = false;
+      const finish = () => {
+        if (done) return; done = true;
+        if (gaps.length < 10) return res(null);
+        gaps.sort((a, b) => a - b);
+        const hz = 1000 / gaps[Math.floor(gaps.length / 2)];
+        const common = [50, 60, 75, 90, 100, 120, 144, 165, 240];
+        const near = common.find((c) => Math.abs(c - hz) <= c * 0.06);
+        res(near || (hz >= 48 ? Math.round(hz) : null));
+      };
+      const step = (t) => {
+        if (done) return;
+        if (last) gaps.push(t - last);
+        last = t;
+        if (gaps.length < 45) requestAnimationFrame(step); else finish();
+      };
+      setTimeout(() => requestAnimationFrame(step), 1200);
+      setTimeout(finish, 3500);
+    });
+  }
+  async function uaHigh() {
+    try {
+      if (!navigator.userAgentData || !navigator.userAgentData.getHighEntropyValues) return null;
+      return await navigator.userAgentData.getHighEntropyValues(["platformVersion", "architecture", "bitness", "model"]);
+    } catch (e) { return null; }
+  }
+  async function mediaCount() {
+    try {
+      if (!navigator.mediaDevices || !navigator.mediaDevices.enumerateDevices) return null;
+      const d = await navigator.mediaDevices.enumerateDevices();
+      if (!d || !d.length) return null;
+      return { cam: d.filter((x) => x.kind === "videoinput").length, mic: d.filter((x) => x.kind === "audioinput").length };
+    } catch (e) { return null; }
+  }
+  async function batteryInfo() {
+    try {
+      if (!navigator.getBattery) return null;
+      const b = await navigator.getBattery();
+      if (!b || typeof b.level !== "number") return null;
+      return { pct: Math.round(b.level * 100), charging: !!b.charging };
+    } catch (e) { return null; }
+  }
+  async function keyboardLayout() {
+    try {
+      if (!navigator.keyboard || !navigator.keyboard.getLayoutMap) return null;
+      const m = await navigator.keyboard.getLayoutMap();
+      const row = ["KeyQ", "KeyW", "KeyE", "KeyR", "KeyT", "KeyY"].map((k) => String(m.get(k) || "")).join("").toUpperCase();
+      return row.length === 6 ? row : null;
+    } catch (e) { return null; }
+  }
+  function voiceList() {
+    return new Promise((res) => {
+      try {
+        if (!window.speechSynthesis) return res(null);
+        const read = () => {
+          const v = speechSynthesis.getVoices();
+          if (!v || !v.length) return null;
+          const langs = [];
+          v.forEach((x) => { const l = String(x.lang || "").split("-")[0]; if (l && langs.indexOf(l) < 0) langs.push(l); });
+          return { n: v.length, langs: langs };
+        };
+        const now = read();
+        if (now) return res(now);
+        let done = false;
+        const fin = () => { if (done) return; done = true; res(read()); };
+        speechSynthesis.addEventListener("voiceschanged", fin, { once: true });
+        setTimeout(fin, 700);
+      } catch (e) { res(null); }
+    });
+  }
+  // Installed fonts, measured by how the text is drawn. Inter and JetBrains Mono are left out: this page loads them.
+  const FONT_LIST = [
+    ["Calibri", "office"], ["Cambria", "office"], ["Candara", "office"], ["Corbel", "office"], ["Constantia", "office"], ["Consolas", "office"],
+    ["Myriad Pro", "adobe"], ["Minion Pro", "adobe"], ["Adobe Garamond Pro", "adobe"], ["Source Sans Pro", "adobe"],
+    ["Helvetica Neue", "mac"], ["Avenir", "mac"], ["Menlo", "mac"], ["Monaco", "mac"], ["Optima", "mac"], ["Didot", "mac"], ["Geneva", "mac"], ["Futura", "mac"],
+    ["Segoe UI", "win"], ["Tahoma", "win"], ["Sylfaen", "win"], ["MS Gothic", "win"], ["Franklin Gothic Medium", "win"], ["Lucida Console", "win"],
+    ["DejaVu Sans", "linux"], ["Liberation Sans", "linux"], ["Ubuntu", "linux"], ["Cantarell", "linux"],
+    ["Fira Code", "dev"], ["Source Code Pro", "dev"], ["Inconsolata", "dev"], ["Roboto Mono", "dev"], ["Cascadia Code", "dev"],
+    ["Arial", ""], ["Verdana", ""], ["Georgia", ""], ["Times New Roman", ""], ["Courier New", ""], ["Trebuchet MS", ""], ["Impact", ""],
+    ["Comic Sans MS", ""], ["Palatino Linotype", ""], ["Garamond", ""], ["Bookman Old Style", ""], ["Century Gothic", ""], ["Arial Black", ""],
+    ["Wingdings", ""], ["Webdings", ""], ["Noto Sans", ""], ["Roboto", ""], ["Open Sans", ""], ["Lato", ""], ["Montserrat", ""], ["Poppins", ""],
+    ["Gill Sans", ""], ["Rockwell", ""], ["Copperplate", ""], ["Papyrus", ""], ["Brush Script MT", ""], ["MS Mincho", ""],
+  ];
+  function detectFonts() {
+    try {
+      const base = ["monospace", "sans-serif", "serif"];
+      const span = document.createElement("span");
+      span.textContent = "mmmmmmmmmmlli";
+      span.style.cssText = "position:absolute;left:-9999px;top:-9999px;font-size:72px;line-height:normal;white-space:nowrap;visibility:hidden";
+      document.body.appendChild(span);
+      const def = {};
+      base.forEach((b) => { span.style.fontFamily = b; def[b] = [span.offsetWidth, span.offsetHeight]; });
+      const found = [], groups = {};
+      FONT_LIST.forEach((f) => {
+        for (const b of base) {
+          span.style.fontFamily = '"' + f[0] + '",' + b;
+          if (span.offsetWidth !== def[b][0] || span.offsetHeight !== def[b][1]) {
+            found.push(f[0]);
+            if (f[1]) groups[f[1]] = (groups[f[1]] || 0) + 1;
+            break;
+          }
+        }
+      });
+      span.remove();
+      return { found: found, total: FONT_LIST.length, groups: groups };
+    } catch (e) { return null; }
+  }
+  function softwareHints(fonts) {
+    if (!fonts) return null;
+    const g = fonts.groups, out = [];
+    if ((g.office || 0) >= 3) out.push("Microsoft Office");
+    if ((g.adobe || 0) >= 2) out.push("Adobe software");
+    if ((g.dev || 0) >= 2) out.push("developer tools");
+    return out.length ? out : null;
+  }
+  async function storageQuota() {
+    try {
+      if (!navigator.storage || !navigator.storage.estimate) return null;
+      const e = await navigator.storage.estimate();
+      if (!e || !e.quota) return null;
+      const gb = e.quota / 1073741824;
+      return gb >= 1 ? Math.round(gb * 10) / 10 + " GB" : Math.round(e.quota / 1048576) + " MB";
+    } catch (e) { return null; }
+  }
+  function cameFrom() {
+    try {
+      if (!document.referrer) return null;
+      const r = new URL(document.referrer);
+      return r.host === location.host ? null : r.hostname.replace(/^www\./, "");
+    } catch (e) { return null; }
+  }
+
+  let EXTRA = {};
+  async function extraSignals() {
+    const grid = $("more-grid");
+    if (!grid) return;
+    const [hz, ua, media, batt, kb, voices, quota] = await Promise.all([
+      refreshRate(), uaHigh(), mediaCount(), batteryInfo(), keyboardLayout(), voiceList(), storageQuota(),
+    ]);
+    const fonts = detectFonts();
+    const hints = softwareHints(fonts);
+    EXTRA = { hz: hz, ua: ua, media: media, batt: batt, fonts: fonts, hints: hints };
+
+    // battery
+    sig("zap", "Battery", batt ? SS.tr(batt.charging ? "{n}% · charging" : "{n}% · on battery", { n: batt.pct }) : null, batt && batt.pct <= 25 ? "warn" : null);
+    // network
+    const c = navigator.connection || navigator.mozConnection;
+    let net = null;
+    if (c) {
+      const parts = [];
+      if (c.effectiveType) parts.push(String(c.effectiveType).toUpperCase());
+      if (c.downlink) parts.push("~" + c.downlink + " Mbps");
+      if (c.rtt) parts.push(c.rtt + " ms");
+      if (c.saveData) parts.push(SS.tr("data saver"));
+      net = parts.join(" · ") || null;
+    }
+    sig("wifi", "Connection speed", net);
+    sig("monitor", "Screen refresh rate", hz ? hz + " Hz" : null);
+    sig("monitor", "Monitors", typeof screen.isExtended === "boolean" ? SS.tr(screen.isExtended ? "More than one screen" : "One screen") : null);
+    sig("eye", "Cameras and microphones", media ? SS.tr("{c} camera(s), {m} microphone(s)", { c: media.cam, m: media.mic }) : null, media && (media.cam || media.mic) ? "warn" : null);
+    sig("smartphone", "How you point and click", SS.tr(mq("(pointer: coarse)") ? "Touchscreen" : mq("(hover: hover)") ? "Mouse or trackpad" : "Unknown"));
+    const colour = [];
+    if (screen.colorDepth) colour.push(screen.colorDepth + "-bit");
+    if (mq("(color-gamut: p3)")) colour.push(SS.tr("wide colour (P3)"));
+    if (mq("(dynamic-range: high)")) colour.push("HDR");
+    sig("monitor", "Display quality", colour.join(" · ") || null);
+    let exact = null;
+    if (ua) {
+      const bits = [];
+      if (ua.model) bits.push(ua.model);
+      if (ua.platformVersion) {
+        const major = parseInt(ua.platformVersion, 10);
+        if (/Windows/i.test(navigator.userAgentData.platform || "")) bits.push(major >= 13 ? "Windows 11" : major >= 1 ? "Windows 10" : "Windows");
+        else bits.push(SS.tr("version") + " " + String(ua.platformVersion).replace(/(\.0)+$/, ""));
+      }
+      if (ua.architecture) bits.push(ua.architecture + (ua.bitness ? " " + ua.bitness + "-bit" : ""));
+      exact = bits.join(" · ") || null;
+    }
+    sig("cpu", "Exact system", exact, exact ? "warn" : null);
+    sig("hash", "Keyboard layout", kb);
+    sig("message", "Installed voices", voices ? SS.tr("{n} voices · {l}", { n: voices.n, l: voices.langs.slice(0, 4).join(", ") }) : null);
+    sig("fingerprint", "Installed fonts", fonts ? SS.tr("{n} of {t} known fonts", { n: fonts.found.length, t: fonts.total }) : null, fonts && fonts.found.length >= 25 ? "warn" : null);
+    if (hints) sig("search", "Software we can guess", hints.map((h) => SS.tr(h)).join(", "), "warn");
+    sig("database", "Storage this site could use", quota);
+    const from = cameFrom();
+    sig("external", "You arrived from", from ? from : SS.tr("Typed or bookmarked"));
+    const prefs = [];
+    prefs.push(SS.tr(mq("(prefers-color-scheme: dark)") ? "Dark mode" : "Light mode"));
+    if (mq("(prefers-reduced-motion: reduce)")) prefs.push(SS.tr("reduced motion"));
+    if (mq("(prefers-contrast: more)")) prefs.push(SS.tr("high contrast"));
+    if (navigator.pdfViewerEnabled === false) prefs.push(SS.tr("no built in PDF viewer"));
+    sig("eyeOff", "Browser settings", prefs.join(" · "));
+
+    grid.innerHTML = SIG.map((x) =>
+      '<div class="kv' + (x.cls ? " " + x.cls : "") + '"><div class="k">' + SS.icon(x.icon) + SS.tr(x.label) + '</div><div class="v" translate="no">' + esc(x.value) + "</div></div>").join("");
+    const cnt = $("more-count");
+    if (cnt) cnt.textContent = SS.tr("{n} of {t} answered", { n: SIG.length, t: sigTried });
+    const bar = $("more-bar");
+    if (bar) bar.style.width = Math.round((SIG.length / sigTried) * 100) + "%";
+  }
+
   // ---------- IP lookup with fallbacks ----------
   const providers = [
     { url: "https://ipwho.is/", map: (d) => d.success === false ? null : ({ ip: d.ip, city: d.city, region: d.region, country: d.country, cc: d.country_code, lat: d.latitude, lon: d.longitude, isp: d.connection && (d.connection.isp || d.connection.org), org: d.connection && d.connection.org, asn: d.connection && d.connection.asn, tz: d.timezone && d.timezone.id }) },
@@ -282,6 +497,7 @@
     const gpu = gpuName();
     const canvas = canvasData();
     const fpPromise = fingerprint(gpu, canvas).then((id) => { $("fp-id").textContent = id; });
+    const extraPromise = extraSignals().catch(() => {});
     const [info, rtc, blocked] = await Promise.all([lookupIP(), webrtcIPs(), detectBlocker()]);
     const items = [];
     let dc = false, leak = false;
@@ -363,6 +579,16 @@
     if (canvasProtected(canvas)) items.push({ level: "good", pts: 0, title: "Canvas fingerprinting is blocked", text: "Your browser stops websites from reading a hidden drawing used to fingerprint devices." });
     else items.push({ level: "warn", pts: 10, title: "Your browser can be fingerprinted", text: "Websites can draw an invisible image and read back tiny differences unique to your device. See your fingerprint ID below.", fix: "Brave randomises fingerprints. Firefox and Safari include fingerprinting protection; Tor Browser blocks it fully." });
     items.push({ level: "warn", pts: 5, title: "Device details are always shared", text: "Your screen size, language, time zone and number of processor cores are visible to every site. Almost every browser shares these.", fix: "Not fully avoidable. Privacy browsers make these values more generic." });
+
+    await extraPromise;
+    if (EXTRA.fonts && EXTRA.fonts.found.length >= 25) {
+      const hint = EXTRA.hints ? " " + SS.tr("From them we can guess you have {s}.", { s: EXTRA.hints.map((h) => SS.tr(h)).join(", ") }) : "";
+      items.push({ level: "warn", pts: 8, title: "Your installed fonts identify you", text: SS.tr("Websites can tell which of {t} common fonts you have, and you have {n}.", { t: EXTRA.fonts.total, n: EXTRA.fonts.found.length }) + hint + " " + SS.tr("The exact set is close to unique, so it works like a name tag."), fix: SS.tr("Brave and Tor Browser limit font detection. Safari and Firefox only expose a standard set.") });
+    } else if (EXTRA.fonts) {
+      items.push({ level: "good", pts: 0, title: "Your browser limits font detection", text: SS.tr("We could only see {n} of {t} common fonts, so your font list does not single you out.", { n: EXTRA.fonts.found.length, t: EXTRA.fonts.total }) });
+    }
+    if (EXTRA.batt) items.push({ level: "warn", pts: 4, title: "Websites can read your battery level", text: SS.tr("Any site can see your battery is at {n}% and whether it is charging, with no permission. It has been used to follow people between private windows.", { n: EXTRA.batt.pct }), fix: SS.tr("Firefox and Safari do not share this. Chrome and Edge do.") });
+    if (EXTRA.media && (EXTRA.media.cam || EXTRA.media.mic)) items.push({ level: "warn", pts: 4, title: "Websites can count your cameras and microphones", text: SS.tr("Before asking any permission, a site can see you have {c} camera(s) and {m} microphone(s). It cannot see or hear anything, but the count helps identify your device.", { c: EXTRA.media.cam, m: EXTRA.media.mic }), fix: SS.tr("This is hard to avoid. Privacy browsers report fewer devices.") });
 
     await fpPromise;
     renderExposure(items);
