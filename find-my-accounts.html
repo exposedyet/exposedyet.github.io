@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Find Old Accounts Linked to Your Email (Free Step by Step Guide) · ExposedYet</title>
+  <meta name="description" content="Find forgotten online accounts linked to your email: search your inbox, check Sign in with Google, Apple and Facebook, saved passwords and data breaches, then delete what you no longer use. Free and private.">
+  <meta name="theme-color" content="#050912">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <!-- seo -->
+  <link rel="canonical" href="https://exposedyet.com/find-my-accounts.html">
+  <link rel="alternate" hreflang="en" href="https://exposedyet.com/find-my-accounts.html">
+  <link rel="alternate" hreflang="it" href="https://exposedyet.com/it/find-my-accounts.html">
+  <link rel="alternate" hreflang="x-default" href="https://exposedyet.com/find-my-accounts.html">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ExposedYet?">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:title" content="Find Old Accounts Linked to Your Email (Free Step by Step Guide) · ExposedYet">
+  <meta property="og:description" content="Find forgotten online accounts linked to your email: search your inbox, check Sign in with Google, Apple and Facebook, saved passwords and data breaches, then delete what you no longer use. Free and private.">
+  <meta property="og:url" content="https://exposedyet.com/find-my-accounts.html">
+  <meta property="og:image" content="https://exposedyet.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Find Old Accounts Linked to Your Email (Free Step by Step Guide) · ExposedYet">
+  <meta name="twitter:description" content="Find forgotten online accounts linked to your email: search your inbox, check Sign in with Google, Apple and Facebook, saved passwords and data breaches, then delete what you no longer use. Free and private.">
+  <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
+  <!-- /seo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="assets/js/theme.js?v=22"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=22">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow"><i data-icon="search"></i>Account finder</span>
+        <h1>Find your <span class="grad">forgotten accounts</span></h1>
+        <p class="lead">Old accounts you no longer use still hold your email, your password and sometimes your card. When those sites get hacked, criminals try the same password on your other accounts. Follow these steps to find them all, then delete or secure each one.</p>
+        <div class="gd-short"><span class="gd-short-k"><i data-icon="checkCircle"></i>Short answer</span><p>Search your inbox for "welcome" and "verify your email", then check Sign in with Google, Sign in with Apple, Facebook connected apps and your saved passwords. Those lists show almost every account you have.</p></div>
+      </div>
+    </section>
+    <section style="padding-top:20px">
+      <div class="container">
+        <div class="card glow">
+          <div class="rm-top">
+            <h2 class="help-h" style="margin:0"><span class="step-n">1</span>Find them</h2>
+            <div class="rm-prog" id="ac-prog"></div>
+          </div>
+          <div id="ac-steps" class="rm-list"></div>
+        </div>
+      </div>
+    </section>
+    <section style="padding-top:0">
+      <div class="container">
+        <div class="card">
+          <h2 class="help-h"><span class="step-n">2</span>Your list of accounts</h2>
+          <p class="muted" id="ac-count"></p>
+          <form class="field" id="ac-form" autocomplete="off" style="margin-top:12px">
+            <i data-icon="userSearch"></i>
+            <input type="text" id="ac-input" maxlength="80" placeholder="e.g. Canva, old forum, MySpace" aria-label="Account name">
+            <button class="btn btn-primary" type="submit"><i data-icon="check"></i>Add</button>
+          </form>
+          <div id="ac-list" class="ac-list"></div>
+          <div class="rm-foot">
+            <p class="muted">For each one: delete it if you no longer use it, or keep it with a unique password and two factor authentication. <a href="https://justdeleteme.xyz" target="_blank" rel="noopener">JustDeleteMe</a> has direct delete links for hundreds of sites.</p>
+            <button type="button" class="btn btn-ghost btn-sm" id="ac-clear"><i data-icon="refresh"></i>Start again</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="reveal">
+      <div class="container">
+        <div class="alert info"><i data-icon="info"></i><div><h4>Why not just scan my email for accounts?</h4><p>Some websites claim to find all your accounts from your email. They do it by secretly trying your email on hundreds of login pages, and anyone can type anyone's email. We think your accounts are your business, so we show you how to find them yourself, privately. Nothing on this page is sent anywhere.</p></div></div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="assets/js/common.js?v=22"></script>
+  <script src="assets/js/accounts.js?v=22" defer></script>
+</body>
+</html>

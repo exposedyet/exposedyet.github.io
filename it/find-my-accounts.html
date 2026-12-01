@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Trova i vecchi account collegati alla tua email (guida gratuita passo dopo passo) · ExposedYet</title>
+  <meta name="description" content="Trova gli account online dimenticati collegati alla tua email: cerca nella casella di posta, controlla Accedi con Google, Apple e Facebook, le password salvate e le violazioni di dati, poi elimina quello che non usi più. Gratis e privato.">
+  <meta name="theme-color" content="#050912">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <!-- seo -->
+  <link rel="canonical" href="https://exposedyet.com/it/find-my-accounts.html">
+  <link rel="alternate" hreflang="en" href="https://exposedyet.com/find-my-accounts.html">
+  <link rel="alternate" hreflang="it" href="https://exposedyet.com/it/find-my-accounts.html">
+  <link rel="alternate" hreflang="x-default" href="https://exposedyet.com/find-my-accounts.html">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ExposedYet?">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:title" content="Trova i vecchi account collegati alla tua email (guida gratuita passo dopo passo) · ExposedYet">
+  <meta property="og:description" content="Trova gli account online dimenticati collegati alla tua email: cerca nella casella di posta, controlla Accedi con Google, Apple e Facebook, le password salvate e le violazioni di dati, poi elimina quello che non usi più. Gratis e privato.">
+  <meta property="og:url" content="https://exposedyet.com/it/find-my-accounts.html">
+  <meta property="og:image" content="https://exposedyet.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Trova i vecchi account collegati alla tua email (guida gratuita passo dopo passo) · ExposedYet">
+  <meta name="twitter:description" content="Trova gli account online dimenticati collegati alla tua email: cerca nella casella di posta, controlla Accedi con Google, Apple e Facebook, le password salvate e le violazioni di dati, poi elimina quello che non usi più. Gratis e privato.">
+  <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
+  <!-- /seo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="../assets/js/theme.js?v=22"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=22">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow"><i data-icon="search"></i>Trova account</span>
+        <h1>Trova i tuoi <span class="grad">account dimenticati</span></h1>
+        <p class="lead">I vecchi account che non usi più conservano ancora la tua email, la password e a volte la carta. Quando quei siti vengono violati, i criminali provano la stessa password sui tuoi altri account. Segui questi passi per trovarli tutti, poi elimina o proteggi ognuno.</p>
+        <div class="gd-short"><span class="gd-short-k"><i data-icon="checkCircle"></i>Risposta breve</span><p>Cerca nella casella "benvenuto" e "verifica la tua email", poi controlla Accedi con Google, Accedi con Apple, le app collegate a Facebook e le password salvate. Questi elenchi mostrano quasi tutti i tuoi account.</p></div>
+      </div>
+    </section>
+    <section style="padding-top:20px">
+      <div class="container">
+        <div class="card glow">
+          <div class="rm-top">
+            <h2 class="help-h" style="margin:0"><span class="step-n">1</span>Trovali</h2>
+            <div class="rm-prog" id="ac-prog"></div>
+          </div>
+          <div id="ac-steps" class="rm-list"></div>
+        </div>
+      </div>
+    </section>
+    <section style="padding-top:0">
+      <div class="container">
+        <div class="card">
+          <h2 class="help-h"><span class="step-n">2</span>Il tuo elenco di account</h2>
+          <p class="muted" id="ac-count"></p>
+          <form class="field" id="ac-form" autocomplete="off" style="margin-top:12px">
+            <i data-icon="userSearch"></i>
+            <input type="text" id="ac-input" maxlength="80" placeholder="es. Canva, vecchio forum, MySpace" aria-label="Nome dell&#x27;account">
+            <button class="btn btn-primary" type="submit"><i data-icon="check"></i>Aggiungi</button>
+          </form>
+          <div id="ac-list" class="ac-list"></div>
+          <div class="rm-foot">
+            <p class="muted">Per ognuno: eliminalo se non lo usi più, oppure tienilo con una password unica e l'autenticazione a due fattori. <a href="https://justdeleteme.xyz" target="_blank" rel="noopener">JustDeleteMe</a> ha i link diretti per cancellarsi da centinaia di siti.</p>
+            <button type="button" class="btn btn-ghost btn-sm" id="ac-clear"><i data-icon="refresh"></i>Ricomincia</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="reveal">
+      <div class="container">
+        <div class="alert info"><i data-icon="info"></i><div><h4>Perché non scansionare direttamente la mia email per trovare gli account?</h4><p>Alcuni siti dicono di trovare tutti i tuoi account dalla tua email. Lo fanno provando di nascosto la tua email su centinaia di pagine di accesso, e chiunque può inserire l'email di chiunque. Pensiamo che i tuoi account siano affari tuoi, quindi ti mostriamo come trovarli da solo, in privato. Niente di questa pagina viene inviato.</p></div></div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="../assets/js/i18n-it.js?v=22"></script>
+  <script src="../assets/js/common.js?v=22"></script>
+  <script src="../assets/js/accounts.js?v=22" defer></script>
+</body>
+</html>

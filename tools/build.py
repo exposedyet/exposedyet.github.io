@@ -17,7 +17,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://exposedyet.com/"
 PAGES = ["index.html", "passwords.html", "link-checker.html", "phishing.html", "scams.html", "footprint.html",
-         "checklist.html", "help.html", "phone-check.html", "remove-my-data.html", "scam-simulator.html",
+         "checklist.html", "help.html", "phone-check.html", "remove-my-data.html", "find-my-accounts.html", "scam-simulator.html",
          "glossary.html", "about.html", "privacy.html", "terms.html", "404.html"]
 CSP = ("default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
        "font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; "

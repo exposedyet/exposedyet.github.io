@@ -21,6 +21,28 @@
     if (typeof b === "string") b = b.split(/[;,]/);
     return (Array.isArray(b) ? b : []).map((x) => String(x).trim()).filter(Boolean);
   }
+  function nextSteps() {
+    const items = [["find-my-accounts.html", "search", "Find your forgotten accounts", "Old accounts you no longer use are easy targets."],
+      ["footprint.html#search", "userSearch", "See what is public about your name", "Search yourself like a stalker would."],
+      ["remove-my-data.html", "eyeOff", "Remove your data", "Opt out of people search sites and Google results."]];
+    return '<div class="em-next"><h4>' + SS.icon("arrow") + esc(T("Next steps")) + '</h4><div class="em-next-grid">' + items.map(([h, ic, t, d]) =>
+      '<a class="em-next-card" data-ev="email-next-' + h.split(/[.#]/)[0] + '" href="' + h + '"><span class="qi">' + SS.icon(ic) + "</span><span><b>" + esc(T(t)) + "</b><small>" + esc(T(d)) + "</small></span></a>").join("") + "</div></div>";
+  }
+  function tiles(list, matched) {
+    const has = (b, c) => (b.DataClasses || []).indexOf(c) >= 0;
+    const cnt = (c) => matched.filter((b) => has(b, c)).length;
+    const years = matched.map((b) => parseInt(String(b.BreachDate || "").slice(0, 4), 10)).filter((y) => y > 1990);
+    const t = [
+      [list.length, "data breaches", "warn"],
+      [cnt("Passwords"), "with your password", "bad"],
+      [cnt("Phone numbers"), "with your phone number", "bad"],
+    ];
+    const addr = cnt("Physical addresses"), dob = cnt("Dates of birth");
+    if (addr) t.push([addr, "with your home address", "bad"]);
+    if (dob) t.push([dob, "with your date of birth", "bad"]);
+    if (years.length) t.push([Math.min.apply(null, years), "oldest leak", "info"]);
+    return '<div class="em-tiles">' + t.map(([v, l, c]) => '<div class="em-tile ' + (v ? c : "zero") + '"><b>' + esc(String(v)) + "</b><span>" + esc(T(l)) + "</span></div>").join("") + "</div>";
+  }
   let busy = false;
   async function emailGo() {
     const e = $("email").value.trim();
@@ -46,7 +68,7 @@
       bindHibp(e); return;
     }
     if (!list.length) {
-      box.innerHTML = '<div class="alert good">' + SS.icon("checkCircle") + "<div><h4>" + esc(T("Good news: no known breaches found")) + "</h4><p>" + esc(T("This email is not in the breaches this database knows about. That is not a guarantee: Have I Been Pwned is larger and may know breaches this one does not, and some breaches are never made public. Press Double check to be sure.")) + '</p><div class="tool-actions" style="margin-top:10px">' + hibpButton(e) + "</div></div></div>";
+      box.innerHTML = '<div class="alert good">' + SS.icon("checkCircle") + "<div><h4>" + esc(T("Good news: no known breaches found")) + "</h4><p>" + esc(T("This email is not in the breaches this database knows about. That is not a guarantee: Have I Been Pwned is larger and may know breaches this one does not, and some breaches are never made public. Press Double check to be sure.")) + '</p><div class="tool-actions" style="margin-top:10px">' + hibpButton(e) + "</div></div></div>" + nextSteps();
       bindHibp(e); return;
     }
     // enrich with Have I Been Pwned details where the names match
@@ -67,8 +89,10 @@
       '<p class="em-note">' + SS.icon("info") + "<span>" + esc(T("No database knows every breach. Have I Been Pwned is the largest and often finds more, so press Double check to see the full list.")) + "</span></p>" +
       (hot.length ? '<p class="em-hot"><b>' + esc(T("Leaked data includes:")) + '</b> <span translate="no">' + hot.map(esc).join(", ") + "</span></p>" : "") +
       '<div class="tool-actions" style="margin-top:12px">' + hibpButton(e) + '<a class="btn btn-ghost btn-sm" href="help.html#password">' + SS.icon("listCheck") + esc(T("What to do now")) + "</a></div></div></div>";
+    html += '<h4 class="em-tiles-h">' + esc(T("What leaked about you")) + "</h4>" + tiles(list, matched);
     if (matched.length) html += '<div class="breach-grid">' + matched.map(window.Breaches.card).join("") + "</div>";
     if (other.length) html += '<p class="muted em-other">' + esc(T("Also found in:")) + ' <span translate="no">' + other.map(esc).join(", ") + "</span></p>";
+    html += nextSteps();
     box.innerHTML = html;
     bindHibp(e);
   }
