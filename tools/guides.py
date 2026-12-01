@@ -13,7 +13,7 @@ import guides_en, guides_it, answers_en  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://exposedyet.com/"
 UPDATED = "2026-12-01"
-V = "22"
+V = "23"
 
 TXT = {
   "en": dict(short="Short answer", answers="Quick answers", answers_lead="Fast, plain answers to the questions people ask most after a scam.", more_answers="More quick answers", home="Home", hub="Scam guides", updated="Updated", looks="What the message looks like", note="Made up example. Real messages vary.",
@@ -37,7 +37,7 @@ TXT = {
              hub_lead="Hai ricevuto un SMS, una chiamata o un'email strana? Cercala qui sotto. Ogni guida mostra un esempio, i campanelli d'allarme, come verificare e cosa fare se hai già cliccato o pagato.",
              other="Guides in English", other_hub="../scam-guides.html", read="Leggi la guida", byline="Di Diego Valente"),
 }
-CSP = ("default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
+CSP = ("default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
        "font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; "
        "media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'")
 

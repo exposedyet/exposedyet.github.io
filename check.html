@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Is This a Scam? Check a Message, Link, Number or Screenshot · ExposedYet</title>
+  <meta name="description" content="Not sure if a text, email, link, phone number or screenshot is a scam? Paste it or drop the screenshot in. Free, private and read on your device, with clear next steps if you already clicked.">
+  <meta name="theme-color" content="#050912">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <!-- seo -->
+  <link rel="canonical" href="https://exposedyet.com/check.html">
+  <link rel="alternate" hreflang="en" href="https://exposedyet.com/check.html">
+  <link rel="alternate" hreflang="it" href="https://exposedyet.com/it/check.html">
+  <link rel="alternate" hreflang="x-default" href="https://exposedyet.com/check.html">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ExposedYet?">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:title" content="Is This a Scam? Check a Message, Link, Number or Screenshot · ExposedYet">
+  <meta property="og:description" content="Not sure if a text, email, link, phone number or screenshot is a scam? Paste it or drop the screenshot in. Free, private and read on your device, with clear next steps if you already clicked.">
+  <meta property="og:url" content="https://exposedyet.com/check.html">
+  <meta property="og:image" content="https://exposedyet.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Is This a Scam? Check a Message, Link, Number or Screenshot · ExposedYet">
+  <meta name="twitter:description" content="Not sure if a text, email, link, phone number or screenshot is a scam? Paste it or drop the screenshot in. Free, private and read on your device, with clear next steps if you already clicked.">
+  <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
+  <!-- /seo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="assets/js/theme.js?v=23"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=23">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow"><i data-icon="radar"></i>Check this</span>
+        <h1>Is this a scam? <span class="grad">Check it here.</span></h1>
+        <p class="lead">Paste a message, a link or a phone number, or add a screenshot. We read it on your device, highlight the warning signs and tell you exactly what to do next.</p>
+      </div>
+    </section>
+    <section style="padding-top:20px">
+      <div class="container">
+        <form class="card glow tool-box" id="ck-form" autocomplete="off">
+          <label for="ck-text" class="tool-label"><i data-icon="message"></i>What did you receive?</label>
+          <textarea id="ck-text" rows="5" placeholder="Paste the message, link or phone number here…" spellcheck="false"></textarea>
+          <p class="muted ck-read-note" id="ck-read-note" hidden>This is the text we read from your screenshot. Fix any mistakes, then press Check this again.</p>
+          <label class="photo-drop ck-drop" id="ck-drop" for="ck-file">
+            <i data-icon="download"></i>
+            <b>Or add a screenshot</b>
+            <span class="muted">Tap to choose, drop it here, or paste it. It never leaves your device.</span>
+            <input type="file" id="ck-file" accept="image/*" hidden>
+          </label>
+          <div class="ck-thumb" id="ck-thumb" hidden></div>
+          <div class="tool-actions">
+            <button class="btn btn-primary" type="submit" id="ck-go"><i data-icon="radar"></i>Check this</button>
+            <button class="btn btn-ghost" type="button" id="ck-example"><i data-icon="sparkles"></i>Try an example</button>
+            <button class="btn btn-ghost" type="button" id="ck-example-shot"><i data-icon="smartphone"></i>Try an example screenshot</button>
+          </div>
+          <div class="ck-progress" id="ck-progress" hidden aria-live="polite"><span id="ck-progress-label">…</span><div class="rm-bar"><i id="ck-progress-bar"></i></div></div>
+          <div class="privacy-note"><i data-icon="shieldCheck"></i>Read entirely on your device. Your screenshot and text are never uploaded or stored.</div>
+        </form>
+        <div id="ck-result" class="tool-box" style="margin-top:24px" hidden aria-live="polite"></div>
+
+        <div class="card ck-next tool-box" id="ck-next" hidden>
+          <h2 class="help-h"><span class="step-n"><i data-icon="alert"></i></span>Have you already clicked, replied or paid?</h2>
+          <p class="muted">Tick everything that happened and we will give you a step by step recovery plan.</p>
+          <div class="chips" id="ck-chips">
+            <button type="button" class="chip-btn" data-k="link" aria-pressed="false"><i data-icon="link"></i>I tapped the link or opened a file</button>
+            <button type="button" class="chip-btn" data-k="password" aria-pressed="false"><i data-icon="key"></i>I typed a password</button>
+            <button type="button" class="chip-btn" data-k="card" aria-pressed="false"><i data-icon="lock"></i>I gave card or bank details</button>
+            <button type="button" class="chip-btn" data-k="money" aria-pressed="false"><i data-icon="zap"></i>I sent money, crypto or gift cards</button>
+            <button type="button" class="chip-btn" data-k="code" aria-pressed="false"><i data-icon="hash"></i>I shared a code sent to my phone</button>
+            <button type="button" class="chip-btn" data-k="remote" aria-pressed="false"><i data-icon="monitor"></i>I installed an app they asked for</button>
+            <button type="button" class="chip-btn" data-k="id" aria-pressed="false"><i data-icon="user"></i>I shared ID or personal details</button>
+          </div>
+          <div class="tool-actions" style="margin-top:16px">
+            <a class="btn btn-primary disabled" id="ck-plan" href="help.html" aria-disabled="true" data-ev="check-get-plan"><i data-icon="listCheck"></i>Get my recovery plan</a>
+            <button type="button" class="btn btn-ghost" id="ck-nothing" data-ev="check-nothing-yet"><i data-icon="checkCircle"></i>No, I have not done anything</button>
+          </div>
+          <div class="alert good ck-safe" id="ck-safe" hidden><i data-icon="checkCircle"></i><div><h4>Good news: nothing has happened yet</h4><p>Do not tap the link, reply or call the number. Block the sender, report the message, then delete it. If it claims to be a company you use, check in their official app or by typing their website yourself.</p></div></div>
+        </div>
+      </div>
+    </section>
+    <section class="reveal">
+      <div class="container grid grid-3">
+        <div class="card"><div class="icon-badge c-cyan"><i data-icon="smartphone"></i></div><h3>Screenshots work best</h3><p class="muted">On iPhone press the side and volume up buttons together. On Android press power and volume down. Then add the picture here.</p></div>
+        <div class="card"><div class="icon-badge c-violet"><i data-icon="lock"></i></div><h3>Private by design</h3><p class="muted">The text reader runs in your browser. It downloads once (about 7 MB) and then works without sending your screenshot anywhere.</p></div>
+        <div class="card"><div class="icon-badge c-amber"><i data-icon="info"></i></div><h3>No tool is perfect</h3><p class="muted">A low score does not prove something is safe. When money or passwords are involved, contact the company directly using details you already trust.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="assets/js/common.js?v=23"></script>
+  <script src="assets/js/linkcheck.js?v=23" defer></script>
+  <script src="assets/js/scamtools.js?v=23" defer></script>
+  <script src="assets/js/phone.js?v=23" defer></script>
+  <script src="assets/js/check.js?v=23" defer></script>
+</body>
+</html>

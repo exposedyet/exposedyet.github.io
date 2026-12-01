@@ -307,7 +307,8 @@
   function analyse() {
     const pw = $("pw-input").value;
     $("breach-btn").disabled = !pw;
-    if (!pw) { clearTimeout(breachTimer); $("breach-result").innerHTML = ""; } else scheduleBreachCheck();
+    clearTimeout(breachTimer);
+    $("breach-result").innerHTML = pw ? '<p class="muted" style="font-size:13px;margin:0">' + SS.esc(SS.tr("When you have finished typing, press Check if leaked.")) + "</p>" : "";
     charChecks(pw);
     highlightTable(pw);
     if (!pw) {
@@ -372,6 +373,8 @@
     if (!pw) return;
     const out = $("breach-result"), btn = $("breach-btn");
     btn.disabled = true;
+    SS.event("tool-password-leak-check", true);
+    out.innerHTML = '<p class="muted" style="font-size:13px;margin:0">' + SS.icon("refresh", "spin").replace("<svg", '<svg style="width:14px;height:14px;display:inline;vertical-align:-2px;margin-right:6px"') + "Checking known breaches…</p>";
     try {
       const count = await pwnedCount(pw);
       if ($("pw-input").value !== pw) return; // the user kept typing; a newer check will run

@@ -2309,3 +2309,69 @@ with your phone number ||| con il tuo numero di telefono
 {n} accounts found ||| {n} account trovati
 Open ||| Apri
 Check my email ||| Controlla la mia email
+A low score does not prove something is safe. When money or passwords are involved, contact the company directly using details you already trust. ||| Un punteggio basso non prova che sia sicuro. Quando ci sono di mezzo soldi o password, contatta direttamente l'azienda usando recapiti di cui ti fidi già.
+A message, link, number or screenshot ||| Un messaggio, un link, un numero o uno screenshot
+Be careful ||| Attenzione
+Calling it back could cost a lot or connect you to the scammer. See the numbers below. ||| Richiamarlo potrebbe costare molto o metterti in contatto con il truffatore. Guarda i numeri qui sotto.
+Check a screenshot or message ||| Controlla uno screenshot o un messaggio
+Check if leaked ||| Controlla se è trapelata
+Check it here. ||| Controllalo qui.
+Check something suspicious ||| Controlla qualcosa di sospetto
+Check this ||| Controlla
+Contains a high risk phone number ||| Contiene un numero di telefono ad alto rischio
+Contains a phone number ||| Contiene un numero di telefono
+Do not tap the link, reply or call the number. Block the sender, report the message, then delete it. If it claims to be a company you use, check in their official app or by typing their website yourself. ||| Non toccare il link, non rispondere e non chiamare il numero. Blocca il mittente, segnala il messaggio e poi cancellalo. Se dice di essere un'azienda che usi, controlla nell'app ufficiale o scrivendo tu l'indirizzo del sito.
+Downloading the language pack (only the first time)… ||| Download del pacchetto lingua (solo la prima volta)…
+Get my recovery plan ||| Ricevi il mio piano di recupero
+Good news: nothing has happened yet ||| Buone notizie: non è ancora successo nulla
+Got a screenshot? ||| Hai uno screenshot?
+Have you already clicked, replied or paid? ||| Hai già cliccato, risposto o pagato?
+I installed an app they asked for ||| Ho installato un'app che mi hanno chiesto
+I shared ID or personal details ||| Ho condiviso documenti o dati personali
+I shared a code sent to my phone ||| Ho condiviso un codice arrivato sul telefono
+I tapped the link or opened a file ||| Ho toccato il link o aperto un file
+I typed a password ||| Ho inserito una password
+Is This a Scam? Check a Message, Link, Number or Screenshot · ExposedYet ||| È una truffa? Controlla un messaggio, un link, un numero o uno screenshot · ExposedYet
+Is this a scam? ||| È una truffa?
+Links inside ||| Link contenuti
+Never call a number from an unexpected message. Look up the official number yourself. ||| Non chiamare mai un numero ricevuto in un messaggio inaspettato. Cerca tu il numero ufficiale.
+No tool is perfect ||| Nessuno strumento è perfetto
+No warning signs ||| Nessun segnale d'allarme
+No, I have not done anything ||| No, non ho fatto nulla
+Not sure if a text, email, link, phone number or screenshot is a scam? Paste it or drop the screenshot in. Free, private and read on your device, with clear next steps if you already clicked. ||| Non sai se un SMS, un'email, un link, un numero o uno screenshot è una truffa? Incollalo o trascina lo screenshot. Gratis, privato e letto sul tuo dispositivo, con i passi da seguire se hai già cliccato.
+On iPhone press the side and volume up buttons together. On Android press power and volume down. Then add the picture here. ||| Su iPhone premi insieme il tasto laterale e il volume su. Su Android premi accensione e volume giù. Poi aggiungi l'immagine qui.
+Or add a screenshot ||| Oppure aggiungi uno screenshot
+Or browse all free tools ||| Oppure guarda tutti gli strumenti gratuiti
+Paste a message, a link or a phone number, or add a screenshot. We read it on your device, highlight the warning signs and tell you exactly what to do next. ||| Incolla un messaggio, un link o un numero di telefono, oppure aggiungi uno screenshot. Lo leggiamo sul tuo dispositivo, evidenziamo i segnali d'allarme e ti diciamo esattamente cosa fare.
+Paste a message, link or number, or add a screenshot ||| Incolla un messaggio, un link o un numero, oppure aggiungi uno screenshot
+Paste a text, email, link or phone number, or add a screenshot. We highlight every scam trick and tell you what to do next. ||| Incolla un SMS, un'email, un link o un numero, oppure aggiungi uno screenshot. Evidenziamo ogni trucco da truffa e ti diciamo cosa fare.
+Paste the message, link or phone number here… ||| Incolla qui il messaggio, il link o il numero di telefono…
+Phone numbers inside ||| Numeri di telefono contenuti
+Please choose an image, like a screenshot. ||| Scegli un'immagine, come uno screenshot.
+Preparing the text reader (only the first time)… ||| Preparazione del lettore di testo (solo la prima volta)…
+Preparing the text reader… ||| Preparazione del lettore di testo…
+Preparing your screenshot… ||| Preparazione dello screenshot…
+Press Check this to read it. It stays on your device. ||| Premi Controlla per leggerlo. Resta sul tuo dispositivo.
+Private by design ||| Privato per scelta
+QR code in the screenshot ||| Codice QR nello screenshot
+Read entirely on your device. Your screenshot and text are never uploaded or stored. ||| Letto interamente sul tuo dispositivo. Screenshot e testo non vengono mai caricati né salvati.
+Reading the text in your screenshot… ||| Lettura del testo nello screenshot…
+Screenshot added ||| Screenshot aggiunto
+Screenshots work best ||| Gli screenshot funzionano meglio
+See what my browser reveals ||| Scopri cosa rivela il mio browser
+Something went wrong reading the screenshot. You can paste the text instead. ||| Qualcosa è andato storto nella lettura dello screenshot. Puoi incollare il testo.
+Tap to choose, drop it here, or paste it. It never leaves your device. ||| Tocca per scegliere, trascinalo qui o incollalo. Non lascia mai il tuo dispositivo.
+The text reader runs in your browser. It downloads once (about 7 MB) and then works without sending your screenshot anywhere. ||| Il lettore di testo funziona nel tuo browser. Si scarica una volta (circa 8 MB) e poi funziona senza inviare lo screenshot da nessuna parte.
+This has several strong scam signs. Do not tap links, call numbers or reply. ||| Ci sono diversi forti segnali di truffa. Non toccare link, non chiamare numeri e non rispondere.
+This is the text we read from your screenshot. Fix any mistakes, then press Check this again. ||| Questo è il testo letto dallo screenshot. Correggi eventuali errori, poi premi di nuovo Controlla.
+Tick everything that happened and we will give you a step by step recovery plan. ||| Seleziona tutto ciò che è successo e ti daremo un piano di recupero passo dopo passo.
+Tick what happened first ||| Prima seleziona cosa è successo
+Try an example screenshot ||| Prova uno screenshot di esempio
+Use Check this: it reads the screenshot on your device and checks everything in it. ||| Usa Controlla: legge lo screenshot sul tuo dispositivo e controlla tutto ciò che contiene.
+We could not read any text in that image. Try a sharper screenshot, or paste the text instead. ||| Non siamo riusciti a leggere testo in quell'immagine. Prova uno screenshot più nitido o incolla il testo.
+What did you receive? ||| Cosa hai ricevuto?
+When you have finished typing, press Check if leaked. ||| Quando hai finito di scrivere, premi Controlla se è trapelata.
+When you have finished typing, press the button to check it against the ||| Quando hai finito di scrivere, premi il pulsante per controllarla nel database
+Your live privacy scan, below ||| La tua analisi della privacy, qui sotto
+Check this (screenshots) ||| Controlla (screenshot)
+: screenshots are read on your device by a text reader that is stored on this website (tesseract.js). The image and its text are never uploaded or stored. ||| : gli screenshot vengono letti sul tuo dispositivo da un lettore di testo ospitato su questo sito (tesseract.js). L'immagine e il suo testo non vengono mai caricati né salvati.

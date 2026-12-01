@@ -245,7 +245,9 @@
   function handleQR(data) {
     SS.event("tool-qr-scan", true);
     qrStatus(SS.icon("checkCircle").replace("<svg", '<svg style="width:15px;height:15px;display:inline;vertical-align:-2px;margin-right:6px;color:var(--green)"') + "QR code found. Nothing has been opened.");
-    const box = $("qr-result");
+    $("qr-result").innerHTML = qrResultHTML(data);
+  }
+  function qrResultHTML(data) {
     const d = data.trim();
     let html = "";
     if (/^WIFI:/i.test(d)) {
@@ -265,8 +267,10 @@
         html = '<div class="alert info">' + SS.icon("info") + "<div><h4>This QR code contains text</h4><p style='word-break:break-word'>" + esc(d.slice(0, 1000)) + "</p></div></div>";
       }
     }
-    box.innerHTML = html;
+    return html;
   }
+  // shared with the Check this page
+  window.ScamMessage = { analyseMessage: (t) => analyseMessage(t), highlight: (t, m) => highlight(t, m), findingsHTML: (l) => findingsHTML(l), color: (v) => color(v), gaugeSet: (a, b, v) => gaugeSet(a, b, v), qrResultHTML: (d) => qrResultHTML(d), loadJsQR: () => loadJsQR() };
 
   // ================= EMAIL HEADERS =================
   const FREE_MAIL = /^(gmail\.com|googlemail\.com|outlook\.[a-z.]+|hotmail\.[a-z.]+|live\.[a-z.]+|msn\.com|yahoo\.[a-z.]+|ymail\.com|icloud\.com|me\.com|mac\.com|aol\.com|proton\.me|protonmail\.com|pm\.me|gmx\.[a-z.]+|mail\.com|yandex\.[a-z.]+|zoho\.com|bigpond\.com|optusnet\.com\.au)$/i;
@@ -488,6 +492,7 @@
 
   // ================= INIT =================
   document.addEventListener("DOMContentLoaded", () => {
+    if (!$("lc-form")) return;
     document.querySelectorAll(".tab[data-tab]").forEach((b) => b.addEventListener("click", () => show(b.dataset.tab)));
     const tabsEl = document.querySelector(".tabs");
     tabsEl.addEventListener("keydown", (e) => {
@@ -500,6 +505,8 @@
     if (TABS.includes(h)) show(h, false);
     const pre = new URLSearchParams(location.search).get("msg");
     if (pre) { show("message", false); $("msg-input").value = pre.slice(0, 5000); setTimeout(runMessage, 50); }
+    const preUrl = new URLSearchParams(location.search).get("url");
+    if (preUrl && !pre) { show("link", false); setTimeout(() => checkLinkInTab(preUrl.slice(0, 2000)), 50); }
     window.addEventListener("hashchange", () => { const x = location.hash.replace("#", ""); if (TABS.includes(x)) { show(x, false); document.querySelector(".tabs").scrollIntoView({ behavior: "smooth", block: "start" }); } });
 
     $("msg-form").addEventListener("submit", (e) => { e.preventDefault(); runMessage(); });

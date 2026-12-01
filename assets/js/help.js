@@ -121,8 +121,9 @@
       });
     });
     // allow deep links like help.html#password
-    const h = location.hash.replace("#", "");
-    if (MAP[h] && !state.sel.includes(h)) { state.sel.push(h); document.querySelector('.chip-btn[data-k="' + h + '"]').setAttribute("aria-pressed", "true"); }
+    location.hash.replace("#", "").split(",").forEach((h) => {
+      if (MAP[h] && !state.sel.includes(h)) { state.sel.push(h); const b = document.querySelector('.chip-btn[data-k="' + h + '"]'); if (b) b.setAttribute("aria-pressed", "true"); }
+    });
   }
 
   function initReport() {

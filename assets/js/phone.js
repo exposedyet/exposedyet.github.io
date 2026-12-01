@@ -181,5 +181,5 @@
     const q = new URLSearchParams(location.search).get("n");
     if (q) { $("pn-input").value = q.slice(0, 40); render(q); }
   });
-  window.PhoneCheck = { parse, classify };
+  window.PhoneCheck = { parse, classify, homeCountry, regionName };
 })();

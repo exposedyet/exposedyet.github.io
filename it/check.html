@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>È una truffa? Controlla un messaggio, un link, un numero o uno screenshot · ExposedYet</title>
+  <meta name="description" content="Non sai se un SMS, un&#x27;email, un link, un numero o uno screenshot è una truffa? Incollalo o trascina lo screenshot. Gratis, privato e letto sul tuo dispositivo, con i passi da seguire se hai già cliccato.">
+  <meta name="theme-color" content="#050912">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <!-- seo -->
+  <link rel="canonical" href="https://exposedyet.com/it/check.html">
+  <link rel="alternate" hreflang="en" href="https://exposedyet.com/check.html">
+  <link rel="alternate" hreflang="it" href="https://exposedyet.com/it/check.html">
+  <link rel="alternate" hreflang="x-default" href="https://exposedyet.com/check.html">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ExposedYet?">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:title" content="È una truffa? Controlla un messaggio, un link, un numero o uno screenshot · ExposedYet">
+  <meta property="og:description" content="Non sai se un SMS, un&#x27;email, un link, un numero o uno screenshot è una truffa? Incollalo o trascina lo screenshot. Gratis, privato e letto sul tuo dispositivo, con i passi da seguire se hai già cliccato.">
+  <meta property="og:url" content="https://exposedyet.com/it/check.html">
+  <meta property="og:image" content="https://exposedyet.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="È una truffa? Controlla un messaggio, un link, un numero o uno screenshot · ExposedYet">
+  <meta name="twitter:description" content="Non sai se un SMS, un&#x27;email, un link, un numero o uno screenshot è una truffa? Incollalo o trascina lo screenshot. Gratis, privato e letto sul tuo dispositivo, con i passi da seguire se hai già cliccato.">
+  <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
+  <!-- /seo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="../assets/js/theme.js?v=23"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=23">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow"><i data-icon="radar"></i>Controlla</span>
+        <h1>È una truffa? <span class="grad">Controllalo qui.</span></h1>
+        <p class="lead">Incolla un messaggio, un link o un numero di telefono, oppure aggiungi uno screenshot. Lo leggiamo sul tuo dispositivo, evidenziamo i segnali d'allarme e ti diciamo esattamente cosa fare.</p>
+      </div>
+    </section>
+    <section style="padding-top:20px">
+      <div class="container">
+        <form class="card glow tool-box" id="ck-form" autocomplete="off">
+          <label for="ck-text" class="tool-label"><i data-icon="message"></i>Cosa hai ricevuto?</label>
+          <textarea id="ck-text" rows="5" placeholder="Incolla qui il messaggio, il link o il numero di telefono…" spellcheck="false"></textarea>
+          <p class="muted ck-read-note" id="ck-read-note" hidden>Questo è il testo letto dallo screenshot. Correggi eventuali errori, poi premi di nuovo Controlla.</p>
+          <label class="photo-drop ck-drop" id="ck-drop" for="ck-file">
+            <i data-icon="download"></i>
+            <b>Oppure aggiungi uno screenshot</b>
+            <span class="muted">Tocca per scegliere, trascinalo qui o incollalo. Non lascia mai il tuo dispositivo.</span>
+            <input type="file" id="ck-file" accept="image/*" hidden>
+          </label>
+          <div class="ck-thumb" id="ck-thumb" hidden></div>
+          <div class="tool-actions">
+            <button class="btn btn-primary" type="submit" id="ck-go"><i data-icon="radar"></i>Controlla</button>
+            <button class="btn btn-ghost" type="button" id="ck-example"><i data-icon="sparkles"></i>Prova un esempio</button>
+            <button class="btn btn-ghost" type="button" id="ck-example-shot"><i data-icon="smartphone"></i>Prova uno screenshot di esempio</button>
+          </div>
+          <div class="ck-progress" id="ck-progress" hidden aria-live="polite"><span id="ck-progress-label">…</span><div class="rm-bar"><i id="ck-progress-bar"></i></div></div>
+          <div class="privacy-note"><i data-icon="shieldCheck"></i>Letto interamente sul tuo dispositivo. Screenshot e testo non vengono mai caricati né salvati.</div>
+        </form>
+        <div id="ck-result" class="tool-box" style="margin-top:24px" hidden aria-live="polite"></div>
+
+        <div class="card ck-next tool-box" id="ck-next" hidden>
+          <h2 class="help-h"><span class="step-n"><i data-icon="alert"></i></span>Hai già cliccato, risposto o pagato?</h2>
+          <p class="muted">Seleziona tutto ciò che è successo e ti daremo un piano di recupero passo dopo passo.</p>
+          <div class="chips" id="ck-chips">
+            <button type="button" class="chip-btn" data-k="link" aria-pressed="false"><i data-icon="link"></i>Ho toccato il link o aperto un file</button>
+            <button type="button" class="chip-btn" data-k="password" aria-pressed="false"><i data-icon="key"></i>Ho inserito una password</button>
+            <button type="button" class="chip-btn" data-k="card" aria-pressed="false"><i data-icon="lock"></i>Ho dato i dati della carta o del conto</button>
+            <button type="button" class="chip-btn" data-k="money" aria-pressed="false"><i data-icon="zap"></i>Ho inviato soldi, criptovalute o carte regalo</button>
+            <button type="button" class="chip-btn" data-k="code" aria-pressed="false"><i data-icon="hash"></i>Ho condiviso un codice arrivato sul telefono</button>
+            <button type="button" class="chip-btn" data-k="remote" aria-pressed="false"><i data-icon="monitor"></i>Ho installato un'app che mi hanno chiesto</button>
+            <button type="button" class="chip-btn" data-k="id" aria-pressed="false"><i data-icon="user"></i>Ho condiviso documenti o dati personali</button>
+          </div>
+          <div class="tool-actions" style="margin-top:16px">
+            <a class="btn btn-primary disabled" id="ck-plan" href="help.html" aria-disabled="true" data-ev="check-get-plan"><i data-icon="listCheck"></i>Ricevi il mio piano di recupero</a>
+            <button type="button" class="btn btn-ghost" id="ck-nothing" data-ev="check-nothing-yet"><i data-icon="checkCircle"></i>No, non ho fatto nulla</button>
+          </div>
+          <div class="alert good ck-safe" id="ck-safe" hidden><i data-icon="checkCircle"></i><div><h4>Buone notizie: non è ancora successo nulla</h4><p>Non toccare il link, non rispondere e non chiamare il numero. Blocca il mittente, segnala il messaggio e poi cancellalo. Se dice di essere un'azienda che usi, controlla nell'app ufficiale o scrivendo tu l'indirizzo del sito.</p></div></div>
+        </div>
+      </div>
+    </section>
+    <section class="reveal">
+      <div class="container grid grid-3">
+        <div class="card"><div class="icon-badge c-cyan"><i data-icon="smartphone"></i></div><h3>Gli screenshot funzionano meglio</h3><p class="muted">Su iPhone premi insieme il tasto laterale e il volume su. Su Android premi accensione e volume giù. Poi aggiungi l'immagine qui.</p></div>
+        <div class="card"><div class="icon-badge c-violet"><i data-icon="lock"></i></div><h3>Privato per scelta</h3><p class="muted">Il lettore di testo funziona nel tuo browser. Si scarica una volta (circa 8 MB) e poi funziona senza inviare lo screenshot da nessuna parte.</p></div>
+        <div class="card"><div class="icon-badge c-amber"><i data-icon="info"></i></div><h3>Nessuno strumento è perfetto</h3><p class="muted">Un punteggio basso non prova che sia sicuro. Quando ci sono di mezzo soldi o password, contatta direttamente l'azienda usando recapiti di cui ti fidi già.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="../assets/js/i18n-it.js?v=23"></script>
+  <script src="../assets/js/common.js?v=23"></script>
+  <script src="../assets/js/linkcheck.js?v=23" defer></script>
+  <script src="../assets/js/scamtools.js?v=23" defer></script>
+  <script src="../assets/js/phone.js?v=23" defer></script>
+  <script src="../assets/js/check.js?v=23" defer></script>
+</body>
+</html>

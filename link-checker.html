@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Scam Checker: Is This Link, Message or QR Code Safe? · ExposedYet</title>
   <meta name="description" content="Free scam checker: paste a suspicious link, text message or email, scan a QR code safely, or analyse email headers. Spots fake brands, lookalike domains, brand new websites and scam wording.">
@@ -34,8 +34,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <script src="assets/js/theme.js?v=22"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=22">
+  <script src="assets/js/theme.js?v=23"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=23">
 </head>
 <body>
   <header id="site-header"></header>
@@ -50,6 +50,7 @@
 
     <section style="padding-top:20px">
       <div class="container">
+        <a class="ck-banner" href="check.html" data-ev="checker-to-check-this"><span class="qi"><i data-icon="smartphone"></i></span><span><b>Got a screenshot?</b> Use Check this: it reads the screenshot on your device and checks everything in it.</span><i data-icon="arrow"></i></a>
         <div class="tabs" role="tablist" aria-label="Scam checker tools">
           <button class="tab on" role="tab" aria-selected="true" data-tab="link" id="t-link"><i data-icon="link"></i><span>Link</span></button>
           <button class="tab" role="tab" aria-selected="false" data-tab="message" id="t-message"><i data-icon="message"></i><span>Message</span></button>
@@ -233,11 +234,11 @@
     <section class="reveal" style="padding-top:0"><div class="container"><div class="card guides-strip"><div class="gs-head"><h2><i data-icon="alert"></i>Got a strange message? Common scams explained</h2><a href="scam-guides.html">All scam guides <i data-icon="arrow"></i></a></div><div class="gs-list" id="guides-strip"></div></div></div></section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="assets/js/common.js?v=22"></script>
-  <script src="assets/js/linkcheck.js?v=22" defer></script>
-  <script src="assets/js/scamtools.js?v=22" defer></script>
-  <script src="assets/js/cleanlink.js?v=22" defer></script>
-  <script src="assets/js/guides-list.js?v=22" defer></script>
-  <script src="assets/js/scams.js?v=22" defer></script>
+  <script src="assets/js/common.js?v=23"></script>
+  <script src="assets/js/linkcheck.js?v=23" defer></script>
+  <script src="assets/js/scamtools.js?v=23" defer></script>
+  <script src="assets/js/cleanlink.js?v=23" defer></script>
+  <script src="assets/js/guides-list.js?v=23" defer></script>
+  <script src="assets/js/scams.js?v=23" defer></script>
 </body>
 </html>

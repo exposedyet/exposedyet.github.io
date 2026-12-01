@@ -468,6 +468,7 @@
   window.LinkCheck = { analyse, run, scoreColor, BRANDS, splitHost, GOV_RE };
 
   document.addEventListener("DOMContentLoaded", () => {
+    if (!$("lc-form")) return;
     $("findings").addEventListener("click", (e) => {
       const b = e.target.closest(".finding-act");
       if (!b) return;

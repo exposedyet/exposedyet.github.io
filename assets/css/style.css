@@ -1126,3 +1126,34 @@ mark { color: inherit; border-radius: 4px; padding: 0 2px; }
 .ac-pill { font: inherit; font-size: 12.5px; font-weight: 600; padding: 5px 10px; border-radius: 99px; border: 1px solid var(--line-strong); background: none; color: var(--muted); cursor: pointer; }
 .ac-pill.on { border-color: var(--green); color: var(--green); background: rgba(52, 211, 153, .12); }
 .ac-x { width: 30px; height: 30px; }
+
+/* ---------- Homepage three doors ---------- */
+.quick.quick-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 860px) { .quick.quick-3 { grid-template-columns: 1fr; } .quick.quick-3 .quick-btn small { display: block; } }
+.quick-btn.primary { border-color: rgba(34, 211, 238, .6); background: linear-gradient(135deg, rgba(34, 211, 238, .16), var(--panel)); box-shadow: var(--glow-cyan); }
+.quick-btn.primary .qi { background: linear-gradient(135deg, var(--cyan), var(--blue)); color: #031220; }
+.hero-more { margin: 4px 0 0; font-size: 14px; }
+.hero-more a { display: inline-flex; align-items: center; gap: 4px; color: var(--muted); }
+.hero-more a:hover { color: var(--cyan); }
+.hero-more svg { width: 14px; height: 14px; }
+
+/* ---------- Check this ---------- */
+.ck-drop { margin-top: 12px; padding: 18px 16px; }
+.ck-thumb { display: flex; align-items: center; gap: 12px; margin-top: 12px; padding: 10px 12px; border-radius: 14px; border: 1px solid var(--line-strong); background: rgba(var(--ink), .5); }
+.ck-thumb img { width: 64px; height: 64px; object-fit: cover; border-radius: 10px; border: 1px solid var(--line); }
+.ck-thumb > div { flex: 1; display: grid; gap: 2px; font-size: 14px; }
+.ck-thumb .muted { font-size: 13px; }
+.ck-read-note { font-size: 13px; margin: 8px 0 0; color: var(--amber); }
+.ck-progress { margin-top: 14px; display: grid; gap: 8px; font-size: 14px; color: var(--cyan); font-family: var(--mono); }
+.ck-progress .rm-bar { width: 100%; }
+.ck-h { display: flex; align-items: center; gap: 8px; margin: 22px 0 10px; font-size: 17px; }
+.ck-h svg { width: 18px; height: 18px; color: var(--cyan); }
+.ck-next { margin-top: 24px; border-color: rgba(251, 191, 36, .45); }
+.ck-next .step-n svg { width: 16px; height: 16px; }
+.btn.disabled { opacity: .5; }
+.ck-safe { margin-top: 16px; }
+.ck-banner { display: flex; align-items: center; gap: 12px; max-width: 900px; margin: 0 auto 14px; padding: 12px 16px; border-radius: 14px; border: 1px solid rgba(34, 211, 238, .45); background: linear-gradient(135deg, rgba(34, 211, 238, .1), var(--panel)); color: var(--text); font-size: 14.5px; }
+.ck-banner:hover { text-decoration: none; border-color: var(--cyan); }
+.ck-banner .qi { flex: 0 0 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; background: rgba(34, 211, 238, .14); color: var(--cyan); }
+.ck-banner .qi svg { width: 18px; height: 18px; }
+.ck-banner > svg { width: 16px; height: 16px; color: var(--cyan); margin-left: auto; flex: none; }

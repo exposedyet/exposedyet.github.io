@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Free Scam Checker and Online Security Tools · ExposedYet</title>
   <meta name="description" content="Check suspicious links, texts and phone numbers for scams, see what websites know about you, and test your passwords. Free, private and easy to use, with no sign up.">
@@ -36,8 +36,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
-  <script src="assets/js/theme.js?v=22"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=22">
+  <script src="assets/js/theme.js?v=23"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=23">
 </head>
 <body>
   <header id="site-header"></header>
@@ -49,16 +49,12 @@
         <span class="eyebrow"><span class="dot"></span>Live security check</span>
         <h1>See what every website<br><span class="grad">already knows about you</span></h1>
         <p class="lead">The moment you open a web page, it can see your IP address, rough location, internet provider, device and browser. Here is exactly what we can see right now, and free tools to lock down the rest.</p>
-        <div class="quick">
-          <a class="quick-btn" data-ev="home-check-link" href="link-checker.html"><span class="qi"><i data-icon="link"></i></span><span><b>Check a link</b><small>Is this website a scam?</small></span></a>
-          <a class="quick-btn" data-ev="home-check-message" href="link-checker.html#message"><span class="qi"><i data-icon="message"></i></span><span><b>Check a message</b><small>Text, email or WhatsApp</small></span></a>
-          <a class="quick-btn" data-ev="home-scan-qr" href="link-checker.html#qr"><span class="qi"><i data-icon="qr"></i></span><span><b>Scan a QR code</b><small>See where it goes first</small></span></a>
+        <div class="quick quick-3">
+          <a class="quick-btn primary" data-ev="home-check-this" href="check.html"><span class="qi"><i data-icon="radar"></i></span><span><b>Check something suspicious</b><small>A message, link, number or screenshot</small></span></a>
           <a class="quick-btn urgent" data-ev="home-scammed" href="help.html"><span class="qi"><i data-icon="alert"></i></span><span><b>I think I've been scammed</b><small>What to do right now</small></span></a>
+          <a class="quick-btn" data-ev="home-see-scan" href="#scan"><span class="qi"><i data-icon="eye"></i></span><span><b>See what my browser reveals</b><small>Your live privacy scan, below</small></span></a>
         </div>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="#scan"><i data-icon="radar"></i>Show me my exposure</a>
-          <a class="btn btn-ghost" href="#tools"><i data-icon="sparkles"></i>Browse free tools</a>
-        </div>
+        <p class="hero-more"><a href="#tools">Or browse all free tools <i data-icon="arrow"></i></a></p>
 
         <!-- LIVE SCAN -->
         <div class="card glow scan" id="scan">
@@ -194,7 +190,7 @@
           <a class="card tool-card c-cyan" href="passwords.html"><span class="shine"></span><div class="icon-badge c-cyan"><i data-icon="key"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Password &amp; PIN generator</h3><p>Create uncrackable passwords, easy to remember passphrases or safe PINs in one click.</p><span class="go">Generate now <i data-icon="arrow"></i></span></a>
           <a class="card tool-card c-violet" href="passwords.html#checker"><span class="shine"></span><div class="icon-badge c-violet"><i data-icon="clock"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>How long to crack?</h3><p>See how fast a hacker could guess your password, and whether it has leaked in a data breach.</p><span class="go">Test a password <i data-icon="arrow"></i></span></a>
           <a class="card tool-card c-amber" href="link-checker.html"><span class="shine"></span><div class="icon-badge c-amber"><i data-icon="link"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Is this link safe?</h3><p>Paste a link and we check it for scam signs: fake brand names, fake letters, brand new domains, known threats.</p><span class="go">Check a link <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-orange" href="link-checker.html#message"><span class="shine"></span><div class="icon-badge c-orange"><i data-icon="message"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Is this text a scam?</h3><p>Paste a suspicious text, email or WhatsApp message. We highlight every scam trick and check its links.</p><span class="go">Check a message <i data-icon="arrow"></i></span></a>
+          <a class="card tool-card c-orange" href="check.html"><span class="shine"></span><div class="icon-badge c-orange"><i data-icon="message"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span><span class="tag">New</span></div><h3>Is this text a scam?</h3><p>Paste a text, email, link or phone number, or add a screenshot. We highlight every scam trick and tell you what to do next.</p><span class="go">Check this <i data-icon="arrow"></i></span></a>
           <a class="card tool-card c-blue" href="link-checker.html#qr"><span class="shine"></span><div class="icon-badge c-blue"><i data-icon="qr"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Scan a QR code safely</h3><p>See where a QR code really goes before you open it. Works with your camera or a screenshot.</p><span class="go">Scan a code <i data-icon="arrow"></i></span></a>
           <a class="card tool-card c-red" href="footprint.html#breach"><span class="shine"></span><div class="icon-badge c-red"><i data-icon="mail"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Has my email been hacked?</h3><p>See which data breaches your email appears in and exactly what leaked, then double check on Have I Been Pwned.</p><span class="go">Check my email <i data-icon="arrow"></i></span></a>
           <a class="card tool-card c-pink" href="footprint.html#companies"><span class="shine"></span><div class="icon-badge c-pink"><i data-icon="database"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Has this company been hacked?</h3><p>Search 900+ known data breaches by company name and see exactly what data leaked.</p><span class="go">Search breaches <i data-icon="arrow"></i></span></a>
@@ -270,11 +266,11 @@
   </main>
 
   <footer id="site-footer"></footer>
-  <script src="assets/js/common.js?v=22"></script>
+  <script src="assets/js/common.js?v=23"></script>
   <script src="assets/vendor/leaflet/leaflet.js"></script>
-  <script src="assets/js/home.js?v=22"></script>
-  <script src="assets/js/scam-alerts.js?v=22" defer></script>
-  <script src="assets/js/guides-list.js?v=22" defer></script>
-  <script src="assets/js/scams.js?v=22" defer></script>
+  <script src="assets/js/home.js?v=23"></script>
+  <script src="assets/js/scam-alerts.js?v=23" defer></script>
+  <script src="assets/js/guides-list.js?v=23" defer></script>
+  <script src="assets/js/scams.js?v=23" defer></script>
 </body>
 </html>
