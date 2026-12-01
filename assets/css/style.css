@@ -1085,3 +1085,11 @@ mark { color: inherit; border-radius: 4px; padding: 0 2px; }
 .health-chip.good { color: var(--green); border-color: rgba(52, 211, 153, .5); background: rgba(52, 211, 153, .1); }
 .health-chip.warn { color: var(--amber); border-color: rgba(251, 191, 36, .5); background: rgba(251, 191, 36, .1); }
 .health-chip.bad { color: var(--red); border-color: rgba(248, 113, 113, .5); background: rgba(248, 113, 113, .1); }
+
+/* ---------- Short answer box ---------- */
+.gd-short { margin: 18px 0 6px; max-width: 820px; padding: 16px 18px; border-radius: 14px; border: 1px solid rgba(52, 211, 153, .45); background: linear-gradient(135deg, rgba(52, 211, 153, .12), rgba(var(--ink), .4)); }
+.gd-short-k { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--green); }
+.gd-short-k svg { width: 16px; height: 16px; }
+.gd-short p { margin: 6px 0 0; font-size: 17px; line-height: 1.55; color: var(--text); font-weight: 500; }
+.gd-p { margin: 0 0 12px; color: var(--muted); font-size: 15px; line-height: 1.6; }
+.gd-p a, .gd-answer a { color: var(--cyan); }
