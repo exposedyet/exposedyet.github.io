@@ -36,8 +36,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
-  <script src="assets/js/theme.js?v=23"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=23">
+  <script src="assets/js/theme.js?v=24"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=24">
 </head>
 <body>
   <header id="site-header"></header>
@@ -52,22 +52,68 @@
         <div class="quick quick-3">
           <a class="quick-btn primary" data-ev="home-check-this" href="check.html"><span class="qi"><i data-icon="radar"></i></span><span><b>Check something suspicious</b><small>A message, link, number or screenshot</small></span></a>
           <a class="quick-btn urgent" data-ev="home-scammed" href="help.html"><span class="qi"><i data-icon="alert"></i></span><span><b>I think I've been scammed</b><small>What to do right now</small></span></a>
-          <a class="quick-btn" data-ev="home-see-scan" href="#scan"><span class="qi"><i data-icon="eye"></i></span><span><b>See what my browser reveals</b><small>Your live privacy scan, below</small></span></a>
+          <a class="quick-btn" data-ev="home-am-i-exposed" href="#exposed"><span class="qi"><i data-icon="database"></i></span><span><b>Has my email or password leaked?</b><small>Free breach check, plus what is online about you</small></span></a>
         </div>
         <p class="hero-more"><a href="#tools">Or browse all free tools <i data-icon="arrow"></i></a></p>
+
+        <!-- AM I EXPOSED? -->
+        <div class="card hx" id="exposed">
+          <div class="hx-head">
+            <div>
+              <span class="hud-k">// exposure check</span>
+              <h2>Am I exposed?</h2>
+              <p class="muted">Three free checks in seconds. Nothing you type is stored.</p>
+            </div>
+            <div class="hx-tabs" role="tablist" aria-label="Exposure checks">
+              <button type="button" class="hx-tab on" role="tab" aria-selected="true" data-t="email"><i data-icon="mail"></i>My email</button>
+              <button type="button" class="hx-tab" role="tab" aria-selected="false" data-t="password"><i data-icon="key"></i>My password</button>
+              <button type="button" class="hx-tab" role="tab" aria-selected="false" data-t="name"><i data-icon="userSearch"></i>My name</button>
+            </div>
+          </div>
+          <div class="hx-panel" data-p="email">
+            <form class="field" id="hx-email-form" autocomplete="off">
+              <i data-icon="mail"></i>
+              <input type="email" id="hx-email" placeholder="you@example.com" autocomplete="email" aria-label="Email address">
+              <button class="btn btn-primary" type="submit" id="hx-email-go"><i data-icon="search"></i>Check</button>
+            </form>
+            <div class="privacy-note"><i data-icon="lock"></i>We never see or store your email. It is checked securely by XposedOrNot, a free breach database.</div>
+            <div id="hx-email-result" class="hx-result" hidden aria-live="polite"></div>
+          </div>
+          <div class="hx-panel" data-p="password" hidden>
+            <form class="field" id="hx-pw-form" autocomplete="off">
+              <i data-icon="key"></i>
+              <input type="password" id="hx-pw" placeholder="Type a password to test" autocomplete="off" spellcheck="false" aria-label="Password to check">
+              <button type="button" class="icon-btn hx-eye" id="hx-pw-show" aria-label="Show password"><i data-icon="eye"></i></button>
+              <button class="btn btn-primary" type="submit" id="hx-pw-go"><i data-icon="search"></i>Check</button>
+            </form>
+            <div class="privacy-note"><i data-icon="lock"></i>Your password never leaves your device. Only the first 5 characters of a scrambled code are sent to Have I Been Pwned.</div>
+            <div id="hx-pw-result" class="hx-result" hidden aria-live="polite"></div>
+          </div>
+          <div class="hx-panel" data-p="name" hidden>
+            <form class="hx-name" id="hx-name-form" autocomplete="off">
+              <div class="field"><i data-icon="user"></i><input type="text" id="hx-name" placeholder="Your full name" aria-label="Your full name"></div>
+              <div class="field"><i data-icon="pin"></i><input type="text" id="hx-city" placeholder="City (optional)" aria-label="City"></div>
+              <button class="btn btn-primary" type="submit"><i data-icon="search"></i>Search me</button>
+            </form>
+            <div class="privacy-note"><i data-icon="lock"></i>Opens Google searches in new tabs, like a stalker would. Nothing is sent to us.</div>
+            <div id="hx-name-result" class="hx-result" hidden aria-live="polite"></div>
+          </div>
+        </div>
 
         <!-- LIVE SCAN -->
         <div class="card glow scan" id="scan">
           <div class="scan-top">
             <div class="scan-dots"><i></i><i></i><i></i></div>
             <span id="scan-text">exposedyet://scan --target=you</span>
-            <span class="scan-right-top"><a class="demo-link" id="demo-link" href="?demo=1#scan">Try with example data</a><span class="scan-status" id="scan-status"><span class="dot"></span><span>SCANNING</span></span></span>
+            <span class="scan-right-top"><span class="scan-exp" id="scan-exp" hidden></span><a class="demo-link" id="demo-link" href="?demo=1#scan">Try with example data</a><span class="scan-status" id="scan-status"><span class="dot"></span><span>SCANNING</span></span></span>
           </div>
           <div class="scan-body">
             <div class="scan-left">
               <div class="ip-label">Your public IP address</div>
               <div class="ip-big" id="ip"><span class="skeleton" style="width:60%"></span></div>
               <div class="ip-sub" id="ip-sub"><span class="skeleton" style="width:200px"></span></div>
+              <div class="scan-log" id="scan-log" translate="no" aria-hidden="true"></div>
+              <div class="hud-label"><span>Network and location</span></div>
               <div class="kv-grid">
                 <div class="kv"><div class="k"><i data-icon="pin"></i>City / Region</div><div class="v" id="v-city"><span class="skeleton"></span></div></div>
                 <div class="kv"><div class="k"><i data-icon="globe"></i>Country</div><div class="v" id="v-country"><span class="skeleton"></span></div></div>
@@ -84,7 +130,11 @@
             <div class="scan-right">
               <div class="scan-lines"></div>
               <div class="scan-beam" id="beam"></div>
-              <div id="map" aria-label="Map of your approximate location"></div>
+              <div class="map-wrap">
+                <div id="map" aria-label="Map of your approximate location"></div>
+                <div class="radar" aria-hidden="true"></div>
+                <div class="map-hud" id="map-hud" aria-hidden="true"></div>
+              </div>
               <div class="map-note">Location is estimated from your IP address. It is often accurate to the city, sometimes off by much more. With a VPN you will see the VPN server's location.</div>
               <div class="geo-row">
                 <button type="button" class="btn btn-ghost btn-sm" id="geo-btn"><i data-icon="pin"></i>See what happens if you click Allow</button>
@@ -93,6 +143,7 @@
               <div class="geo-result" id="geo-result" hidden aria-live="polite"></div>
             </div>
           </div>
+          <div class="hud-label hud-wide"><span>Device and browser</span></div>
           <div class="device-grid">
             <div class="kv"><div class="k"><i data-icon="monitor"></i>Operating system</div><div class="v" id="d-os">…</div></div>
             <div class="kv"><div class="k"><i data-icon="globe"></i>Browser</div><div class="v" id="d-browser">…</div></div>
@@ -187,15 +238,15 @@
           <p class="lead">No sign up, no tracking cookies. Our tools run inside your browser, so what you type stays on your device.</p>
         </div>
         <div class="grid grid-3">
+          <a class="card tool-card c-red" href="footprint.html#breach"><span class="shine"></span><div class="icon-badge c-red"><i data-icon="mail"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Has my email been hacked?</h3><p>See which data breaches your email appears in and exactly what leaked, then double check on Have I Been Pwned.</p><span class="go">Check my email <i data-icon="arrow"></i></span></a>
+          <a class="card tool-card c-violet" href="passwords.html#checker"><span class="shine"></span><div class="icon-badge c-violet"><i data-icon="clock"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Has my password leaked?</h3><p>See if your password appears in data breaches, and how fast a hacker could crack it.</p><span class="go">Test a password <i data-icon="arrow"></i></span></a>
+          <a class="card tool-card c-violet" href="footprint.html"><span class="shine"></span><div class="icon-badge c-violet"><i data-icon="userSearch"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span><span class="tag ext"><i data-icon="external"></i>Links</span></div><h3>What is online about me?</h3><p>Search yourself like a stalker would, then remove your data from people search sites.</p><span class="go">Scan my footprint <i data-icon="arrow"></i></span></a>
           <a class="card tool-card c-cyan" href="passwords.html"><span class="shine"></span><div class="icon-badge c-cyan"><i data-icon="key"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Password &amp; PIN generator</h3><p>Create uncrackable passwords, easy to remember passphrases or safe PINs in one click.</p><span class="go">Generate now <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-violet" href="passwords.html#checker"><span class="shine"></span><div class="icon-badge c-violet"><i data-icon="clock"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>How long to crack?</h3><p>See how fast a hacker could guess your password, and whether it has leaked in a data breach.</p><span class="go">Test a password <i data-icon="arrow"></i></span></a>
           <a class="card tool-card c-amber" href="link-checker.html"><span class="shine"></span><div class="icon-badge c-amber"><i data-icon="link"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Is this link safe?</h3><p>Paste a link and we check it for scam signs: fake brand names, fake letters, brand new domains, known threats.</p><span class="go">Check a link <i data-icon="arrow"></i></span></a>
           <a class="card tool-card c-orange" href="check.html"><span class="shine"></span><div class="icon-badge c-orange"><i data-icon="message"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span><span class="tag">New</span></div><h3>Is this text a scam?</h3><p>Paste a text, email, link or phone number, or add a screenshot. We highlight every scam trick and tell you what to do next.</p><span class="go">Check this <i data-icon="arrow"></i></span></a>
           <a class="card tool-card c-blue" href="link-checker.html#qr"><span class="shine"></span><div class="icon-badge c-blue"><i data-icon="qr"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Scan a QR code safely</h3><p>See where a QR code really goes before you open it. Works with your camera or a screenshot.</p><span class="go">Scan a code <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-red" href="footprint.html#breach"><span class="shine"></span><div class="icon-badge c-red"><i data-icon="mail"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Has my email been hacked?</h3><p>See which data breaches your email appears in and exactly what leaked, then double check on Have I Been Pwned.</p><span class="go">Check my email <i data-icon="arrow"></i></span></a>
           <a class="card tool-card c-pink" href="footprint.html#companies"><span class="shine"></span><div class="icon-badge c-pink"><i data-icon="database"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Has this company been hacked?</h3><p>Search 900+ known data breaches by company name and see exactly what data leaked.</p><span class="go">Search breaches <i data-icon="arrow"></i></span></a>
           <a class="card tool-card c-green" href="phishing.html"><span class="shine"></span><div class="icon-badge c-green"><i data-icon="hook"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Interactive</span></div><h3>Spot the phish</h3><p>Learn the 8 red flags of scam emails and texts, then test yourself with our quiz.</p><span class="go">Take the quiz <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-violet" href="footprint.html"><span class="shine"></span><div class="icon-badge c-violet"><i data-icon="userSearch"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span><span class="tag ext"><i data-icon="external"></i>Links</span></div><h3>What is online about me?</h3><p>Search yourself like a stalker would, then remove your data from people search sites.</p><span class="go">Scan my footprint <i data-icon="arrow"></i></span></a>
           <a class="card tool-card c-amber" href="phone-check.html"><span class="shine"></span><div class="icon-badge c-amber"><i data-icon="phoneCall"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span><span class="tag">New</span></div><h3>Is this number a scam?</h3><p>Check a phone number that called or texted you: country, type, premium rates and one ring scam warnings.</p><span class="go">Check a number <i data-icon="arrow"></i></span></a>
           <a class="card tool-card c-cyan" href="scam-simulator.html"><span class="shine"></span><div class="icon-badge c-cyan"><i data-icon="message"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Interactive</span><span class="tag">New</span></div><h3>Scam chat simulator</h3><p>A scammer texts you and you choose the replies. Can you stop the scam before it is too late?</p><span class="go">Play now <i data-icon="arrow"></i></span></a>
           <a class="card tool-card c-green" href="remove-my-data.html"><span class="shine"></span><div class="icon-badge c-green"><i data-icon="eyeOff"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Step by step</span><span class="tag">New</span></div><h3>Remove my data</h3><p>Opt out of people search sites and Google results, and send a ready made deletion request to any company.</p><span class="go">Start removing <i data-icon="arrow"></i></span></a>
@@ -266,11 +317,13 @@
   </main>
 
   <footer id="site-footer"></footer>
-  <script src="assets/js/common.js?v=23"></script>
+  <script src="assets/js/common.js?v=24"></script>
   <script src="assets/vendor/leaflet/leaflet.js"></script>
-  <script src="assets/js/home.js?v=23"></script>
-  <script src="assets/js/scam-alerts.js?v=23" defer></script>
-  <script src="assets/js/guides-list.js?v=23" defer></script>
-  <script src="assets/js/scams.js?v=23" defer></script>
+  <script src="assets/js/home.js?v=24"></script>
+  <script src="assets/js/footprint.js?v=24" defer></script>
+  <script src="assets/js/homechecks.js?v=24" defer></script>
+  <script src="assets/js/scam-alerts.js?v=24" defer></script>
+  <script src="assets/js/guides-list.js?v=24" defer></script>
+  <script src="assets/js/scams.js?v=24" defer></script>
 </body>
 </html>

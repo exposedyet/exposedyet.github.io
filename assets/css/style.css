@@ -1157,3 +1157,77 @@ mark { color: inherit; border-radius: 4px; padding: 0 2px; }
 .ck-banner .qi { flex: 0 0 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; background: rgba(34, 211, 238, .14); color: var(--cyan); }
 .ck-banner .qi svg { width: 18px; height: 18px; }
 .ck-banner > svg { width: 16px; height: 16px; color: var(--cyan); margin-left: auto; flex: none; }
+
+/* ---------- Am I exposed? (home) ---------- */
+.hx { margin-top: 26px; padding: 22px 24px; border-color: rgba(34, 211, 238, .35); background:
+  linear-gradient(rgba(34, 211, 238, .05) 1px, transparent 1px) 0 0 / 100% 28px, var(--panel); position: relative; }
+.hx::before, .hx::after { content: ""; position: absolute; width: 18px; height: 18px; border: 2px solid var(--cyan); opacity: .8; pointer-events: none; }
+.hx::before { top: 8px; left: 8px; border-right: 0; border-bottom: 0; border-top-left-radius: 6px; }
+.hx::after { bottom: 8px; right: 8px; border-left: 0; border-top: 0; border-bottom-right-radius: 6px; }
+.hud-k { font-family: var(--mono); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--cyan); }
+.hx-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
+.hx-head h2 { margin: 4px 0 2px; font-size: 26px; }
+.hx-head p { margin: 0; font-size: 14px; }
+.hx-tabs { display: inline-flex; gap: 4px; padding: 4px; border-radius: 12px; background: rgba(var(--ink), .6); border: 1px solid var(--line); flex-wrap: wrap; }
+.hx-tab { display: inline-flex; align-items: center; gap: 6px; border: 0; background: none; padding: 9px 14px; border-radius: 9px; cursor: pointer; color: var(--muted); font: inherit; font-weight: 600; font-size: 14px; }
+.hx-tab svg { width: 16px; height: 16px; }
+.hx-tab.on { background: linear-gradient(135deg, var(--cyan), var(--blue)); color: #031220; }
+[data-theme="light"] .hx-tab.on { color: #fff; }
+.hx-panel .field { margin: 0; }
+.hx-eye { width: 38px; height: 38px; flex: none; }
+.hx-name { display: grid; grid-template-columns: 1.4fr 1fr auto; gap: 10px; align-items: stretch; }
+.hx-name .field { padding-right: 6px; }
+@media (max-width: 760px) { .hx-name { grid-template-columns: 1fr; } .hx-tabs { width: 100%; } .hx-tab { flex: 1; justify-content: center; padding: 9px 8px; } }
+.hx-result { margin-top: 16px; }
+.hx-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 8px; }
+.hx-link { display: flex; align-items: center; gap: 10px; padding: 11px 13px; border-radius: 12px; border: 1px solid var(--line-strong); background: rgba(var(--ink), .45); color: var(--text); font-weight: 600; font-size: 14px; }
+.hx-link:hover { border-color: var(--cyan); text-decoration: none; }
+.hx-link svg { width: 17px; height: 17px; color: var(--cyan); flex: none; }
+.hx-link svg:last-child { width: 13px; height: 13px; margin-left: auto; color: var(--dim); }
+.em-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.em-chip { font-size: 13px; font-weight: 600; padding: 4px 10px; border-radius: 99px; border: 1px solid rgba(248, 113, 113, .4); background: rgba(248, 113, 113, .08); color: var(--text); }
+.em-chip.more { border-color: var(--line-strong); background: none; color: var(--muted); }
+
+/* ---------- Scan box: cyber HUD look ---------- */
+.scan { position: relative; border-color: rgba(34, 211, 238, .35); box-shadow: 0 0 0 1px rgba(34, 211, 238, .08), 0 30px 80px -40px rgba(34, 211, 238, .45), var(--shadow); }
+.scan::before, .scan::after { content: ""; position: absolute; width: 22px; height: 22px; border: 2px solid var(--cyan); z-index: 600; pointer-events: none; opacity: .9; }
+.scan::before { top: 6px; left: 6px; border-right: 0; border-bottom: 0; border-top-left-radius: 8px; }
+.scan::after { bottom: 6px; right: 6px; border-left: 0; border-top: 0; border-bottom-right-radius: 8px; }
+.scan-top { background: linear-gradient(90deg, rgba(34, 211, 238, .08), transparent 60%); font-family: var(--mono); }
+.scan-left { background: linear-gradient(rgba(120, 170, 255, .045) 1px, transparent 1px) 0 0 / 100% 24px, linear-gradient(90deg, rgba(120, 170, 255, .045) 1px, transparent 1px) 0 0 / 24px 100%; }
+.ip-big { text-shadow: 0 0 18px rgba(34, 211, 238, .55), 0 0 2px rgba(34, 211, 238, .9); }
+[data-theme="light"] .ip-big { text-shadow: none; }
+.hud-label { display: flex; align-items: center; gap: 10px; margin: 20px 0 -10px; font-family: var(--mono); font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--cyan); }
+.hud-label::before { content: "//"; opacity: .7; }
+.hud-label::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, rgba(34, 211, 238, .5), transparent); }
+.hud-label.hud-wide { margin: 0; padding: 18px 26px 0; border-top: 1px solid var(--line); }
+.hud-wide + .device-grid { border-top: 0; padding-top: 14px; }
+.kv { position: relative; transition: border-color .3s, box-shadow .3s; }
+.kv .k::after { content: ""; margin-left: auto; width: 7px; height: 7px; border-radius: 50%; background: var(--dim); opacity: .6; flex: none; }
+.kv.good .k::after { background: var(--green); opacity: 1; box-shadow: 0 0 8px var(--green); }
+.kv.warn .k::after { background: var(--amber); opacity: 1; box-shadow: 0 0 8px var(--amber); animation: pulse 1.6s infinite; }
+.kv.bad .k::after { background: var(--red); opacity: 1; box-shadow: 0 0 10px var(--red); animation: pulse 1s infinite; }
+.kv:hover { border-color: rgba(34, 211, 238, .45); box-shadow: inset 0 0 0 1px rgba(34, 211, 238, .12); }
+.scan-log { margin-top: 14px; height: 132px; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; gap: 2px; padding: 10px 12px; border-radius: 10px; border: 1px solid rgba(34, 211, 238, .22); background: rgba(2, 8, 18, .55); font-family: var(--mono); font-size: 11.5px; line-height: 1.45; -webkit-mask-image: linear-gradient(transparent, #000 30%); mask-image: linear-gradient(transparent, #000 30%); }
+[data-theme="light"] .scan-log { background: rgba(var(--ink), .7); }
+.sl-row { display: flex; gap: 8px; white-space: nowrap; overflow: hidden; animation: fadeUp .3s both; }
+.sl-t { color: var(--dim); flex: none; }
+.sl-tag { flex: none; font-weight: 700; }
+.sl-tag.ok { color: var(--green); } .sl-tag.warn { color: var(--amber); } .sl-tag.bad { color: var(--red); } .sl-tag.info { color: var(--cyan); }
+.sl-m { color: var(--muted); overflow: hidden; text-overflow: ellipsis; }
+.scan-exp { display: inline-flex; align-items: baseline; gap: 4px; padding: 3px 10px; border-radius: 99px; border: 1px solid currentColor; font-family: var(--mono); font-size: 12px; }
+.scan-exp b { font-size: 14px; } .scan-exp .se-k { letter-spacing: .12em; opacity: .85; }
+.scan-exp.ok { color: var(--green); } .scan-exp.warn { color: var(--amber); } .scan-exp.bad { color: var(--red); }
+.map-wrap { position: relative; flex: 1; min-height: 300px; display: flex; overflow: hidden; }
+.map-wrap #map { flex: 1; }
+.radar { position: absolute; left: 50%; top: 50%; width: 140%; aspect-ratio: 1; transform: translate(-50%, -50%); z-index: 450; pointer-events: none; border-radius: 50%;
+  background: conic-gradient(from 0deg, rgba(34, 211, 238, .22), rgba(34, 211, 238, 0) 60deg, transparent 360deg); animation: radar-spin 4.5s linear infinite; mix-blend-mode: screen; }
+.radar::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: repeating-radial-gradient(circle, transparent 0 15%, rgba(34, 211, 238, .14) 15% calc(15% + 1px)); }
+@keyframes radar-spin { to { transform: translate(-50%, -50%) rotate(360deg); } }
+[data-theme="light"] .radar { mix-blend-mode: multiply; opacity: .5; }
+.map-hud { position: absolute; left: 10px; bottom: 26px; z-index: 460; pointer-events: none; display: flex; gap: 8px; flex-wrap: wrap; font-family: var(--mono); font-size: 11px; }
+.map-hud span { padding: 3px 8px; border-radius: 6px; background: rgba(2, 8, 18, .75); border: 1px solid rgba(34, 211, 238, .4); color: var(--cyan); }
+[data-theme="light"] .map-hud span { background: rgba(255, 255, 255, .9); }
+@media (prefers-reduced-motion: reduce) { .radar { animation: none; display: none; } .kv.warn .k::after, .kv.bad .k::after { animation: none; } }
+.sl-row { flex: none; }
+@media (max-width: 460px) { .hx-tab svg { display: none; } .hx-tab { font-size: 13px; } .scan-log { height: 118px; font-size: 10.5px; } }

@@ -2375,3 +2375,56 @@ When you have finished typing, press the button to check it against the ||| Quan
 Your live privacy scan, below ||| La tua analisi della privacy, qui sotto
 Check this (screenshots) ||| Controlla (screenshot)
 : screenshots are read on your device by a text reader that is stored on this website (tesseract.js). The image and its text are never uploaded or stored. ||| : gli screenshot vengono letti sul tuo dispositivo da un lettore di testo ospitato su questo sito (tesseract.js). L'immagine e il suo testo non vengono mai caricati né salvati.
+Am I exposed? ||| Sono esposto?
+Three free checks in seconds. Nothing you type is stored. ||| Tre controlli gratuiti in pochi secondi. Niente di ciò che scrivi viene salvato.
+My email ||| La mia email
+My password ||| La mia password
+My name ||| Il mio nome
+Has my email or password leaked? ||| La mia email o password è trapelata?
+Free breach check, plus what is online about you ||| Controllo violazioni gratuito, più cosa c'è online su di te
+Has my password leaked? ||| La mia password è trapelata?
+See if your password appears in data breaches, and how fast a hacker could crack it. ||| Scopri se la tua password compare in violazioni di dati e in quanto tempo un hacker potrebbe craccarla.
+Type a password to test ||| Scrivi una password da controllare
+Password to check ||| Password da controllare
+Show password ||| Mostra password
+Your password never leaves your device. Only the first 5 characters of a scrambled code are sent to Have I Been Pwned. ||| La tua password non lascia mai il dispositivo. Solo i primi 5 caratteri di un codice cifrato vengono inviati a Have I Been Pwned.
+Your full name ||| Nome e cognome
+Enter your full name ||| Inserisci nome e cognome
+City (optional) ||| Città (facoltativa)
+Search me ||| Cercami
+Opens Google searches in new tabs, like a stalker would. Nothing is sent to us. ||| Apre ricerche Google in nuove schede, come farebbe uno stalker. Non ci viene inviato nulla.
+Your name on Google ||| Il tuo nome su Google
+Photos of you ||| Tue foto
+Social media profiles ||| Profili social
+People search sites ||| Siti di ricerca persone
+Documents that mention you ||| Documenti che ti nominano
+Full footprint scan ||| Analisi completa dell'impronta digitale
+See the full report ||| Vedi il report completo
+Hackers already have this password in their lists, so it would be guessed almost instantly. Stop using it everywhere and change it on any account that uses it. ||| Gli hacker hanno già questa password nei loro elenchi, quindi verrebbe indovinata quasi subito. Smetti di usarla ovunque e cambiala su ogni account che la usa.
+Make a strong new password ||| Crea una nuova password sicura
+That does not make a weak password strong. See how long it would take a hacker to crack it. ||| Questo non rende sicura una password debole. Scopri quanto tempo servirebbe a un hacker per craccarla.
+Test its crack time ||| Prova il tempo per craccarla
+Your network or an extension may be blocking the breach database. Try again later. ||| La tua rete o un'estensione potrebbe bloccare il database delle violazioni. Riprova più tardi.
+Network and location ||| Rete e posizione
+Device and browser ||| Dispositivo e browser
+EXPOSURE ||| ESPOSIZIONE
+Scan started. Reading what this page can see… ||| Scansione avviata. Leggo cosa può vedere questa pagina…
+IP lookup blocked by a privacy tool ||| Ricerca dell'IP bloccata da uno strumento per la privacy
+Public IP address found: {ip} ||| Indirizzo IP pubblico trovato: {ip}
+Location estimated: {p} ||| Posizione stimata: {p}
+Internet provider: {i} ||| Provider internet: {i}
+VPN or proxy detected ||| VPN o proxy rilevati
+Time zone does not match your IP location ||| Il fuso orario non corrisponde alla posizione dell'IP
+No VPN: your real IP address is visible ||| Nessuna VPN: il tuo vero indirizzo IP è visibile
+WebRTC is leaking your real IP ||| WebRTC sta rivelando il tuo vero IP
+WebRTC leak test passed ||| Test di fuga WebRTC superato
+Reverse DNS reveals: {h} ||| Il DNS inverso rivela: {h}
+Ad and tracker blocker detected ||| Blocco di pubblicità e tracker rilevato
+{n} more details read silently, with no permission asked ||| Altri {n} dettagli letti in silenzio, senza chiedere permessi
+Browser fingerprint created: {id} ||| Impronta del browser creata: {id}
+Scan complete. Privacy exposure {n}/100 ||| Scansione completata. Esposizione della privacy {n}/100
+Loading the breach database… ||| Caricamento del database delle violazioni…
+> resolving your public IP… ||| > ricerca del tuo IP pubblico…
+> geolocating network… ||| > geolocalizzazione della rete…
+> fingerprinting browser… ||| > rilevamento dell'impronta del browser…
+> testing WebRTC for leaks… ||| > test delle fughe WebRTC…

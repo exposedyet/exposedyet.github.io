@@ -22,6 +22,34 @@
     return '<img class="flag-img" src="https://flagcdn.com/w40/' + c + '.png" width="' + w + '" height="' + Math.round(w * 0.75) + '" alt="" loading="lazy">';
   }
 
+  // ---------- Cyber touches: live scan log and "decoding" text ----------
+  const CALM = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function stamp() { const d = new Date(); return [d.getHours(), d.getMinutes(), d.getSeconds()].map((x) => String(x).padStart(2, "0")).join(":"); }
+  function log(lvl, msg, vars) {
+    const box = $("scan-log");
+    if (!box) return;
+    const tag = { ok: "OK", warn: "WARN", bad: "ALERT", info: "INFO" }[lvl] || "INFO";
+    const row = document.createElement("div");
+    row.className = "sl-row";
+    row.innerHTML = '<span class="sl-t">' + stamp() + '</span><span class="sl-tag ' + lvl + '">[' + tag + ']</span><span class="sl-m">' + esc(SS.tr(msg, vars)) + "</span>";
+    box.appendChild(row);
+    while (box.children.length > 9) box.removeChild(box.firstChild);
+  }
+  function decode(el, text) {
+    if (!el) return;
+    if (CALM) { el.textContent = text; return; }
+    const pool = "0123456789ABCDEF:.#$%&*";
+    let frame = 0;
+    const total = 18;
+    const tick = () => {
+      frame++;
+      const done = Math.floor((frame / total) * text.length);
+      el.textContent = text.split("").map((c, i) => (i < done || c === "." || c === ":" ? c : pool[Math.floor(Math.random() * pool.length)])).join("");
+      if (frame < total) setTimeout(tick, 45); else el.textContent = text;
+    };
+    tick();
+  }
+
   // ---------- Terminal text animation ----------
   const lines = ["resolving your public IP…", "geolocating network…", "fingerprinting browser…", "testing WebRTC for leaks…", "scan complete"];
   let li = 0;
@@ -379,6 +407,8 @@
     if (typeof L === "undefined" || !isFinite(lat) || !isFinite(lon)) { $("map").innerHTML = '<div style="display:grid;place-items:center;height:100%;color:var(--dim)">Map unavailable</div>'; return; }
     const map = L.map("map", { zoomControl: true, attributionControl: true, scrollWheelZoom: false }).setView([lat, lon], 4);
     MAP = map; IPLL = [lat, lon];
+    const hud = $("map-hud");
+    if (hud) hud.innerHTML = "<span>LAT " + lat.toFixed(2) + "</span><span>LON " + lon.toFixed(2) + "</span><span>± 20 KM</span>";
     // Free OpenStreetMap tiles (no API key), darkened with a CSS filter to match the theme
     L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
       maxZoom: 19, className: "dark-tiles",
@@ -729,6 +759,7 @@
 
   async function run() {
     SS.event("tool-exposure-scan", true);
+    log("info", "Scan started. Reading what this page can see…");
     geoDemo();
     demoUi();
     deviceInfo();
@@ -742,13 +773,15 @@
     let dc = false, leak = false;
 
     if (!info) {
+      log("ok", "IP lookup blocked by a privacy tool");
       $("ip").textContent = "Hidden";
       $("ip-sub").innerHTML = "We could not look up your IP. An ad blocker or privacy extension may be blocking it. That is a good sign for your privacy.";
       ["v-city", "v-country", "v-isp", "v-asn", "v-coords", "v-vpn", "v-tz", "v-host"].forEach((id) => setV(id, "Blocked"));
       showMap(NaN, NaN);
       items.push({ level: "good", pts: 0, title: "Your IP lookup was blocked", text: "A privacy tool stopped us looking up your IP location. Most websites will still see your IP address itself." });
     } else {
-      $("ip").textContent = info.ip;
+      decode($("ip"), info.ip);
+      log("bad", "Public IP address found: {ip}", { ip: info.ip });
       try { if (info.cc) info.country = new Intl.DisplayNames([SS.locale || navigator.language || "en"], { type: "region" }).of(info.cc.toUpperCase()) || info.country; } catch (e) {}
       const isV6 = info.ip.includes(":");
       $("ip-sub").innerHTML = flagImg(info.cc, 24) + esc([info.city, info.country].filter(Boolean).join(", ")) +
@@ -761,10 +794,12 @@
       setV("v-asn", esc(info.asn ? (String(info.asn).startsWith("AS") ? info.asn : "AS" + info.asn) : "Unknown"));
       setV("v-coords", isFinite(info.lat) ? (+info.lat).toFixed(2) + ", " + (+info.lon).toFixed(2) : "Unknown");
       dc = looksLikeDatacenter(info);
+      if (info.city || info.country) log(dc ? "info" : "warn", "Location estimated: {p}", { p: [info.city, info.country].filter(Boolean).join(", ") });
+      if (info.isp) log("info", "Internet provider: {i}", { i: info.isp });
       const tzMismatch = info.tz && browserTZ !== "Unknown" && info.tz !== browserTZ;
-      if (dc) setV("v-vpn", "Likely VPN or proxy", "good");
-      else if (tzMismatch) setV("v-vpn", "Possibly (time zones differ)", "warn");
-      else setV("v-vpn", "Not detected: real IP visible", "warn");
+      if (dc) { setV("v-vpn", "Likely VPN or proxy", "good"); log("ok", "VPN or proxy detected"); }
+      else if (tzMismatch) { setV("v-vpn", "Possibly (time zones differ)", "warn"); log("warn", "Time zone does not match your IP location"); }
+      else { setV("v-vpn", "Not detected: real IP visible", "warn"); log("bad", "No VPN: your real IP address is visible"); }
       if (info.tz) setV("v-tz", tzMismatch ? "Mismatch: IP says " + esc(info.tz) : "Matches your IP location", tzMismatch ? "warn" : "good");
       else setV("v-tz", "Unknown");
       const sh = $("shodan-link"); if (sh) sh.href = "https://www.shodan.io/host/" + encodeURIComponent(info.ip);
@@ -781,6 +816,8 @@
         else setV("v-webrtc", "Also visible: " + esc(other[0]), dc ? "bad" : "warn");
       }
 
+      log(leak ? "bad" : "ok", leak ? "WebRTC is leaking your real IP" : "WebRTC leak test passed");
+
       // exposure items from network data
       const place = esc([info.city, info.country].filter(Boolean).join(", "));
       if (dc && !tzMismatch) items.push({ level: "good", pts: 0, title: "Your real IP address looks hidden", text: "Your connection appears to come from a VPN, proxy or hosting network, so websites see that instead of your home connection." });
@@ -795,6 +832,7 @@
       else if (host === null) setV("v-host", "None (not revealing)", "good");
       else {
         setV("v-host", esc(host), dc ? null : "warn");
+        log("warn", "Reverse DNS reveals: {h}", { h: host });
         if (!dc) items.push({ level: "warn", pts: 5, title: "Your connection has a public hostname", text: "Your IP address resolves to <b>" + esc(host) + "</b>, which can reveal your provider, region or connection type.", fix: "Nothing to fix yourself; a VPN hides it." });
       }
     }
@@ -804,6 +842,7 @@
     }
 
     // blocker
+    log(blocked ? "ok" : "warn", blocked ? "Ad and tracker blocker detected" : "No ad or tracker blocker detected");
     if (blocked) { setV("v-block", "Detected: good", "good"); items.push({ level: "good", pts: 0, title: "You use an ad or tracker blocker", text: "Your browser hides advertising elements, which also blocks many trackers and malicious ads." }); }
     else { setV("v-block", "Not detected", "warn"); items.push({ level: "warn", pts: 15, title: "No ad or tracker blocker detected", text: "Trackers and ad networks can follow you from site to site. Malicious ads are also a common way to spread malware.", fix: "Install uBlock Origin (Firefox, Edge) or uBlock Origin Lite (Chrome), or use the Brave browser." }); }
 
@@ -820,6 +859,7 @@
     items.push({ level: "warn", pts: 5, title: "Device details are always shared", text: "Your screen size, language, time zone and number of processor cores are visible to every site. Almost every browser shares these.", fix: "Not fully avoidable. Privacy browsers make these values more generic." });
 
     await extraPromise;
+    log("warn", "{n} more details read silently, with no permission asked", { n: SIG.filter((x) => !x.free).length });
     if (EXTRA.fonts && EXTRA.fonts.found.length >= 25) {
       const hint = EXTRA.hints ? " " + SS.tr("From them we can guess you have {s}.", { s: EXTRA.hints.map((h) => SS.tr(h)).join(", ") }) : "";
       items.push({ level: "warn", pts: 8, title: "Your installed fonts identify you", text: SS.tr("Websites can tell which of {t} common fonts you have, and you have {n}.", { t: EXTRA.fonts.total, n: EXTRA.fonts.found.length }) + hint + " " + SS.tr("The exact set is close to unique, so it works like a name tag."), fix: SS.tr("Brave and Tor Browser limit font detection. Safari and Firefox only expose a standard set.") });
@@ -835,7 +875,12 @@
     if (EXTRA.media && (EXTRA.media.cam || EXTRA.media.mic)) items.push({ level: "warn", pts: 4, title: "Websites can count your cameras and microphones", text: SS.tr("Before asking any permission, a site can see you have {c} camera(s) and {m} microphone(s). It cannot see or hear anything, but the count helps identify your device.", { c: EXTRA.media.cam, m: EXTRA.media.mic }), fix: SS.tr("This is hard to avoid. Privacy browsers report fewer devices.") });
 
     await fpPromise;
+    log("warn", "Browser fingerprint created: {id}", { id: $("fp-id").textContent });
     renderExposure(items);
+    const total = Math.min(100, items.reduce((a, i) => a + i.pts, 0));
+    log(total >= 70 ? "bad" : total >= 40 ? "warn" : "ok", "Scan complete. Privacy exposure {n}/100", { n: total });
+    const chip = $("scan-exp");
+    if (chip) { chip.hidden = false; chip.className = "scan-exp " + (total >= 70 ? "bad" : total >= 40 ? "warn" : "ok"); chip.innerHTML = '<span class="se-k">' + esc(SS.tr("EXPOSURE")) + "</span><b>" + total + "</b><span>/100</span>"; }
     scanDone(!!info);
   }
 

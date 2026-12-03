@@ -44,13 +44,15 @@
     return '<div class="em-tiles">' + t.map(([v, l, c]) => '<div class="em-tile ' + (v ? c : "zero") + '"><b>' + esc(String(v)) + "</b><span>" + esc(T(l)) + "</span></div>").join("") + "</div>";
   }
   let busy = false;
-  async function emailGo() {
-    const e = $("email").value.trim();
-    const box = $("email-result");
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e)) { $("email").focus(); SS.toast(T("Enter a valid email address")); return; }
+  // opts: { input, box, btn, compact } so the home page can run the same check in a smaller format
+  async function emailCheck(opts) {
+    const input = opts.input, box = opts.box, btn = opts.btn, compact = !!opts.compact;
+    const e = input.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e)) { input.focus(); SS.toast(T("Enter a valid email address")); return; }
     if (busy) return;
     busy = true;
-    const btn = $("email-go"); btn.disabled = true;
+    if (btn) btn.disabled = true;
+    SS.event(compact ? "home-leak-email" : "tool-email-check", true);
     box.hidden = false;
     box.innerHTML = '<div class="em-loading">' + SS.icon("radar") + "<span>" + esc(T("Searching known data breaches…")) + "</span></div>";
     let list = null, status = 0;
@@ -60,7 +62,8 @@
       if (r.status === 404) list = [];
       else if (r.ok) { const d = await r.json(); list = d && d.Error ? [] : names(d); }
     } catch (x) { status = -1; }
-    btn.disabled = false; busy = false;
+    if (btn) btn.disabled = false;
+    busy = false;
     if (list === null) {
       const msg = status === 429 ? T("Too many checks from your connection right now. Wait a few minutes and try again, or use Have I Been Pwned.")
         : T("The breach database could not be reached from your browser. An ad blocker or network filter may be blocking it. You can still check on Have I Been Pwned.");
@@ -68,7 +71,7 @@
       bindHibp(e); return;
     }
     if (!list.length) {
-      box.innerHTML = '<div class="alert good">' + SS.icon("checkCircle") + "<div><h4>" + esc(T("Good news: no known breaches found")) + "</h4><p>" + esc(T("This email is not in the breaches this database knows about. That is not a guarantee: Have I Been Pwned is larger and may know breaches this one does not, and some breaches are never made public. Press Double check to be sure.")) + '</p><div class="tool-actions" style="margin-top:10px">' + hibpButton(e) + "</div></div></div>" + nextSteps();
+      box.innerHTML = '<div class="alert good">' + SS.icon("checkCircle") + "<div><h4>" + esc(T("Good news: no known breaches found")) + "</h4><p>" + esc(T("This email is not in the breaches this database knows about. That is not a guarantee: Have I Been Pwned is larger and may know breaches this one does not, and some breaches are never made public. Press Double check to be sure.")) + '</p><div class="tool-actions" style="margin-top:10px">' + hibpButton(e) + "</div></div></div>" + (compact ? "" : nextSteps());
       bindHibp(e); return;
     }
     // enrich with Have I Been Pwned details where the names match
@@ -90,12 +93,22 @@
       (hot.length ? '<p class="em-hot"><b>' + esc(T("Leaked data includes:")) + '</b> <span translate="no">' + hot.map(esc).join(", ") + "</span></p>" : "") +
       '<div class="tool-actions" style="margin-top:12px">' + hibpButton(e) + '<a class="btn btn-ghost btn-sm" href="help.html#password">' + SS.icon("listCheck") + esc(T("What to do now")) + "</a></div></div></div>";
     html += '<h4 class="em-tiles-h">' + esc(T("What leaked about you")) + "</h4>" + tiles(list, matched);
-    if (matched.length) html += '<div class="breach-grid">' + matched.map(window.Breaches.card).join("") + "</div>";
-    if (other.length) html += '<p class="muted em-other">' + esc(T("Also found in:")) + ' <span translate="no">' + other.map(esc).join(", ") + "</span></p>";
-    html += nextSteps();
+    if (compact) {
+      const shown = matched.map((b) => b.Title).concat(other);
+      html += '<div class="em-chips" translate="no">' + shown.slice(0, 10).map((x) => '<span class="em-chip">' + esc(x) + "</span>").join("") + (shown.length > 10 ? '<span class="em-chip more">+' + (shown.length - 10) + "</span>" : "") + "</div>" +
+        '<div class="tool-actions" style="margin-top:14px"><a class="btn btn-primary btn-sm" id="em-full" href="footprint.html#breach">' + SS.icon("database") + esc(T("See the full report")) + '</a><a class="btn btn-ghost btn-sm" href="find-my-accounts.html">' + SS.icon("search") + esc(T("Find your forgotten accounts")) + "</a></div>";
+    } else {
+      if (matched.length) html += '<div class="breach-grid">' + matched.map(window.Breaches.card).join("") + "</div>";
+      if (other.length) html += '<p class="muted em-other">' + esc(T("Also found in:")) + ' <span translate="no">' + other.map(esc).join(", ") + "</span></p>";
+      html += nextSteps();
+    }
     box.innerHTML = html;
     bindHibp(e);
+    const full = document.getElementById("em-full");
+    if (full) full.addEventListener("click", () => { try { sessionStorage.setItem("ey-email-handoff", e); } catch (x) {} });
   }
+  function emailGo() { emailCheck({ input: $("email"), box: $("email-result"), btn: $("email-go") }); }
+  window.EmailCheck = { run: emailCheck };
 
   function build() {
     const name = $("s-name").value.trim();
@@ -131,9 +144,19 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
+    if (!$("email-go")) return;
     $("email-go").addEventListener("click", emailGo);
     $("email").addEventListener("keydown", (e) => { if (e.key === "Enter") emailGo(); });
     ["s-name", "s-email", "s-phone", "s-user", "s-city"].forEach((id) => $(id).addEventListener("input", build));
+    // hand offs from the home page (kept in this tab only, never in the address bar)
+    let he = null, hn = null;
+    try { he = sessionStorage.getItem("ey-email-handoff"); hn = sessionStorage.getItem("ey-name-handoff"); sessionStorage.removeItem("ey-email-handoff"); sessionStorage.removeItem("ey-name-handoff"); } catch (x) {}
+    if (he) { $("email").value = he; setTimeout(emailGo, 300); }
+    if (hn) {
+      try { const o = JSON.parse(hn); $("s-name").value = o.n || ""; $("s-city").value = o.c || ""; } catch (x) {}
+      build();
+      setTimeout(() => { const sec = $("search"); if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" }); }, 400);
+    }
   });
 })();
 
@@ -146,19 +169,20 @@
   function load() {
     if (data) return Promise.resolve(data);
     if (loading) return loading;
-    $("br-status").textContent = "Loading the breach database…";
+    const st = $("br-status");
+    if (st) st.textContent = SS.tr("Loading the breach database…");
     loading = SS.fetchTimeout("https://haveibeenpwned.com/api/v3/breaches", {}, 15000)
       .then((r) => { if (!r.ok) throw new Error("status " + r.status); return r.json(); })
       .then((list) => {
         data = list.filter((b) => !b.IsSpamList && !b.IsFabricated);
-        $("br-status").textContent = data.length.toLocaleString() + " breaches loaded. Data from Have I Been Pwned.";
+        if ($("br-status")) $("br-status").textContent = data.length.toLocaleString() + " breaches loaded. Data from Have I Been Pwned.";
         return data;
       })
       .catch(() => {
         loading = null;
         const msg = 'Could not load the breach list from your browser right now. Search it directly on <a href="https://haveibeenpwned.com/PwnedWebsites" target="_blank" rel="noopener">haveibeenpwned.com</a>.';
-        $("br-status").innerHTML = msg;
-        $("br-latest").innerHTML = '<p class="muted" style="font-size:14px">' + msg + "</p>";
+        if ($("br-status")) $("br-status").innerHTML = msg;
+        if ($("br-latest")) $("br-latest").innerHTML = '<p class="muted" style="font-size:14px">' + msg + "</p>";
         throw new Error("load failed");
       });
     return loading;
