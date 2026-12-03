@@ -36,8 +36,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
-  <script src="assets/js/theme.js?v=24"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=24">
+  <script src="assets/js/theme.js?v=25"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=25">
 </head>
 <body>
   <header id="site-header"></header>
@@ -46,18 +46,27 @@
     <!-- HERO -->
     <section class="hero">
       <div class="container">
-        <span class="eyebrow"><span class="dot"></span>Live security check</span>
-        <h1>See what every website<br><span class="grad">already knows about you</span></h1>
-        <p class="lead">The moment you open a web page, it can see your IP address, rough location, internet provider, device and browser. Here is exactly what we can see right now, and free tools to lock down the rest.</p>
-        <div class="quick quick-3">
+        <span class="eyebrow" data-mtab="home"><span class="dot"></span>Live security check</span>
+        <h1 data-mtab="home">See what every website<br><span class="grad">already knows about you</span></h1>
+        <p class="lead" data-mtab="home">The moment you open a web page, it can see your IP address, rough location, internet provider, device and browser. Here is exactly what we can see right now, and free tools to lock down the rest.</p>
+        <div class="quick quick-3" data-mtab="home">
           <a class="quick-btn primary" data-ev="home-check-this" href="check.html"><span class="qi"><i data-icon="radar"></i></span><span><b>Check something suspicious</b><small>A message, link, number or screenshot</small></span></a>
           <a class="quick-btn urgent" data-ev="home-scammed" href="help.html"><span class="qi"><i data-icon="alert"></i></span><span><b>I think I've been scammed</b><small>What to do right now</small></span></a>
           <a class="quick-btn" data-ev="home-am-i-exposed" href="#exposed"><span class="qi"><i data-icon="database"></i></span><span><b>Has my email or password leaked?</b><small>Free breach check, plus what is online about you</small></span></a>
         </div>
-        <p class="hero-more"><a href="#tools">Or browse all free tools <i data-icon="arrow"></i></a></p>
+        <p class="hero-more m-hide"><a href="#tools">Or browse all free tools <i data-icon="arrow"></i></a></p>
+
+        <!-- PHONE APP: live scan summary on the Home tab -->
+        <div class="card m-only m-teaser" data-mtab="home" id="m-teaser">
+          <div class="mt-top"><span class="hud-k">// live scan</span><span class="scan-exp" id="mt-exp" hidden></span></div>
+          <div class="mt-ip" id="mt-ip" translate="no">···.···.···.···</div>
+          <div class="muted mt-loc" id="mt-loc">Scanning what every website can see about you…</div>
+          <div class="mt-issue" id="mt-issue" hidden></div>
+          <button type="button" class="btn btn-primary btn-sm" data-goto="scan"><i data-icon="radar"></i>Open my full scan</button>
+        </div>
 
         <!-- AM I EXPOSED? -->
-        <div class="card hx" id="exposed">
+        <div class="card hx" id="exposed" data-mtab="exposed">
           <div class="hx-head">
             <div>
               <span class="hud-k">// exposure check</span>
@@ -101,7 +110,7 @@
         </div>
 
         <!-- LIVE SCAN -->
-        <div class="card glow scan" id="scan">
+        <div class="card glow scan" id="scan" data-mtab="scan">
           <div class="scan-top">
             <div class="scan-dots"><i></i><i></i><i></i></div>
             <span id="scan-text">exposedyet://scan --target=you</span>
@@ -160,10 +169,11 @@
           </div>
           <p class="more-note">Every item below is read silently, with no permission asked. A privacy focused browser answers fewer of them.</p>
           <div class="device-grid" id="more-grid"></div>
+          <button type="button" class="m-only m-more" data-expand="scan"><span class="m-open"><i data-icon="arrow"></i>Show all details</span><span class="m-close">Show fewer details</span></button>
         </div>
 
         <!-- EXPOSURE SCORE -->
-        <div class="card glow exposure" id="exposure">
+        <div class="card glow exposure" id="exposure" data-mtab="scan">
           <div class="exposure-left">
             <div class="ip-label" style="text-align:center">Your privacy exposure</div>
             <div class="gauge" style="margin:10px auto 0">
@@ -178,6 +188,7 @@
             <h3 style="display:flex;align-items:center;gap:10px;margin-bottom:4px"><i data-icon="eye"></i>What gives you away, and how to fix it</h3>
             <p class="muted" style="font-size:14px;margin:0">Each item adds to your score. Fix the red and amber ones to lower it.</p>
             <div class="findings" id="x-list"></div>
+            <button type="button" class="m-only m-more" data-expand="exposure"><span class="m-open"><i data-icon="arrow"></i>Show all findings</span><span class="m-close">Show fewer findings</span></button>
             <div class="fp-box">
               <div>
                 <div class="ip-label">Your browser fingerprint ID</div>
@@ -189,7 +200,7 @@
         </div>
 
         <!-- SECURITY HEALTH -->
-        <div class="card health" id="health">
+        <div class="card health" id="health" data-mtab="scan">
           <div class="health-head">
             <h3><i data-icon="shieldCheck"></i>Your security health</h3>
             <span class="health-chip" id="health-chip">Checking…</span>
@@ -200,11 +211,11 @@
       </div>
     </section>
 
-    <section style="padding:0 0 10px"><div class="container" id="alert-banner"></div></section>
-    <section style="padding:0 0 10px"><div class="container"><div class="card guides-strip"><div class="gs-head"><h2><i data-icon="alert"></i>Got a strange message? Common scams explained</h2><a href="scam-guides.html">All scam guides <i data-icon="arrow"></i></a></div><div class="gs-list" id="guides-strip"></div></div></div></section>
+    <section style="padding:0 0 10px" data-mtab="home"><div class="container" id="alert-banner"></div></section>
+    <section style="padding:0 0 10px" data-mtab="learn"><div class="container"><div class="card guides-strip"><div class="gs-head"><h2><i data-icon="alert"></i>Got a strange message? Common scams explained</h2><a href="scam-guides.html">All scam guides <i data-icon="arrow"></i></a></div><div class="gs-list" id="guides-strip"></div></div></div></section>
 
     <!-- WHAT IT MEANS -->
-    <section class="reveal">
+    <section class="reveal wim" data-mtab="scan">
       <div class="container">
         <div class="section-head">
           <span class="eyebrow"><i data-icon="info"></i>What this means</span>
@@ -230,7 +241,7 @@
     </section>
 
     <!-- TOOLS -->
-    <section id="tools" class="reveal">
+    <section id="tools" class="reveal" data-mtab="tools">
       <div class="container">
         <div class="section-head center">
           <span class="eyebrow"><i data-icon="zap"></i>Free tools</span>
@@ -255,7 +266,7 @@
     </section>
 
     <!-- STATS -->
-    <section class="reveal">
+    <section class="reveal" data-mtab="learn">
       <div class="container">
         <div class="stats">
           <div class="card stat"><div class="num grad"><span data-count="68" data-suffix="%">68%</span></div><div class="lbl">of data breaches involve a human mistake, like clicking a phishing link</div><div class="src">Verizon Data Breach Investigations Report 2024</div></div>
@@ -267,7 +278,7 @@
     </section>
 
     <!-- TOP TIPS -->
-    <section class="reveal">
+    <section class="reveal tips-sec" data-mtab="learn">
       <div class="container">
         <div class="section-head">
           <span class="eyebrow"><i data-icon="shieldCheck"></i>The essentials</span>
@@ -288,7 +299,7 @@
     </section>
 
     <!-- FAQ -->
-    <section class="reveal" id="faq">
+    <section class="reveal" id="faq" data-mtab="learn">
       <div class="container" style="max-width:900px">
         <div class="section-head center">
           <span class="eyebrow"><i data-icon="message"></i>Questions</span>
@@ -305,7 +316,7 @@
       </div>
     </section>
 
-    <section class="reveal">
+    <section class="reveal" data-mtab="learn">
       <div class="container">
         <div class="card glow cta-band">
           <h2>How secure are you, really?</h2>
@@ -316,14 +327,15 @@
     </section>
   </main>
 
-  <footer id="site-footer"></footer>
-  <script src="assets/js/common.js?v=24"></script>
+  <footer id="site-footer" data-mtab="learn"></footer>
+  <script src="assets/js/common.js?v=25"></script>
   <script src="assets/vendor/leaflet/leaflet.js"></script>
-  <script src="assets/js/home.js?v=24"></script>
-  <script src="assets/js/footprint.js?v=24" defer></script>
-  <script src="assets/js/homechecks.js?v=24" defer></script>
-  <script src="assets/js/scam-alerts.js?v=24" defer></script>
-  <script src="assets/js/guides-list.js?v=24" defer></script>
-  <script src="assets/js/scams.js?v=24" defer></script>
+  <script src="assets/js/home.js?v=25"></script>
+  <script src="assets/js/footprint.js?v=25" defer></script>
+  <script src="assets/js/homechecks.js?v=25" defer></script>
+  <script src="assets/js/mobileapp.js?v=25" defer></script>
+  <script src="assets/js/scam-alerts.js?v=25" defer></script>
+  <script src="assets/js/guides-list.js?v=25" defer></script>
+  <script src="assets/js/scams.js?v=25" defer></script>
 </body>
 </html>

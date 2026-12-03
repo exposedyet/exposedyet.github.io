@@ -402,8 +402,17 @@
   }
 
   // ---------- Map ----------
-  let MAP = null, IPLL = null;
+  let MAP = null, IPLL = null, PENDING = null;
+  // On phones the map can sit in a hidden tab: draw it the first time it becomes visible
+  window.addEventListener("ey-tab", (e) => {
+    if (e.detail !== "scan" && e.detail !== "all") return;
+    setTimeout(() => {
+      if (PENDING && $("map").offsetWidth > 0) { const p = PENDING; PENDING = null; showMap(p[0], p[1]); return; }
+      if (MAP) { try { MAP.invalidateSize(); } catch (x) {} }
+    }, 60);
+  });
   function showMap(lat, lon) {
+    if (typeof L !== "undefined" && isFinite(lat) && isFinite(lon) && $("map").offsetWidth === 0) { PENDING = [lat, lon]; return; }
     if (typeof L === "undefined" || !isFinite(lat) || !isFinite(lon)) { $("map").innerHTML = '<div style="display:grid;place-items:center;height:100%;color:var(--dim)">Map unavailable</div>'; return; }
     const map = L.map("map", { zoomControl: true, attributionControl: true, scrollWheelZoom: false }).setView([lat, lon], 4);
     MAP = map; IPLL = [lat, lon];
@@ -564,7 +573,7 @@
       a.href = location.pathname + "#scan";
       const t = document.createElement("div");
       t.className = "demo-banner";
-      t.innerHTML = SS.icon("info") + "<span>" + SS.tr("You are viewing example data. Nothing here is about you.") + "</span>";
+      t.innerHTML = SS.icon("info") + "<span>" + SS.tr("You are viewing example data. Nothing here is about you.") + '</span><a class="demo-exit" href="' + location.pathname + '#scan">' + SS.tr("Show my real data") + "</a>";
       $("scan").insertBefore(t, $("scan").children[1]);
     }
   }
@@ -774,6 +783,7 @@
 
     if (!info) {
       log("ok", "IP lookup blocked by a privacy tool");
+      if ($("mt-ip")) { $("mt-ip").textContent = SS.tr("Hidden"); $("mt-loc").textContent = SS.tr("A privacy tool blocked the IP lookup. Good sign."); }
       $("ip").textContent = "Hidden";
       $("ip-sub").innerHTML = "We could not look up your IP. An ad blocker or privacy extension may be blocking it. That is a good sign for your privacy.";
       ["v-city", "v-country", "v-isp", "v-asn", "v-coords", "v-vpn", "v-tz", "v-host"].forEach((id) => setV(id, "Blocked"));
@@ -781,6 +791,7 @@
       items.push({ level: "good", pts: 0, title: "Your IP lookup was blocked", text: "A privacy tool stopped us looking up your IP location. Most websites will still see your IP address itself." });
     } else {
       decode($("ip"), info.ip);
+      decode($("mt-ip"), info.ip);
       log("bad", "Public IP address found: {ip}", { ip: info.ip });
       try { if (info.cc) info.country = new Intl.DisplayNames([SS.locale || navigator.language || "en"], { type: "region" }).of(info.cc.toUpperCase()) || info.country; } catch (e) {}
       const isV6 = info.ip.includes(":");
@@ -796,6 +807,7 @@
       dc = looksLikeDatacenter(info);
       if (info.city || info.country) log(dc ? "info" : "warn", "Location estimated: {p}", { p: [info.city, info.country].filter(Boolean).join(", ") });
       if (info.isp) log("info", "Internet provider: {i}", { i: info.isp });
+      if ($("mt-loc")) $("mt-loc").innerHTML = flagImg(info.cc, 18) + esc([info.city, info.country].filter(Boolean).join(", ") + (info.isp ? " · " + info.isp : ""));
       const tzMismatch = info.tz && browserTZ !== "Unknown" && info.tz !== browserTZ;
       if (dc) { setV("v-vpn", "Likely VPN or proxy", "good"); log("ok", "VPN or proxy detected"); }
       else if (tzMismatch) { setV("v-vpn", "Possibly (time zones differ)", "warn"); log("warn", "Time zone does not match your IP location"); }
@@ -879,6 +891,12 @@
     renderExposure(items);
     const total = Math.min(100, items.reduce((a, i) => a + i.pts, 0));
     log(total >= 70 ? "bad" : total >= 40 ? "warn" : "ok", "Scan complete. Privacy exposure {n}/100", { n: total });
+    const lvl = total >= 70 ? "bad" : total >= 40 ? "warn" : "ok";
+    const mexp = $("mt-exp");
+    if (mexp) { mexp.hidden = false; mexp.className = "scan-exp " + lvl; mexp.innerHTML = '<span class="se-k">' + esc(SS.tr("EXPOSURE")) + "</span><b>" + total + "</b><span>/100</span>"; }
+    const top = items.filter((i) => i.level === "bad").concat(items.filter((i) => i.level === "warn")).sort((a, b) => b.pts - a.pts)[0];
+    const mi = $("mt-issue");
+    if (mi && top) { mi.hidden = false; mi.className = "mt-issue " + top.level; mi.innerHTML = SS.icon(top.level === "bad" ? "xCircle" : "alert") + "<span>" + esc(SS.tr(top.title)) + "</span>"; }
     const chip = $("scan-exp");
     if (chip) { chip.hidden = false; chip.className = "scan-exp " + (total >= 70 ? "bad" : total >= 40 ? "warn" : "ok"); chip.innerHTML = '<span class="se-k">' + esc(SS.tr("EXPOSURE")) + "</span><b>" + total + "</b><span>/100</span>"; }
     scanDone(!!info);

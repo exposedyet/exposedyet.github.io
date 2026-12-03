@@ -2428,3 +2428,17 @@ Loading the breach database… ||| Caricamento del database delle violazioni…
 > geolocating network… ||| > geolocalizzazione della rete…
 > fingerprinting browser… ||| > rilevamento dell'impronta del browser…
 > testing WebRTC for leaks… ||| > test delle fughe WebRTC…
+Sections ||| Sezioni
+Exposed? ||| Esposto?
+Scan ||| Scansione
+Tools ||| Strumenti
+Learn ||| Impara
+// live scan ||| // scansione dal vivo
+// exposure check ||| // controllo esposizione
+Scanning what every website can see about you… ||| Analisi di cosa vede di te ogni sito…
+Open my full scan ||| Apri la mia scansione completa
+A privacy tool blocked the IP lookup. Good sign. ||| Uno strumento per la privacy ha bloccato la ricerca dell'IP. Buon segno.
+Show all details ||| Mostra tutti i dettagli
+Show fewer details ||| Mostra meno dettagli
+Show all findings ||| Mostra tutti i risultati
+Show fewer findings ||| Mostra meno risultati
