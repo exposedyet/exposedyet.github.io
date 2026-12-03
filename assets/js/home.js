@@ -542,6 +542,8 @@
       '<div class="finding ' + i.level + '" style="animation-delay:' + k * 60 + 'ms"><div class="fi">' + SS.icon(i.level === "good" ? "checkCircle" : i.level === "bad" ? "xCircle" : "alert") + "</div><div><h4>" + esc(i.title) + "</h4><p>" + i.text + "</p>" +
       (i.fix && i.level !== "good" ? '<div class="fix"><b>Fix:</b> ' + i.fix + "</div>" : "") + '</div><div class="pts">' + (i.pts ? "+" + i.pts : "") + "</div></div>"
     ).join("");
+    $("exposure").classList.toggle("x-le3", items.length <= 3);
+    $("exposure").classList.toggle("x-le5", items.length <= 5);
     const share = $("x-share");
     share.disabled = false;
     share.onclick = async () => {

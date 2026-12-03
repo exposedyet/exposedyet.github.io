@@ -36,8 +36,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/vendor/leaflet/leaflet.css">
-  <script src="../assets/js/theme.js?v=25"></script>
-  <link rel="stylesheet" href="../assets/css/style.css?v=25">
+  <script src="../assets/js/theme.js?v=26"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=26">
 </head>
 <body>
   <header id="site-header"></header>
@@ -188,7 +188,7 @@
             <h3 style="display:flex;align-items:center;gap:10px;margin-bottom:4px"><i data-icon="eye"></i>Cosa ti rende riconoscibile e come rimediare</h3>
             <p class="muted" style="font-size:14px;margin:0">Ogni voce aumenta il punteggio. Correggi quelle rosse e arancioni per abbassarlo.</p>
             <div class="findings" id="x-list"></div>
-            <button type="button" class="m-only m-more" data-expand="exposure"><span class="m-open"><i data-icon="arrow"></i>Mostra tutti i risultati</span><span class="m-close">Mostra meno risultati</span></button>
+            <button type="button" class="m-more x-more" data-expand="exposure" aria-expanded="false"><span class="m-open"><i data-icon="arrow"></i>Mostra tutti i risultati</span><span class="m-close">Mostra meno risultati</span></button>
             <div class="fp-box">
               <div>
                 <div class="ip-label">L'ID impronta del tuo browser</div>
@@ -211,8 +211,6 @@
       </div>
     </section>
 
-    <section style="padding:0 0 10px" data-mtab="home"><div class="container" id="alert-banner"></div></section>
-    <section style="padding:0 0 10px" data-mtab="learn"><div class="container"><div class="card guides-strip"><div class="gs-head"><h2><i data-icon="alert"></i>Hai ricevuto un messaggio strano? Le truffe più comuni spiegate</h2><a href="guide-truffe.html">Tutte le guide <i data-icon="arrow"></i></a></div><div class="gs-list" id="guides-strip"></div></div></div></section>
 
     <!-- WHAT IT MEANS -->
     <section class="reveal wim" data-mtab="scan">
@@ -264,6 +262,9 @@
         </div>
       </div>
     </section>
+
+    <!-- SCAMS: this week's alert and the common scam guides -->
+    <section class="scam-sec" id="scams-now" data-mtab="learn"><div class="container"><div id="alert-banner"></div><div class="card guides-strip"><div class="gs-head"><h2><i data-icon="alert"></i>Hai ricevuto un messaggio strano? Le truffe più comuni spiegate</h2><a href="guide-truffe.html">Tutte le guide <i data-icon="arrow"></i></a></div><div class="gs-list" id="guides-strip"></div></div></div></section>
 
     <!-- STATS -->
     <section class="reveal" data-mtab="learn">
@@ -328,15 +329,15 @@
   </main>
 
   <footer id="site-footer" data-mtab="learn"></footer>
-  <script src="../assets/js/i18n-it.js?v=25"></script>
-  <script src="../assets/js/common.js?v=25"></script>
+  <script src="../assets/js/i18n-it.js?v=26"></script>
+  <script src="../assets/js/common.js?v=26"></script>
   <script src="../assets/vendor/leaflet/leaflet.js"></script>
-  <script src="../assets/js/home.js?v=25"></script>
-  <script src="../assets/js/footprint.js?v=25" defer></script>
-  <script src="../assets/js/homechecks.js?v=25" defer></script>
-  <script src="../assets/js/mobileapp.js?v=25" defer></script>
-  <script src="../assets/js/scam-alerts.js?v=25" defer></script>
-  <script src="../assets/js/guides-list.js?v=25" defer></script>
-  <script src="../assets/js/scams.js?v=25" defer></script>
+  <script src="../assets/js/home.js?v=26"></script>
+  <script src="../assets/js/footprint.js?v=26" defer></script>
+  <script src="../assets/js/homechecks.js?v=26" defer></script>
+  <script src="../assets/js/mobileapp.js?v=26" defer></script>
+  <script src="../assets/js/scam-alerts.js?v=26" defer></script>
+  <script src="../assets/js/guides-list.js?v=26" defer></script>
+  <script src="../assets/js/scams.js?v=26" defer></script>
 </body>
 </html>

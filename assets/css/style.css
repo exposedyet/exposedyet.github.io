@@ -1372,3 +1372,61 @@ mark { color: inherit; border-radius: 4px; padding: 0 2px; }
   .m-app .demo-exit { display: inline; }
   .m-app .demo-banner { flex-wrap: wrap; }
 }
+
+/* ---------- Scams block (this week's alert plus the scam guides) ---------- */
+.scam-sec { padding: 10px 0 30px; }
+.scam-sec #alert-banner { margin-bottom: 16px; }
+.scam-sec #alert-banner:empty, .scam-sec #alert-banner[hidden] { display: none; }
+
+/* ---------- Findings: top 5 on computers, the rest behind a button ---------- */
+.x-more { display: block; width: 100%; margin: 12px 0 0; padding: 12px 14px; border-radius: 12px; border: 1px dashed rgba(34, 211, 238, .5); background: rgba(34, 211, 238, .07); color: var(--cyan); font: inherit; font-weight: 700; font-size: 14px; cursor: pointer; transition: background .2s; }
+.x-more:hover { background: rgba(34, 211, 238, .13); }
+.x-more span { display: inline-flex; align-items: center; gap: 6px; }
+.x-more svg { width: 15px; height: 15px; transform: rotate(90deg); }
+.x-more .m-close { display: none; }
+#exposure.m-expanded .x-more .m-open { display: none; }
+#exposure.m-expanded .x-more .m-close { display: inline-flex; }
+#exposure.m-expanded .x-more svg { transform: rotate(-90deg); }
+#exposure:not(.m-expanded) #x-list .finding:nth-child(n+6) { display: none; }
+#exposure.x-le5 .x-more { display: none; }
+@media (min-width: 901px) { .exposure-left { position: sticky; top: 88px; } }
+@media (max-width: 760px) {
+  .m-app #exposure.x-le5 .x-more { display: block; }
+  .m-app #exposure.x-le3 .x-more { display: none; }
+  .m-tabbar button.dot::after { content: ""; position: absolute; top: 4px; left: calc(50% + 7px); width: 9px; height: 9px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 0 2px rgba(6, 12, 24, .92), 0 0 10px var(--amber); }
+  [data-theme="light"] .m-tabbar button.dot::after { box-shadow: 0 0 0 2px #fff, 0 0 8px var(--amber); }
+}
+
+/* ---------- Computers: section rail on the right ---------- */
+.d-rail { display: none; }
+@media (min-width: 1280px) {
+  .d-rail { display: flex; flex-direction: column; gap: 4px; position: fixed; top: 50%; right: max(10px, calc((100vw - 1200px) / 2 - 66px)); z-index: 80;
+    padding: 6px; border-radius: 16px; background: rgba(6, 12, 24, .82); border: 1px solid rgba(34, 211, 238, .25);
+    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); box-shadow: 0 12px 34px -14px rgba(0, 0, 0, .7);
+    opacity: 0; pointer-events: none; transform: translate(14px, -50%); transition: opacity .25s, transform .25s; }
+  .d-rail[hidden] { display: none; }
+  .d-rail.show { opacity: 1; pointer-events: auto; transform: translate(0, -50%); }
+  .d-rail a { position: relative; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 11px; color: var(--dim); text-decoration: none; transition: color .2s, background .2s; }
+  .d-rail a svg { width: 20px; height: 20px; }
+  .d-rail a:hover, .d-rail a:focus-visible { color: var(--text); background: rgba(34, 211, 238, .08); text-decoration: none; }
+  .d-rail a.on { color: var(--cyan); background: rgba(34, 211, 238, .12); }
+  .d-rail a.on .dr-ic { filter: drop-shadow(0 0 6px rgba(34, 211, 238, .6)); }
+  .d-rail a.on::before { content: ""; position: absolute; left: -7px; top: 25%; bottom: 25%; width: 3px; border-radius: 0 4px 4px 0; background: var(--cyan); box-shadow: 0 0 10px var(--cyan); }
+  .d-rail .dr-ic { display: grid; place-items: center; }
+  .d-rail .dr-l { position: absolute; right: calc(100% + 14px); top: 50%; transform: translate(6px, -50%); white-space: nowrap; padding: 5px 10px; border-radius: 8px;
+    font-size: 13px; font-weight: 600; color: var(--text); background: var(--panel-solid); border: 1px solid var(--line-strong); opacity: 0; pointer-events: none; transition: opacity .15s, transform .15s; }
+  .d-rail a:hover .dr-l, .d-rail a:focus-visible .dr-l { opacity: 1; transform: translate(0, -50%); }
+  [data-theme="light"] .d-rail { background: rgba(255, 255, 255, .92); border-color: rgba(8, 145, 178, .3); }
+}
+@media (prefers-reduced-motion: reduce) { .d-rail, .d-rail a, .d-rail .dr-l { transition: none; } }
+@media (min-width: 1280px) and (max-width: 1399px) {
+  .d-rail { padding: 4px; gap: 3px; right: 6px; border-radius: 14px; }
+  .d-rail a { width: 34px; height: 34px; border-radius: 10px; }
+  .d-rail a svg { width: 18px; height: 18px; }
+  .d-rail a.on::before { left: -5px; }
+}
+@media (max-width: 760px) {
+  .m-app .alert-banner { grid-template-columns: 1fr; gap: 10px; padding: 16px 18px; }
+  .m-app .alert-banner .ab-icon { display: none; }
+  .m-app .alert-banner .go { grid-column: auto; }
+}
