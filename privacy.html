@@ -34,8 +34,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <script src="assets/js/theme.js?v=26"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=26">
+  <script src="assets/js/theme.js?v=27"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=27">
 </head>
 <body>
   <header id="site-header"></header>
@@ -53,6 +53,7 @@
         <div class="card"><h3>Third party services your browser talks to</h3><p class="muted">To make some tools work, your browser connects directly to these free services. They may see your IP address, as every website does:</p>
           <ul class="muted" style="padding-left:18px">
             <li><b>IP location</b> (home page): ipwho.is, with ipapi.co and geojs.io as backups.</li>
+            <li><b>IPv6 check</b> (home page): ipify.org shows whether your connection also has a second address (IPv6 or IPv4). If you use a VPN, that address is looked up on ipwho.is to check whether it leaks around the VPN.</li>
             <li><b>Map</b>: OpenStreetMap tiles. <b>Country flags</b>: flagcdn.com.</li>
             <li><b>Reverse DNS, link checks and email security checks</b>: Cloudflare DNS over HTTPS (cloudflare-dns.com) receives the domain or IP address being looked up. Domain age comes from rdap.org and the domain registries it points to.</li>
             <li><b>WebRTC leak test</b>: public STUN servers from Google and Cloudflare.</li>
@@ -63,7 +64,7 @@
             <li><b>Email breach check</b>: when you press Check, your email address is sent securely (HTTPS) to api.xposedornot.com, a free breach database, so it can tell you which breaches it appears in. ExposedYet never receives or stores it. If you choose "Double check on Have I Been Pwned", the email is only copied to your clipboard.</li>
             <li><b>Company breach search</b>: the public breach list from haveibeenpwned.com, with company logos from logos.haveibeenpwned.com. Your searches stay in your browser.</li>
             <li><b>Email header analyser</b>: only the sending server's IP address is sent to ipwho.is to show its country. The headers themselves are analysed in your browser.</li>
-            <li><b>Message checker, QR scanner, fingerprint demo and exposure score</b>: run entirely on your device. Camera images and photos are never uploaded.</li>
+            <li><b>Message checker, QR scanner, fingerprint demo, live activity counter and exposure score</b>: run entirely on your device. Camera images and photos are never uploaded.</li>
             <li><b>Fonts</b>: Google Fonts.</li>
           </ul>
         </div>
@@ -75,6 +76,6 @@
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="assets/js/common.js?v=26"></script>
+  <script src="assets/js/common.js?v=27"></script>
 </body>
 </html>

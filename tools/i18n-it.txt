@@ -2443,3 +2443,39 @@ Show fewer details ||| Mostra meno dettagli
 Show all findings ||| Mostra tutti i risultati
 Show fewer findings ||| Mostra meno risultati
 New Scam of the week ||| Nuova truffa della settimana
+Exact operating system ||| Sistema operativo esatto
+Apple chip ||| chip Apple
+Intel or AMD ||| Intel o AMD
+Window size ||| Dimensioni della finestra
+Sound fingerprint ||| Impronta audio
+Randomised by your browser ||| Resa casuale dal tuo browser
+IPv6 address ||| Indirizzo IPv6
+IPv4 address ||| Indirizzo IPv4
+None: IPv4 only ||| Nessuno: solo IPv4
+None: IPv6 only ||| Nessuno: solo IPv6
+LEAK: {p} sees {ip} ||| FUGA: {p} vede {ip}
+your provider ||| il tuo provider
+Second IP address is leaking around your VPN ||| Il secondo indirizzo IP sfugge alla tua VPN
+Your VPN is leaking your IPv6 address ||| La tua VPN lascia trapelare il tuo indirizzo IPv6
+Your VPN is leaking your IPv4 address ||| La tua VPN lascia trapelare il tuo indirizzo IPv4
+Your VPN hides one address, but websites can still reach you on {ip}, which belongs to {p}. That gives away your real provider and area. ||| La tua VPN nasconde un indirizzo, ma i siti possono ancora raggiungerti su {ip}, che appartiene a {p}. Così si scoprono il tuo vero provider e la tua zona.
+Turn on IPv6 leak protection (sometimes called "block IPv6") in your VPN app, or turn off IPv6 on your device while the VPN is on. ||| Attiva la protezione dalle fughe IPv6 (a volte chiamata "blocca IPv6") nell'app della VPN, oppure disattiva IPv6 sul dispositivo mentre la VPN è attiva.
+Also through your VPN: {ip} ||| Passa anche questo dalla VPN: {ip}
+Visible: {ip} ||| Visibile: {ip}
+Second IP address found: {ip} ||| Trovato un secondo indirizzo IP: {ip}
+Your IPv6 address is visible too ||| Anche il tuo indirizzo IPv6 è visibile
+Websites can also see {ip}. Many providers give each home a fixed IPv6 range, so it can point to your household for months. ||| I siti vedono anche {ip}. Molti provider assegnano a ogni casa un intervallo IPv6 fisso, quindi può indicare la tua famiglia per mesi.
+A VPN that also covers IPv6 hides it. Most good VPN apps do. ||| Una VPN che copre anche IPv6 lo nasconde. Quasi tutte le buone app VPN lo fanno.
+Screen touches ||| Tocchi sullo schermo
+Taps ||| Tap
+Live: what this page can record as you use it ||| In diretta: cosa può registrare questa pagina mentre la usi
+Session recording tools replay visits like this one, move by move. Here it is only counted on your device: nothing is saved or sent, and we never see what you type. ||| Gli strumenti di registrazione delle sessioni riproducono visite come questa, mossa per mossa. Qui viene solo contato sul tuo dispositivo: niente viene salvato o inviato, e non vediamo mai cosa scrivi.
+Time on this page ||| Tempo su questa pagina
+Mouse movements ||| Movimenti del mouse
+Clicks ||| Clic
+Pixels scrolled ||| Pixel scorsi
+Keys pressed ||| Tasti premuti
+Times you left this tab ||| Volte che hai lasciato la scheda
+IPv6 check ||| Controllo IPv6
+(home page): ipify.org shows whether your connection also has a second address (IPv6 or IPv4). If you use a VPN, that address is looked up on ipwho.is to check whether it leaks around the VPN. ||| (home page): ipify.org mostra se la tua connessione ha anche un secondo indirizzo (IPv6 o IPv4). Se usi una VPN, quell'indirizzo viene cercato su ipwho.is per controllare se sfugge alla VPN.
+Message checker, QR scanner, fingerprint demo, live activity counter and exposure score ||| Controllo dei messaggi, scanner QR, demo dell'impronta, contatore dell'attività in diretta e punteggio di esposizione

@@ -36,8 +36,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
-  <script src="assets/js/theme.js?v=26"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=26">
+  <script src="assets/js/theme.js?v=27"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=27">
 </head>
 <body>
   <header id="site-header"></header>
@@ -131,6 +131,7 @@
                 <div class="kv"><div class="k"><i data-icon="pin"></i>Coordinates</div><div class="v" id="v-coords"><span class="skeleton"></span></div></div>
                 <div class="kv" id="kv-vpn"><div class="k"><i data-icon="shield"></i>VPN / Proxy</div><div class="v" id="v-vpn"><span class="skeleton"></span></div></div>
                 <div class="kv" id="kv-webrtc"><div class="k"><i data-icon="wifi"></i>WebRTC leak test</div><div class="v" id="v-webrtc"><span class="skeleton"></span></div></div>
+                <div class="kv" id="kv-v6"><div class="k"><i data-icon="globe"></i><span id="k-v6">IPv6 address</span></div><div class="v" id="v-v6" translate="no"><span class="skeleton"></span></div></div>
                 <div class="kv" id="kv-tz"><div class="k"><i data-icon="clock"></i>Time zone check</div><div class="v" id="v-tz"><span class="skeleton"></span></div></div>
                 <div class="kv" id="kv-host"><div class="k"><i data-icon="server"></i>Hostname (reverse DNS)</div><div class="v" id="v-host"><span class="skeleton"></span></div></div>
                 <div class="kv" id="kv-block"><div class="k"><i data-icon="shield"></i>Ad / tracker blocker</div><div class="v" id="v-block"><span class="skeleton"></span></div></div>
@@ -154,7 +155,7 @@
           </div>
           <div class="hud-label hud-wide"><span>Device and browser</span></div>
           <div class="device-grid">
-            <div class="kv"><div class="k"><i data-icon="monitor"></i>Operating system</div><div class="v" id="d-os">…</div></div>
+            <div class="kv"><div class="k"><i data-icon="monitor"></i>Exact operating system</div><div class="v" id="d-os">…</div></div>
             <div class="kv"><div class="k"><i data-icon="globe"></i>Browser</div><div class="v" id="d-browser">…</div></div>
             <div class="kv"><div class="k"><i data-icon="smartphone"></i>Screen</div><div class="v" id="d-screen">…</div></div>
             <div class="kv"><div class="k"><i data-icon="cpu"></i>CPU cores / RAM</div><div class="v" id="d-cpu">…</div></div>
@@ -169,6 +170,17 @@
           </div>
           <p class="more-note">Every item below is read silently, with no permission asked. A privacy focused browser answers fewer of them.</p>
           <div class="device-grid" id="more-grid"></div>
+          <div class="live-track" id="live-track">
+            <div class="lt-head"><span class="lt-rec" aria-hidden="true">REC</span><div><b>Live: what this page can record as you use it</b><p class="muted">Session recording tools replay visits like this one, move by move. Here it is only counted on your device: nothing is saved or sent, and we never see what you type.</p></div></div>
+            <div class="lt-grid" aria-live="off">
+              <div class="lt"><span class="lt-n" id="lt-time" translate="no">0:00</span><span class="lt-l">Time on this page</span></div>
+              <div class="lt"><span class="lt-n" id="lt-move" translate="no">0</span><span class="lt-l" id="lt-move-l">Mouse movements</span></div>
+              <div class="lt"><span class="lt-n" id="lt-click" translate="no">0</span><span class="lt-l" id="lt-click-l">Clicks</span></div>
+              <div class="lt"><span class="lt-n" id="lt-scroll" translate="no">0</span><span class="lt-l">Pixels scrolled</span></div>
+              <div class="lt"><span class="lt-n" id="lt-keys" translate="no">0</span><span class="lt-l">Keys pressed</span></div>
+              <div class="lt"><span class="lt-n" id="lt-away" translate="no">0</span><span class="lt-l">Times you left this tab</span></div>
+            </div>
+          </div>
           <button type="button" class="m-only m-more" data-expand="scan"><span class="m-open"><i data-icon="arrow"></i>Show all details</span><span class="m-close">Show fewer details</span></button>
         </div>
 
@@ -329,14 +341,14 @@
   </main>
 
   <footer id="site-footer" data-mtab="learn"></footer>
-  <script src="assets/js/common.js?v=26"></script>
+  <script src="assets/js/common.js?v=27"></script>
   <script src="assets/vendor/leaflet/leaflet.js"></script>
-  <script src="assets/js/home.js?v=26"></script>
-  <script src="assets/js/footprint.js?v=26" defer></script>
-  <script src="assets/js/homechecks.js?v=26" defer></script>
-  <script src="assets/js/mobileapp.js?v=26" defer></script>
-  <script src="assets/js/scam-alerts.js?v=26" defer></script>
-  <script src="assets/js/guides-list.js?v=26" defer></script>
-  <script src="assets/js/scams.js?v=26" defer></script>
+  <script src="assets/js/home.js?v=27"></script>
+  <script src="assets/js/footprint.js?v=27" defer></script>
+  <script src="assets/js/homechecks.js?v=27" defer></script>
+  <script src="assets/js/mobileapp.js?v=27" defer></script>
+  <script src="assets/js/scam-alerts.js?v=27" defer></script>
+  <script src="assets/js/guides-list.js?v=27" defer></script>
+  <script src="assets/js/scams.js?v=27" defer></script>
 </body>
 </html>

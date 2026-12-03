@@ -1295,7 +1295,7 @@ mark { color: inherit; border-radius: 4px; padding: 0 2px; }
   .m-app .scan:not(.m-expanded) .kv-grid .kv:nth-child(2),
   .m-app .scan:not(.m-expanded) .kv-grid .kv:nth-child(4),
   .m-app .scan:not(.m-expanded) .kv-grid .kv:nth-child(5),
-  .m-app .scan:not(.m-expanded) .kv-grid .kv:nth-child(9),
+  .m-app .scan:not(.m-expanded) .kv-grid .kv:nth-child(10),
   .m-app .scan:not(.m-expanded) .hud-wide,
   .m-app .scan:not(.m-expanded) .hud-wide + .device-grid,
   .m-app .scan:not(.m-expanded) .more-head,
@@ -1429,4 +1429,35 @@ mark { color: inherit; border-radius: 4px; padding: 0 2px; }
   .m-app .alert-banner { grid-template-columns: 1fr; gap: 10px; padding: 16px 18px; }
   .m-app .alert-banner .ab-icon { display: none; }
   .m-app .alert-banner .go { grid-column: auto; }
+}
+
+/* ---------- Live activity panel (what session recording can capture) ---------- */
+.live-track { margin: 0 26px 26px; padding: 16px 18px; border-radius: 14px; border: 1px solid rgba(248, 113, 113, .35); background: linear-gradient(135deg, rgba(248, 113, 113, .07), rgba(6, 12, 24, .35) 55%); }
+.lt-head { display: flex; gap: 12px; align-items: flex-start; }
+.lt-head b { display: block; font-size: 15px; }
+.lt-head p { margin: 3px 0 0; font-size: 13px; }
+.lt-rec { flex: none; display: inline-flex; align-items: center; gap: 6px; margin-top: 1px; padding: 3px 9px 3px 8px; border-radius: 999px; font: 700 11px/1.4 "JetBrains Mono", ui-monospace, monospace; letter-spacing: .12em; color: #fca5a5; border: 1px solid rgba(248, 113, 113, .5); background: rgba(248, 113, 113, .1); }
+.lt-rec::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #ef4444; box-shadow: 0 0 8px #ef4444; animation: ltPulse 1.4s ease-in-out infinite; }
+@keyframes ltPulse { 50% { opacity: .25; } }
+.lt-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; margin-top: 14px; }
+.lt { display: grid; gap: 2px; padding: 10px 12px; border-radius: 10px; background: rgba(6, 12, 24, .45); border: 1px solid var(--line); min-width: 0; }
+.lt-n { font: 700 20px/1.2 "JetBrains Mono", ui-monospace, monospace; color: var(--cyan); text-shadow: 0 0 12px rgba(34, 211, 238, .35); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }
+.lt-l { font-size: 12px; color: var(--muted); line-height: 1.3; }
+[data-theme="light"] .live-track { background: linear-gradient(135deg, rgba(248, 113, 113, .08), rgba(255, 255, 255, .6) 55%); }
+[data-theme="light"] .lt { background: rgba(255, 255, 255, .7); }
+[data-theme="light"] .lt-rec { color: #b91c1c; }
+[data-theme="light"] .lt-n { text-shadow: none; color: #0e7490; }
+@media (max-width: 1000px) { .lt-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 760px) {
+  .live-track { margin: 14px 16px 12px; padding: 14px; }
+  .lt-grid { gap: 8px; }
+  .lt { padding: 8px 10px; }
+  .lt-n { font-size: 17px; }
+  .lt-l { font-size: 11px; }
+}
+@media (prefers-reduced-motion: reduce) { .lt-rec::before { animation: none; } }
+#kv-v6 .v { white-space: normal; overflow-wrap: anywhere; text-overflow: clip; }
+@media (max-width: 760px) {
+  .lt-head { flex-direction: column; gap: 8px; }
+  .lt-n { font-size: 15px; }
 }

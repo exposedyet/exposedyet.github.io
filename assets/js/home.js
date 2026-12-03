@@ -88,6 +88,27 @@
     else if ((m = ua.match(/Version\/([\d.]+).*Safari/))) browser = "Safari " + m[1];
     return { os, browser };
   }
+  // The most precise operating system the browser gives away (Chrome, Edge and other Chromium browsers say much more)
+  function exactOS(base, ua) {
+    if (!ua) return null;
+    const plat = (navigator.userAgentData && navigator.userAgentData.platform) || "";
+    const v = String(ua.platformVersion || "").replace(/(\.0)+$/, "");
+    const major = parseInt(ua.platformVersion, 10);
+    let name = base;
+    if (/Windows/i.test(plat)) name = major >= 13 ? "Windows 11" : major >= 1 ? "Windows 10" : "Windows";
+    else if (/mac/i.test(plat)) name = "macOS" + (v ? " " + v : "");
+    else if (/Android/i.test(plat)) name = "Android" + (v ? " " + v : "");
+    else if (/Chrome ?OS/i.test(plat)) name = "ChromeOS" + (v ? " " + v : "");
+    else if (/Linux/i.test(plat)) name = "Linux" + (v ? " · kernel " + v : "");
+    const bits = [name];
+    if (ua.model) bits.push(ua.model);
+    const bit = ua.bitness ? ", " + ua.bitness + "-bit" : "";
+    if (ua.architecture === "arm") bits.push(/mac/i.test(plat) ? SS.tr("Apple chip") : "ARM" + bit);
+    else if (ua.architecture === "x86") bits.push(/mac/i.test(plat) ? "Intel" + bit : SS.tr("Intel or AMD") + bit);
+    else if (ua.architecture) bits.push(ua.architecture + bit);
+    const out = bits.join(" · ");
+    return out === base ? null : out;
+  }
   function gpuName() {
     try {
       const c = document.createElement("canvas");
@@ -304,17 +325,119 @@
     return found;
   }
 
+  // Sound fingerprint: a silent tone is processed and the tiny maths differences between devices are read back.
+  // Done twice: browsers that protect you (Brave, Safari) add noise, so the two results differ.
+  function audioOnce() {
+    return new Promise((res) => {
+      try {
+        const AC = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+        if (!AC) return res(null);
+        const ctx = new AC(1, 5000, 44100);
+        const osc = ctx.createOscillator();
+        osc.type = "triangle";
+        osc.frequency.value = 10000;
+        const comp = ctx.createDynamicsCompressor();
+        [["threshold", -50], ["knee", 40], ["ratio", 12], ["attack", 0], ["release", 0.25]].forEach(([k, v]) => { if (comp[k]) comp[k].value = v; });
+        osc.connect(comp);
+        comp.connect(ctx.destination);
+        osc.start(0);
+        let done = false;
+        const fin = (buf) => {
+          if (done) return; done = true;
+          try {
+            const d = buf.getChannelData(0);
+            let sum = 0;
+            for (let i = 4500; i < 5000; i++) sum += Math.abs(d[i]);
+            res(sum ? sum : null);
+          } catch (e) { res(null); }
+        };
+        ctx.oncomplete = (e) => fin(e.renderedBuffer);
+        const p = ctx.startRendering();
+        if (p && p.then) p.then(fin, () => { if (!done) { done = true; res(null); } });
+        setTimeout(() => { if (!done) { done = true; res(null); } }, 1500);
+      } catch (e) { res(null); }
+    });
+  }
+  async function audioPrint() {
+    const a = await audioOnce();
+    if (a === null) return null;
+    const b = await audioOnce();
+    return { v: a.toFixed(5), random: b !== null && b !== a };
+  }
+
+  // The other kind of IP address (IPv6 when the main one is IPv4, and the other way round).
+  // Returns the address, null when the connection has none, or undefined when it could not be checked.
+  let otherIP = async function (mainIsV6) {
+    const get = async (u) => { const r = await SS.fetchTimeout(u, {}, 5000); if (!r.ok) throw new Error("status"); const d = await r.json(); return d && d.ip; };
+    try {
+      const ip = await get(mainIsV6 ? "https://api4.ipify.org?format=json" : "https://api6.ipify.org?format=json");
+      if (ip && ip.includes(":") === mainIsV6) return null; // same kind as the main address: nothing extra
+      return ip || null;
+    } catch (e) {
+      // no answer: either the connection has no second address, or something blocks the check
+      try { await get("https://api.ipify.org?format=json"); return null; } catch (x) { return undefined; }
+    }
+  }
+  async function ipOwner(ip) {
+    try {
+      const r = await SS.fetchTimeout("https://ipwho.is/" + encodeURIComponent(ip), {}, 5000);
+      if (!r.ok) return null;
+      const d = await r.json();
+      if (d.success === false) return null;
+      return { isp: d.connection && (d.connection.isp || d.connection.org), org: d.connection && d.connection.org, country: d.country };
+    } catch (e) { return null; }
+  }
+
+  // Live activity: what session recording scripts can capture while you read. Counted here only, never stored or sent.
+  function liveTracker() {
+    const box = $("live-track");
+    if (!box) return;
+    const touch = mq("(pointer: coarse)");
+    if (touch) { $("lt-move-l").textContent = SS.tr("Screen touches"); $("lt-click-l").textContent = SS.tr("Taps"); }
+    const t0 = Date.now();
+    let moves = 0, clicks = 0, scrolled = 0, keys = 0, away = 0, lastY = window.scrollY;
+    const opt = { passive: true };
+    if (touch) window.addEventListener("touchstart", () => { moves++; }, opt);
+    else window.addEventListener("mousemove", () => { moves++; }, opt);
+    window.addEventListener("click", () => { clicks++; }, opt);
+    window.addEventListener("keydown", () => { keys++; }, opt);
+    window.addEventListener("scroll", () => { const y = window.scrollY; scrolled += Math.abs(y - lastY); lastY = y; }, opt);
+    document.addEventListener("visibilitychange", () => { if (document.hidden) away++; });
+    const fmt = (n) => {
+      try { return new Intl.NumberFormat(SS.locale || undefined, n >= 10000 ? { notation: "compact", maximumFractionDigits: 1 } : {}).format(Math.round(n)); }
+      catch (e) { return String(Math.round(n)); }
+    };
+    const paint = () => {
+      if (document.hidden) return;
+      const sec = Math.floor((Date.now() - t0) / 1000);
+      $("lt-time").textContent = Math.floor(sec / 60) + ":" + String(sec % 60).padStart(2, "0");
+      $("lt-move").textContent = fmt(moves);
+      $("lt-click").textContent = fmt(clicks);
+      $("lt-scroll").textContent = fmt(scrolled);
+      $("lt-keys").textContent = fmt(keys);
+      $("lt-away").textContent = fmt(away);
+    };
+    paint();
+    setInterval(paint, 500);
+  }
+
+  // a leak means the "your real IP looks hidden" message is no longer true
+  function dropHidden(items) {
+    const i = items.findIndex((x) => x.title === "Your real IP address looks hidden");
+    if (i >= 0) items.splice(i, 1);
+  }
+
   let EXTRA = {};
   async function extraSignals() {
     const grid = $("more-grid");
     if (!grid) return;
-    const [hz, ua, media, batt, kb, voices, quota, priv] = await Promise.all([
-      refreshRate(), uaHigh(), mediaCount(), batteryInfo(), keyboardLayout(), voiceList(), storageQuota(), privateWindow(),
+    const [hz, ua, media, batt, kb, voices, quota, priv, audio] = await Promise.all([
+      refreshRate(), uaHigh(), mediaCount(), batteryInfo(), keyboardLayout(), voiceList(), storageQuota(), privateWindow(), audioPrint(),
     ]);
     const fonts = detectFonts();
     const hints = softwareHints(fonts);
     const exts = detectExtensions();
-    EXTRA = { hz: hz, ua: ua, media: media, batt: batt, fonts: fonts, hints: hints, priv: priv, exts: exts };
+    EXTRA = { hz: hz, ua: ua, media: media, batt: batt, fonts: fonts, hints: hints, priv: priv, exts: exts, audio: audio };
 
     // battery
     sig("zap", "Battery", batt ? SS.tr(batt.charging ? "{n}% · charging" : "{n}% · on battery", { n: batt.pct }) : null, batt && batt.pct <= 25 ? "warn" : null);
@@ -339,19 +462,10 @@
     if (mq("(color-gamut: p3)")) colour.push(SS.tr("wide colour (P3)"));
     if (mq("(dynamic-range: high)")) colour.push("HDR");
     sig("monitor", "Display quality", colour.join(" · ") || null);
-    let exact = null;
-    if (ua) {
-      const bits = [];
-      if (ua.model) bits.push(ua.model);
-      if (ua.platformVersion) {
-        const major = parseInt(ua.platformVersion, 10);
-        if (/Windows/i.test(navigator.userAgentData.platform || "")) bits.push(major >= 13 ? "Windows 11" : major >= 1 ? "Windows 10" : "Windows");
-        else bits.push(SS.tr("version") + " " + String(ua.platformVersion).replace(/(\.0)+$/, ""));
-      }
-      if (ua.architecture) bits.push(ua.architecture + (ua.bitness ? " " + ua.bitness + "-bit" : ""));
-      exact = bits.join(" · ") || null;
-    }
-    sig("cpu", "Exact system", exact, exact ? "warn" : null);
+    const exact = exactOS(parseUA().os, ua);
+    if (exact) setV("d-os", esc(exact), "warn");
+    sig("monitor", "Window size", window.innerWidth + " × " + window.innerHeight);
+    sig("volume", "Sound fingerprint", audio ? (audio.random ? SS.tr("Randomised by your browser") : audio.v) : null, audio ? (audio.random ? "good" : "warn") : null);
     sig("hash", "Keyboard layout", kb);
     sig("message", "Installed voices", voices ? SS.tr("{n} voices · {l}", { n: voices.n, l: voices.langs.slice(0, 4).join(", ") }) : null);
     sig("fingerprint", "Installed fonts", fonts ? SS.tr("{n} of {t} known fonts", { n: fonts.found.length, t: fonts.total }) : null, fonts && fonts.found.length >= 25 ? "warn" : null);
@@ -566,6 +680,7 @@
     webrtcIPs = async () => [];
     detectBlocker = async () => false;
     reverseDNS = async () => "203-0-113-42.example-broadband.net";
+    otherIP = async () => "2001:db8:4f2a:12::7";
   }
   function demoUi() {
     const a = $("demo-link");
@@ -774,6 +889,7 @@
     geoDemo();
     demoUi();
     deviceInfo();
+    liveTracker();
     const gpu = gpuName();
     const canvas = canvasData();
     const fpPromise = fingerprint(gpu, canvas).then((id) => { $("fp-id").textContent = id; });
@@ -788,7 +904,7 @@
       if ($("mt-ip")) { $("mt-ip").textContent = SS.tr("Hidden"); $("mt-loc").textContent = SS.tr("A privacy tool blocked the IP lookup. Good sign."); }
       $("ip").textContent = "Hidden";
       $("ip-sub").innerHTML = "We could not look up your IP. An ad blocker or privacy extension may be blocking it. That is a good sign for your privacy.";
-      ["v-city", "v-country", "v-isp", "v-asn", "v-coords", "v-vpn", "v-tz", "v-host"].forEach((id) => setV(id, "Blocked"));
+      ["v-city", "v-country", "v-isp", "v-asn", "v-coords", "v-vpn", "v-tz", "v-host", "v-v6"].forEach((id) => setV(id, "Blocked"));
       showMap(NaN, NaN);
       items.push({ level: "good", pts: 0, title: "Your IP lookup was blocked", text: "A privacy tool stopped us looking up your IP location. Most websites will still see your IP address itself." });
     } else {
@@ -838,7 +954,28 @@
       else if (dc || tzMismatch) items.push({ level: "warn", pts: 10, title: "You may be using a VPN, but clues remain", text: "Your device time zone does not match where your IP address appears to be. Websites can use this mismatch to spot VPN users.", fix: "This is normal with a VPN. Choose a VPN server in your own country if you want it to look less obvious." });
       else items.push({ level: "bad", pts: 25, title: "Your real IP address and provider are visible", text: "Every site can see <b>" + esc(info.ip) + "</b> and that you use <b>" + esc(info.isp || "your provider") + "</b>.", fix: "Use a reputable VPN when you want to hide this. Proton VPN has a good free plan." });
       if (!dc && info.city) items.push({ level: "warn", pts: 10, title: "Your approximate location is visible", text: "Your IP address places you around <b>" + place + "</b>.", fix: "A VPN shows the VPN server's location instead of yours." });
+      if (leak) dropHidden(items);
       if (leak) items.push({ level: "bad", pts: 20, title: "WebRTC is leaking your real IP", text: "Even with a VPN, your browser revealed another IP address through WebRTC.", fix: "Turn on WebRTC leak protection in your VPN app, or in uBlock Origin settings tick \"Prevent WebRTC from leaking local IP addresses\"." });
+
+      // second address: IPv6 (or IPv4) can slip around a VPN that only covers one kind
+      $("k-v6").textContent = SS.tr(isV6 ? "IPv4 address" : "IPv6 address");
+      const other = await otherIP(isV6);
+      if (other === undefined) setV("v-v6", SS.tr("Lookup unavailable"));
+      else if (other === null) setV("v-v6", SS.tr(isV6 ? "None: IPv6 only" : "None: IPv4 only"), dc ? "good" : null);
+      else if (dc) {
+        const own = await ipOwner(other);
+        if (own && !looksLikeDatacenter(own)) {
+          setV("v-v6", esc(SS.tr("LEAK: {p} sees {ip}", { p: own.isp || SS.tr("your provider"), ip: other })), "bad");
+          log("bad", "Second IP address is leaking around your VPN");
+          dropHidden(items);
+          items.push({ level: "bad", pts: 20, title: isV6 ? "Your VPN is leaking your IPv4 address" : "Your VPN is leaking your IPv6 address", text: SS.tr("Your VPN hides one address, but websites can still reach you on {ip}, which belongs to {p}. That gives away your real provider and area.", { ip: "<b>" + esc(other) + "</b>", p: "<b>" + esc(own.isp || SS.tr("your provider")) + "</b>" }), fix: SS.tr("Turn on IPv6 leak protection (sometimes called \"block IPv6\") in your VPN app, or turn off IPv6 on your device while the VPN is on.") });
+        } else if (own) setV("v-v6", esc(SS.tr("Also through your VPN: {ip}", { ip: other })), "good");
+        else setV("v-v6", esc(SS.tr("Visible: {ip}", { ip: other })), "warn");
+      } else {
+        setV("v-v6", esc(other), "warn");
+        log("warn", "Second IP address found: {ip}", { ip: other });
+        if (!isV6) items.push({ level: "warn", pts: 3, title: "Your IPv6 address is visible too", text: SS.tr("Websites can also see {ip}. Many providers give each home a fixed IPv6 range, so it can point to your household for months.", { ip: "<b>" + esc(other) + "</b>" }), fix: SS.tr("A VPN that also covers IPv6 hides it. Most good VPN apps do.") });
+      }
 
       // reverse DNS (not blocking the main results)
       const host = await reverseDNS(info.ip);
