@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Come riconoscere email di phishing e SMS truffa · ExposedYet</title>
   <meta name="description" content="Impara gli 8 campanelli d&#x27;allarme di email di phishing, SMS truffa e finte telefonate. Esempi interattivi, un quiz per riconoscere le truffe e cosa fare se hai cliccato.">
@@ -31,11 +31,9 @@
   <meta name="twitter:description" content="Impara gli 8 campanelli d&#x27;allarme di email di phishing, SMS truffa e finte telefonate. Esempi interattivi, un quiz per riconoscere le truffe e cosa fare se hai cliccato.">
   <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
   <!-- /seo -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <script src="../assets/js/theme.js?v=28"></script>
-  <link rel="stylesheet" href="../assets/css/style.css?v=28">
+  <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../assets/js/theme.js?v=29"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=29">
 </head>
 <body>
   <header id="site-header"></header>
@@ -71,18 +69,18 @@
               <p>Abbiamo notato attività insolite sul tuo acount. <span class="hot" data-f="5">Per evitare la sospensione definitiva devi verificare la tua identita immediatamente.<em class="pin">5</em></span></p>
               <span class="hot" data-f="6" style="display:inline-block"><span class="fake-btn">Verifica il mio conto</span><em class="pin">6</em></span>
               <p><span class="hot" data-f="7">Conferma il numero completo della carta, la data di scadenza e il codice di sicurezza per ripristinare l'accesso.<em class="pin">7</em></span></p>
-              <p style="font-size:13px;color:#6b7385">Allegato: <span class="hot" data-f="8">Estratto_Conto.pdf.exe<em class="pin">8</em></span></p>
+              <p style="font-size:13px;color:#4b5263">Allegato: <span class="hot" data-f="8">Estratto_Conto.pdf.exe<em class="pin">8</em></span></p>
             </div>
           </div>
           <div class="flag-list" id="flag-list">
-            <div class="flag-item" data-f="1"><span class="n">1</span><div><h4>Indirizzo del mittente falso</h4><p>Il nome dice PayPal, ma l'indirizzo è paypa<b>1</b>-support.com con il numero uno. Controlla sempre l'indirizzo email reale, non solo il nome visualizzato.</p></div></div>
-            <div class="flag-item" data-f="2"><span class="n">2</span><div><h4>Inviata a molte persone</h4><p>"Destinatari nascosti" indica un invio di massa. I veri avvisi sul conto sono indirizzati a te.</p></div></div>
-            <div class="flag-item" data-f="3"><span class="n">3</span><div><h4>Urgenza e minacce</h4><p>"24 ore", "sospeso", "ultimo avviso". Il panico ti impedisce di ragionare. Le aziende vere ti danno tempo e ti permettono di controllare nell'app.</p></div></div>
-            <div class="flag-item" data-f="4"><span class="n">4</span><div><h4>Saluto generico</h4><p>Le aziende di cui sei cliente conoscono il tuo nome. "Gentile Cliente" o "Caro utente" fa pensare che non lo conoscano.</p></div></div>
-            <div class="flag-item" data-f="5"><span class="n">5</span><div><h4>Errori di ortografia e grammatica</h4><p>"acount", "identita" senza accento. I grandi marchi rileggono i testi. (L'intelligenza artificiale rende le truffe più curate, quindi non affidarti solo a questo.)</p></div></div>
-            <div class="flag-item" data-f="6"><span class="n">6</span><div><h4>Un pulsante verso un sito falso</h4><p>Al computer, passa il mouse sul link per vedere dove porta davvero. Sul telefono, tieni premuto. Oppure incollalo nel nostro <a href="link-checker.html">controllo dei link</a>.</p></div></div>
-            <div class="flag-item" data-f="7"><span class="n">7</span><div><h4>Chiede dati sensibili</h4><p>Nessuna azienda vera ti chiederà via email il numero completo della carta, il PIN, la password o i codici di verifica.</p></div></div>
-            <div class="flag-item" data-f="8"><span class="n">8</span><div><h4>Allegato pericoloso</h4><p>".pdf.exe" è un programma che finge di essere un documento. Non aprire mai allegati inattesi, soprattutto .exe, .zip, .html, .iso o file Office che chiedono di "abilitare il contenuto".</p></div></div>
+            <div class="flag-item" data-f="1"><span class="n">1</span><div><h3>Indirizzo del mittente falso</h3><p>Il nome dice PayPal, ma l'indirizzo è paypa<b>1</b>-support.com con il numero uno. Controlla sempre l'indirizzo email reale, non solo il nome visualizzato.</p></div></div>
+            <div class="flag-item" data-f="2"><span class="n">2</span><div><h3>Inviata a molte persone</h3><p>"Destinatari nascosti" indica un invio di massa. I veri avvisi sul conto sono indirizzati a te.</p></div></div>
+            <div class="flag-item" data-f="3"><span class="n">3</span><div><h3>Urgenza e minacce</h3><p>"24 ore", "sospeso", "ultimo avviso". Il panico ti impedisce di ragionare. Le aziende vere ti danno tempo e ti permettono di controllare nell'app.</p></div></div>
+            <div class="flag-item" data-f="4"><span class="n">4</span><div><h3>Saluto generico</h3><p>Le aziende di cui sei cliente conoscono il tuo nome. "Gentile Cliente" o "Caro utente" fa pensare che non lo conoscano.</p></div></div>
+            <div class="flag-item" data-f="5"><span class="n">5</span><div><h3>Errori di ortografia e grammatica</h3><p>"acount", "identita" senza accento. I grandi marchi rileggono i testi. (L'intelligenza artificiale rende le truffe più curate, quindi non affidarti solo a questo.)</p></div></div>
+            <div class="flag-item" data-f="6"><span class="n">6</span><div><h3>Un pulsante verso un sito falso</h3><p>Al computer, passa il mouse sul link per vedere dove porta davvero. Sul telefono, tieni premuto. Oppure incollalo nel nostro <a href="link-checker.html">controllo dei link</a>.</p></div></div>
+            <div class="flag-item" data-f="7"><span class="n">7</span><div><h3>Chiede dati sensibili</h3><p>Nessuna azienda vera ti chiederà via email il numero completo della carta, il PIN, la password o i codici di verifica.</p></div></div>
+            <div class="flag-item" data-f="8"><span class="n">8</span><div><h3>Allegato pericoloso</h3><p>".pdf.exe" è un programma che finge di essere un documento. Non aprire mai allegati inattesi, soprattutto .exe, .zip, .html, .iso o file Office che chiedono di "abilitare il contenuto".</p></div></div>
           </div>
         </div>
       </div>
@@ -160,19 +158,19 @@
         <div class="grid grid-2" style="align-items:start">
           <div class="card">
             <div class="steps">
-              <div class="step"><div><h4>Hai dato i dati della banca o della carta? Chiama subito la banca</h4><p>Usa il numero sul retro della carta. Chiedi di bloccarla e di controllare eventuali frodi. La maggior parte delle banche ha un numero attivo 24 ore su 24.</p></div></div>
-              <div class="step"><div><h4>Cambia la password</h4><p>Cambia la password dell'account coinvolto da un dispositivo sicuro, e ovunque tu abbia usato la stessa password.</p></div></div>
-              <div class="step"><div><h4>Attiva l'autenticazione a due fattori</h4><p>Così il truffatore non può accedere anche se ha la tua password.</p></div></div>
-              <div class="step"><div><h4>Disconnetti le altre sessioni</h4><p>La maggior parte dei servizi (Google, Microsoft, Apple, Facebook) ti permette di vedere i dispositivi collegati e disconnetterli.</p></div></div>
-              <div class="step"><div><h4>Hai scaricato qualcosa? Analizza il dispositivo</h4><p>Esegui un'analisi completa con Microsoft Defender (integrato in Windows) o Malwarebytes Free. Nel dubbio, fatti aiutare.</p></div></div>
-              <div class="step"><div><h4>Segnalalo</h4><p>Le segnalazioni aiutano a far chiudere i siti truffa. Guarda dove segnalarlo nel tuo paese.</p></div></div>
+              <div class="step"><div><h3>Hai dato i dati della banca o della carta? Chiama subito la banca</h3><p>Usa il numero sul retro della carta. Chiedi di bloccarla e di controllare eventuali frodi. La maggior parte delle banche ha un numero attivo 24 ore su 24.</p></div></div>
+              <div class="step"><div><h3>Cambia la password</h3><p>Cambia la password dell'account coinvolto da un dispositivo sicuro, e ovunque tu abbia usato la stessa password.</p></div></div>
+              <div class="step"><div><h3>Attiva l'autenticazione a due fattori</h3><p>Così il truffatore non può accedere anche se ha la tua password.</p></div></div>
+              <div class="step"><div><h3>Disconnetti le altre sessioni</h3><p>La maggior parte dei servizi (Google, Microsoft, Apple, Facebook) ti permette di vedere i dispositivi collegati e disconnetterli.</p></div></div>
+              <div class="step"><div><h3>Hai scaricato qualcosa? Analizza il dispositivo</h3><p>Esegui un'analisi completa con Microsoft Defender (integrato in Windows) o Malwarebytes Free. Nel dubbio, fatti aiutare.</p></div></div>
+              <div class="step"><div><h3>Segnalalo</h3><p>Le segnalazioni aiutano a far chiudere i siti truffa. Guarda dove segnalarlo nel tuo paese.</p></div></div>
             </div>
           </div>
           <div class="grid" style="gap:14px">
             <div class="card">
               <h3 style="display:flex;align-items:center;gap:8px"><i data-icon="flag"></i>Dove segnalarlo</h3>
               <div class="seg country-seg" id="report-seg" role="tablist" aria-label="Scegli il tuo paese">
-                <button data-c="au">Australia</button><button data-c="it">Italia</button><button data-c="uk">Regno Unito</button><button data-c="us">USA</button><button data-c="ca">Canada</button><button data-c="nz">Nuova Zelanda</button><button data-c="other">Altro</button>
+                <button type="button" role="tab" aria-selected="false" data-c="au">Australia</button><button type="button" role="tab" aria-selected="false" data-c="it">Italia</button><button type="button" role="tab" aria-selected="false" data-c="uk">Regno Unito</button><button type="button" role="tab" aria-selected="false" data-c="us">USA</button><button type="button" role="tab" aria-selected="false" data-c="ca">Canada</button><button type="button" role="tab" aria-selected="false" data-c="nz">Nuova Zelanda</button><button type="button" role="tab" aria-selected="false" data-c="other">Altro</button>
               </div>
               <p class="muted" id="report-hint" style="font-size:12px;margin:8px 0 0"></p>
               <div class="report-panel" data-c="au">
@@ -237,8 +235,8 @@
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="../assets/js/i18n-it.js?v=28"></script>
-  <script src="../assets/js/common.js?v=28"></script>
-  <script src="../assets/js/phishing.js?v=28" defer></script>
+  <script src="../assets/js/i18n-it.js?v=29" defer></script>
+  <script src="../assets/js/common.js?v=29" defer></script>
+  <script src="../assets/js/phishing.js?v=29" defer></script>
 </body>
 </html>

@@ -53,12 +53,12 @@
   }
   function body(a) {
     return '<div class="alert-cols">' +
-      "<div><h4>" + SS.icon("info") + T("How it works") + '</h4><ol class="alert-steps">' + a.how.map((h) => "<li>" + esc(T(h)) + "</li>").join("") + "</ol></div>" +
-      "<div><h4>" + SS.icon("message") + T("Example message") + "</h4>" + exampleHtml(a) +
+      "<div><h3>" + SS.icon("info") + T("How it works") + '</h3><ol class="alert-steps">' + a.how.map((h) => "<li>" + esc(T(h)) + "</li>").join("") + "</ol></div>" +
+      "<div><h3>" + SS.icon("message") + T("Example message") + "</h3>" + exampleHtml(a) +
       '<a class="btn btn-ghost btn-sm" style="margin-top:12px" href="' + esc(checkerLink(a)) + '">' + SS.icon("radar") + T("Test this example in the Scam Checker") + "</a></div></div>" +
       '<div class="alert-cols">' +
-      '<div class="flag-box"><h4>' + SS.icon("alert") + T("Red flags") + "</h4><ul>" + a.flags.map((f) => "<li>" + esc(T(f)) + "</li>").join("") + "</ul></div>" +
-      '<div class="todo-box"><h4>' + SS.icon("checkCircle") + T("What to do") + "</h4><ul>" + a.todo.map((f) => "<li>" + esc(T(f)) + "</li>").join("") + "</ul></div></div>" +
+      '<div class="flag-box"><h3>' + SS.icon("alert") + T("Red flags") + "</h3><ul>" + a.flags.map((f) => "<li>" + esc(T(f)) + "</li>").join("") + "</ul></div>" +
+      '<div class="todo-box"><h3>' + SS.icon("checkCircle") + T("What to do") + "</h3><ul>" + a.todo.map((f) => "<li>" + esc(T(f)) + "</li>").join("") + "</ul></div></div>" +
       '<div class="alert-share"><button type="button" class="btn btn-ghost btn-sm share-alert" data-date="' + esc(a.date) + '" data-title="' + esc(T(a.title)) + '">' + SS.icon("users") + T("Share this alert with family") + "</button></div>";
   }
   function meta(a) {

@@ -76,7 +76,7 @@
     $("rm-prog").innerHTML = '<div class="rm-bar"><i style="width:' + Math.round((n / list.length) * 100) + '%"></i></div><span>' + esc(T("{n} of {t} done").replace("{n}", n).replace("{t}", list.length)) + "</span>";
     $("rm-list").innerHTML = list.map(([id, name, what, url, how]) =>
       '<div class="rm-item' + (done[id] ? " done" : "") + '"><label class="rm-check"><input type="checkbox" data-id="' + id + '"' + (done[id] ? " checked" : "") + '><span class="sr-only">' + esc(T("Done")) + "</span></label>" +
-      '<div class="rm-body"><h4 translate="no">' + esc(name) + "</h4><p>" + esc(T(what)) + '</p><p class="rm-how">' + SS.icon("listCheck") + "<span>" + esc(T(how)) + "</span></p></div>" +
+      '<div class="rm-body"><h3 translate="no">' + esc(name) + "</h3><p>" + esc(T(what)) + '</p><p class="rm-how">' + SS.icon("listCheck") + "<span>" + esc(T(how)) + "</span></p></div>" +
       '<a class="btn btn-ghost btn-sm rm-go" data-ev="removal-optout-open" href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(T("Open")) + SS.icon("external") + "</a></div>").join("");
     $("rm-list").querySelectorAll("input[type=checkbox]").forEach((c) => c.addEventListener("change", () => {
       if (c.checked) done[c.dataset.id] = 1; else delete done[c.dataset.id];

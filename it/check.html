@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>È una truffa? Controlla un messaggio, un link, un numero o uno screenshot · ExposedYet</title>
   <meta name="description" content="Non sai se un SMS, un&#x27;email, un link, un numero o uno screenshot è una truffa? Incollalo o trascina lo screenshot. Gratis, privato e letto sul tuo dispositivo, con i passi da seguire se hai già cliccato.">
@@ -31,11 +31,9 @@
   <meta name="twitter:description" content="Non sai se un SMS, un&#x27;email, un link, un numero o uno screenshot è una truffa? Incollalo o trascina lo screenshot. Gratis, privato e letto sul tuo dispositivo, con i passi da seguire se hai già cliccato.">
   <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
   <!-- /seo -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <script src="../assets/js/theme.js?v=28"></script>
-  <link rel="stylesheet" href="../assets/css/style.css?v=28">
+  <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../assets/js/theme.js?v=29"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=29">
 </head>
 <body>
   <header id="site-header"></header>
@@ -86,11 +84,12 @@
             <a class="btn btn-primary disabled" id="ck-plan" href="help.html" aria-disabled="true" data-ev="check-get-plan"><i data-icon="listCheck"></i>Ricevi il mio piano di recupero</a>
             <button type="button" class="btn btn-ghost" id="ck-nothing" data-ev="check-nothing-yet"><i data-icon="checkCircle"></i>No, non ho fatto nulla</button>
           </div>
-          <div class="alert good ck-safe" id="ck-safe" hidden><i data-icon="checkCircle"></i><div><h4>Buone notizie: non è ancora successo nulla</h4><p>Non toccare il link, non rispondere e non chiamare il numero. Blocca il mittente, segnala il messaggio e poi cancellalo. Se dice di essere un'azienda che usi, controlla nell'app ufficiale o scrivendo tu l'indirizzo del sito.</p></div></div>
+          <div class="alert good ck-safe" id="ck-safe" hidden><i data-icon="checkCircle"></i><div><h3>Buone notizie: non è ancora successo nulla</h3><p>Non toccare il link, non rispondere e non chiamare il numero. Blocca il mittente, segnala il messaggio e poi cancellalo. Se dice di essere un'azienda che usi, controlla nell'app ufficiale o scrivendo tu l'indirizzo del sito.</p></div></div>
         </div>
       </div>
     </section>
     <section class="reveal">
+      <h2 class="sr-only">Consigli</h2>
       <div class="container grid grid-3">
         <div class="card"><div class="icon-badge c-cyan"><i data-icon="smartphone"></i></div><h3>Gli screenshot funzionano meglio</h3><p class="muted">Su iPhone premi insieme il tasto laterale e il volume su. Su Android premi accensione e volume giù. Poi aggiungi l'immagine qui.</p></div>
         <div class="card"><div class="icon-badge c-violet"><i data-icon="lock"></i></div><h3>Privato per scelta</h3><p class="muted">Il lettore di testo funziona nel tuo browser. Si scarica una volta (circa 8 MB) e poi funziona senza inviare lo screenshot da nessuna parte.</p></div>
@@ -99,11 +98,11 @@
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="../assets/js/i18n-it.js?v=28"></script>
-  <script src="../assets/js/common.js?v=28"></script>
-  <script src="../assets/js/linkcheck.js?v=28" defer></script>
-  <script src="../assets/js/scamtools.js?v=28" defer></script>
-  <script src="../assets/js/phone.js?v=28" defer></script>
-  <script src="../assets/js/check.js?v=28" defer></script>
+  <script src="../assets/js/i18n-it.js?v=29" defer></script>
+  <script src="../assets/js/common.js?v=29" defer></script>
+  <script src="../assets/js/linkcheck.js?v=29" defer></script>
+  <script src="../assets/js/scamtools.js?v=29" defer></script>
+  <script src="../assets/js/phone.js?v=29" defer></script>
+  <script src="../assets/js/check.js?v=29" defer></script>
 </body>
 </html>

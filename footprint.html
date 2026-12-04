@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>What Is Online About Me? Check Data Breaches &amp; Your Digital Footprint · ExposedYet</title>
   <meta name="description" content="Find out if your email was hacked in a data breach, search yourself like a stalker would, and remove your personal data from people search sites. Free tools and trusted links.">
@@ -31,11 +31,9 @@
   <meta name="twitter:description" content="Find out if your email was hacked in a data breach, search yourself like a stalker would, and remove your personal data from people search sites. Free tools and trusted links.">
   <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
   <!-- /seo -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <script src="assets/js/theme.js?v=28"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=28">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="assets/js/theme.js?v=29"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=29">
 </head>
 <body>
   <header id="site-header"></header>
@@ -65,14 +63,14 @@
               <div class="privacy-note"><i data-icon="lock"></i>We never see or store your email. It is checked securely by XposedOrNot, a free breach database.</div>
             </div>
             <div class="grid" style="gap:12px">
-              <a class="card link-card" href="https://haveibeenpwned.com" target="_blank" rel="noopener"><div class="icon-badge c-red"><i data-icon="database"></i></div><div><h4>Have I Been Pwned <i data-icon="external"></i></h4><p>The gold standard. Run by security expert Troy Hunt, it covers billions of breached accounts. Sign up for free alerts.</p><div class="tags"><span class="tag">Free</span></div></div></a>
-              <a class="card link-card" href="https://monitor.mozilla.org" target="_blank" rel="noopener"><div class="icon-badge c-orange"><i data-icon="radar"></i></div><div><h4>Mozilla Monitor <i data-icon="external"></i></h4><p>From the makers of Firefox. Free breach alerts for your email addresses.</p><div class="tags"><span class="tag">Free</span></div></div></a>
-              <a class="card link-card" href="passwords.html#checker"><div class="icon-badge c-violet"><i data-icon="lock"></i></div><div><h4>Pwned Passwords check <i data-icon="arrow"></i></h4><p>Has one of your passwords leaked? Our password page checks it automatically against Have I Been Pwned's database, without ever sending the password.</p><div class="tags"><span class="tag">Free</span><span class="tag"><i data-icon="check"></i>Built in</span></div></div></a>
-              <a class="card link-card" href="https://passwords.google.com" target="_blank" rel="noopener"><div class="icon-badge c-blue"><i data-icon="key"></i></div><div><h4>Google Password Checkup <i data-icon="external"></i></h4><p>Checks every password saved in your Google account for leaks, reuse and weakness.</p><div class="tags"><span class="tag">Free</span></div></div></a>
+              <a class="card link-card" href="https://haveibeenpwned.com" target="_blank" rel="noopener"><div class="icon-badge c-red"><i data-icon="database"></i></div><div><h3>Have I Been Pwned <i data-icon="external"></i></h3><p>The gold standard. Run by security expert Troy Hunt, it covers billions of breached accounts. Sign up for free alerts.</p><div class="tags"><span class="tag">Free</span></div></div></a>
+              <a class="card link-card" href="https://monitor.mozilla.org" target="_blank" rel="noopener"><div class="icon-badge c-orange"><i data-icon="radar"></i></div><div><h3>Mozilla Monitor <i data-icon="external"></i></h3><p>From the makers of Firefox. Free breach alerts for your email addresses.</p><div class="tags"><span class="tag">Free</span></div></div></a>
+              <a class="card link-card" href="passwords.html#checker"><div class="icon-badge c-violet"><i data-icon="lock"></i></div><div><h3>Pwned Passwords check <i data-icon="arrow"></i></h3><p>Has one of your passwords leaked? Our password page checks it automatically against Have I Been Pwned's database, without ever sending the password.</p><div class="tags"><span class="tag">Free</span><span class="tag"><i data-icon="check"></i>Built in</span></div></div></a>
+              <a class="card link-card" href="https://passwords.google.com" target="_blank" rel="noopener"><div class="icon-badge c-blue"><i data-icon="key"></i></div><div><h3>Google Password Checkup <i data-icon="external"></i></h3><p>Checks every password saved in your Google account for leaks, reuse and weakness.</p><div class="tags"><span class="tag">Free</span></div></div></a>
             </div>
           </div>
           <div id="email-result" aria-live="polite" hidden></div>
-          <div class="alert info" style="margin-top:20px"><i data-icon="info"></i><div><h4>Found in a breach? Do not panic.</h4><p>Most people are in at least one. Change the password on that site and anywhere you reused it, turn on two factor authentication, and test your new password in our <a href="passwords.html#checker">password lab</a>.</p></div></div>
+          <div class="alert info" style="margin-top:20px"><i data-icon="info"></i><div><h3>Found in a breach? Do not panic.</h3><p>Most people are in at least one. Change the password on that site and anywhere you reused it, turn on two factor authentication, and test your new password in our <a href="passwords.html#checker">password lab</a>.</p></div></div>
         </div>
       </div>
     </section>
@@ -150,12 +148,12 @@
           <p class="lead">Data brokers and people search sites collect and sell your address, phone number and relatives. These services find and remove it.</p>
         </div>
         <div class="grid grid-3">
-          <a class="card link-card" href="https://myactivity.google.com/results-about-you" target="_blank" rel="noopener"><div class="icon-badge c-blue"><i data-icon="search"></i></div><div><h4>Google: Results about you <i data-icon="external"></i></h4><p>Find Google search results showing your phone, address or email and request removal. Get alerts for new ones.</p><div class="tags"><span class="tag">Free</span></div></div></a>
-          <a class="card link-card" href="https://www.optery.com" target="_blank" rel="noopener"><div class="icon-badge c-green"><i data-icon="radar"></i></div><div><h4>Optery <i data-icon="external"></i></h4><p>Free scan shows which people search sites list you, with screenshots and free do it yourself removal guides.</p><div class="tags"><span class="tag">Free scan</span><span class="tag paid">Paid auto removal</span></div></div></a>
-          <a class="card link-card" href="https://incogni.com" target="_blank" rel="noopener"><div class="icon-badge c-violet"><i data-icon="trash"></i></div><div><h4>Incogni <i data-icon="external"></i></h4><p>Automatically sends removal requests to data brokers in the US, UK and EU on your behalf.</p><div class="tags"><span class="tag paid">Paid</span></div></div></a>
-          <a class="card link-card" href="https://joindeleteme.com" target="_blank" rel="noopener"><div class="icon-badge c-pink"><i data-icon="userSearch"></i></div><div><h4>DeleteMe <i data-icon="external"></i></h4><p>Long running US focused removal service with human privacy experts.</p><div class="tags"><span class="tag paid">Paid</span></div></div></a>
-          <a class="card link-card" href="https://justdeleteme.xyz" target="_blank" rel="noopener"><div class="icon-badge c-amber"><i data-icon="x"></i></div><div><h4>JustDeleteMe <i data-icon="external"></i></h4><p>Directory of direct links to delete your account on hundreds of websites, rated by how easy it is.</p><div class="tags"><span class="tag">Free</span></div></div></a>
-          <a class="card link-card" href="https://myaccount.google.com/privacycheckup" target="_blank" rel="noopener"><div class="icon-badge c-cyan"><i data-icon="shieldCheck"></i></div><div><h4>Google Privacy Checkup <i data-icon="external"></i></h4><p>Control what Google saves: location history, YouTube history, ad personalisation.</p><div class="tags"><span class="tag">Free</span></div></div></a>
+          <a class="card link-card" href="https://myactivity.google.com/results-about-you" target="_blank" rel="noopener"><div class="icon-badge c-blue"><i data-icon="search"></i></div><div><h3>Google: Results about you <i data-icon="external"></i></h3><p>Find Google search results showing your phone, address or email and request removal. Get alerts for new ones.</p><div class="tags"><span class="tag">Free</span></div></div></a>
+          <a class="card link-card" href="https://www.optery.com" target="_blank" rel="noopener"><div class="icon-badge c-green"><i data-icon="radar"></i></div><div><h3>Optery <i data-icon="external"></i></h3><p>Free scan shows which people search sites list you, with screenshots and free do it yourself removal guides.</p><div class="tags"><span class="tag">Free scan</span><span class="tag paid">Paid auto removal</span></div></div></a>
+          <a class="card link-card" href="https://incogni.com" target="_blank" rel="noopener"><div class="icon-badge c-violet"><i data-icon="trash"></i></div><div><h3>Incogni <i data-icon="external"></i></h3><p>Automatically sends removal requests to data brokers in the US, UK and EU on your behalf.</p><div class="tags"><span class="tag paid">Paid</span></div></div></a>
+          <a class="card link-card" href="https://joindeleteme.com" target="_blank" rel="noopener"><div class="icon-badge c-pink"><i data-icon="userSearch"></i></div><div><h3>DeleteMe <i data-icon="external"></i></h3><p>Long running US focused removal service with human privacy experts.</p><div class="tags"><span class="tag paid">Paid</span></div></div></a>
+          <a class="card link-card" href="https://justdeleteme.xyz" target="_blank" rel="noopener"><div class="icon-badge c-amber"><i data-icon="x"></i></div><div><h3>JustDeleteMe <i data-icon="external"></i></h3><p>Directory of direct links to delete your account on hundreds of websites, rated by how easy it is.</p><div class="tags"><span class="tag">Free</span></div></div></a>
+          <a class="card link-card" href="https://myaccount.google.com/privacycheckup" target="_blank" rel="noopener"><div class="icon-badge c-cyan"><i data-icon="shieldCheck"></i></div><div><h3>Google Privacy Checkup <i data-icon="external"></i></h3><p>Control what Google saves: location history, YouTube history, ad personalisation.</p><div class="tags"><span class="tag">Free</span></div></div></a>
         </div>
       </div>
     </section>
@@ -168,19 +166,19 @@
           <h2 style="margin-top:14px">Stop leaking data in the first place</h2>
         </div>
         <div class="grid grid-3">
-          <a class="card link-card" href="https://simplelogin.io" target="_blank" rel="noopener"><div class="icon-badge c-violet"><i data-icon="mail"></i></div><div><h4>SimpleLogin <i data-icon="external"></i></h4><p>Email aliases: give every site a different address that forwards to you. If one leaks, delete it.</p><div class="tags"><span class="tag">Free plan</span></div></div></a>
-          <a class="card link-card" href="https://relay.firefox.com" target="_blank" rel="noopener"><div class="icon-badge c-orange"><i data-icon="mail"></i></div><div><h4>Firefox Relay <i data-icon="external"></i></h4><p>Free email masks from Mozilla to hide your real address when signing up.</p><div class="tags"><span class="tag">Free plan</span></div></div></a>
-          <a class="card link-card" href="https://duckduckgo.com/email/" target="_blank" rel="noopener"><div class="icon-badge c-amber"><i data-icon="eyeOff"></i></div><div><h4>DuckDuckGo Email Protection <i data-icon="external"></i></h4><p>Free @duck.com addresses that also strip trackers from emails.</p><div class="tags"><span class="tag">Free</span></div></div></a>
-          <a class="card link-card" href="https://coveryourtracks.eff.org" target="_blank" rel="noopener"><div class="icon-badge c-cyan"><i data-icon="fingerprint"></i></div><div><h4>EFF Cover Your Tracks <i data-icon="external"></i></h4><p>See how well your browser blocks trackers and how unique your fingerprint is.</p><div class="tags"><span class="tag">Free</span></div></div></a>
-          <a class="card link-card" href="https://ublockorigin.com" target="_blank" rel="noopener"><div class="icon-badge c-red"><i data-icon="shield"></i></div><div><h4>uBlock Origin <i data-icon="external"></i></h4><p>The best free ad and tracker blocker. Also blocks many malicious sites.</p><div class="tags"><span class="tag">Free</span></div></div></a>
-          <a class="card link-card" href="https://amiunique.org" target="_blank" rel="noopener"><div class="icon-badge c-green"><i data-icon="eye"></i></div><div><h4>Am I Unique? <i data-icon="external"></i></h4><p>Research project showing how identifiable your browser is among millions.</p><div class="tags"><span class="tag">Free</span></div></div></a>
+          <a class="card link-card" href="https://simplelogin.io" target="_blank" rel="noopener"><div class="icon-badge c-violet"><i data-icon="mail"></i></div><div><h3>SimpleLogin <i data-icon="external"></i></h3><p>Email aliases: give every site a different address that forwards to you. If one leaks, delete it.</p><div class="tags"><span class="tag">Free plan</span></div></div></a>
+          <a class="card link-card" href="https://relay.firefox.com" target="_blank" rel="noopener"><div class="icon-badge c-orange"><i data-icon="mail"></i></div><div><h3>Firefox Relay <i data-icon="external"></i></h3><p>Free email masks from Mozilla to hide your real address when signing up.</p><div class="tags"><span class="tag">Free plan</span></div></div></a>
+          <a class="card link-card" href="https://duckduckgo.com/email/" target="_blank" rel="noopener"><div class="icon-badge c-amber"><i data-icon="eyeOff"></i></div><div><h3>DuckDuckGo Email Protection <i data-icon="external"></i></h3><p>Free @duck.com addresses that also strip trackers from emails.</p><div class="tags"><span class="tag">Free</span></div></div></a>
+          <a class="card link-card" href="https://coveryourtracks.eff.org" target="_blank" rel="noopener"><div class="icon-badge c-cyan"><i data-icon="fingerprint"></i></div><div><h3>EFF Cover Your Tracks <i data-icon="external"></i></h3><p>See how well your browser blocks trackers and how unique your fingerprint is.</p><div class="tags"><span class="tag">Free</span></div></div></a>
+          <a class="card link-card" href="https://ublockorigin.com" target="_blank" rel="noopener"><div class="icon-badge c-red"><i data-icon="shield"></i></div><div><h3>uBlock Origin <i data-icon="external"></i></h3><p>The best free ad and tracker blocker. Also blocks many malicious sites.</p><div class="tags"><span class="tag">Free</span></div></div></a>
+          <a class="card link-card" href="https://amiunique.org" target="_blank" rel="noopener"><div class="icon-badge c-green"><i data-icon="eye"></i></div><div><h3>Am I Unique? <i data-icon="external"></i></h3><p>Research project showing how identifiable your browser is among millions.</p><div class="tags"><span class="tag">Free</span></div></div></a>
         </div>
       </div>
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="assets/js/common.js?v=28"></script>
-  <script src="assets/js/footprint.js?v=28" defer></script>
-  <script src="assets/js/photo.js?v=28" defer></script>
+  <script src="assets/js/common.js?v=29" defer></script>
+  <script src="assets/js/footprint.js?v=29" defer></script>
+  <script src="assets/js/photo.js?v=29" defer></script>
 </body>
 </html>

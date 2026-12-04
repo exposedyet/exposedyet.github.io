@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Cosa c'è online su di me? Controlla violazioni di dati e impronta digitale · ExposedYet</title>
   <meta name="description" content="Scopri se la tua email è finita in una violazione di dati, cerca te stesso come farebbe uno stalker e rimuovi i tuoi dati personali dai siti di ricerca persone. Strumenti gratuiti e link affidabili.">
@@ -31,11 +31,9 @@
   <meta name="twitter:description" content="Scopri se la tua email è finita in una violazione di dati, cerca te stesso come farebbe uno stalker e rimuovi i tuoi dati personali dai siti di ricerca persone. Strumenti gratuiti e link affidabili.">
   <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
   <!-- /seo -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <script src="../assets/js/theme.js?v=28"></script>
-  <link rel="stylesheet" href="../assets/css/style.css?v=28">
+  <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../assets/js/theme.js?v=29"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=29">
 </head>
 <body>
   <header id="site-header"></header>
@@ -65,14 +63,14 @@
               <div class="privacy-note"><i data-icon="lock"></i>Non vediamo e non salviamo mai la tua email. Viene controllata in modo sicuro da XposedOrNot, un database gratuito di violazioni.</div>
             </div>
             <div class="grid" style="gap:12px">
-              <a class="card link-card" href="https://haveibeenpwned.com" target="_blank" rel="noopener"><div class="icon-badge c-red"><i data-icon="database"></i></div><div><h4>Have I Been Pwned <i data-icon="external"></i></h4><p>Il punto di riferimento. Gestito dall'esperto di sicurezza Troy Hunt, copre miliardi di account violati. Iscriviti agli avvisi gratuiti.</p><div class="tags"><span class="tag">Gratis</span></div></div></a>
-              <a class="card link-card" href="https://monitor.mozilla.org" target="_blank" rel="noopener"><div class="icon-badge c-orange"><i data-icon="radar"></i></div><div><h4>Mozilla Monitor <i data-icon="external"></i></h4><p>Dai creatori di Firefox. Avvisi gratuiti sulle violazioni per i tuoi indirizzi email.</p><div class="tags"><span class="tag">Gratis</span></div></div></a>
-              <a class="card link-card" href="passwords.html#checker"><div class="icon-badge c-violet"><i data-icon="lock"></i></div><div><h4>Controllo Pwned Passwords <i data-icon="arrow"></i></h4><p>Una delle tue password è trapelata? La nostra pagina sulle password la controlla automaticamente nel database di Have I Been Pwned, senza mai inviare la password.</p><div class="tags"><span class="tag">Gratis</span><span class="tag"><i data-icon="check"></i>Integrato</span></div></div></a>
-              <a class="card link-card" href="https://passwords.google.com" target="_blank" rel="noopener"><div class="icon-badge c-blue"><i data-icon="key"></i></div><div><h4>Google Password Checkup <i data-icon="external"></i></h4><p>Controlla ogni password salvata nel tuo account Google per verificare se è trapelata, riutilizzata o debole.</p><div class="tags"><span class="tag">Gratis</span></div></div></a>
+              <a class="card link-card" href="https://haveibeenpwned.com" target="_blank" rel="noopener"><div class="icon-badge c-red"><i data-icon="database"></i></div><div><h3>Have I Been Pwned <i data-icon="external"></i></h3><p>Il punto di riferimento. Gestito dall'esperto di sicurezza Troy Hunt, copre miliardi di account violati. Iscriviti agli avvisi gratuiti.</p><div class="tags"><span class="tag">Gratis</span></div></div></a>
+              <a class="card link-card" href="https://monitor.mozilla.org" target="_blank" rel="noopener"><div class="icon-badge c-orange"><i data-icon="radar"></i></div><div><h3>Mozilla Monitor <i data-icon="external"></i></h3><p>Dai creatori di Firefox. Avvisi gratuiti sulle violazioni per i tuoi indirizzi email.</p><div class="tags"><span class="tag">Gratis</span></div></div></a>
+              <a class="card link-card" href="passwords.html#checker"><div class="icon-badge c-violet"><i data-icon="lock"></i></div><div><h3>Controllo Pwned Passwords <i data-icon="arrow"></i></h3><p>Una delle tue password è trapelata? La nostra pagina sulle password la controlla automaticamente nel database di Have I Been Pwned, senza mai inviare la password.</p><div class="tags"><span class="tag">Gratis</span><span class="tag"><i data-icon="check"></i>Integrato</span></div></div></a>
+              <a class="card link-card" href="https://passwords.google.com" target="_blank" rel="noopener"><div class="icon-badge c-blue"><i data-icon="key"></i></div><div><h3>Google Password Checkup <i data-icon="external"></i></h3><p>Controlla ogni password salvata nel tuo account Google per verificare se è trapelata, riutilizzata o debole.</p><div class="tags"><span class="tag">Gratis</span></div></div></a>
             </div>
           </div>
           <div id="email-result" aria-live="polite" hidden></div>
-          <div class="alert info" style="margin-top:20px"><i data-icon="info"></i><div><h4>Trovato in una violazione? Niente panico.</h4><p>Quasi tutti compaiono in almeno una. Cambia la password su quel sito e ovunque l'hai riutilizzata, attiva l'autenticazione a due fattori e prova la nuova password nel nostro <a href="passwords.html#checker">laboratorio password</a>.</p></div></div>
+          <div class="alert info" style="margin-top:20px"><i data-icon="info"></i><div><h3>Trovato in una violazione? Niente panico.</h3><p>Quasi tutti compaiono in almeno una. Cambia la password su quel sito e ovunque l'hai riutilizzata, attiva l'autenticazione a due fattori e prova la nuova password nel nostro <a href="passwords.html#checker">laboratorio password</a>.</p></div></div>
         </div>
       </div>
     </section>
@@ -150,12 +148,12 @@
           <p class="lead">I data broker e i siti di ricerca persone raccolgono e vendono il tuo indirizzo, il numero di telefono e i nomi dei parenti. Questi servizi li trovano e li rimuovono.</p>
         </div>
         <div class="grid grid-3">
-          <a class="card link-card" href="https://myactivity.google.com/results-about-you" target="_blank" rel="noopener"><div class="icon-badge c-blue"><i data-icon="search"></i></div><div><h4>Google: Risultati che ti riguardano <i data-icon="external"></i></h4><p>Trova i risultati di Google che mostrano il tuo telefono, indirizzo o email e chiedine la rimozione. Ricevi avvisi per quelli nuovi.</p><div class="tags"><span class="tag">Gratis</span></div></div></a>
-          <a class="card link-card" href="https://www.optery.com" target="_blank" rel="noopener"><div class="icon-badge c-green"><i data-icon="radar"></i></div><div><h4>Optery <i data-icon="external"></i></h4><p>La scansione gratuita mostra quali siti di ricerca persone ti elencano, con screenshot e guide gratuite per la rimozione fai da te.</p><div class="tags"><span class="tag">Scansione gratuita</span><span class="tag paid">Rimozione automatica a pagamento</span></div></div></a>
-          <a class="card link-card" href="https://incogni.com" target="_blank" rel="noopener"><div class="icon-badge c-violet"><i data-icon="trash"></i></div><div><h4>Incogni <i data-icon="external"></i></h4><p>Invia automaticamente per conto tuo richieste di rimozione ai data broker in USA, Regno Unito e UE.</p><div class="tags"><span class="tag paid">A pagamento</span></div></div></a>
-          <a class="card link-card" href="https://joindeleteme.com" target="_blank" rel="noopener"><div class="icon-badge c-pink"><i data-icon="userSearch"></i></div><div><h4>DeleteMe <i data-icon="external"></i></h4><p>Servizio di rimozione storico, focalizzato sugli USA, con esperti di privacy in carne e ossa.</p><div class="tags"><span class="tag paid">A pagamento</span></div></div></a>
-          <a class="card link-card" href="https://justdeleteme.xyz" target="_blank" rel="noopener"><div class="icon-badge c-amber"><i data-icon="x"></i></div><div><h4>JustDeleteMe <i data-icon="external"></i></h4><p>Elenco di link diretti per cancellare il tuo account su centinaia di siti, classificati per facilità.</p><div class="tags"><span class="tag">Gratis</span></div></div></a>
-          <a class="card link-card" href="https://myaccount.google.com/privacycheckup" target="_blank" rel="noopener"><div class="icon-badge c-cyan"><i data-icon="shieldCheck"></i></div><div><h4>Google Privacy Checkup <i data-icon="external"></i></h4><p>Controlla cosa salva Google: cronologia delle posizioni, cronologia di YouTube, personalizzazione degli annunci.</p><div class="tags"><span class="tag">Gratis</span></div></div></a>
+          <a class="card link-card" href="https://myactivity.google.com/results-about-you" target="_blank" rel="noopener"><div class="icon-badge c-blue"><i data-icon="search"></i></div><div><h3>Google: Risultati che ti riguardano <i data-icon="external"></i></h3><p>Trova i risultati di Google che mostrano il tuo telefono, indirizzo o email e chiedine la rimozione. Ricevi avvisi per quelli nuovi.</p><div class="tags"><span class="tag">Gratis</span></div></div></a>
+          <a class="card link-card" href="https://www.optery.com" target="_blank" rel="noopener"><div class="icon-badge c-green"><i data-icon="radar"></i></div><div><h3>Optery <i data-icon="external"></i></h3><p>La scansione gratuita mostra quali siti di ricerca persone ti elencano, con screenshot e guide gratuite per la rimozione fai da te.</p><div class="tags"><span class="tag">Scansione gratuita</span><span class="tag paid">Rimozione automatica a pagamento</span></div></div></a>
+          <a class="card link-card" href="https://incogni.com" target="_blank" rel="noopener"><div class="icon-badge c-violet"><i data-icon="trash"></i></div><div><h3>Incogni <i data-icon="external"></i></h3><p>Invia automaticamente per conto tuo richieste di rimozione ai data broker in USA, Regno Unito e UE.</p><div class="tags"><span class="tag paid">A pagamento</span></div></div></a>
+          <a class="card link-card" href="https://joindeleteme.com" target="_blank" rel="noopener"><div class="icon-badge c-pink"><i data-icon="userSearch"></i></div><div><h3>DeleteMe <i data-icon="external"></i></h3><p>Servizio di rimozione storico, focalizzato sugli USA, con esperti di privacy in carne e ossa.</p><div class="tags"><span class="tag paid">A pagamento</span></div></div></a>
+          <a class="card link-card" href="https://justdeleteme.xyz" target="_blank" rel="noopener"><div class="icon-badge c-amber"><i data-icon="x"></i></div><div><h3>JustDeleteMe <i data-icon="external"></i></h3><p>Elenco di link diretti per cancellare il tuo account su centinaia di siti, classificati per facilità.</p><div class="tags"><span class="tag">Gratis</span></div></div></a>
+          <a class="card link-card" href="https://myaccount.google.com/privacycheckup" target="_blank" rel="noopener"><div class="icon-badge c-cyan"><i data-icon="shieldCheck"></i></div><div><h3>Google Privacy Checkup <i data-icon="external"></i></h3><p>Controlla cosa salva Google: cronologia delle posizioni, cronologia di YouTube, personalizzazione degli annunci.</p><div class="tags"><span class="tag">Gratis</span></div></div></a>
         </div>
       </div>
     </section>
@@ -168,20 +166,20 @@
           <h2 style="margin-top:14px">Smetti di diffondere dati fin dall'inizio</h2>
         </div>
         <div class="grid grid-3">
-          <a class="card link-card" href="https://simplelogin.io" target="_blank" rel="noopener"><div class="icon-badge c-violet"><i data-icon="mail"></i></div><div><h4>SimpleLogin <i data-icon="external"></i></h4><p>Alias email: dai a ogni sito un indirizzo diverso che inoltra i messaggi a te. Se uno trapela, eliminalo.</p><div class="tags"><span class="tag">Piano gratuito</span></div></div></a>
-          <a class="card link-card" href="https://relay.firefox.com" target="_blank" rel="noopener"><div class="icon-badge c-orange"><i data-icon="mail"></i></div><div><h4>Firefox Relay <i data-icon="external"></i></h4><p>Maschere email gratuite di Mozilla per nascondere il tuo vero indirizzo quando ti registri.</p><div class="tags"><span class="tag">Piano gratuito</span></div></div></a>
-          <a class="card link-card" href="https://duckduckgo.com/email/" target="_blank" rel="noopener"><div class="icon-badge c-amber"><i data-icon="eyeOff"></i></div><div><h4>DuckDuckGo Email Protection <i data-icon="external"></i></h4><p>Indirizzi @duck.com gratuiti che rimuovono anche i tracker dalle email.</p><div class="tags"><span class="tag">Gratis</span></div></div></a>
-          <a class="card link-card" href="https://coveryourtracks.eff.org" target="_blank" rel="noopener"><div class="icon-badge c-cyan"><i data-icon="fingerprint"></i></div><div><h4>EFF Cover Your Tracks <i data-icon="external"></i></h4><p>Scopri quanto bene il tuo browser blocca i tracker e quanto è unica la tua impronta.</p><div class="tags"><span class="tag">Gratis</span></div></div></a>
-          <a class="card link-card" href="https://ublockorigin.com" target="_blank" rel="noopener"><div class="icon-badge c-red"><i data-icon="shield"></i></div><div><h4>uBlock Origin <i data-icon="external"></i></h4><p>Il miglior blocco gratuito di pubblicità e tracker. Blocca anche molti siti dannosi.</p><div class="tags"><span class="tag">Gratis</span></div></div></a>
-          <a class="card link-card" href="https://amiunique.org" target="_blank" rel="noopener"><div class="icon-badge c-green"><i data-icon="eye"></i></div><div><h4>Am I Unique? <i data-icon="external"></i></h4><p>Progetto di ricerca che mostra quanto è riconoscibile il tuo browser tra milioni.</p><div class="tags"><span class="tag">Gratis</span></div></div></a>
+          <a class="card link-card" href="https://simplelogin.io" target="_blank" rel="noopener"><div class="icon-badge c-violet"><i data-icon="mail"></i></div><div><h3>SimpleLogin <i data-icon="external"></i></h3><p>Alias email: dai a ogni sito un indirizzo diverso che inoltra i messaggi a te. Se uno trapela, eliminalo.</p><div class="tags"><span class="tag">Piano gratuito</span></div></div></a>
+          <a class="card link-card" href="https://relay.firefox.com" target="_blank" rel="noopener"><div class="icon-badge c-orange"><i data-icon="mail"></i></div><div><h3>Firefox Relay <i data-icon="external"></i></h3><p>Maschere email gratuite di Mozilla per nascondere il tuo vero indirizzo quando ti registri.</p><div class="tags"><span class="tag">Piano gratuito</span></div></div></a>
+          <a class="card link-card" href="https://duckduckgo.com/email/" target="_blank" rel="noopener"><div class="icon-badge c-amber"><i data-icon="eyeOff"></i></div><div><h3>DuckDuckGo Email Protection <i data-icon="external"></i></h3><p>Indirizzi @duck.com gratuiti che rimuovono anche i tracker dalle email.</p><div class="tags"><span class="tag">Gratis</span></div></div></a>
+          <a class="card link-card" href="https://coveryourtracks.eff.org" target="_blank" rel="noopener"><div class="icon-badge c-cyan"><i data-icon="fingerprint"></i></div><div><h3>EFF Cover Your Tracks <i data-icon="external"></i></h3><p>Scopri quanto bene il tuo browser blocca i tracker e quanto è unica la tua impronta.</p><div class="tags"><span class="tag">Gratis</span></div></div></a>
+          <a class="card link-card" href="https://ublockorigin.com" target="_blank" rel="noopener"><div class="icon-badge c-red"><i data-icon="shield"></i></div><div><h3>uBlock Origin <i data-icon="external"></i></h3><p>Il miglior blocco gratuito di pubblicità e tracker. Blocca anche molti siti dannosi.</p><div class="tags"><span class="tag">Gratis</span></div></div></a>
+          <a class="card link-card" href="https://amiunique.org" target="_blank" rel="noopener"><div class="icon-badge c-green"><i data-icon="eye"></i></div><div><h3>Am I Unique? <i data-icon="external"></i></h3><p>Progetto di ricerca che mostra quanto è riconoscibile il tuo browser tra milioni.</p><div class="tags"><span class="tag">Gratis</span></div></div></a>
         </div>
       </div>
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="../assets/js/i18n-it.js?v=28"></script>
-  <script src="../assets/js/common.js?v=28"></script>
-  <script src="../assets/js/footprint.js?v=28" defer></script>
-  <script src="../assets/js/photo.js?v=28" defer></script>
+  <script src="../assets/js/i18n-it.js?v=29" defer></script>
+  <script src="../assets/js/common.js?v=29" defer></script>
+  <script src="../assets/js/footprint.js?v=29" defer></script>
+  <script src="../assets/js/photo.js?v=29" defer></script>
 </body>
 </html>

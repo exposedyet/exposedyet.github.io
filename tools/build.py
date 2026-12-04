@@ -19,8 +19,8 @@ BASE = "https://exposedyet.com/"
 PAGES = ["index.html", "check.html", "passwords.html", "link-checker.html", "phishing.html", "scams.html", "footprint.html",
          "checklist.html", "help.html", "phone-check.html", "remove-my-data.html", "find-my-accounts.html", "scam-simulator.html",
          "glossary.html", "about.html", "privacy.html", "terms.html", "404.html"]
-CSP = ("default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
-       "font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; "
+CSP = ("default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; "
+       "font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https:; "
        "media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'")
 
 
@@ -195,7 +195,7 @@ def build():
         missing[name] = miss
         s = re.sub(r'\b(href|src)="(assets/|favicon\.svg|manifest\.webmanifest|apple-touch-icon\.png)', r'\1="../\2', s)
         s = s.replace('href="scam-guides.html"', 'href="guide-truffe.html"')
-        s = re.sub(r'(<script src="\.\./assets/js/common\.js\?v=(\d+)"></script>)', r'<script src="../assets/js/i18n-it.js?v=\2"></script>\n  \1', s, count=1)
+        s = re.sub(r'(<script src="\.\./assets/js/common\.js\?v=(\d+)" defer></script>)', r'<script src="../assets/js/i18n-it.js?v=\2" defer></script>\n  \1', s, count=1)
         if name == "glossary.html":
             s = resort_glossary(s)
         s = seo_block(s, name, "it")

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Privacy &amp; Disclaimer · ExposedYet</title>
   <meta name="description" content="How ExposedYet handles your privacy: no accounts, no cookies, no ad trackers. Every third party service the tools use, explained.">
@@ -31,11 +31,9 @@
   <meta name="twitter:description" content="How ExposedYet handles your privacy: no accounts, no cookies, no ad trackers. Every third party service the tools use, explained.">
   <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
   <!-- /seo -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <script src="assets/js/theme.js?v=28"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=28">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="assets/js/theme.js?v=29"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=29">
 </head>
 <body>
   <header id="site-header"></header>
@@ -48,6 +46,7 @@
       </div>
     </section>
     <section style="padding-top:10px">
+      <h2 class="sr-only">Privacy details</h2>
       <div class="container grid" style="max-width:860px;gap:16px">
         <div class="card"><h3>What we collect</h3><p class="muted">Nothing personal. This website is a set of static pages. We do not run a server that receives what you type, and we do not use analytics or advertising cookies. The only thing we measure is an anonymous count of page views (see below).</p></div>
         <div class="card"><h3>Third party services your browser talks to</h3><p class="muted">To make some tools work, your browser connects directly to these free services. They may see your IP address, as every website does:</p>
@@ -65,7 +64,7 @@
             <li><b>Company breach search</b>: the public breach list from haveibeenpwned.com, with company logos from logos.haveibeenpwned.com. Your searches stay in your browser.</li>
             <li><b>Email header analyser</b>: only the sending server's IP address is sent to ipwho.is to show its country. The headers themselves are analysed in your browser.</li>
             <li><b>Message checker, QR scanner, fingerprint demo, live activity counter and exposure score</b>: run entirely on your device. Camera images and photos are never uploaded.</li>
-            <li><b>Fonts</b>: Google Fonts.</li>
+            <li><b>Fonts</b>: served from this website, so no font request goes to Google or any other company.</li>
           </ul>
         </div>
         <div class="card"><h3>Anonymous visit counter</h3><p class="muted">To know how many people use the site, each page view is counted by <a href="https://www.goatcounter.com" target="_blank" rel="noopener">GoatCounter</a>, a privacy friendly, open source counter. It uses no cookies, does not follow you to other websites and does not build a profile of you. It records the page address, the page title, the website that linked to us, your screen size and your approximate country. If your browser sends Do Not Track or Global Privacy Control, we do not count your visit at all. Nothing you type into any tool is ever counted or sent.</p></div>
@@ -76,6 +75,6 @@
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="assets/js/common.js?v=28"></script>
+  <script src="assets/js/common.js?v=29" defer></script>
 </body>
 </html>

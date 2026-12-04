@@ -43,7 +43,7 @@
         '<button type="button" class="btn btn-ghost btn-sm" id="ac-copy-gmail">' + SS.icon("copy") + esc(T("Copy Gmail search")) + "</button>" +
         '<button type="button" class="btn btn-ghost btn-sm" id="ac-copy-outlook">' + SS.icon("copy") + esc(T("Copy Outlook search")) + "</button></div>";
       return '<div class="rm-item' + (st.done[id] ? " done" : "") + '"><label class="rm-check"><input type="checkbox" data-id="' + id + '"' + (st.done[id] ? " checked" : "") + '><span class="sr-only">' + esc(T("Done")) + "</span></label>" +
-        '<div class="rm-body"><h4>' + esc(T(title)) + "</h4><p>" + esc(T(why)) + '</p><p class="rm-how">' + SS.icon("listCheck") + "<span>" + esc(T(how)) + "</span></p>" + extra + "</div>" +
+        '<div class="rm-body"><h3>' + esc(T(title)) + "</h3><p>" + esc(T(why)) + '</p><p class="rm-how">' + SS.icon("listCheck") + "<span>" + esc(T(how)) + "</span></p>" + extra + "</div>" +
         (url ? '<a class="btn btn-ghost btn-sm rm-go" href="' + esc(url) + '"' + (ext ? ' target="_blank" rel="noopener"' : "") + ">" + esc(T(label)) + SS.icon(ext ? "external" : "arrow") + "</a>" : "<span></span>") + "</div>";
     }).join("");
     $("ac-steps").querySelectorAll("input[type=checkbox]").forEach((c) => c.addEventListener("change", () => {

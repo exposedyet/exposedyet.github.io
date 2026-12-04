@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Chi sono · ExposedYet</title>
   <meta name="description" content="Perché ho creato ExposedYet: strumenti e guide di sicurezza informatica gratuiti e semplici per tutti. Di Diego Valente.">
@@ -32,11 +32,9 @@
   <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "inLanguage": "it", "mainEntity": {"@type": "Person", "name": "Diego Valente", "sameAs": ["https://www.linkedin.com/in/diego-valente-cyber"]}}</script>
   <!-- /seo -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <script src="../assets/js/theme.js?v=28"></script>
-  <link rel="stylesheet" href="../assets/css/style.css?v=28">
+  <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../assets/js/theme.js?v=29"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=29">
 </head>
 <body>
   <header id="site-header"></header>
@@ -107,7 +105,7 @@
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="../assets/js/i18n-it.js?v=28"></script>
-  <script src="../assets/js/common.js?v=28"></script>
+  <script src="../assets/js/i18n-it.js?v=29" defer></script>
+  <script src="../assets/js/common.js?v=29" defer></script>
 </body>
 </html>

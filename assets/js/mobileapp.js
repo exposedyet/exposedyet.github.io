@@ -151,7 +151,8 @@
       c.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); } });
     });
     window.addEventListener("hashchange", () => { if (document.body.classList.contains("m-app")) { const t = tabFromHash(); if (t && t !== cur) setTab(t); } });
-    if (mq.matches) enable();
+    // index.html starts in app mode so phones get the right layout from the first frame; bigger screens switch it off here
+    if (mq.matches) enable(); else if (document.body.classList.contains("m-app")) disable();
     const onChange = (e) => { if (e.matches) enable(); else disable(); };
     if (mq.addEventListener) mq.addEventListener("change", onChange); else if (mq.addListener) mq.addListener(onChange);
     if (dq.matches) railOn();

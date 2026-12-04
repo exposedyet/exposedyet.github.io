@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Scam Checker: Is This Link, Message or QR Code Safe? · ExposedYet</title>
   <meta name="description" content="Free scam checker: paste a suspicious link, text message or email, scan a QR code safely, or analyse email headers. Spots fake brands, lookalike domains, brand new websites and scam wording.">
@@ -31,11 +31,9 @@
   <meta name="twitter:description" content="Free scam checker: paste a suspicious link, text message or email, scan a QR code safely, or analyse email headers. Spots fake brands, lookalike domains, brand new websites and scam wording.">
   <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
   <!-- /seo -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <script src="assets/js/theme.js?v=28"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=28">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="assets/js/theme.js?v=29"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=29">
 </head>
 <body>
   <header id="site-header"></header>
@@ -223,10 +221,10 @@
             <p class="muted" style="margin-top:12px;font-size:14px">The real owner is <b style="color:var(--cyan)">paypal.com</b>. This one is genuine.</p>
           </div>
           <div class="grid" style="gap:12px">
-            <div class="alert info"><i data-icon="alert"></i><div><h4>Lookalike letters</h4><p>paypa<b>1</b>.com, a<b>rn</b>azon.com (r n looks like m), micr<b>0</b>soft.com. Read slowly.</p></div></div>
-            <div class="alert info"><i data-icon="clock"></i><div><h4>Brand new domains</h4><p>Most scam sites are only days or weeks old. Real banks and shops have had their domain for years.</p></div></div>
-            <div class="alert info"><i data-icon="lock"></i><div><h4>The padlock is not enough</h4><p>HTTPS only means the connection is encrypted. Scammers get free padlocks too. It says nothing about who runs the site.</p></div></div>
-            <div class="alert info"><i data-icon="link"></i><div><h4>Shortened links hide the destination</h4><p>bit.ly and similar can point anywhere. Use a link expander or a scanner below before clicking.</p></div></div>
+            <div class="alert info"><i data-icon="alert"></i><div><h3>Lookalike letters</h3><p>paypa<b>1</b>.com, a<b>rn</b>azon.com (r n looks like m), micr<b>0</b>soft.com. Read slowly.</p></div></div>
+            <div class="alert info"><i data-icon="clock"></i><div><h3>Brand new domains</h3><p>Most scam sites are only days or weeks old. Real banks and shops have had their domain for years.</p></div></div>
+            <div class="alert info"><i data-icon="lock"></i><div><h3>The padlock is not enough</h3><p>HTTPS only means the connection is encrypted. Scammers get free padlocks too. It says nothing about who runs the site.</p></div></div>
+            <div class="alert info"><i data-icon="link"></i><div><h3>Shortened links hide the destination</h3><p>bit.ly and similar can point anywhere. Use a link expander or a scanner below before clicking.</p></div></div>
           </div>
         </div>
       </div>
@@ -234,11 +232,11 @@
     <section class="reveal" style="padding-top:0"><div class="container"><div class="card guides-strip"><div class="gs-head"><h2><i data-icon="alert"></i>Got a strange message? Common scams explained</h2><a href="scam-guides.html">All scam guides <i data-icon="arrow"></i></a></div><div class="gs-list" id="guides-strip"></div></div></div></section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="assets/js/common.js?v=28"></script>
-  <script src="assets/js/linkcheck.js?v=28" defer></script>
-  <script src="assets/js/scamtools.js?v=28" defer></script>
-  <script src="assets/js/cleanlink.js?v=28" defer></script>
-  <script src="assets/js/guides-list.js?v=28" defer></script>
-  <script src="assets/js/scams.js?v=28" defer></script>
+  <script src="assets/js/common.js?v=29" defer></script>
+  <script src="assets/js/linkcheck.js?v=29" defer></script>
+  <script src="assets/js/scamtools.js?v=29" defer></script>
+  <script src="assets/js/cleanlink.js?v=29" defer></script>
+  <script src="assets/js/guides-list.js?v=29" defer></script>
+  <script src="assets/js/scams.js?v=29" defer></script>
 </body>
 </html>

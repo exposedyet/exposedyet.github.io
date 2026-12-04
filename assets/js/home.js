@@ -342,26 +342,23 @@
     ["Gill Sans", ""], ["Rockwell", ""], ["Copperplate", ""], ["Papyrus", ""], ["Brush Script MT", ""], ["MS Mincho", ""],
   ];
   function detectFonts() {
+    // All test strings are added at once and measured in a single layout pass, so the check does not freeze slower phones
     try {
       const base = ["monospace", "sans-serif", "serif"];
-      const span = document.createElement("span");
-      span.textContent = "mmmmmmmmmmlli";
-      span.style.cssText = "position:absolute;left:-9999px;top:-9999px;font-size:72px;line-height:normal;white-space:nowrap;visibility:hidden";
-      document.body.appendChild(span);
-      const def = {};
-      base.forEach((b) => { span.style.fontFamily = b; def[b] = [span.offsetWidth, span.offsetHeight]; });
+      const box = document.createElement("div");
+      box.setAttribute("aria-hidden", "true");
+      box.style.cssText = "position:absolute;left:-9999px;top:-9999px;visibility:hidden;contain:layout style";
+      const mk = (fam) => { const sp = document.createElement("span"); sp.textContent = "mmmmmmmmmmlli"; sp.style.cssText = "position:absolute;font-size:72px;line-height:normal;white-space:nowrap;font-family:" + fam; box.appendChild(sp); return sp; };
+      const defSpans = base.map((b) => mk(b));
+      const tests = FONT_LIST.map((f) => base.map((b) => mk('"' + f[0] + '",' + b)));
+      document.body.appendChild(box);
+      const def = defSpans.map((sp) => [sp.offsetWidth, sp.offsetHeight]);
       const found = [], groups = {};
-      FONT_LIST.forEach((f) => {
-        for (const b of base) {
-          span.style.fontFamily = '"' + f[0] + '",' + b;
-          if (span.offsetWidth !== def[b][0] || span.offsetHeight !== def[b][1]) {
-            found.push(f[0]);
-            if (f[1]) groups[f[1]] = (groups[f[1]] || 0) + 1;
-            break;
-          }
-        }
+      FONT_LIST.forEach((f, i) => {
+        const hit = tests[i].some((sp, j) => sp.offsetWidth !== def[j][0] || sp.offsetHeight !== def[j][1]);
+        if (hit) { found.push(f[0]); if (f[1]) groups[f[1]] = (groups[f[1]] || 0) + 1; }
       });
-      span.remove();
+      box.remove();
       return { found: found, total: FONT_LIST.length, groups: groups };
     } catch (e) { return null; }
   }
@@ -542,7 +539,9 @@
     const [hz, ua, media, batt, kb, voices, quota, priv, audio] = await Promise.all([
       refreshRate(), uaHigh(), mediaCount(), batteryInfo(), keyboardLayout(), voiceList(), storageQuota(), privateWindow(), audioPrint(),
     ]);
+    await pause();
     const fonts = detectFonts();
+    await pause();
     const hints = softwareHints(fonts);
     const exts = detectExtensions();
     EXTRA = { hz: hz, ua: ua, media: media, batt: batt, fonts: fonts, hints: hints, priv: priv, exts: exts, audio: audio };
@@ -625,6 +624,9 @@
     return VPN_WORDS.some((w) => s.includes(w));
   }
 
+  // Hand control back to the browser between heavy steps
+  const pause = () => new Promise((r) => setTimeout(r, 0));
+
   // ---------- Map ----------
   let MAP = null, IPLL = null, PENDING = null;
   // On phones the map can sit in a hidden tab: draw it the first time it becomes visible
@@ -635,9 +637,38 @@
       if (MAP) { try { MAP.invalidateSize(); } catch (x) {} }
     }, 60);
   });
+  // The map library (150 KB) is only fetched when the map is about to scroll into view
+  let leafletP = null;
+  function loadLeaflet() {
+    if (typeof L !== "undefined") return Promise.resolve();
+    if (leafletP) return leafletP;
+    const css = document.createElement("link");
+    css.rel = "stylesheet"; css.href = SS.root + "assets/vendor/leaflet/leaflet.css";
+    document.head.appendChild(css);
+    leafletP = new Promise((ok, fail) => {
+      const s = document.createElement("script");
+      s.src = SS.root + "assets/vendor/leaflet/leaflet.js";
+      s.onload = () => (typeof L !== "undefined" ? ok() : fail());
+      s.onerror = fail;
+      document.head.appendChild(s);
+    });
+    return leafletP;
+  }
+  function mapUnavailable() { $("map").innerHTML = '<div style="display:grid;place-items:center;height:100%;color:var(--dim)">Map unavailable</div>'; }
+  let mapWatch = null;
   function showMap(lat, lon) {
-    if (typeof L !== "undefined" && isFinite(lat) && isFinite(lon) && $("map").offsetWidth === 0) { PENDING = [lat, lon]; return; }
-    if (typeof L === "undefined" || !isFinite(lat) || !isFinite(lon)) { $("map").innerHTML = '<div style="display:grid;place-items:center;height:100%;color:var(--dim)">Map unavailable</div>'; return; }
+    if (!isFinite(lat) || !isFinite(lon)) { mapUnavailable(); return; }
+    const box = $("map");
+    if (box.offsetWidth === 0) { PENDING = [lat, lon]; return; }
+    if (typeof L === "undefined") {
+      if (mapWatch) mapWatch.disconnect();
+      const go = () => loadLeaflet().then(() => showMap(lat, lon), mapUnavailable);
+      if (!("IntersectionObserver" in window)) { go(); return; }
+      mapWatch = new IntersectionObserver((en) => { if (en.some((x) => x.isIntersecting)) { mapWatch.disconnect(); mapWatch = null; go(); } }, { rootMargin: "600px 0px" });
+      mapWatch.observe(box);
+      return;
+    }
+    if (MAP) return;
     const map = L.map("map", { zoomControl: true, attributionControl: true, scrollWheelZoom: false }).setView([lat, lon], 4);
     MAP = map; IPLL = [lat, lon];
     const hud = $("map-hud");
@@ -1000,14 +1031,20 @@
     geoDemo();
     demoUi();
     detectionHud();
+    // Network checks start first, then the local checks run in short steps so the page stays responsive
+    const network = Promise.all([lookupIP(), webrtcIPs(), detectBlocker()]);
+    await pause();
     deviceInfo();
     liveTracker();
+    await pause();
     const gpu = gpuName();
     const canvas = canvasData();
+    await pause();
     const fpPromise = fingerprint(gpu, canvas).then((id) => { $("fp-id").textContent = id; fpArt(id); });
+    await pause();
     const extraPromise = extraSignals().catch(() => {});
     extraPromise.then(() => securityHealth()).catch(() => {});
-    const [info, rtc, blocked] = await Promise.all([lookupIP(), webrtcIPs(), detectBlocker()]);
+    const [info, rtc, blocked] = await network;
     const items = [];
     let dc = false, leak = false;
 
@@ -1148,10 +1185,12 @@
     const top = items.filter((i) => i.level === "bad").concat(items.filter((i) => i.level === "warn")).sort((a, b) => b.pts - a.pts)[0];
     const mi = $("mt-issue");
     if (mi && top) { mi.hidden = false; mi.className = "mt-issue " + top.level; mi.innerHTML = SS.icon(top.level === "bad" ? "xCircle" : "alert") + "<span>" + esc(SS.tr(top.title)) + "</span>"; }
+    else if (mi) { mi.className = "mt-issue good"; mi.innerHTML = SS.icon("check") + "<span>" + esc(SS.tr("No serious risks found")) + "</span>"; }
     const chip = $("scan-exp");
     if (chip) { chip.hidden = false; chip.className = "scan-exp " + (total >= 70 ? "bad" : total >= 40 ? "warn" : "ok"); chip.innerHTML = '<span class="se-k">' + esc(SS.tr("EXPOSURE")) + "</span><b>" + total + "</b><span>/100</span>"; }
     scanDone(!!info);
   }
 
-  document.addEventListener("DOMContentLoaded", run);
+  // Let the browser paint the first screen before the scan starts its work
+  document.addEventListener("DOMContentLoaded", () => requestAnimationFrame(() => setTimeout(run, 0)));
 })();

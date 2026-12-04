@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Is This a Scam? Check a Message, Link, Number or Screenshot · ExposedYet</title>
   <meta name="description" content="Not sure if a text, email, link, phone number or screenshot is a scam? Paste it or drop the screenshot in. Free, private and read on your device, with clear next steps if you already clicked.">
@@ -31,11 +31,9 @@
   <meta name="twitter:description" content="Not sure if a text, email, link, phone number or screenshot is a scam? Paste it or drop the screenshot in. Free, private and read on your device, with clear next steps if you already clicked.">
   <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
   <!-- /seo -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <script src="assets/js/theme.js?v=28"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=28">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="assets/js/theme.js?v=29"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=29">
 </head>
 <body>
   <header id="site-header"></header>
@@ -86,11 +84,12 @@
             <a class="btn btn-primary disabled" id="ck-plan" href="help.html" aria-disabled="true" data-ev="check-get-plan"><i data-icon="listCheck"></i>Get my recovery plan</a>
             <button type="button" class="btn btn-ghost" id="ck-nothing" data-ev="check-nothing-yet"><i data-icon="checkCircle"></i>No, I have not done anything</button>
           </div>
-          <div class="alert good ck-safe" id="ck-safe" hidden><i data-icon="checkCircle"></i><div><h4>Good news: nothing has happened yet</h4><p>Do not tap the link, reply or call the number. Block the sender, report the message, then delete it. If it claims to be a company you use, check in their official app or by typing their website yourself.</p></div></div>
+          <div class="alert good ck-safe" id="ck-safe" hidden><i data-icon="checkCircle"></i><div><h3>Good news: nothing has happened yet</h3><p>Do not tap the link, reply or call the number. Block the sender, report the message, then delete it. If it claims to be a company you use, check in their official app or by typing their website yourself.</p></div></div>
         </div>
       </div>
     </section>
     <section class="reveal">
+      <h2 class="sr-only">Tips</h2>
       <div class="container grid grid-3">
         <div class="card"><div class="icon-badge c-cyan"><i data-icon="smartphone"></i></div><h3>Screenshots work best</h3><p class="muted">On iPhone press the side and volume up buttons together. On Android press power and volume down. Then add the picture here.</p></div>
         <div class="card"><div class="icon-badge c-violet"><i data-icon="lock"></i></div><h3>Private by design</h3><p class="muted">The text reader runs in your browser. It downloads once (about 7 MB) and then works without sending your screenshot anywhere.</p></div>
@@ -99,10 +98,10 @@
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="assets/js/common.js?v=28"></script>
-  <script src="assets/js/linkcheck.js?v=28" defer></script>
-  <script src="assets/js/scamtools.js?v=28" defer></script>
-  <script src="assets/js/phone.js?v=28" defer></script>
-  <script src="assets/js/check.js?v=28" defer></script>
+  <script src="assets/js/common.js?v=29" defer></script>
+  <script src="assets/js/linkcheck.js?v=29" defer></script>
+  <script src="assets/js/scamtools.js?v=29" defer></script>
+  <script src="assets/js/phone.js?v=29" defer></script>
+  <script src="assets/js/check.js?v=29" defer></script>
 </body>
 </html>

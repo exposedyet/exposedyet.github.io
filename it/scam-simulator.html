@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Simulatore di truffe in chat: ci cascheresti? · ExposedYet</title>
   <meta name="description" content="Gioca con SMS e chiamate truffa realistici (pacco, Ciao mamma, finta banca, offerta di lavoro) e scegli cosa rispondere. Impara i campanelli d&#x27;allarme in sicurezza e condividi il tuo punteggio. Gratis.">
@@ -31,11 +31,9 @@
   <meta name="twitter:description" content="Gioca con SMS e chiamate truffa realistici (pacco, Ciao mamma, finta banca, offerta di lavoro) e scegli cosa rispondere. Impara i campanelli d&#x27;allarme in sicurezza e condividi il tuo punteggio. Gratis.">
   <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
   <!-- /seo -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <script src="../assets/js/theme.js?v=28"></script>
-  <link rel="stylesheet" href="../assets/css/style.css?v=28">
+  <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../assets/js/theme.js?v=29"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=29">
 </head>
 <body>
   <header id="site-header"></header>
@@ -63,13 +61,13 @@
     </section>
     <section class="reveal">
       <div class="container">
-        <div class="alert info"><i data-icon="info"></i><div><h4>La regola d'oro</h4><p>Non fidarti mai di link, numeri di telefono o coordinate bancarie dentro un messaggio inaspettato. Fermati e verifica con l'app ufficiale, il sito che scrivi tu o un numero che conosci già. Vuoi allenarti ancora? Prova il <a href="phishing.html#quiz">quiz truffa o no</a>.</p></div></div>
+        <div class="alert info"><i data-icon="info"></i><div><h3>La regola d'oro</h3><p>Non fidarti mai di link, numeri di telefono o coordinate bancarie dentro un messaggio inaspettato. Fermati e verifica con l'app ufficiale, il sito che scrivi tu o un numero che conosci già. Vuoi allenarti ancora? Prova il <a href="phishing.html#quiz">quiz truffa o no</a>.</p></div></div>
       </div>
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="../assets/js/i18n-it.js?v=28"></script>
-  <script src="../assets/js/common.js?v=28"></script>
-  <script src="../assets/js/simulator.js?v=28" defer></script>
+  <script src="../assets/js/i18n-it.js?v=29" defer></script>
+  <script src="../assets/js/common.js?v=29" defer></script>
+  <script src="../assets/js/simulator.js?v=29" defer></script>
 </body>
 </html>

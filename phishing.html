@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>How to Spot Phishing Emails &amp; Scam Texts · ExposedYet</title>
   <meta name="description" content="Learn the 8 red flags of phishing emails, scam texts and fake calls. Interactive examples, a spot the scam quiz, and what to do if you clicked.">
@@ -31,11 +31,9 @@
   <meta name="twitter:description" content="Learn the 8 red flags of phishing emails, scam texts and fake calls. Interactive examples, a spot the scam quiz, and what to do if you clicked.">
   <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
   <!-- /seo -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <script src="assets/js/theme.js?v=28"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=28">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="assets/js/theme.js?v=29"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=29">
 </head>
 <body>
   <header id="site-header"></header>
@@ -71,18 +69,18 @@
               <p>We noticed unusual activity on you're account. <span class="hot" data-f="5">To avoid permanent suspension you must verify you identity immediately.<em class="pin">5</em></span></p>
               <span class="hot" data-f="6" style="display:inline-block"><span class="fake-btn">Verify My Account</span><em class="pin">6</em></span>
               <p><span class="hot" data-f="7">Please confirm your full card number, expiry date and security code to restore access.<em class="pin">7</em></span></p>
-              <p style="font-size:13px;color:#6b7385">Attached: <span class="hot" data-f="8">Account_Statement.pdf.exe<em class="pin">8</em></span></p>
+              <p style="font-size:13px;color:#4b5263">Attached: <span class="hot" data-f="8">Account_Statement.pdf.exe<em class="pin">8</em></span></p>
             </div>
           </div>
           <div class="flag-list" id="flag-list">
-            <div class="flag-item" data-f="1"><span class="n">1</span><div><h4>Fake sender address</h4><p>The name says PayPal, but the address is paypa<b>1</b>-support.com with a number one. Always check the actual email address, not just the display name.</p></div></div>
-            <div class="flag-item" data-f="2"><span class="n">2</span><div><h4>Sent to lots of people</h4><p>"Undisclosed recipients" means a mass mailing. Real account alerts are addressed to you.</p></div></div>
-            <div class="flag-item" data-f="3"><span class="n">3</span><div><h4>Urgency and threats</h4><p>"24 hours", "suspended", "final notice". Panic stops you thinking. Real companies give you time and let you check in the app.</p></div></div>
-            <div class="flag-item" data-f="4"><span class="n">4</span><div><h4>Generic greeting</h4><p>Companies you use know your name. "Dear Customer" or "Dear User" suggests they do not.</p></div></div>
-            <div class="flag-item" data-f="5"><span class="n">5</span><div><h4>Spelling and grammar mistakes</h4><p>"you're account", "verify you identity". Big brands proofread. (AI is making scams more polished, so do not rely on this alone.)</p></div></div>
-            <div class="flag-item" data-f="6"><span class="n">6</span><div><h4>A button to a fake site</h4><p>On a computer, hover over a link to see where it really goes. On a phone, press and hold. Or paste it into our <a href="link-checker.html">link checker</a>.</p></div></div>
-            <div class="flag-item" data-f="7"><span class="n">7</span><div><h4>Asks for sensitive details</h4><p>No real company will ask for your full card number, PIN, password or verification codes by email.</p></div></div>
-            <div class="flag-item" data-f="8"><span class="n">8</span><div><h4>Dangerous attachment</h4><p>".pdf.exe" is a program pretending to be a document. Never open unexpected attachments, especially .exe, .zip, .html, .iso or Office files asking to "enable content".</p></div></div>
+            <div class="flag-item" data-f="1"><span class="n">1</span><div><h3>Fake sender address</h3><p>The name says PayPal, but the address is paypa<b>1</b>-support.com with a number one. Always check the actual email address, not just the display name.</p></div></div>
+            <div class="flag-item" data-f="2"><span class="n">2</span><div><h3>Sent to lots of people</h3><p>"Undisclosed recipients" means a mass mailing. Real account alerts are addressed to you.</p></div></div>
+            <div class="flag-item" data-f="3"><span class="n">3</span><div><h3>Urgency and threats</h3><p>"24 hours", "suspended", "final notice". Panic stops you thinking. Real companies give you time and let you check in the app.</p></div></div>
+            <div class="flag-item" data-f="4"><span class="n">4</span><div><h3>Generic greeting</h3><p>Companies you use know your name. "Dear Customer" or "Dear User" suggests they do not.</p></div></div>
+            <div class="flag-item" data-f="5"><span class="n">5</span><div><h3>Spelling and grammar mistakes</h3><p>"you're account", "verify you identity". Big brands proofread. (AI is making scams more polished, so do not rely on this alone.)</p></div></div>
+            <div class="flag-item" data-f="6"><span class="n">6</span><div><h3>A button to a fake site</h3><p>On a computer, hover over a link to see where it really goes. On a phone, press and hold. Or paste it into our <a href="link-checker.html">link checker</a>.</p></div></div>
+            <div class="flag-item" data-f="7"><span class="n">7</span><div><h3>Asks for sensitive details</h3><p>No real company will ask for your full card number, PIN, password or verification codes by email.</p></div></div>
+            <div class="flag-item" data-f="8"><span class="n">8</span><div><h3>Dangerous attachment</h3><p>".pdf.exe" is a program pretending to be a document. Never open unexpected attachments, especially .exe, .zip, .html, .iso or Office files asking to "enable content".</p></div></div>
           </div>
         </div>
       </div>
@@ -160,19 +158,19 @@
         <div class="grid grid-2" style="align-items:start">
           <div class="card">
             <div class="steps">
-              <div class="step"><div><h4>Gave bank or card details? Call your bank now</h4><p>Use the number on the back of your card. Ask them to freeze the card and watch for fraud. Most banks have a 24/7 line.</p></div></div>
-              <div class="step"><div><h4>Change the password</h4><p>Change the password of the affected account from a safe device, and anywhere else you used the same password.</p></div></div>
-              <div class="step"><div><h4>Turn on two factor authentication</h4><p>So the scammer cannot log in even if they have your password.</p></div></div>
-              <div class="step"><div><h4>Sign out other sessions</h4><p>Most services (Google, Microsoft, Apple, Facebook) let you see logged in devices and sign them out.</p></div></div>
-              <div class="step"><div><h4>Downloaded something? Scan your device</h4><p>Run a full scan with Microsoft Defender (built into Windows) or Malwarebytes Free. If in doubt, get help.</p></div></div>
-              <div class="step"><div><h4>Report it</h4><p>Reporting helps get scam sites taken down. See where to report it in your country.</p></div></div>
+              <div class="step"><div><h3>Gave bank or card details? Call your bank now</h3><p>Use the number on the back of your card. Ask them to freeze the card and watch for fraud. Most banks have a 24/7 line.</p></div></div>
+              <div class="step"><div><h3>Change the password</h3><p>Change the password of the affected account from a safe device, and anywhere else you used the same password.</p></div></div>
+              <div class="step"><div><h3>Turn on two factor authentication</h3><p>So the scammer cannot log in even if they have your password.</p></div></div>
+              <div class="step"><div><h3>Sign out other sessions</h3><p>Most services (Google, Microsoft, Apple, Facebook) let you see logged in devices and sign them out.</p></div></div>
+              <div class="step"><div><h3>Downloaded something? Scan your device</h3><p>Run a full scan with Microsoft Defender (built into Windows) or Malwarebytes Free. If in doubt, get help.</p></div></div>
+              <div class="step"><div><h3>Report it</h3><p>Reporting helps get scam sites taken down. See where to report it in your country.</p></div></div>
             </div>
           </div>
           <div class="grid" style="gap:14px">
             <div class="card">
               <h3 style="display:flex;align-items:center;gap:8px"><i data-icon="flag"></i>Where to report it</h3>
               <div class="seg country-seg" id="report-seg" role="tablist" aria-label="Choose your country">
-                <button data-c="au">Australia</button><button data-c="it">Italy</button><button data-c="uk">UK</button><button data-c="us">USA</button><button data-c="ca">Canada</button><button data-c="nz">NZ</button><button data-c="other">Other</button>
+                <button type="button" role="tab" aria-selected="false" data-c="au">Australia</button><button type="button" role="tab" aria-selected="false" data-c="it">Italy</button><button type="button" role="tab" aria-selected="false" data-c="uk">UK</button><button type="button" role="tab" aria-selected="false" data-c="us">USA</button><button type="button" role="tab" aria-selected="false" data-c="ca">Canada</button><button type="button" role="tab" aria-selected="false" data-c="nz">NZ</button><button type="button" role="tab" aria-selected="false" data-c="other">Other</button>
               </div>
               <p class="muted" id="report-hint" style="font-size:12px;margin:8px 0 0"></p>
               <div class="report-panel" data-c="au">
@@ -237,7 +235,7 @@
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="assets/js/common.js?v=28"></script>
-  <script src="assets/js/phishing.js?v=28" defer></script>
+  <script src="assets/js/common.js?v=29" defer></script>
+  <script src="assets/js/phishing.js?v=29" defer></script>
 </body>
 </html>

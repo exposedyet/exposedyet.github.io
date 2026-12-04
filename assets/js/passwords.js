@@ -198,7 +198,7 @@
   function initGenerator() {
     document.querySelectorAll("[data-mode]").forEach((b) => b.addEventListener("click", () => {
       mode = b.dataset.mode;
-      document.querySelectorAll("[data-mode]").forEach((x) => x.classList.toggle("on", x === b));
+      document.querySelectorAll("[data-mode]").forEach((x) => { x.classList.toggle("on", x === b); x.setAttribute("aria-selected", x === b ? "true" : "false"); });
       $("opts-random").hidden = mode !== "random";
       $("opts-phrase").hidden = mode !== "phrase";
       $("opts-pin").hidden = mode !== "pin";

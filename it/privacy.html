@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Privacy e note legali · ExposedYet</title>
   <meta name="description" content="Come ExposedYet tratta la tua privacy: niente account, niente cookie, niente tracker pubblicitari. Ogni servizio esterno usato dagli strumenti, spiegato.">
@@ -31,11 +31,9 @@
   <meta name="twitter:description" content="Come ExposedYet tratta la tua privacy: niente account, niente cookie, niente tracker pubblicitari. Ogni servizio esterno usato dagli strumenti, spiegato.">
   <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
   <!-- /seo -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <script src="../assets/js/theme.js?v=28"></script>
-  <link rel="stylesheet" href="../assets/css/style.css?v=28">
+  <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../assets/js/theme.js?v=29"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=29">
 </head>
 <body>
   <header id="site-header"></header>
@@ -48,6 +46,7 @@
       </div>
     </section>
     <section style="padding-top:10px">
+      <h2 class="sr-only">Dettagli sulla privacy</h2>
       <div class="container grid" style="max-width:860px;gap:16px">
         <div class="card"><h3>Cosa raccogliamo</h3><p class="muted">Niente di personale. Questo sito è un insieme di pagine statiche. Non abbiamo un server che riceve ciò che scrivi e non usiamo cookie di analisi o pubblicitari. L'unica cosa che misuriamo è un conteggio anonimo delle pagine visitate (vedi sotto).</p></div>
         <div class="card"><h3>Servizi di terze parti con cui comunica il tuo browser</h3><p class="muted">Per far funzionare alcuni strumenti, il tuo browser si collega direttamente a questi servizi gratuiti. Possono vedere il tuo indirizzo IP, come fa ogni sito:</p>
@@ -65,7 +64,7 @@
             <li><b>Ricerca delle violazioni aziendali</b>: l'elenco pubblico delle violazioni di haveibeenpwned.com, con i loghi delle aziende da logos.haveibeenpwned.com. Le tue ricerche restano nel tuo browser.</li>
             <li><b>Analisi intestazioni email</b>: solo l'indirizzo IP del server mittente viene inviato a ipwho.is per mostrarne il paese. Le intestazioni vengono analizzate nel tuo browser.</li>
             <li><b>Controllo dei messaggi, scanner QR, demo dell'impronta, contatore dell'attività in diretta e punteggio di esposizione</b>: funzionano interamente sul tuo dispositivo. Le immagini della fotocamera e le foto non vengono mai caricate.</li>
-            <li><b>Caratteri</b>: Google Fonts.</li>
+            <li><b>Caratteri</b>: sono ospitati su questo sito, quindi nessuna richiesta di caratteri va a Google o ad altre aziende.</li>
           </ul>
         </div>
         <div class="card"><h3>Contatore anonimo delle visite</h3><p class="muted">Per sapere quante persone usano il sito, ogni pagina visitata viene contata da <a href="https://www.goatcounter.com" target="_blank" rel="noopener">GoatCounter</a>, un contatore open source rispettoso della privacy. Non usa cookie, non ti segue su altri siti e non crea un tuo profilo. Registra l'indirizzo della pagina, il titolo, il sito da cui sei arrivato, le dimensioni dello schermo e il paese approssimativo. Se il tuo browser invia Do Not Track o Global Privacy Control, non contiamo affatto la tua visita. Niente di ciò che scrivi negli strumenti viene mai contato o inviato.</p></div>
@@ -76,7 +75,7 @@
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="../assets/js/i18n-it.js?v=28"></script>
-  <script src="../assets/js/common.js?v=28"></script>
+  <script src="../assets/js/i18n-it.js?v=29" defer></script>
+  <script src="../assets/js/common.js?v=29" defer></script>
 </body>
 </html>

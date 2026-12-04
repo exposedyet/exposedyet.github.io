@@ -13,7 +13,7 @@ import guides_en, guides_it, answers_en  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://exposedyet.com/"
 UPDATED = "2026-12-01"
-V = "28"
+V = "29"
 
 TXT = {
   "en": dict(short="Short answer", answers="Quick answers", answers_lead="Fast, plain answers to the questions people ask most after a scam.", more_answers="More quick answers", home="Home", hub="Scam guides", updated="Updated", looks="What the message looks like", note="Made up example. Real messages vary.",
@@ -37,8 +37,8 @@ TXT = {
              hub_lead="Hai ricevuto un SMS, una chiamata o un'email strana? Cercala qui sotto. Ogni guida mostra un esempio, i campanelli d'allarme, come verificare e cosa fare se hai già cliccato o pagato.",
              other="Guides in English", other_hub="../scam-guides.html", read="Leggi la guida", byline="Di Diego Valente"),
 }
-CSP = ("default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
-       "font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; "
+CSP = ("default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; "
+       "font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https:; "
        "media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'")
 
 e = lambda s: html.escape(s, quote=True)
@@ -71,8 +71,7 @@ def head(lang, title, desc, url, alts, ld):
             '  <meta name="twitter:description" content="' + e(desc) + '">', '  <meta name="twitter:image" content="' + BASE + 'og-image.png">',
             '  <script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>",
             '  <script src="' + r + 'assets/js/theme.js?v=' + V + '"></script>',
-            '  <link rel="preconnect" href="https://fonts.googleapis.com">', '  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
-            '  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">',
+            '  <link rel="preload" href="' + r + 'assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>',
             '  <link rel="stylesheet" href="' + r + 'assets/css/style.css?v=' + V + '">', "</head>"]
     return "\n".join(out)
 
@@ -81,8 +80,8 @@ def foot(lang):
     r = "" if lang == "en" else "../"
     s = ['  <footer id="site-footer"></footer>']
     if lang == "it":
-        s.append('  <script src="' + r + 'assets/js/i18n-it.js?v=' + V + '"></script>')
-    s.append('  <script src="' + r + 'assets/js/common.js?v=' + V + '"></script>')
+        s.append('  <script src="' + r + 'assets/js/i18n-it.js?v=' + V + '" defer></script>')
+    s.append('  <script src="' + r + 'assets/js/common.js?v=' + V + '" defer></script>')
     s += ["</body>", "</html>", ""]
     return "\n".join(s)
 
@@ -140,7 +139,7 @@ def guide_page(g, lang, all_guides):
         '    <section class="gd-sec">', '      <div class="container">',
         '        <h2 class="gd-h2">' + e(t["faq"]) + '</h2><div class="faq">' + "".join("<details><summary>" + e(q) + "</summary><p>" + e(a) + "</p></details>" for q, a in g["faq"]) + "</div>",
         '        <h2 class="gd-h2">' + e(t["tools"]) + '</h2><div class="grid grid-3 gd-tools">' + "".join(
-            '<a class="card link-card" href="' + h + '"><div class="icon-badge c-cyan"><i data-icon="' + ic + '"></i></div><div><h4>' + e(n) + '</h4><p>' + e(d) + "</p></div></a>" for h, ic, n, d in t["t"]) + "</div>",
+            '<a class="card link-card" href="' + h + '"><div class="icon-badge c-cyan"><i data-icon="' + ic + '"></i></div><div><h3>' + e(n) + '</h3><p>' + e(d) + "</p></div></a>" for h, ic, n, d in t["t"]) + "</div>",
         '        <h2 class="gd-h2">' + e(t["related"]) + '</h2><div class="grid grid-3 gd-rel">' + "".join(
             '<a class="card gd-card" href="' + fname(x, lang) + '"><span class="tag">' + e(x["tag"]) + "</span><h3>" + e(x["h1"]) + "</h3></a>" for x in related) + "</div>",
         "      </div>", "    </section>", "  </main>",
@@ -195,7 +194,7 @@ def answer_page(a, answers):
         '    <section class="gd-sec">', '      <div class="container">',
         '        <h2 class="gd-h2">' + e(t["faq"]) + '</h2><div class="faq">' + "".join("<details><summary>" + e(q) + "</summary><p>" + e(ans) + "</p></details>" for q, ans in a["faq"]) + "</div>",
         '        <h2 class="gd-h2">' + e(t["tools"]) + '</h2><div class="grid grid-3 gd-tools">' + "".join(
-            '<a class="card link-card" href="' + h + '"><div class="icon-badge c-cyan"><i data-icon="' + ic + '"></i></div><div><h4>' + e(n) + '</h4><p>' + e(d) + "</p></div></a>" for h, ic, n, d in t["t"]) + "</div>",
+            '<a class="card link-card" href="' + h + '"><div class="icon-badge c-cyan"><i data-icon="' + ic + '"></i></div><div><h3>' + e(n) + '</h3><p>' + e(d) + "</p></div></a>" for h, ic, n, d in t["t"]) + "</div>",
         '        <h2 class="gd-h2">' + e(t["more_answers"]) + '</h2><div class="grid grid-2 gd-rel">' + "".join(
             '<a class="card gd-card" href="' + answer_fname(x) + '"><span class="tag">' + e(x["tag"]) + "</span><h3>" + e(x["h1"]) + "</h3></a>" for x in others) + "</div>",
         '        <p class="gd-meta" style="margin-top:20px"><i data-icon="listCheck"></i><a href="scam-guides.html">' + e("See all scam guides") + "</a></p>",

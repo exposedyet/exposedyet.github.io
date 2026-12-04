@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Come rimuovere i tuoi dati da Google e dai siti di ricerca persone: guida gratuita · ExposedYet</title>
   <meta name="description" content="Guida gratuita passo dopo passo per rimuovere nome, indirizzo e numero di telefono da Google, dai siti di ricerca persone e dai data broker in Italia, USA, Regno Unito e Australia, più una lettera pronta per chiedere la cancellazione.">
@@ -31,11 +31,9 @@
   <meta name="twitter:description" content="Guida gratuita passo dopo passo per rimuovere nome, indirizzo e numero di telefono da Google, dai siti di ricerca persone e dai data broker in Italia, USA, Regno Unito e Australia, più una lettera pronta per chiedere la cancellazione.">
   <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
   <!-- /seo -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <script src="../assets/js/theme.js?v=28"></script>
-  <link rel="stylesheet" href="../assets/css/style.css?v=28">
+  <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../assets/js/theme.js?v=29"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=29">
 </head>
 <body>
   <header id="site-header"></header>
@@ -54,6 +52,7 @@
             <div class="seg country-seg" id="rm-tabs" role="tablist" aria-label="Scegli il tuo paese"></div>
             <div class="rm-prog" id="rm-prog"></div>
           </div>
+          <h2 class="sr-only">Siti da cui rimuoverti</h2>
           <div id="rm-list" class="rm-list"></div>
           <div class="rm-foot">
             <p class="muted">Consiglio: prima cerca il tuo nome tra virgolette su Google, così sai quali siti ti mostrano. Ricontrolla ogni qualche mese, perché alcuni siti aggiungono di nuovo le persone. Inoltre <a href="find-my-accounts.html">trova e chiudi i tuoi vecchi account</a>.</p>
@@ -102,13 +101,13 @@
 
     <section class="reveal">
       <div class="container">
-        <div class="alert info"><i data-icon="info"></i><div><h4>Non vuoi farlo da solo?</h4><p>Servizi a pagamento come Incogni, DeleteMe e Optery inviano queste richieste al posto tuo e le ripetono nel tempo. Coprono soprattutto USA ed Europa. Farlo da solo con questo elenco è gratis e copre i siti principali. Li trovi nella nostra <a href="footprint.html">pagina Impronta digitale</a>.</p></div></div>
+        <div class="alert info"><i data-icon="info"></i><div><h3>Non vuoi farlo da solo?</h3><p>Servizi a pagamento come Incogni, DeleteMe e Optery inviano queste richieste al posto tuo e le ripetono nel tempo. Coprono soprattutto USA ed Europa. Farlo da solo con questo elenco è gratis e copre i siti principali. Li trovi nella nostra <a href="footprint.html">pagina Impronta digitale</a>.</p></div></div>
       </div>
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="../assets/js/i18n-it.js?v=28"></script>
-  <script src="../assets/js/common.js?v=28"></script>
-  <script src="../assets/js/removal.js?v=28" defer></script>
+  <script src="../assets/js/i18n-it.js?v=29" defer></script>
+  <script src="../assets/js/common.js?v=29" defer></script>
+  <script src="../assets/js/removal.js?v=29" defer></script>
 </body>
 </html>

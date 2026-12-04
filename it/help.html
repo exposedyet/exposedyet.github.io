@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Credo di aver subito una truffa: cosa fare subito · ExposedYet</title>
   <meta name="description" content="Truffato, hackerato o convinto a condividere i tuoi dati? Seleziona cosa è successo e ricevi un piano di recupero gratuito passo dopo passo, più dove denunciarlo nel tuo paese.">
@@ -31,11 +31,9 @@
   <meta name="twitter:description" content="Truffato, hackerato o convinto a condividere i tuoi dati? Seleziona cosa è successo e ricevi un piano di recupero gratuito passo dopo passo, più dove denunciarlo nel tuo paese.">
   <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
   <!-- /seo -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <script src="../assets/js/theme.js?v=28"></script>
-  <link rel="stylesheet" href="../assets/css/style.css?v=28">
+  <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../assets/js/theme.js?v=29"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=29">
 </head>
 <body>
   <header id="site-header"></header>
@@ -84,7 +82,7 @@
             <div class="card">
               <h3 style="display:flex;align-items:center;gap:8px"><i data-icon="flag"></i>Dove segnalarlo</h3>
               <div class="seg country-seg" id="report-seg" role="tablist" aria-label="Scegli il tuo paese">
-                <button data-c="au">Australia</button><button data-c="it">Italia</button><button data-c="uk">Regno Unito</button><button data-c="us">USA</button><button data-c="ca">Canada</button><button data-c="nz">Nuova Zelanda</button><button data-c="other">Altro</button>
+                <button type="button" role="tab" aria-selected="false" data-c="au">Australia</button><button type="button" role="tab" aria-selected="false" data-c="it">Italia</button><button type="button" role="tab" aria-selected="false" data-c="uk">Regno Unito</button><button type="button" role="tab" aria-selected="false" data-c="us">USA</button><button type="button" role="tab" aria-selected="false" data-c="ca">Canada</button><button type="button" role="tab" aria-selected="false" data-c="nz">Nuova Zelanda</button><button type="button" role="tab" aria-selected="false" data-c="other">Altro</button>
               </div>
               <p class="muted" id="report-hint" style="font-size:12px;margin:8px 0 0"></p>
               <div class="report-panel" data-c="au">
@@ -147,8 +145,8 @@
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="../assets/js/i18n-it.js?v=28"></script>
-  <script src="../assets/js/common.js?v=28"></script>
-  <script src="../assets/js/help.js?v=28" defer></script>
+  <script src="../assets/js/i18n-it.js?v=29" defer></script>
+  <script src="../assets/js/common.js?v=29" defer></script>
+  <script src="../assets/js/help.js?v=29" defer></script>
 </body>
 </html>

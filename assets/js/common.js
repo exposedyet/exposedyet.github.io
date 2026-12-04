@@ -204,7 +204,7 @@
     host.className = "site-header";
     host.innerHTML =
       '<div class="container nav">' +
-      '<a class="brand" href="index.html" aria-label="' + SITE.name + ' home"><span class="brand-logo">' + logo() + "</span><span>Exposed<b>Yet?</b><sup class='tm'>™</sup></span></a>" +
+      '<a class="brand" href="index.html"><span class="brand-logo">' + logo() + "</span><span>Exposed<b>Yet?</b><sup class='tm' aria-hidden='true'>™</sup><span class='sr-only'> " + tr("home page") + "</span></span></a>" +
       langSwitch() + themeBtn() +
       '<button class="nav-toggle" aria-label="Open menu" aria-expanded="false">' + icon("menu") + "</button>" +
       '<ul class="nav-links">' +
@@ -228,11 +228,11 @@
       '<div class="container"><div class="foot-grid">' +
       '<div><a class="brand" href="index.html"><span class="brand-logo">' + logo() + "</span><span>Exposed<b>Yet?</b><sup class='tm'>™</sup></span></a>" +
       '<p style="margin-top:12px;max-width:420px">Free tools and plain English guides to help you stay safe online. Everything runs in your browser. No accounts, no cookies, no ads, and we never store anything you type.</p></div>' +
-      "<div><h4>Tools</h4><ul>" +
+      "<div><h2 class='foot-h'>Tools</h2><ul>" +
       '<li><a href="passwords.html">Password generator</a></li><li><a href="passwords.html#checker">How long to crack?</a></li>' +
       '<li><a href="check.html">Check a screenshot or message</a></li><li><a href="link-checker.html">Is this link safe?</a></li><li><a href="link-checker.html#message">Check a message</a></li><li><a href="link-checker.html#qr">Scan a QR code</a></li>' +
       '<li><a href="link-checker.html#clean">Clean a tracking link</a></li><li><a href="footprint.html#photo">What does a photo reveal?</a></li><li><a href="phone-check.html">Is this number a scam?</a></li><li><a href="scam-simulator.html">Scam chat simulator</a></li><li><a href="remove-my-data.html">Remove my data</a></li><li><a href="find-my-accounts.html">Find my old accounts</a></li><li><a href="link-checker.html#email">Email header analyser</a></li><li><a href="footprint.html#companies">Has a company been hacked?</a></li><li><a href="index.html#exposure">Privacy exposure score</a></li></ul></div>' +
-      "<div><h4>Learn</h4><ul>" +
+      "<div><h2 class='foot-h'>Learn</h2><ul>" +
       '<li><a href="help.html">I think I\'ve been scammed</a></li><li><a href="' + (LANG === "it" ? "guide-truffe.html" : "scam-guides.html") + '">Scam guides</a></li><li><a href="phishing.html">Spot phishing</a></li><li><a href="phishing.html#quiz">Phishing quiz</a></li>' +
       '<li><a href="footprint.html">Your digital footprint</a></li><li><a href="scams.html">Scam of the week</a></li><li><a href="checklist.html">Security checklist</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="#" data-feedback>Send feedback</a></li><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy &amp; disclaimer</a></li><li><a href="terms.html">Terms &amp; copyright</a></li></ul></div>' +
       "</div>" +
@@ -400,7 +400,7 @@
   // ---------- Feedback button ----------
   function renderFeedback() {
     const btn = document.createElement("button");
-    btn.className = "fb-btn"; btn.type = "button"; btn.setAttribute("aria-haspopup", "dialog");
+    btn.className = "fb-btn"; btn.type = "button"; btn.setAttribute("aria-haspopup", "dialog"); btn.setAttribute("aria-label", tr("Feedback"));
     btn.innerHTML = icon("message") + "<span>" + tr("Feedback") + "</span>";
     const panel = document.createElement("div");
     panel.className = "fb-panel"; panel.hidden = true; panel.setAttribute("role", "dialog"); panel.setAttribute("aria-label", tr("Send feedback"));
@@ -476,13 +476,17 @@
     skip.className = "skip-link"; skip.href = "#main"; skip.textContent = "Skip to content";
     document.body.prepend(skip);
     renderHeader();
-    renderFooter();
-    renderFeedback();
     suggestItalian();
-    countVisit();
     hydrateIcons();
-    startBackground();
     startReveal();
+    // Below the fold and decorative parts wait for the next task, so the first screen is ready sooner
+    setTimeout(() => {
+      renderFooter();
+      renderFeedback();
+      countVisit();
+      hydrateIcons();
+      startBackground();
+    }, 0);
     document.querySelectorAll("[data-count]").forEach((el) => {
       const io = new IntersectionObserver((en) => {
         if (en[0].isIntersecting) { countUp(el, +el.dataset.count, 1400, el.dataset.suffix || ""); io.disconnect(); }

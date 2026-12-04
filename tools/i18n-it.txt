@@ -2497,3 +2497,11 @@ low ||| basso
 medium ||| medio
 high ||| alto
 Fingerprint ||| Impronta
+Looking for your biggest risk… ||| Cerco il tuo rischio più grande…
+No serious risks found ||| Nessun rischio grave trovato
+home page ||| pagina iniziale
+: served from this website, so no font request goes to Google or any other company. ||| : sono ospitati su questo sito, quindi nessuna richiesta di caratteri va a Google o ad altre aziende.
+Privacy details ||| Dettagli sulla privacy
+The terms ||| I termini
+Sites to remove yourself from ||| Siti da cui rimuoverti
+Tips ||| Consigli
