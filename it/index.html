@@ -36,8 +36,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/vendor/leaflet/leaflet.css">
-  <script src="../assets/js/theme.js?v=27"></script>
-  <link rel="stylesheet" href="../assets/css/style.css?v=27">
+  <script src="../assets/js/theme.js?v=28"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=28">
 </head>
 <body>
   <header id="site-header"></header>
@@ -65,14 +65,15 @@
           <button type="button" class="btn btn-primary btn-sm" data-goto="scan"><i data-icon="radar"></i>Apri la mia scansione completa</button>
         </div>
 
-        <!-- AM I EXPOSED? -->
+        <!-- 01 AM I EXPOSED? -->
+        <div class="zone-head zone-first" data-mtab="exposed">
+          <span class="zone-n" aria-hidden="true">01</span>
+          <span class="zone-k">// controllo esposizione</span>
+          <h2>Sono esposto?</h2>
+          <p>Tre controlli gratuiti in pochi secondi. Niente di ciò che scrivi viene salvato.</p>
+        </div>
         <div class="card hx" id="exposed" data-mtab="exposed">
           <div class="hx-head">
-            <div>
-              <span class="hud-k">// controllo esposizione</span>
-              <h2>Sono esposto?</h2>
-              <p class="muted">Tre controlli gratuiti in pochi secondi. Niente di ciò che scrivi viene salvato.</p>
-            </div>
             <div class="hx-tabs" role="tablist" aria-label="Exposure checks">
               <button type="button" class="hx-tab on" role="tab" aria-selected="true" data-t="email"><i data-icon="mail"></i>La mia email</button>
               <button type="button" class="hx-tab" role="tab" aria-selected="false" data-t="password"><i data-icon="key"></i>La mia password</button>
@@ -110,11 +111,24 @@
         </div>
 
         <!-- LIVE SCAN -->
+        <div class="zone-head" data-mtab="scan">
+          <span class="zone-n" aria-hidden="true">02</span>
+          <span class="zone-k">// scansione dal vivo</span>
+          <h2>Cosa vede di te ogni sito web, proprio adesso</h2>
+          <p>Niente da installare e niente da scrivere. Tutto questo viene letto nel momento in cui apri una pagina, da qualsiasi sito.</p>
+        </div>
         <div class="card glow scan" id="scan" data-mtab="scan">
           <div class="scan-top">
             <div class="scan-dots"><i></i><i></i><i></i></div>
             <span id="scan-text">exposedyet://scan --target=you</span>
             <span class="scan-right-top"><span class="scan-exp" id="scan-exp" hidden></span><a class="demo-link" id="demo-link" href="?demo=1#scan">Prova con dati di esempio</a><span class="scan-status" id="scan-status"><span class="dot"></span><span>SCANSIONE</span></span></span>
+          </div>
+          <div class="det-hud" id="det-hud">
+            <div class="dh dh-all"><span class="dh-n" id="dh-all" translate="no">0</span><span class="dh-l">Dettagli rilevati</span></div>
+            <div class="dh dh-bad"><span class="dh-n" id="dh-bad" translate="no">0</span><span class="dh-l">Rischi</span></div>
+            <div class="dh dh-warn"><span class="dh-n" id="dh-warn" translate="no">0</span><span class="dh-l">Esposti</span></div>
+            <div class="dh dh-good"><span class="dh-n" id="dh-good" translate="no">0</span><span class="dh-l">Protetti</span></div>
+            <div class="dh-bar" aria-hidden="true"><i class="b" id="dhb-bad"></i><i class="w" id="dhb-warn"></i><i class="g" id="dhb-good"></i><i class="n" id="dhb-n"></i></div>
           </div>
           <div class="scan-body">
             <div class="scan-left">
@@ -194,6 +208,10 @@
             </div>
             <div class="verdict center" id="x-verdict" style="font-size:22px;margin-top:10px">Calcolo in corso…</div>
             <p class="muted center" style="font-size:13px" id="x-sub">Più è alto, più ogni sito può vedere di te.</p>
+            <div class="x-radar-wrap" id="x-radar-wrap" hidden>
+              <div class="ip-label" style="text-align:center">Dove sei esposto</div>
+              <div class="x-radar" id="x-radar"></div>
+            </div>
             <div class="center"><button class="btn btn-ghost btn-sm" id="x-share" disabled><i data-icon="users"></i>Condividi il mio punteggio</button></div>
           </div>
           <div class="exposure-right">
@@ -202,9 +220,12 @@
             <div class="findings" id="x-list"></div>
             <button type="button" class="m-more x-more" data-expand="exposure" aria-expanded="false"><span class="m-open"><i data-icon="arrow"></i>Mostra tutti i risultati</span><span class="m-close">Mostra meno risultati</span></button>
             <div class="fp-box">
-              <div>
+              <div class="fp-left">
+                <div class="fp-art" id="fp-art" aria-hidden="true"></div>
+                <div>
                 <div class="ip-label">L'ID impronta del tuo browser</div>
                 <div class="fp-id" id="fp-id">…</div>
+                </div>
               </div>
               <p class="muted" style="font-size:13px;margin:0">Creato solo dai dettagli del tuo dispositivo, senza cookie. Apri questa pagina in una finestra privata o in incognito: di solito l'ID resta lo stesso. Ecco come i tracker possono riconoscerti anche dopo che hai cancellato i cookie.</p>
             </div>
@@ -253,10 +274,11 @@
     <!-- TOOLS -->
     <section id="tools" class="reveal" data-mtab="tools">
       <div class="container">
-        <div class="section-head center">
-          <span class="eyebrow"><i data-icon="zap"></i>Strumenti gratuiti</span>
-          <h2 style="margin-top:14px">Tutto ciò che serve per restare al sicuro</h2>
-          <p class="lead">Nessuna registrazione, nessun cookie di tracciamento. I nostri strumenti funzionano nel tuo browser, quindi ciò che scrivi resta sul tuo dispositivo.</p>
+        <div class="zone-head">
+          <span class="zone-n" aria-hidden="true">03</span>
+          <span class="zone-k">// strumenti gratuiti</span>
+          <h2>Tutto ciò che serve per restare al sicuro</h2>
+          <p>Nessuna registrazione, nessun cookie di tracciamento. I nostri strumenti funzionano nel tuo browser, quindi ciò che scrivi resta sul tuo dispositivo.</p>
         </div>
         <div class="grid grid-3">
           <a class="card tool-card c-red" href="footprint.html#breach"><span class="shine"></span><div class="icon-badge c-red"><i data-icon="mail"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Integrato</span></div><h3>La mia email è stata violata?</h3><p>Scopri in quali violazioni di dati compare la tua email e cosa è trapelato, poi ricontrolla su Have I Been Pwned.</p><span class="go">Controlla la mia email <i data-icon="arrow"></i></span></a>
@@ -276,7 +298,14 @@
     </section>
 
     <!-- SCAMS: this week's alert and the common scam guides -->
-    <section class="scam-sec" id="scams-now" data-mtab="learn"><div class="container"><div id="alert-banner"></div><div class="card guides-strip"><div class="gs-head"><h2><i data-icon="alert"></i>Hai ricevuto un messaggio strano? Le truffe più comuni spiegate</h2><a href="guide-truffe.html">Tutte le guide <i data-icon="arrow"></i></a></div><div class="gs-list" id="guides-strip"></div></div></div></section>
+    <section class="scam-sec" id="scams-now" data-mtab="learn"><div class="container">
+      <div class="zone-head">
+        <span class="zone-n" aria-hidden="true">04</span>
+        <span class="zone-k">// impara</span>
+        <h2>Riconosci le truffe prima che ti raggiungano</h2>
+        <p>La truffa della settimana, guide semplici, le abitudini che fermano la maggior parte degli attacchi e le risposte alle domande più comuni.</p>
+      </div>
+      <div id="alert-banner"></div><div class="card guides-strip"><div class="gs-head"><h2><i data-icon="alert"></i>Hai ricevuto un messaggio strano? Le truffe più comuni spiegate</h2><a href="guide-truffe.html">Tutte le guide <i data-icon="arrow"></i></a></div><div class="gs-list" id="guides-strip"></div></div></div></section>
 
     <!-- STATS -->
     <section class="reveal" data-mtab="learn">
@@ -341,15 +370,15 @@
   </main>
 
   <footer id="site-footer" data-mtab="learn"></footer>
-  <script src="../assets/js/i18n-it.js?v=27"></script>
-  <script src="../assets/js/common.js?v=27"></script>
+  <script src="../assets/js/i18n-it.js?v=28"></script>
+  <script src="../assets/js/common.js?v=28"></script>
   <script src="../assets/vendor/leaflet/leaflet.js"></script>
-  <script src="../assets/js/home.js?v=27"></script>
-  <script src="../assets/js/footprint.js?v=27" defer></script>
-  <script src="../assets/js/homechecks.js?v=27" defer></script>
-  <script src="../assets/js/mobileapp.js?v=27" defer></script>
-  <script src="../assets/js/scam-alerts.js?v=27" defer></script>
-  <script src="../assets/js/guides-list.js?v=27" defer></script>
-  <script src="../assets/js/scams.js?v=27" defer></script>
+  <script src="../assets/js/home.js?v=28"></script>
+  <script src="../assets/js/footprint.js?v=28" defer></script>
+  <script src="../assets/js/homechecks.js?v=28" defer></script>
+  <script src="../assets/js/mobileapp.js?v=28" defer></script>
+  <script src="../assets/js/scam-alerts.js?v=28" defer></script>
+  <script src="../assets/js/guides-list.js?v=28" defer></script>
+  <script src="../assets/js/scams.js?v=28" defer></script>
 </body>
 </html>

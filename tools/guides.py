@@ -13,7 +13,7 @@ import guides_en, guides_it, answers_en  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://exposedyet.com/"
 UPDATED = "2026-12-01"
-V = "27"
+V = "28"
 
 TXT = {
   "en": dict(short="Short answer", answers="Quick answers", answers_lead="Fast, plain answers to the questions people ask most after a scam.", more_answers="More quick answers", home="Home", hub="Scam guides", updated="Updated", looks="What the message looks like", note="Made up example. Real messages vary.",

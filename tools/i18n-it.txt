@@ -2479,3 +2479,21 @@ Times you left this tab ||| Volte che hai lasciato la scheda
 IPv6 check ||| Controllo IPv6
 (home page): ipify.org shows whether your connection also has a second address (IPv6 or IPv4). If you use a VPN, that address is looked up on ipwho.is to check whether it leaks around the VPN. ||| (home page): ipify.org mostra se la tua connessione ha anche un secondo indirizzo (IPv6 o IPv4). Se usi una VPN, quell'indirizzo viene cercato su ipwho.is per controllare se sfugge alla VPN.
 Message checker, QR scanner, fingerprint demo, live activity counter and exposure score ||| Controllo dei messaggi, scanner QR, demo dell'impronta, contatore dell'attività in diretta e punteggio di esposizione
+What every website can see about you, right now ||| Cosa vede di te ogni sito web, proprio adesso
+Nothing to install and nothing to type. All of this is read the moment you open a page, by any website. ||| Niente da installare e niente da scrivere. Tutto questo viene letto nel momento in cui apri una pagina, da qualsiasi sito.
+// free tools ||| // strumenti gratuiti
+// learn ||| // impara
+Spot scams before they reach you ||| Riconosci le truffe prima che ti raggiungano
+This week's scam, plain English guides, the habits that stop most attacks and answers to common questions. ||| La truffa della settimana, guide semplici, le abitudini che fermano la maggior parte degli attacchi e le risposte alle domande più comuni.
+Details detected ||| Dettagli rilevati
+Risks ||| Rischi
+Exposed ||| Esposti
+Protected ||| Protetti
+Where you are exposed ||| Dove sei esposto
+IP and location ||| IP e posizione
+Leaks ||| Fughe
+Tracking ||| Tracciamento
+low ||| basso
+medium ||| medio
+high ||| alto
+Fingerprint ||| Impronta

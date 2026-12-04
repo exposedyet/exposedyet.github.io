@@ -9,11 +9,119 @@
     if (!el) return;
     el.innerHTML = html;
     el.title = el.textContent;
+    const kv = el.closest(".kv");
+    if (!kv) return;
+    kv.classList.toggle("kv-none", /^(Blocked|Unknown|Hidden|Lookup unavailable)$/.test(String(html)));
     if (cls) {
-      const kv = el.closest(".kv");
       kv.classList.remove("good", "warn", "bad");
       kv.classList.add(cls);
     }
+    flash(kv);
+  }
+  // a tile lights up for a moment when its value is detected
+  function flash(kv) {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    kv.classList.remove("hit");
+    void kv.offsetWidth;
+    kv.classList.add("hit");
+    kv.addEventListener("animationend", () => kv.classList.remove("hit"), { once: true });
+  }
+
+  // ---------- Detection bar: live count of what has been read, and how much of it is a risk ----------
+  function detectionHud() {
+    const scan = $("scan");
+    if (!$("det-hud") || !scan) return;
+    let queued = false;
+    const put = (id, n) => {
+      const e = $(id);
+      if (!e || e.textContent === String(n)) return;
+      e.textContent = n;
+      const box = e.parentNode;
+      box.classList.remove("bump"); void box.offsetWidth; box.classList.add("bump");
+    };
+    const count = () => {
+      queued = false;
+      let all = 0, bad = 0, warn = 0, good = 0;
+      scan.querySelectorAll(".kv").forEach((k) => {
+        const v = k.querySelector(".v");
+        if (!v || k.classList.contains("kv-none") || v.querySelector(".skeleton")) return;
+        const t = v.textContent.trim();
+        if (!t || t === "…") return;
+        all++;
+        if (k.classList.contains("bad")) bad++;
+        else if (k.classList.contains("warn")) warn++;
+        else if (k.classList.contains("good")) good++;
+      });
+      put("dh-all", all); put("dh-bad", bad); put("dh-warn", warn); put("dh-good", good);
+      const pct = (n) => (all ? (n / all) * 100 : 0) + "%";
+      $("dhb-bad").style.width = pct(bad);
+      $("dhb-warn").style.width = pct(warn);
+      $("dhb-good").style.width = pct(good);
+      $("dhb-n").style.width = pct(all - bad - warn - good);
+    };
+    const queue = () => { if (!queued) { queued = true; requestAnimationFrame(count); } };
+    const mo = new MutationObserver(queue);
+    scan.querySelectorAll(".kv-grid, .device-grid").forEach((g) => mo.observe(g, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ["class"] }));
+    count();
+  }
+
+  // ---------- Exposure radar: the findings grouped into five areas ----------
+  const RADAR_AXES = [["ip", "IP and location", 40], ["leak", "Leaks", 20], ["fp", "Fingerprint", 28], ["track", "Tracking", 20], ["device", "Device", 22]];
+  const RADAR_CAT = {
+    "Your real IP address and provider are visible": "ip", "Your approximate location is visible": "ip", "Your connection has a public hostname": "ip", "You may be using a VPN, but clues remain": "ip",
+    "WebRTC is leaking your real IP": "leak", "Your VPN is leaking your IPv6 address": "leak", "Your VPN is leaking your IPv4 address": "leak", "Your IPv6 address is visible too": "leak",
+    "Your exact graphics card is visible": "fp", "Your browser can be fingerprinted": "fp", "Your installed fonts identify you": "fp",
+    "No ad or tracker blocker detected": "track", "Global Privacy Control is off": "track",
+    "Device details are always shared": "device", "Websites can read your battery level": "device", "Websites can count your cameras and microphones": "device",
+    "Some of your extensions are visible": "device", "Websites can see you have a crypto wallet": "device",
+  };
+  function drawRadar(items) {
+    const host = $("x-radar");
+    if (!host) return;
+    const sum = {};
+    items.forEach((i) => { const c = RADAR_CAT[i.title]; if (c && i.pts && i.level !== "good") sum[c] = (sum[c] || 0) + i.pts; });
+    const W = 300, H = 236, cx = 150, cy = 122, R = 74, n = RADAR_AXES.length;
+    const pt = (k, r) => { const a = -Math.PI / 2 + (k * 2 * Math.PI) / n; return [cx + r * Math.cos(a), cy + r * Math.sin(a)]; };
+    const fmt = (p) => p[0].toFixed(1) + "," + p[1].toFixed(1);
+    const ring = (r) => RADAR_AXES.map((_, k) => fmt(pt(k, r))).join(" ");
+    const vals = RADAR_AXES.map(([c, , max]) => Math.min(1, (sum[c] || 0) / max));
+    const lvl = (v) => (v >= 0.67 ? "bad" : v >= 0.34 ? "warn" : "good");
+    const words = { good: SS.tr("low"), warn: SS.tr("medium"), bad: SS.tr("high") };
+    let svg = '<svg viewBox="0 0 ' + W + " " + H + '" aria-hidden="true">';
+    [0.25, 0.5, 0.75, 1].forEach((f) => { svg += '<polygon class="rg" points="' + ring(R * f) + '"/>'; });
+    RADAR_AXES.forEach((_, k) => { const p = pt(k, R); svg += '<line class="ra" x1="' + cx + '" y1="' + cy + '" x2="' + p[0].toFixed(1) + '" y2="' + p[1].toFixed(1) + '"/>'; });
+    const dp = vals.map((v, k) => pt(k, Math.max(0.07, v) * R));
+    svg += '<g class="rd" style="transform-origin:' + cx + "px " + cy + 'px"><polygon class="rp" points="' + dp.map(fmt).join(" ") + '"/>';
+    dp.forEach((p, k) => { svg += '<circle class="rv ' + lvl(vals[k]) + '" cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '" r="4"/>'; });
+    svg += "</g>";
+    RADAR_AXES.forEach(([, label], k) => {
+      const p = pt(k, R + 15);
+      const anchor = Math.abs(p[0] - cx) < 4 ? "middle" : p[0] > cx ? "start" : "end";
+      svg += '<text class="rl ' + lvl(vals[k]) + '" x="' + p[0].toFixed(1) + '" y="' + (p[1] + (k === 0 ? -2 : 4)).toFixed(1) + '" text-anchor="' + anchor + '">' + esc(SS.tr(label)) + "</text>";
+    });
+    host.innerHTML = svg + "</svg>";
+    host.setAttribute("role", "img");
+    host.setAttribute("aria-label", SS.tr("Where you are exposed") + ": " + RADAR_AXES.map(([, label], k) => SS.tr(label) + " " + words[lvl(vals[k])]).join(", "));
+    $("x-radar-wrap").hidden = false;
+    requestAnimationFrame(() => requestAnimationFrame(() => host.classList.add("in")));
+  }
+
+  // ---------- Fingerprint drawing: the ID turned into a unique pattern ----------
+  function fpArt(id) {
+    const host = $("fp-art");
+    const hex = String(id || "").replace(/[^0-9a-f]/gi, "");
+    if (!host || hex.length < 8) return;
+    const nib = (i) => parseInt(hex[i % hex.length], 16);
+    let svg = '<svg viewBox="0 0 80 80"><defs><linearGradient id="fpg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>';
+    for (let r = 0; r < 8; r++) {
+      const rad = 6 + r * 4.4;
+      const start = (nib(r * 2) / 16) * 360;
+      const len = 200 + (nib(r * 2 + 1) / 15) * 130;
+      const a0 = ((start - 90) * Math.PI) / 180, a1 = ((start + len - 90) * Math.PI) / 180;
+      const p0 = [40 + rad * Math.cos(a0), 40 + rad * Math.sin(a0)], p1 = [40 + rad * Math.cos(a1), 40 + rad * Math.sin(a1)];
+      svg += '<path pathLength="1" style="animation-delay:' + r * 90 + 'ms" d="M' + p0[0].toFixed(2) + " " + p0[1].toFixed(2) + " A" + rad.toFixed(1) + " " + rad.toFixed(1) + " 0 " + (len > 180 ? 1 : 0) + " 1 " + p1[0].toFixed(2) + " " + p1[1].toFixed(2) + '"/>';
+    }
+    host.innerHTML = svg + '<circle cx="40" cy="40" r="2.6"/></svg>';
   }
   function flagImg(cc, w) {
     if (!cc || !/^[a-z]{2}$/i.test(cc)) return "";
@@ -482,8 +590,10 @@
     sig("eyeOff", "Window type", priv === null ? null : SS.tr(priv ? "Likely a private window" : "Normal window"), priv ? "warn" : null);
     sig("package", "Extensions we can see", exts.length ? exts.map((x) => SS.tr(x[0])).join(", ") : SS.tr("None we can see"), exts.length ? "warn" : null, !exts.length);
 
-    grid.innerHTML = SIG.map((x) =>
-      '<div class="kv' + (x.cls ? " " + x.cls : "") + '"><div class="k">' + SS.icon(x.icon) + SS.tr(x.label) + '</div><div class="v" translate="no">' + esc(x.value) + "</div></div>").join("");
+    const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    grid.innerHTML = SIG.map((x, k) =>
+      '<div class="kv' + (x.cls ? " " + x.cls : "") + (calm ? "" : ' hit" style="animation-delay:' + k * 45 + "ms") + '"><div class="k">' + SS.icon(x.icon) + SS.tr(x.label) + '</div><div class="v" translate="no">' + esc(x.value) + "</div></div>").join("");
+    if (!calm) grid.querySelectorAll(".kv.hit").forEach((k) => k.addEventListener("animationend", () => { k.classList.remove("hit"); k.style.animationDelay = ""; }, { once: true }));
     const cnt = $("more-count");
     const answered = SIG.filter((x) => !x.free).length;
     if (cnt) cnt.textContent = SS.tr("{n} of {t} answered", { n: answered, t: sigTried });
@@ -656,6 +766,7 @@
       '<div class="finding ' + i.level + '" style="animation-delay:' + k * 60 + 'ms"><div class="fi">' + SS.icon(i.level === "good" ? "checkCircle" : i.level === "bad" ? "xCircle" : "alert") + "</div><div><h4>" + esc(i.title) + "</h4><p>" + i.text + "</p>" +
       (i.fix && i.level !== "good" ? '<div class="fix"><b>Fix:</b> ' + i.fix + "</div>" : "") + '</div><div class="pts">' + (i.pts ? "+" + i.pts : "") + "</div></div>"
     ).join("");
+    drawRadar(items);
     $("exposure").classList.toggle("x-le3", items.length <= 3);
     $("exposure").classList.toggle("x-le5", items.length <= 5);
     const share = $("x-share");
@@ -888,11 +999,12 @@
     log("info", "Scan started. Reading what this page can see…");
     geoDemo();
     demoUi();
+    detectionHud();
     deviceInfo();
     liveTracker();
     const gpu = gpuName();
     const canvas = canvasData();
-    const fpPromise = fingerprint(gpu, canvas).then((id) => { $("fp-id").textContent = id; });
+    const fpPromise = fingerprint(gpu, canvas).then((id) => { $("fp-id").textContent = id; fpArt(id); });
     const extraPromise = extraSignals().catch(() => {});
     extraPromise.then(() => securityHealth()).catch(() => {});
     const [info, rtc, blocked] = await Promise.all([lookupIP(), webrtcIPs(), detectBlocker()]);
@@ -929,7 +1041,7 @@
       const tzMismatch = info.tz && browserTZ !== "Unknown" && info.tz !== browserTZ;
       if (dc) { setV("v-vpn", "Likely VPN or proxy", "good"); log("ok", "VPN or proxy detected"); }
       else if (tzMismatch) { setV("v-vpn", "Possibly (time zones differ)", "warn"); log("warn", "Time zone does not match your IP location"); }
-      else { setV("v-vpn", "Not detected: real IP visible", "warn"); log("bad", "No VPN: your real IP address is visible"); }
+      else { setV("v-vpn", "Not detected: real IP visible", "bad"); log("bad", "No VPN: your real IP address is visible"); }
       if (info.tz) setV("v-tz", tzMismatch ? "Mismatch: IP says " + esc(info.tz) : "Matches your IP location", tzMismatch ? "warn" : "good");
       else setV("v-tz", "Unknown");
       const sh = $("shodan-link"); if (sh) sh.href = "https://www.shodan.io/host/" + encodeURIComponent(info.ip);
