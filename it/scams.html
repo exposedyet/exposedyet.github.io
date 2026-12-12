@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>Truffa della settimana e ultime violazioni di dati · ExposedYet</title>
-  <meta name="description" content="Ogni settimana una truffa reale smontata pezzo per pezzo, più le aziende i cui dati dei clienti sono appena trapelati, divise per paese, e cosa fare se sei coinvolto.">
+  <title>Notizie su attacchi informatici e violazioni di dati · ExposedYet</title>
+  <meta name="description" content="Gli attacchi informatici e le violazioni di dati più gravi di questo momento, dal più recente, in parole semplici: cosa è successo, chi è coinvolto e cosa fare. Australia, Regno Unito, USA, Italia e resto del mondo.">
   <meta name="theme-color" content="#050912">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <!-- seo -->
@@ -20,65 +20,44 @@
   <meta property="og:site_name" content="ExposedYet?">
   <meta property="og:locale" content="it_IT">
   <meta property="og:locale:alternate" content="en_GB">
-  <meta property="og:title" content="Truffa della settimana e ultime violazioni di dati · ExposedYet">
-  <meta property="og:description" content="Ogni settimana una truffa reale smontata pezzo per pezzo, più le aziende i cui dati dei clienti sono appena trapelati, divise per paese, e cosa fare se sei coinvolto.">
+  <meta property="og:title" content="Notizie su attacchi informatici e violazioni di dati · ExposedYet">
+  <meta property="og:description" content="Gli attacchi informatici e le violazioni di dati più gravi di questo momento, dal più recente, in parole semplici: cosa è successo, chi è coinvolto e cosa fare. Australia, Regno Unito, USA, Italia e resto del mondo.">
   <meta property="og:url" content="https://exposedyet.com/it/scams.html">
   <meta property="og:image" content="https://exposedyet.com/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Truffa della settimana e ultime violazioni di dati · ExposedYet">
-  <meta name="twitter:description" content="Ogni settimana una truffa reale smontata pezzo per pezzo, più le aziende i cui dati dei clienti sono appena trapelati, divise per paese, e cosa fare se sei coinvolto.">
+  <meta name="twitter:title" content="Notizie su attacchi informatici e violazioni di dati · ExposedYet">
+  <meta name="twitter:description" content="Gli attacchi informatici e le violazioni di dati più gravi di questo momento, dal più recente, in parole semplici: cosa è successo, chi è coinvolto e cosa fare. Australia, Regno Unito, USA, Italia e resto del mondo.">
   <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
   <!-- /seo -->
   <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="../assets/js/theme.js?v=34"></script>
-  <link rel="stylesheet" href="../assets/css/style.css?v=34">
+  <script src="../assets/js/theme.js?v=35"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=35">
 </head>
 <body>
   <header id="site-header"></header>
   <main>
     <section class="page-hero">
       <div class="container">
-        <span class="eyebrow"><i data-icon="alert"></i>Notizie su truffe e violazioni</span>
-        <h1>Truffe e violazioni <span class="grad">in questo momento</span></h1>
-        <p class="lead">Ogni settimana smontiamo una truffa che sta colpendo le persone in questo momento. Accanto, le aziende i cui dati sono appena trapelati, così puoi vedere se sei stato coinvolto.</p>
-        <div class="hero-cta"><a class="btn btn-ghost" href="guide-truffe.html"><i data-icon="listCheck"></i>Tutte le truffe più comuni spiegate</a><a class="btn btn-ghost" href="scam-simulator.html"><i data-icon="message"></i>Prova il simulatore di truffe in chat</a></div>
+        <span class="eyebrow"><i data-icon="alert"></i>Notizie cyber</span>
+        <h1>Attacchi e violazioni <span class="grad">in questo momento</span></h1>
+        <p class="lead">Gli attacchi informatici e le violazioni di dati più gravi nelle notizie, dal più recente. Per ognuno: cosa è successo, chi è coinvolto e cosa fare. In parole semplici, con il link all'articolo originale.</p>
       </div>
     </section>
     <section style="padding-top:10px">
       <div class="container">
-        <div class="tabs sa-views" id="sa-views" role="tablist" aria-label="Cosa vuoi vedere">
-          <button class="tab on" type="button" role="tab" aria-selected="true" data-v="week"><i data-icon="alert"></i>Truffa della settimana</button>
-          <button class="tab" type="button" role="tab" aria-selected="false" data-v="breaches"><i data-icon="database"></i>Ultime violazioni</button>
-        </div>
-      </div>
-      <div class="container" id="sa-week"><div id="alerts"></div></div>
-
-      <div class="container" id="sa-breaches" hidden>
-        <h2 style="margin-top:0">Chi ha appena subito una violazione</h2>
-        <p class="muted" style="margin:-6px 0 4px">Aziende i cui dati sono finiti di recente in pubblico. Dalla più recente. Per ognuna: cosa è successo, come scoprire se sei stato coinvolto e l'unica cosa che vale la pena fare.</p>
-        <p class="muted bn-stamp" id="bn-stamp"></p>
-        <div class="tabs bn-tabs" id="bn-tabs" role="tablist" aria-label="Paese"></div>
-        <div class="bn-list" id="bn-list"></div>
-        <p class="muted bn-note">Le raggruppiamo in base all'indirizzo del sito dell'azienda, quindi un'azienda con un indirizzo .com compare sotto Nel mondo anche se ha sede vicino a te. Vale per la maggior parte. Una violazione compare solo quando è pubblica e confermata, spesso mesi dopo che è avvenuta.</p>
-      </div>
-      <div class="container">
-        <div class="card cta-band" style="margin-top:40px">
-          <h2>Hai visto una truffa di cui dovremmo parlare?</h2>
-          <p class="lead" style="margin:0 auto 20px">Inviacela con il pulsante Feedback. Prima rimuovi i dati personali.</p>
-          <a class="btn btn-primary" href="link-checker.html#message"><i data-icon="radar"></i>Controlla un messaggio sospetto</a>
-        </div>
+        <p class="muted bn-stamp" id="nf-stamp" hidden></p>
+        <div class="tabs bn-tabs" id="nf-tabs" role="tablist" aria-label="Paese"></div>
+        <div id="nf-list"></div>
+        <p class="muted bn-note">I numeri vengono dalle aziende coinvolte o dalla stampa. Quando si basano solo su quanto dicono gli attaccanti, o su fonti anonime, lo diciamo. Pensi di esserci finito dentro? <a href="footprint.html#breach">Controlla la tua email</a> o <a href="help.html">segui i passi per rimediare</a>.</p>
       </div>
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="../assets/js/i18n-it.js?v=34" defer></script>
-  <script src="../assets/js/common.js?v=34" defer></script>
-  <script src="../assets/js/scam-alerts.js?v=34" defer></script>
-  <script src="../assets/js/breaches.js?v=34" defer></script>
-  <script src="../assets/js/breach-notes.js?v=34" defer></script>
-  <script src="../assets/js/breach-news.js?v=34" defer></script>
-  <script src="../assets/js/scams.js?v=34" defer></script>
+  <script src="../assets/js/i18n-it.js?v=35" defer></script>
+  <script src="../assets/js/common.js?v=35" defer></script>
+  <script src="../assets/js/news.js?v=35" defer></script>
+  <script src="../assets/js/news-feed.js?v=35" defer></script>
 </body>
 </html>

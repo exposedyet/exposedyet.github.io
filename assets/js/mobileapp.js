@@ -8,11 +8,6 @@
   const ANCHOR_TAB = { exposed: "exposed", scan: "scan", exposure: "scan", health: "scan", tools: "tools", faq: "learn" };
   let bar = null, cur = null;
   const CALM = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  // newest Scam of the week, so the Learn tab can show a dot until it has been seen
-  function latestAlert() {
-    const l = (SS.lang === "it" && window.SCAM_ALERTS_IT) || window.SCAM_ALERTS || [];
-    return l[0] && l[0].date;
-  }
 
   function buildBar() {
     bar = document.createElement("nav");
@@ -23,19 +18,7 @@
       if (b.dataset.tab === cur) { window.scrollTo({ top: 0, behavior: "smooth" }); return; }
       setTab(b.dataset.tab);
     }));
-    const latest = latestAlert(), lb = bar.querySelector('[data-tab="learn"]');
-    if (latest && SS.store("ey-sotw-seen") !== latest) {
-      lb.classList.add("dot");
-      lb.setAttribute("aria-label", SS.tr("Learn") + ". " + SS.tr("New Scam of the week"));
-    }
     document.body.appendChild(bar);
-  }
-  function seenAlert() {
-    const lb = bar && bar.querySelector('[data-tab="learn"].dot');
-    if (!lb) return;
-    lb.classList.remove("dot");
-    lb.removeAttribute("aria-label");
-    SS.store("ey-sotw-seen", latestAlert());
   }
 
   function setTab(t, opts) {
@@ -46,7 +29,6 @@
     if (bar) bar.querySelectorAll("button").forEach((b) => { const on = b.dataset.tab === t; b.classList.toggle("on", on); if (on) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current"); });
     // sections that fade in on scroll must be visible straight away inside a tab
     document.querySelectorAll('[data-mtab="' + t + '"].reveal, [data-mtab="' + t + '"] .reveal').forEach((e) => e.classList.add("in"));
-    if (t === "learn") seenAlert();
     if (!opts.keepScroll) window.scrollTo(0, 0);
     try { sessionStorage.setItem("ey-mtab", t); } catch (e) {}
     try { history.replaceState(null, "", location.pathname + location.search + (t === "home" ? "" : "#" + t)); } catch (e) {}

@@ -1405,8 +1405,6 @@ mark { color: inherit; border-radius: 4px; padding: 0 2px; }
 @media (max-width: 760px) {
   .m-app #exposure.x-le5 .x-more { display: block; }
   .m-app #exposure.x-le3 .x-more { display: none; }
-  .m-tabbar button.dot::after { content: ""; position: absolute; top: 4px; left: calc(50% + 7px); width: 9px; height: 9px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 0 2px rgba(6, 12, 24, .92), 0 0 10px var(--amber); }
-  [data-theme="light"] .m-tabbar button.dot::after { box-shadow: 0 0 0 2px #fff, 0 0 8px var(--amber); }
 }
 
 /* ---------- Computers: section rail on the right ---------- */
@@ -1654,11 +1652,7 @@ main :is(p, li, .muted) a:not([class]), .foot-bottom span a:not([class]) { text-
 .hub-sec { scroll-margin-top: 84px; }
 .ck-tips { margin-top: 24px; }
 
-/* Scam Alerts: the two views, and the recent breaches list */
-/* the two views are the main choice on the page, so they get the big tab bar */
-.sa-views { max-width: 680px; margin-bottom: 26px; }
-.sa-views .tab { font-size: 16px; padding: 14px 16px; font-family: inherit; }
-.sa-views .tab svg { width: 18px; height: 18px; }
+/* Cyber news: country tabs and incident cards */
 .bn-stamp { font-size: 13px; margin: 0 0 16px; }
 .bn-tabs { margin-bottom: 18px; }
 .bn-n { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 5px; margin-left: 6px;
@@ -1666,40 +1660,42 @@ main :is(p, li, .muted) a:not([class]), .foot-bottom span a:not([class]) { text-
 .tab.on .bn-n { background: rgba(3, 18, 32, .22); }
 .bn-list { display: grid; gap: 14px; }
 .bn-item { padding: 20px 22px; border-radius: 16px; border: 1px solid var(--line-strong); background: rgba(var(--ink), .45); }
-.bn-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-.bn-head h3 { margin: 0; font-size: 19px; }
 .bn-when { font-size: 13px; color: var(--dim); font-family: var(--mono); white-space: nowrap; }
-.bn-site { margin: 4px 0 0; font-size: 13px; color: var(--dim); word-break: break-all; }
 .bn-facts { margin: 16px 0 0; display: grid; gap: 4px; }
 .bn-facts dt { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--cyan); margin-top: 12px; }
 .bn-facts dt:first-child { margin-top: 0; }
 .bn-facts dd { margin: 0; font-size: 15px; line-height: 1.6; color: var(--text); }
-.bn-facts dd a { white-space: nowrap; }
 .bn-note { font-size: 13px; margin-top: 20px; }
 @media (max-width: 600px) {
   .bn-item { padding: 16px 16px; }
-  .bn-head h3 { font-size: 17px; }
   .bn-facts dd { font-size: 14.5px; }
-  .sa-views .tab { min-width: 0; padding: 12px 8px; font-size: 14.5px; white-space: normal; text-align: center; line-height: 1.25; }
-  .sa-views .tab svg { display: none; }
-  /* .tabs is already a two column grid here: give the odd fifth tab the full row */
+  /* .tabs is already a two column grid here: give the odd last tab the full row */
   .bn-tabs .tab { white-space: normal; padding: 11px 8px; font-size: 14px; line-height: 1.25; }
   .bn-tabs .tab:last-child { grid-column: 1 / -1; }
 }
 /* links sitting inside a sentence need more than colour to stand out */
 .bn-facts dd a { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .bn-facts dd a:hover, .bn-facts dd a:focus-visible { text-decoration-thickness: 2px; }
-/* a line written by hand about a breach that matters more than the rest */
-.bn-picked { border-color: rgba(120, 210, 255, .45); }
-.bn-said { margin: 12px 0 0; padding: 12px 14px; border-radius: 12px; font-size: 15px;
-  background: rgba(60, 170, 255, .10); border: 1px solid rgba(120, 210, 255, .28); }
-.bn-said b { color: var(--cyan); }
-/* home: the breaches banner sits under the Scam of the week one, in the cyan of the breach tools */
+/* home: the cyber news banner, in cyan */
 .alert-banner.ab-breach { margin-top: 0; margin-bottom: 16px; border-color: rgba(34, 211, 238, 0.35); background: linear-gradient(90deg, rgba(34, 211, 238, 0.09), var(--panel) 40%); }
 .alert-banner.ab-breach:hover { border-color: var(--cyan); }
 .ab-breach .ab-icon { background: rgba(34, 211, 238, 0.15); color: var(--cyan); }
 .ab-breach .ab-k, .alert-banner.ab-breach .go { color: var(--cyan); }
-/* footprint: from the newest breaches to the full list by country */
+/* footprint: link on to the cyber news */
 .fp-more { margin: 16px 0 0; font-weight: 600; }
 .fp-more a { display: inline-flex; align-items: center; gap: 6px; }
 .fp-more svg { width: 16px; height: 16px; }
+/* cyber news feed */
+.nf-month { font-size: 15px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); margin: 30px 0 12px; }
+#nf-list > .nf-month:first-child { margin-top: 6px; }
+.nf-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-bottom: 10px; }
+.nf-meta .tag { margin: 0; }
+.nf-place { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; color: var(--dim); }
+.nf-place svg { width: 14px; height: 14px; }
+.nf-item h3 { margin: 0; font-size: 19px; line-height: 1.35; }
+.nf-org { color: var(--cyan); }
+.nf-org::after { content: " ·"; color: var(--dim); }
+.nf-un { color: var(--amber); border-color: rgba(251, 191, 36, .4); background: rgba(251, 191, 36, .08); }
+.nf-src { margin: 14px 0 0; font-size: 14px; color: var(--dim); }
+.nf-src a, .bn-note a { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+@media (max-width: 600px) { .nf-item h3 { font-size: 17px; } }

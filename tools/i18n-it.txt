@@ -912,7 +912,7 @@ Anonymous visit counter ||| Contatore anonimo delle visite
 To know how many people use the site, each page view is counted by ||| Per sapere quante persone usano il sito, ogni pagina visitata viene contata da
 , a privacy friendly, open source counter. It uses no cookies, does not follow you to other websites and does not build a profile of you. It records the page address, the page title, the website that linked to us, your screen size and your approximate country. If your browser sends Do Not Track or Global Privacy Control, we do not count your visit at all. Nothing you type into any tool is ever counted or sent. We also count when a tool is used, for example that a scan ran or a share button was pressed, but never what you typed or what it found. ||| , un contatore open source rispettoso della privacy. Non usa cookie, non ti segue su altri siti e non crea un tuo profilo. Registra l'indirizzo della pagina, il titolo, il sito da cui sei arrivato, le dimensioni dello schermo e il paese approssimativo. Se il tuo browser invia Do Not Track o Global Privacy Control, non contiamo affatto la tua visita. Niente di ciò che scrivi negli strumenti viene mai contato o inviato. Contiamo anche quando uno strumento viene usato, per esempio che una scansione è partita o che è stato premuto un pulsante di condivisione, ma mai cosa hai scritto o cosa è stato trovato.
 Saved on your device ||| Salvato sul tuo dispositivo
-Your checklist ticks are saved in your browser's local storage so they are still there next time. Clear your browser data or press "Reset progress" to remove them. The home page scan also keeps your last 10 privacy scores, the names of the issues it found and the fixes you ticked, so it can show your progress when you press "Scan again". The site also remembers a few small settings there, such as light or dark mode and which Scam of the week you have already seen, and saves a copy of its own pages on your device so the tools keep working offline. No personal data is included. ||| Le spunte della checklist vengono salvate nella memoria locale del browser, così le ritrovi la volta successiva. Cancella i dati del browser o premi "Azzera i progressi" per rimuoverle. La scansione della pagina iniziale conserva anche i tuoi ultimi 10 punteggi di privacy, i nomi dei problemi trovati e le soluzioni che hai spuntato, così può mostrarti i progressi quando premi "Scansiona di nuovo". Il sito ricorda anche alcune piccole impostazioni, come la modalità chiara o scura e quale Truffa della settimana hai già visto, e salva una copia delle sue pagine sul tuo dispositivo, così gli strumenti funzionano offline. Non include dati personali.
+Your checklist ticks are saved in your browser's local storage so they are still there next time. Clear your browser data or press "Reset progress" to remove them. The home page scan also keeps your last 10 privacy scores, the names of the issues it found and the fixes you ticked, so it can show your progress when you press "Scan again". The site also remembers a few small settings there, such as light or dark mode, and saves a copy of its own pages on your device so the tools keep working offline. No personal data is included. ||| Le spunte della checklist vengono salvate nella memoria locale del browser, così le ritrovi la volta successiva. Cancella i dati del browser o premi "Azzera i progressi" per rimuoverle. La scansione della pagina iniziale conserva anche i tuoi ultimi 10 punteggi di privacy, i nomi dei problemi trovati e le soluzioni che hai spuntato, così può mostrarti i progressi quando premi "Scansiona di nuovo". Il sito ricorda anche alcune piccole impostazioni, come la modalità chiara o scura, e salva una copia delle sue pagine sul tuo dispositivo, così gli strumenti funzionano offline. Non include dati personali.
 Disclaimer ||| Note legali
 The information and tools on this site are for general education. No automated check can guarantee that a website, message or password is safe. Results such as "no obvious red flags" or crack time estimates are guides, not guarantees. If you have lost money or think an account is compromised, contact your bank, the service provider and your local police. ||| Le informazioni e gli strumenti di questo sito hanno scopo educativo generale. Nessun controllo automatico può garantire che un sito, un messaggio o una password siano sicuri. Risultati come "nessun evidente segnale d'allarme" o le stime dei tempi di violazione sono indicazioni, non garanzie. Se hai perso soldi o pensi che un account sia compromesso, contatta la tua banca, il fornitore del servizio e la polizia.
 External links ||| Link esterni
@@ -2701,3 +2701,39 @@ See the latest breaches by country, with what to do ||| Vedi le ultime violazion
 Updated daily ||| Aggiornato ogni giorno
 The scam going around right now, pulled apart line by line, plus the companies whose data has just leaked, by country. ||| La truffa che gira in questo momento, smontata riga per riga, più le aziende i cui dati sono appena trapelati, divise per paese.
 See the latest ||| Vedi le novità
+Cyber Attack and Data Breach News · ExposedYet ||| Notizie su attacchi informatici e violazioni di dati · ExposedYet
+The serious cyber attacks and data breaches happening right now, newest first, in plain English: what happened, who is affected and what to do. Australia, UK, USA, Italy and worldwide. ||| Gli attacchi informatici e le violazioni di dati più gravi di questo momento, dal più recente, in parole semplici: cosa è successo, chi è coinvolto e cosa fare. Australia, Regno Unito, USA, Italia e resto del mondo.
+Cyber news ||| Notizie cyber
+Attacks and breaches ||| Attacchi e violazioni
+Attacks and breaches right now ||| Attacchi e violazioni in questo momento
+The serious cyber attacks and data breaches in the news, newest first. For each one: what happened, who is affected and what to do. Written in plain English, with a link to the original report. ||| Gli attacchi informatici e le violazioni di dati più gravi nelle notizie, dal più recente. Per ognuno: cosa è successo, chi è coinvolto e cosa fare. In parole semplici, con il link all'articolo originale.
+Figures come from the companies involved or from news reports. Where they rest only on what the attackers claim, or on unnamed sources, we say so. Think you were caught in one? ||| I numeri vengono dalle aziende coinvolte o dalla stampa. Quando si basano solo su quanto dicono gli attaccanti, o su fonti anonime, lo diciamo. Pensi di esserci finito dentro?
+Check your email ||| Controlla la tua email
+follow the recovery steps ||| segui i passi per rimediare
+Cyber attack news ||| Notizie su attacchi informatici
+The attacks and breaches in the news right now, plain English scam guides, the habits that stop most attacks and answers to common questions. ||| Gli attacchi e le violazioni nelle notizie di oggi, guide semplici sulle truffe, le abitudini che fermano la maggior parte degli attacchi e le risposte alle domande più comuni.
+The serious cyber attacks and data breaches in the news, newest first, with what to do if you were caught in one. ||| Gli attacchi informatici e le violazioni di dati più gravi nelle notizie, dal più recente, con cosa fare se ci sei finito dentro.
+See the news ||| Vedi le notizie
+See the latest cyber attacks and breaches in the news ||| Vedi gli ultimi attacchi e violazioni nelle notizie
+The serious attacks and data breaches in the news right now, newest first, with who is affected and what to do. ||| Gli attacchi e le violazioni di dati più gravi di questo momento, dal più recente, con chi è coinvolto e cosa fare.
+All ||| Tutti
+Australia ||| Australia
+UK ||| Regno Unito
+USA ||| USA
+Italy ||| Italia
+Europe ||| Europa
+Worldwide ||| Resto del mondo
+Data breach ||| Violazione di dati
+Cyber attack ||| Attacco informatico
+Outage ||| Disservizio
+Not fully confirmed ||| Non del tutto confermato
+What happened ||| Cosa è successo
+Who is affected ||| Chi è coinvolto
+What to do ||| Cosa fare
+Source ||| Fonte
+Nothing recent here ||| Niente di recente qui
+{place}: no serious incidents on the list lately. ||| {place}: nessun incidente grave in elenco di recente.
+Updated {date}. Checked every morning. ||| Aggiornato il {date}. Controllato ogni mattina.
+Nothing here yet ||| Ancora niente qui
+The list is checked every morning. ||| L'elenco viene controllato ogni mattina.
+Country ||| Paese

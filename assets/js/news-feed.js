@@ -1,0 +1,105 @@
+/* Cyber incident news: one list, newest first, grouped by month, with country filters. Data in assets/js/news.js */
+(function () {
+  "use strict";
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => SS.esc(s);
+  const T = (en, vars) => (SS.tr ? SS.tr(en, vars) : en);
+  const COUNTRIES = [["ALL", "All"], ["AU", "Australia"], ["UK", "UK"], ["US", "USA"], ["IT", "Italy"], ["EU", "Europe"], ["WW", "Worldwide"]];
+  const KIND = { breach: "Data breach", attack: "Cyber attack", outage: "Outage" };
+  const loc = () => (SS.lang === "it" ? "it-IT" : "en-AU");
+
+  function items() {
+    const n = window.NEWS && Array.isArray(window.NEWS.items) ? window.NEWS.items : [];
+    // newest first; same day keeps the order it was written in
+    return n.map((x, i) => [x, i]).sort((a, b) => (a[0].d < b[0].d ? 1 : a[0].d > b[0].d ? -1 : a[1] - b[1])).map((p) => p[0]);
+  }
+  function date(d, opts) {
+    const t = Date.parse(d + "T00:00:00");
+    return isNaN(t) ? d : new Date(t).toLocaleDateString(loc(), opts || { day: "numeric", month: "long", year: "numeric" });
+  }
+  function text(x) { return (SS.lang === "it" && x.it) || x.en || {}; }
+  function place(code) { return T((COUNTRIES.find((c) => c[0] === code) || ["", "Worldwide"])[1]); }
+  function safeUrl(u) { return /^https:\/\//.test(u || "") ? u : ""; }
+
+  function card(x) {
+    const t = text(x), u = safeUrl(x.u);
+    return '<article class="bn-item nf-item" data-c="' + esc(x.c) + '">' +
+      '<div class="nf-meta"><span class="tag nf-k nf-' + esc(x.k) + '">' + esc(T(KIND[x.k] || "Cyber attack")) + "</span>" +
+      '<span class="nf-place">' + SS.icon("globe") + esc(place(x.c)) + "</span>" +
+      '<time class="bn-when" datetime="' + esc(x.d) + '">' + esc(date(x.d)) + "</time>" +
+      (x.un ? '<span class="tag nf-un">' + esc(T("Not fully confirmed")) + "</span>" : "") + "</div>" +
+      '<h3><span class="nf-org">' + esc(x.org) + "</span> " + esc(t.t) + "</h3>" +
+      '<dl class="bn-facts">' +
+      "<dt>" + esc(T("What happened")) + "</dt><dd>" + esc(t.s) + "</dd>" +
+      "<dt>" + esc(T("Who is affected")) + "</dt><dd>" + esc(t.who) + "</dd>" +
+      "<dt>" + esc(T("What to do")) + "</dt><dd>" + esc(t.todo) + "</dd>" +
+      "</dl>" +
+      (u ? '<p class="nf-src">' + esc(T("Source")) + ': <a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer" data-ev="news-source">' + esc(x.src || new URL(u).hostname) + "</a></p>" : "") +
+      "</article>";
+  }
+
+  function render(code) {
+    const host = $("nf-list");
+    if (!host) return;
+    const list = items().filter((x) => code === "ALL" || x.c === code);
+    if (!list.length) {
+      host.innerHTML = '<div class="alert good"><i data-icon="checkCircle"></i><div><h3>' + esc(T("Nothing recent here")) + "</h3><p>" +
+        esc(T("{place}: no serious incidents on the list lately.", { place: place(code) })) + "</p></div></div>";
+      SS.hydrateIcons(host);
+      return;
+    }
+    let out = "", month = "";
+    list.forEach((x) => {
+      const m = x.d.slice(0, 7);
+      if (m !== month) {
+        if (month) out += "</div>";
+        month = m;
+        out += '<h2 class="nf-month">' + esc(date(m + "-01", { month: "long", year: "numeric" })) + '</h2><div class="bn-list">';
+      }
+      out += card(x);
+    });
+    host.innerHTML = out + "</div>";
+    SS.hydrateIcons(host);
+  }
+
+  function buildTabs() {
+    const bar = $("nf-tabs");
+    if (!bar) return;
+    const all = items();
+    if (!all.length) { bar.hidden = true; return; }
+    const n = (code) => (code === "ALL" ? all.length : all.filter((x) => x.c === code).length);
+    bar.innerHTML = COUNTRIES.map(([code, label], i) =>
+      '<button class="tab' + (i === 0 ? " on" : "") + '" type="button" role="tab" aria-selected="' + (i === 0) + '" data-c="' + code + '">' +
+      esc(T(label)) + ' <span class="bn-n">' + n(code) + "</span></button>").join("");
+    bar.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => {
+      bar.querySelectorAll("button").forEach((o) => {
+        const on = o === b;
+        o.classList.toggle("on", on);
+        o.setAttribute("aria-selected", on ? "true" : "false");
+      });
+      SS.event("news-country", true);
+      render(b.dataset.c);
+    }));
+  }
+
+  function stamp() {
+    const el = $("nf-stamp");
+    if (!el) return;
+    const u = window.NEWS && window.NEWS.updated;
+    el.hidden = !u;
+    if (u) el.textContent = T("Updated {date}. Checked every morning.", { date: date(u) });
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    const host = $("nf-list");
+    if (!host) return;
+    if (!items().length) {
+      host.innerHTML = '<div class="alert info"><i data-icon="info"></i><div><h3>' + esc(T("Nothing here yet")) + "</h3><p>" + esc(T("The list is checked every morning.")) + "</p></div></div>";
+      SS.hydrateIcons(host);
+      return;
+    }
+    stamp();
+    buildTabs();
+    render("ALL");
+  });
+})();
