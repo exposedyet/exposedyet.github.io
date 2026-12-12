@@ -2624,7 +2624,7 @@ Every week we pull apart a scam that is hitting people right now. Alongside it, 
 Recent breaches ||| Violazioni recenti
 Who has just been breached ||| Chi ha appena subito una violazione
 Companies whose data has recently turned up in public. Newest first. For each one: what happened, how to find out whether you were caught in it, and the one thing worth doing. ||| Aziende i cui dati sono finiti di recente in pubblico. Dalla più recente. Per ognuna: cosa è successo, come scoprire se sei stato coinvolto e l'unica cosa che vale la pena fare.
-We group these by the company website address, so a company with a .com address shows under Everywhere else even if it is based near you. A breach only appears once it is public and confirmed, which is often months after it happened. ||| Le raggruppiamo in base all'indirizzo del sito dell'azienda, quindi un'azienda con un indirizzo .com compare sotto Nel resto del mondo anche se ha sede vicino a te. Una violazione compare solo quando è pubblica e confermata, spesso mesi dopo che è avvenuta.
+We group these by the company website address, so a company with a .com address shows under Worldwide even if it is based near you. Most do. A breach only appears once it is public and confirmed, which is often months after it happened. ||| Le raggruppiamo in base all'indirizzo del sito dell'azienda, quindi un'azienda con un indirizzo .com compare sotto Nel mondo anche se ha sede vicino a te. Vale per la maggior parte. Una violazione compare solo quando è pubblica e confermata, spesso mesi dopo che è avvenuta.
 United Kingdom ||| Regno Unito
 United States ||| Stati Uniti
 Everywhere else ||| Nel resto del mondo
@@ -2654,7 +2654,7 @@ What was taken: {what}. ||| Cosa è stato rubato: {what}.
 {n} accounts are in the list. ||| Nell'elenco ci sono {n} account.
 This one came from malware on people's own devices, not from the company. ||| Questi dati arrivano da malware sui dispositivi delle persone, non dall'azienda.
 Were you caught in it? ||| Sei stato coinvolto?
-Put your email address into the breach check. It will tell you if this one lists you. ||| Inserisci il tuo indirizzo email nel controllo violazioni. Ti dirà se questa ti include.
+Put your email address into the breach check. It searches a public leak database, which does not cover every breach, so it may not name this one. ||| Inserisci il tuo indirizzo email nel controllo violazioni. Cerca in un database pubblico di fughe di dati, che non copre tutte le violazioni, quindi potrebbe non indicare questa.
 What to do ||| Cosa fare
 Change that password, and anywhere you reused it ||| Cambia quella password, e ovunque tu l'abbia riusata
 Passwords were taken. If you used the same one anywhere else, change it there too: that is how one breach turns into several. ||| Sono state rubate delle password. Se hai usato la stessa altrove, cambiala anche lì: è così che una violazione ne diventa molte.
@@ -2680,8 +2680,9 @@ Nothing collected yet ||| Ancora niente da mostrare
 This list is refreshed every morning. Until the first run finishes there is nothing to show here. ||| Questo elenco si aggiorna ogni mattina. Finché il primo aggiornamento non è completato, qui non c'è niente.
 You can look up a company yourself ||| Puoi cercare un'azienda tu stesso
 Nothing recent here ||| Niente di recente qui
-No breach of a {place} website has been added to the list lately. ||| Di recente non è stata aggiunta nessuna violazione di un sito di questa area: {place}.
+{place}: nothing new has been added to the list lately. ||| {place}: di recente non è stato aggiunto niente di nuovo all'elenco.
 Updated {date}. Source: Have I Been Pwned. ||| Aggiornato il {date}. Fonte: Have I Been Pwned.
 Source: Have I Been Pwned. ||| Fonte: Have I Been Pwned.
 Country ||| Paese
 Get your details taken down ||| Fai rimuovere i tuoi dati
+Worldwide ||| Nel mondo

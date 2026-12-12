@@ -8,7 +8,7 @@
 
   const COUNTRIES = [
     ["AU", "Australia"], ["UK", "United Kingdom"], ["US", "United States"],
-    ["IT", "Italy"], ["GLOBAL", "Everywhere else"],
+    ["IT", "Italy"], ["GLOBAL", "Worldwide"],
   ];
 
   // what leaked, in words
@@ -65,6 +65,13 @@
     },
   };
 
+  // worst first: whatever you can still act on beats whatever you cannot
+  const ORDER = ["card", "gov", "password", "health", "phone", "address", "email"];
+  function pick(kinds) {
+    const k = kinds || [];
+    return ORDER.find((a) => k.indexOf(a) > -1) || "none";
+  }
+
   const data = () => (window.BREACHES && window.BREACHES.items) || [];
   function num(n) {
     try { return n.toLocaleString(SS.locale); } catch (e) { return String(n); }
@@ -84,7 +91,7 @@
   }
 
   function card(b) {
-    const act = ACTION[b.a] || ACTION.none;
+    const act = ACTION[pick(b.k)] || ACTION.none;
     const accounts = b.n ? num(b.n) : "";
     return '<article class="bn-item">' +
       '<div class="bn-head"><h3>' + esc(b.t) + "</h3>" +
@@ -99,7 +106,7 @@
       (b.m ? " " + esc(T("This one came from malware on people's own devices, not from the company.")) : "") +
       "</dd>" +
       "<dt>" + esc(T("Were you caught in it?")) + "</dt><dd>" +
-      esc(T("Put your email address into the breach check. It will tell you if this one lists you.")) +
+      esc(T("Put your email address into the breach check. It searches a public leak database, which does not cover every breach, so it may not name this one.")) +
       ' <a href="footprint.html#breach" data-ev="breach-news-check">' + esc(T("Check my email")) + "</a></dd>" +
       "<dt>" + esc(T("What to do")) + "</dt><dd><b>" + esc(T(act.head)) + ".</b> " + esc(T(act.body)) +
       (act.link ? ' <a href="' + act.link + '" data-ev="breach-news-act">' + esc(T(act.cta)) + "</a>" : "") +
@@ -115,7 +122,7 @@
   function none(country) {
     return '<div class="alert good"><i data-icon="checkCircle"></i><div><h3>' +
       esc(T("Nothing recent here")) + "</h3><p>" +
-      esc(T("No breach of a {place} website has been added to the list lately.", { place: T(country) })) +
+      esc(T("{place}: nothing new has been added to the list lately.", { place: T(country) })) +
       "</p></div></div>";
   }
 
@@ -143,9 +150,10 @@
     if (!data().length) { bar.hidden = true; return; }
     bar.hidden = false;
     const n = counts();
+    const first = Math.max(0, COUNTRIES.findIndex(([code]) => n[code] > 0));
     bar.innerHTML = COUNTRIES.map(([code, label], i) =>
-      '<button class="tab' + (i === 0 ? " on" : "") + '" role="tab" aria-selected="' + (i === 0) + '" data-c="' + code + '">' +
-      esc(T(label)) + (n[code] ? ' <span class="bn-n">' + n[code] + "</span>" : "") + "</button>").join("");
+      '<button class="tab' + (i === first ? " on" : "") + '" role="tab" aria-selected="' + (i === first) + '" data-c="' + code + '">' +
+      esc(T(label)) + ' <span class="bn-n">' + (n[code] || 0) + "</span></button>").join("");
     bar.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => {
       bar.querySelectorAll("button").forEach((o) => {
         const on = o === b;
@@ -155,6 +163,12 @@
       SS.event("breach-news-country", true);
       render(b.dataset.c);
     }));
+  }
+
+  function opening() {
+    const n = counts();
+    const hit = COUNTRIES.find(([code]) => n[code] > 0);
+    return (hit || COUNTRIES[0])[0];
   }
 
   function stamp() {
@@ -192,7 +206,7 @@
     const note = document.querySelector("#sa-breaches .bn-note");
     if (note) note.hidden = !data().length;
     buildTabs();
-    render(COUNTRIES[0][0]);
+    render(opening());
     stamp();
     views();
   });

@@ -33,7 +33,7 @@ KINDS = {
     "Genders": "gender", "Health insurance information": "health", "Medical conditions": "health",
 }
 # the one thing worth doing, most urgent first
-ACTIONS = ["card", "gov", "password", "phone", "health", "address", "email"]
+# which advice an item gets is a wording decision, so the site makes it from "k"
 
 # which tab an item shows under, worked out from the website address
 TLDS = {"au": "AU", "uk": "UK", "it": "IT", "us": "US"}
@@ -75,7 +75,6 @@ def pick(raw):
             if k and k not in seen:
                 seen.add(k)
                 kinds.append(k)
-        action = next((a for a in ACTIONS if a in seen), "none")
         out.append({
             "d": added,
             "b": (b.get("BreachDate") or "")[:10],
@@ -84,7 +83,6 @@ def pick(raw):
             "c": bucket(b.get("Domain")),
             "n": int(b.get("PwnCount") or 0),
             "k": kinds,
-            "a": action,
             "s": bool(b.get("IsSensitive")),
             "m": bool(b.get("IsMalware")),
         })
