@@ -5,7 +5,7 @@
    src = source name, u = source link.
    Written in our own words from the source. Never add an item without a real source. */
 window.NEWS = {
-  updated: "2026-12-12",
+  updated: "2026-12-13",
   items: [
     {
       d: "2026-12-12", c: "IT", org: "Provincia di Bolzano", k: "attack",
@@ -282,6 +282,271 @@ window.NEWS = {
         who: "Le agenzie di intelligence USA. Non sono segnalati effetti sul pubblico.",
         todo: "Non devi fare nulla." },
       src: "Defense One", u: "https://www.defenseone.com/threats/2026/11/cia-odni-unclassified-intelligence-system-hacked/417445/"
+    },
+    {
+      "d": "2026-12-11",
+      "c": "AU",
+      "org": "Monash IVF",
+      "k": "breach",
+      "un": true,
+      "en": {
+        "t": "Hackers threaten to publish Monash IVF patient data, court blocks it",
+        "s": "The hackers behind the Monash IVF breach demanded a ransom by Sunday 13 December and threatened to release the data of more than 18,000 patients. Their figures have not been checked independently. On 11 December, Monash IVF won an interim order from the NSW Supreme Court that bans anyone from publishing or sharing the stolen data.",
+        "who": "Monash IVF patients and people who made fertility enquiries.",
+        "todo": "Do not go looking for leaked files: sharing them is now against a court order. Watch for messages that mention your treatment and contact Monash IVF only through numbers you already know."
+      },
+      "it": {
+        "t": "Gli hacker minacciano di pubblicare i dati dei pazienti di Monash IVF, il tribunale lo vieta",
+        "s": "Gli hacker dietro la violazione di Monash IVF hanno chiesto un riscatto entro domenica 13 dicembre, minacciando di diffondere i dati di oltre 18.000 pazienti. I loro numeri non sono stati verificati in modo indipendente. L'11 dicembre Monash IVF ha ottenuto dalla Corte Suprema del NSW un'ordinanza provvisoria che vieta a chiunque di pubblicare o condividere i dati rubati.",
+        "who": "Pazienti di Monash IVF e persone che hanno chiesto informazioni sulla fertilità.",
+        "todo": "Non cercare i file trapelati: condividerli ora viola un ordine del tribunale. Diffida dei messaggi che citano le tue cure e contatta Monash IVF solo ai numeri che conosci già."
+      },
+      "src": "ABC News",
+      "u": "https://www.abc.net.au/news/2026-12-10/monash-ivf-hacker-threatens-data-release/107484078"
+    },
+    {
+      "d": "2026-12-10",
+      "c": "EU",
+      "org": "Wizz Air",
+      "k": "breach",
+      "en": {
+        "t": "Wizz Air customer emails and scrambled passwords taken",
+        "s": "Wizz Air said someone reached the email addresses and password hashes of some customer accounts. A hash is a scrambled form of the password, but weak passwords can sometimes be worked out from it. Card details were not involved.",
+        "who": "Some Wizz Air account holders. The number has not been given.",
+        "todo": "Change your Wizz Air password, and change it anywhere else you used the same one. Turn on two step login where you can. Expect fake flight change or refund emails."
+      },
+      "it": {
+        "t": "Sottratte email e password cifrate dei clienti Wizz Air",
+        "s": "Wizz Air ha detto che qualcuno ha raggiunto gli indirizzi email e le password cifrate (hash) di alcuni account. L'hash è una forma rimescolata della password, ma quelle deboli a volte si possono ricavare. I dati delle carte non sono coinvolti.",
+        "who": "Alcuni titolari di account Wizz Air. Il numero non è stato comunicato.",
+        "todo": "Cambia la password di Wizz Air e cambiala ovunque hai usato la stessa. Attiva la verifica in due passaggi dove puoi. Aspettati email false su cambi volo o rimborsi."
+      },
+      "src": "ITV News",
+      "u": "https://www.itv.com/news/2026-12-12/wizz-air-jet2-and-gumtree-among-the-latest-firms-hit-by-data-breaches"
+    },
+    {
+      "d": "2026-12-10",
+      "c": "AU",
+      "org": "4Cyte Pathology",
+      "k": "breach",
+      "un": true,
+      "en": {
+        "t": "4Cyte Pathology investigates a claimed theft of lab data",
+        "s": "Pathology company 4Cyte said someone got unauthorised access to part of its systems. A criminal group called 2027 Dataleaks claims to hold staff records and thousands of lab test rows. 4Cyte is checking those claims. Its testing services are running normally.",
+        "who": "Possibly some 4Cyte patients and staff. Nothing has been confirmed.",
+        "todo": "4Cyte says it will tell anyone affected. Until then, be wary of calls or messages that mention your test results."
+      },
+      "it": {
+        "t": "4Cyte Pathology indaga su un presunto furto di dati di laboratorio",
+        "s": "Il laboratorio di analisi 4Cyte ha detto che qualcuno ha avuto accesso non autorizzato a una parte dei suoi sistemi. Un gruppo criminale chiamato 2027 Dataleaks dice di avere schede del personale e migliaia di righe di esami. 4Cyte sta verificando. I servizi di analisi funzionano normalmente.",
+        "who": "Forse alcuni pazienti e dipendenti di 4Cyte. Nulla è confermato.",
+        "todo": "4Cyte dice che avviserà gli interessati. Nel frattempo diffida di telefonate o messaggi che citano i tuoi esami."
+      },
+      "src": "Cyber Daily",
+      "u": "https://www.cyberdaily.au/security/14556-exclusive-4cyte-pathology-investigating-data-breach-hacker-claims-lab-data-exposed"
+    },
+    {
+      "d": "2026-12-09",
+      "c": "AU",
+      "org": "Cabrini Health",
+      "k": "breach",
+      "en": {
+        "t": "Cabrini confirms some patient information was in hacked data",
+        "s": "Melbourne hospital group Cabrini found someone using one administrative staff account on 3 December. On 9 December it confirmed that some limited patient information was in the data involved. It has not said how many patients or what kind of information. The 2027 Dataleaks group lists Cabrini on its leak site.",
+        "who": "Some Cabrini patients and staff. Cabrini will contact those at risk directly.",
+        "todo": "Be careful with unexpected emails, calls or texts that claim to be from Cabrini. Call the hospital on its listed number if you are unsure."
+      },
+      "it": {
+        "t": "Cabrini conferma che alcuni dati dei pazienti erano tra quelli violati",
+        "s": "Il gruppo ospedaliero Cabrini di Melbourne ha scoperto il 3 dicembre che qualcuno usava l'account di un dipendente amministrativo. Il 9 dicembre ha confermato che tra i dati coinvolti c'erano alcune informazioni limitate sui pazienti. Non ha detto quanti pazienti né quali dati. Il gruppo 2027 Dataleaks elenca Cabrini sul suo sito di fughe di dati.",
+        "who": "Alcuni pazienti e dipendenti di Cabrini. Cabrini contatterà direttamente chi è a rischio.",
+        "todo": "Fai attenzione a email, telefonate o SMS inattesi che dicono di essere di Cabrini. Se hai dubbi chiama l'ospedale al numero ufficiale."
+      },
+      "src": "Breach News",
+      "u": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/"
+    },
+    {
+      "d": "2026-12-09",
+      "c": "AU",
+      "org": "Estia Health",
+      "k": "breach",
+      "un": true,
+      "en": {
+        "t": "Aged care provider Estia Health responds to a cyber incident",
+        "s": "Estia Health said an outside party got unauthorised access to its systems and that someone is claiming online to hold some of its information. The 2027 Dataleaks group listed Estia on 6 December. The investigation is ongoing and no data has been confirmed. Care services are not affected.",
+        "who": "Possibly residents, families and staff. Nothing has been confirmed yet.",
+        "todo": "Estia says it will never ask for passwords, bank details or payments by phone, email, text or WhatsApp. Treat any such request as a scam."
+      },
+      "it": {
+        "t": "La rete di RSA Estia Health gestisce un incidente informatico",
+        "s": "Estia Health ha detto che un soggetto esterno ha avuto accesso non autorizzato ai suoi sistemi e che qualcuno sostiene online di avere alcuni suoi dati. Il gruppo 2027 Dataleaks ha elencato Estia il 6 dicembre. L'indagine è in corso e nessun dato è stato confermato. L'assistenza non ha subito effetti.",
+        "who": "Forse ospiti, familiari e personale. Nulla è ancora confermato.",
+        "todo": "Estia dice che non chiederà mai password, dati bancari o pagamenti per telefono, email, SMS o WhatsApp. Considera ogni richiesta del genere una truffa."
+      },
+      "src": "Cyber Daily",
+      "u": "https://www.cyberdaily.au/security/14553-exclusive-estia-health-regis-healthcare-investigating-data-breaches-as-cyber-extortionist-lists-8-aussie-healthcare-providers"
+    },
+    {
+      "d": "2026-12-09",
+      "c": "AU",
+      "org": "Regis Healthcare",
+      "k": "breach",
+      "en": {
+        "t": "Regis Healthcare says some staff, resident and visitor data was hit",
+        "s": "Aged care provider Regis had a cyber incident on 1 December. It says some limited employee, resident and visitor data was affected, but no clinical records, identity documents, government numbers or bank details. Care was not disrupted. The 2027 Dataleaks group also lists Regis on its leak site.",
+        "who": "Some Regis employees, residents and visitors.",
+        "todo": "Watch for messages pretending to be Regis, especially ones asking for money or logins. Regis posts updates on regis.com.au."
+      },
+      "it": {
+        "t": "Regis Healthcare: colpiti alcuni dati di personale, ospiti e visitatori",
+        "s": "La rete di RSA Regis ha subito un incidente informatico il 1° dicembre. Dice che sono coinvolti alcuni dati limitati di dipendenti, ospiti e visitatori, ma non cartelle cliniche, documenti d'identità, numeri governativi o dati bancari. L'assistenza non si è interrotta. Anche Regis compare sul sito del gruppo 2027 Dataleaks.",
+        "who": "Alcuni dipendenti, ospiti e visitatori di Regis.",
+        "todo": "Diffida dei messaggi che fingono di essere Regis, soprattutto se chiedono soldi o credenziali. Regis pubblica aggiornamenti su regis.com.au."
+      },
+      "src": "Cyber Daily",
+      "u": "https://www.cyberdaily.au/security/14553-exclusive-estia-health-regis-healthcare-investigating-data-breaches-as-cyber-extortionist-lists-8-aussie-healthcare-providers"
+    },
+    {
+      "d": "2026-12-05",
+      "c": "AU",
+      "org": "Village Roadshow Theme Parks",
+      "k": "breach",
+      "en": {
+        "t": "Theme park customers exposed through ticketing company accesso",
+        "s": "Village Roadshow Theme Parks (Movie World, Sea World, Wet'n'Wild) confirmed that its customers' personal information was accessed through a breach at its ticketing provider, accesso. It says there is no sign that card or bank details were involved. SEA LIFE Sydney Aquarium is also understood to be affected, along with LEGOLAND parks overseas.",
+        "who": "Some Village Roadshow theme park customers. The number has not been given.",
+        "todo": "If your pass barcode was affected you will be sent a new one. Be wary of ticket deals or refund messages that arrive out of the blue."
+      },
+      "it": {
+        "t": "Clienti dei parchi a tema esposti tramite la società di biglietti accesso",
+        "s": "Village Roadshow Theme Parks (Movie World, Sea World, Wet'n'Wild) ha confermato che i dati dei suoi clienti sono stati consultati in una violazione del suo fornitore di biglietti, accesso. Dice che non ci sono segni di coinvolgimento di carte o conti. Sarebbe coinvolto anche l'acquario SEA LIFE di Sydney, oltre ai parchi LEGOLAND all'estero.",
+        "who": "Alcuni clienti dei parchi Village Roadshow. Il numero non è stato comunicato.",
+        "todo": "Se il codice a barre del tuo abbonamento è coinvolto, te ne manderanno uno nuovo. Diffida di offerte sui biglietti o messaggi di rimborso inattesi."
+      },
+      "src": "Australasian Leisure Management",
+      "u": "https://www.ausleisure.com.au/news/village-roadshow-theme-parks-confirms-customer-data-exposure-in-accesso-cyber-security-incident"
+    },
+    {
+      "d": "2026-12-05",
+      "c": "AU",
+      "org": "PetSure",
+      "k": "breach",
+      "en": {
+        "t": "PetSure veterinary claim documents accessed",
+        "s": "Pet insurer PetSure found on 2 December that intruders had reached cloud storage holding veterinary claim documents. Mostly names, postal addresses, emails and phone numbers were involved, with more information in a very small number of cases. There is no sign that policies or customer accounts were accessed. PetSure handles pet insurance sold under brands such as Medibank, Bupa and HCF.",
+        "who": "A limited number of pet insurance customers. PetSure has contacted those it believes are affected.",
+        "todo": "If you get a message about this, check it is real using the support number in PetSure's own notice, not one in the message."
+      },
+      "it": {
+        "t": "Consultati i documenti dei rimborsi veterinari di PetSure",
+        "s": "L'assicurazione per animali PetSure ha scoperto il 2 dicembre che degli intrusi avevano raggiunto un archivio cloud con documenti dei rimborsi veterinari. Si tratta soprattutto di nomi, indirizzi, email e numeri di telefono, con altri dati in pochissimi casi. Non ci sono segni di accesso a polizze o account. PetSure gestisce polizze vendute con marchi come Medibank, Bupa e HCF.",
+        "who": "Un numero limitato di clienti con assicurazione per animali. PetSure ha contattato chi ritiene coinvolto.",
+        "todo": "Se ricevi un messaggio su questo, verifica che sia vero con il numero di assistenza indicato nell'avviso ufficiale di PetSure, non con quello nel messaggio."
+      },
+      "src": "Alias News",
+      "u": "https://aliasnews.com/petsure-veterinary-claim-documents-breach/"
+    },
+    {
+      "d": "2026-12-04",
+      "c": "AU",
+      "org": "Dan Murphy's",
+      "k": "breach",
+      "en": {
+        "t": "Dan Murphy's loyalty members' details accessed",
+        "s": "Dan Murphy's found on 2 December that someone had got into customer data from its My Dan's membership program. It says fewer than 0.5 percent of members may be affected, reportedly under 20,000 people. No payment details or passwords were taken and the breach is contained. Affected customers have been contacted.",
+        "who": "A small share of My Dan's members, reportedly under 20,000.",
+        "todo": "Be wary of texts offering free member deals that ask for a small payment. Dan Murphy's has not sent any such offer."
+      },
+      "it": {
+        "t": "Consultati i dati dei soci fedeltà di Dan Murphy's",
+        "s": "Dan Murphy's ha scoperto il 2 dicembre un accesso ai dati del suo programma fedeltà My Dan's. Dice che potrebbe essere coinvolto meno dello 0,5 per cento dei soci, secondo le fonti meno di 20.000 persone. Pagamenti e password non sono stati sottratti e la violazione è contenuta. I clienti coinvolti sono stati contattati.",
+        "who": "Una piccola parte dei soci My Dan's, secondo le fonti meno di 20.000.",
+        "todo": "Diffida degli SMS che offrono regali ai soci in cambio di un piccolo pagamento. Dan Murphy's non ha mandato offerte del genere."
+      },
+      "src": "InDaily",
+      "u": "https://www.indailysa.com.au/news/just-in/2026/12/04/dan-murphys-loyalty-members-targeted-in-data-breach"
+    },
+    {
+      "d": "2026-12-04",
+      "c": "US",
+      "org": "Liberty Mutual",
+      "k": "breach",
+      "un": true,
+      "en": {
+        "t": "Hackers email Liberty Mutual customers claiming to have photos of their homes",
+        "s": "A group called Redwire started emailing Liberty Mutual customers, claiming it stole insurance claim records and over 250,000 photos of homes from a company that handles photo uploads in the Liberty Mutual app. Liberty Mutual is investigating and has not confirmed the claims.",
+        "who": "Possibly Liberty Mutual customers who uploaded claim photos. Numbers are not confirmed.",
+        "todo": "Do not reply to or pay anyone who emails you about this. Report the email to Liberty Mutual through its official website."
+      },
+      "it": {
+        "t": "Hacker scrivono ai clienti Liberty Mutual dicendo di avere foto delle loro case",
+        "s": "Un gruppo chiamato Redwire ha iniziato a scrivere ai clienti Liberty Mutual, sostenendo di aver rubato pratiche di sinistro e oltre 250.000 foto di abitazioni da una società che gestisce il caricamento delle foto nell'app Liberty Mutual. Liberty Mutual sta indagando e non ha confermato.",
+        "who": "Forse i clienti Liberty Mutual che hanno caricato foto di sinistri. I numeri non sono confermati.",
+        "todo": "Non rispondere e non pagare chi ti scrive su questo. Segnala l'email a Liberty Mutual tramite il sito ufficiale."
+      },
+      "src": "BleepingComputer",
+      "u": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+    },
+    {
+      "d": "2026-12-03",
+      "c": "US",
+      "org": "DoorDash",
+      "k": "breach",
+      "en": {
+        "t": "DoorDash says attackers using AI tools took customer contact details",
+        "s": "DoorDash said attackers who used AI tools probed its systems from 22 October to 25 November and took customer names, emails, phone numbers and delivery addresses. Some driver records were also reached. Cards, passwords and full bank details were not. Have I Been Pwned later loaded about 274 million email addresses linked to the breach, which is not the same as 274 million people.",
+        "who": "DoorDash customers worldwide, including Australia, and some drivers.",
+        "todo": "Check your email at the breach checker on this site. DoorDash will never ask for your password or a sign in code. Expect convincing fake delivery messages."
+      },
+      "it": {
+        "t": "DoorDash: attaccanti con strumenti di IA hanno preso i contatti dei clienti",
+        "s": "DoorDash ha detto che degli attaccanti con strumenti di IA hanno sondato i suoi sistemi dal 22 ottobre al 25 novembre e hanno preso nomi, email, numeri di telefono e indirizzi di consegna dei clienti. Sono stati raggiunti anche alcuni dati dei fattorini. Carte, password e dati bancari completi no. Have I Been Pwned ha poi caricato circa 274 milioni di indirizzi email collegati, che non equivalgono a 274 milioni di persone.",
+        "who": "Clienti DoorDash in tutto il mondo, Australia compresa, e alcuni fattorini.",
+        "todo": "Controlla la tua email con il controllo violazioni di questo sito. DoorDash non ti chiederà mai la password o un codice di accesso. Aspettati falsi messaggi di consegna molto credibili."
+      },
+      "src": "BleepingComputer",
+      "u": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+    },
+    {
+      "d": "2026-12-03",
+      "c": "AU",
+      "org": "Albury Wodonga Health",
+      "k": "breach",
+      "un": true,
+      "en": {
+        "t": "Albury Wodonga Health investigates access to internal information",
+        "s": "Albury Wodonga Health said it learned of unauthorised access to internal information on 1 December and is working out what was involved. Patient care was not disrupted. The 2027 Dataleaks group later listed it and claims to hold pathology, emergency and maternity records for thousands of patients. Those claims are not confirmed.",
+        "who": "Possibly patients of the Albury and Wodonga hospitals. Nothing has been confirmed.",
+        "todo": "Be wary of calls or messages that mention your hospital visit, tests or a birth. Check with the hospital on its listed number."
+      },
+      "it": {
+        "t": "Albury Wodonga Health indaga su un accesso a informazioni interne",
+        "s": "Albury Wodonga Health ha detto di aver scoperto il 1° dicembre un accesso non autorizzato a informazioni interne e sta verificando cosa è coinvolto. L'assistenza ai pazienti non si è interrotta. Il gruppo 2027 Dataleaks l'ha poi elencata e sostiene di avere esami di laboratorio, accessi in pronto soccorso e dati di maternità di migliaia di pazienti. Queste affermazioni non sono confermate.",
+        "who": "Forse pazienti degli ospedali di Albury e Wodonga. Nulla è confermato.",
+        "todo": "Diffida di telefonate o messaggi che citano un tuo ricovero, esami o un parto. Verifica con l'ospedale al numero ufficiale."
+      },
+      "src": "The Border Mail",
+      "u": "https://www.bordermail.com.au/story/9406482/albury-wodonga-health-investigates-cyber-security-breach/"
+    },
+    {
+      "d": "2026-12-02",
+      "c": "AU",
+      "org": "Murdoch University",
+      "k": "breach",
+      "en": {
+        "t": "Murdoch University student and staff data caught in the Turnitin breach",
+        "s": "Murdoch University told students and staff that some of its data was exposed in a breach at Turnitin, the plagiarism checking service. Attackers had access to parts of Turnitin's systems for about 54 days from 1 October. Murdoch's own network was not breached and passwords were not affected. Exactly which details were taken is still being confirmed.",
+        "who": "Murdoch University students and staff, and Turnitin users at other universities.",
+        "todo": "Watch for phishing emails that mention Turnitin or your assignments. Log in only through your university's usual portal."
+      },
+      "it": {
+        "t": "Dati di studenti e personale della Murdoch University nella violazione di Turnitin",
+        "s": "La Murdoch University ha comunicato a studenti e personale che alcuni suoi dati sono stati esposti in una violazione di Turnitin, il servizio antiplagio. Gli attaccanti hanno avuto accesso a parti dei sistemi di Turnitin per circa 54 giorni dal 1° ottobre. La rete della Murdoch non è stata violata e le password non sono coinvolte. Quali dati siano stati presi è ancora in verifica.",
+        "who": "Studenti e personale della Murdoch University, e utenti di Turnitin in altre università.",
+        "todo": "Diffida delle email di phishing che citano Turnitin o i tuoi elaborati. Accedi solo dal solito portale dell'università."
+      },
+      "src": "Murdoch University",
+      "u": "https://www.murdoch.edu.au/mymurdoch/announcements/cybersecurity-incident--turnitin"
     }
   ]
 };
