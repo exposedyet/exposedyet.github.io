@@ -150,7 +150,7 @@
     { href: "passwords.html", label: "Passwords", icon: "key" },
     { href: "link-checker.html", label: "Scam Checker", icon: "radar" },
     { href: "phishing.html", label: "Phishing", icon: "hook" },
-    { href: "scams.html", label: "Scam Alerts", icon: "alert" },
+    { href: "scams.html", label: "News", icon: "alert" },
     { href: "footprint.html", label: "Footprint", icon: "userSearch" },
     { href: "tools.html", label: "All tools", icon: "sparkles" },
     { href: "about.html", label: "About", icon: "user" },
@@ -234,7 +234,7 @@
       '<li><a href="link-checker.html#clean">Clean a tracking link</a></li><li><a href="footprint.html#photo">What does a photo reveal?</a></li><li><a href="phone-check.html">Is this number a scam?</a></li><li><a href="scam-simulator.html">Scam chat simulator</a></li><li><a href="remove-my-data.html">Remove my data</a></li><li><a href="find-my-accounts.html">Find my old accounts</a></li><li><a href="link-checker.html#email">Email header analyser</a></li><li><a href="footprint.html#companies">Has a company been hacked?</a></li><li><a href="index.html#exposure">Privacy exposure score</a></li></ul></div>' +
       "<div><h2 class='foot-h'>Learn</h2><ul>" +
       '<li><a href="help.html">I think I\'ve been scammed</a></li><li><a href="' + (LANG === "it" ? "guide-truffe.html" : "scam-guides.html") + '">Scam guides</a></li><li><a href="phishing.html">Spot phishing</a></li><li><a href="phishing.html#quiz">Phishing quiz</a></li>' +
-      '<li><a href="footprint.html">Your digital footprint</a></li><li><a href="scams.html">Scam of the week</a></li><li><a href="checklist.html">Security checklist</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="#" data-feedback>Send feedback</a></li><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy &amp; disclaimer</a></li><li><a href="terms.html">Terms &amp; copyright</a></li></ul></div>' +
+      '<li><a href="footprint.html">Your digital footprint</a></li><li><a href="scams.html">Scam of the week</a></li><li><a href="scams.html#breaches">Latest breaches</a></li><li><a href="checklist.html">Security checklist</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="#" data-feedback>Send feedback</a></li><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy &amp; disclaimer</a></li><li><a href="terms.html">Terms &amp; copyright</a></li></ul></div>' +
       "</div>" +
       '<div class="foot-bottom"><span>&copy; ' + new Date().getFullYear() + " " + SITE.name + "™. " + tr("All rights reserved.") + ' <a href="terms.html">' + tr("Terms") + "</a>. " + tr("Information only. No tool can guarantee a site or message is safe.") + "</span>" +
       '<span>Created by <a href="about.html">Diego Valente</a> · <a href="https://www.linkedin.com/in/diego-valente-cyber" target="_blank" rel="noopener">LinkedIn</a> · <a href="mailto:hello@exposedyet.com">hello@exposedyet.com</a> · No cookies. No ads.</span></div></div>';

@@ -2687,3 +2687,17 @@ Country ||| Paese
 Get your details taken down ||| Fai rimuovere i tuoi dati
 Worldwide ||| Nel mondo
 Worth knowing ||| Da sapere
+News ||| Notizie
+Latest breaches ||| Ultime violazioni
+Scam and breach news ||| Notizie su truffe e violazioni
+Scam of the Week and Latest Data Breaches · ExposedYet ||| Truffa della settimana e ultime violazioni di dati · ExposedYet
+A real scam pulled apart every week, plus the companies whose customer data has just leaked, by country, and what to do if you were caught in one. ||| Ogni settimana una truffa reale smontata pezzo per pezzo, più le aziende i cui dati dei clienti sono appena trapelati, divise per paese, e cosa fare se sei coinvolto.
+Companies whose customer data has just leaked, by country, with what to do if you were caught in one. ||| Aziende i cui dati dei clienti sono appena trapelati, divise per paese, con cosa fare se sei coinvolto.
+See the list ||| Vedi l'elenco
+A company ||| Un'azienda
+A photo ||| Una foto
+Stop leaking ||| Smetti di diffondere dati
+See the latest breaches by country, with what to do ||| Vedi le ultime violazioni per paese, con cosa fare
+Updated daily ||| Aggiornato ogni giorno
+The scam going around right now, pulled apart line by line, plus the companies whose data has just leaked, by country. ||| La truffa che gira in questo momento, smontata riga per riga, più le aziende i cui dati sono appena trapelati, divise per paese.
+See the latest ||| Vedi le novità

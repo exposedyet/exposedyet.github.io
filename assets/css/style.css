@@ -1655,11 +1655,10 @@ main :is(p, li, .muted) a:not([class]), .foot-bottom span a:not([class]) { text-
 .ck-tips { margin-top: 24px; }
 
 /* Scam Alerts: the two views, and the recent breaches list */
-.sa-views { margin-bottom: 22px; }
-.sa-views .tab { display: inline-flex; align-items: center; gap: 8px; border: 0; background: none; padding: 8px 16px; border-radius: 9px;
-  cursor: pointer; color: var(--muted); font-weight: 600; font-size: 14px; font-family: inherit; }
-.sa-views .tab svg { width: 16px; height: 16px; }
-.sa-views .tab.on { background: linear-gradient(135deg, var(--cyan), var(--blue)); color: #031220; }
+/* the two views are the main choice on the page, so they get the big tab bar */
+.sa-views { max-width: 680px; margin-bottom: 26px; }
+.sa-views .tab { font-size: 16px; padding: 14px 16px; font-family: inherit; }
+.sa-views .tab svg { width: 18px; height: 18px; }
 .bn-stamp { font-size: 13px; margin: 0 0 16px; }
 .bn-tabs { margin-bottom: 18px; }
 .bn-n { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 5px; margin-left: 6px;
@@ -1681,9 +1680,8 @@ main :is(p, li, .muted) a:not([class]), .foot-bottom span a:not([class]) { text-
   .bn-item { padding: 16px 16px; }
   .bn-head h3 { font-size: 17px; }
   .bn-facts dd { font-size: 14.5px; }
-  .sa-views { display: flex; width: 100%; }
-  .sa-views .tab { flex: 1; min-width: 0; justify-content: center; padding: 10px 6px; font-size: 13.5px;
-    white-space: normal; text-align: center; line-height: 1.25; }
+  .sa-views .tab { min-width: 0; padding: 12px 8px; font-size: 14.5px; white-space: normal; text-align: center; line-height: 1.25; }
+  .sa-views .tab svg { display: none; }
   /* .tabs is already a two column grid here: give the odd fifth tab the full row */
   .bn-tabs .tab { white-space: normal; padding: 11px 8px; font-size: 14px; line-height: 1.25; }
   .bn-tabs .tab:last-child { grid-column: 1 / -1; }
@@ -1696,3 +1694,12 @@ main :is(p, li, .muted) a:not([class]), .foot-bottom span a:not([class]) { text-
 .bn-said { margin: 12px 0 0; padding: 12px 14px; border-radius: 12px; font-size: 15px;
   background: rgba(60, 170, 255, .10); border: 1px solid rgba(120, 210, 255, .28); }
 .bn-said b { color: var(--cyan); }
+/* home: the breaches banner sits under the Scam of the week one, in the cyan of the breach tools */
+.alert-banner.ab-breach { margin-top: 0; margin-bottom: 16px; border-color: rgba(34, 211, 238, 0.35); background: linear-gradient(90deg, rgba(34, 211, 238, 0.09), var(--panel) 40%); }
+.alert-banner.ab-breach:hover { border-color: var(--cyan); }
+.ab-breach .ab-icon { background: rgba(34, 211, 238, 0.15); color: var(--cyan); }
+.ab-breach .ab-k, .alert-banner.ab-breach .go { color: var(--cyan); }
+/* footprint: from the newest breaches to the full list by country */
+.fp-more { margin: 16px 0 0; font-weight: 600; }
+.fp-more a { display: inline-flex; align-items: center; gap: 6px; }
+.fp-more svg { width: 16px; height: 16px; }

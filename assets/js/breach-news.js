@@ -198,10 +198,18 @@
       if (v === "breaches") SS.event("breach-news-open", true);
       try { history.replaceState(null, "", v === "week" ? location.pathname : "#breaches"); } catch (e) {}
     }));
-    if (location.hash === "#breaches") {
-      const b = bar.querySelector('[data-v="breaches"]');
-      if (b) b.click();
-    }
+    // show how much is in there, so the second view does not look empty or optional
+    const bb = bar.querySelector('[data-v="breaches"]');
+    if (bb && data().length && !bb.querySelector(".bn-n")) bb.insertAdjacentHTML("beforeend", ' <span class="bn-n">' + data().length + "</span>");
+    const follow = () => {
+      if (location.hash !== "#breaches") return;
+      if (bb && bb.getAttribute("aria-selected") !== "true") bb.click();
+      const host = $("sa-views");
+      if (host && host.scrollIntoView && document.readyState === "complete") host.scrollIntoView({ block: "start" });
+    };
+    follow();
+    // the footer link points here too, and on this page it only changes the hash
+    window.addEventListener("hashchange", follow);
   }
 
   document.addEventListener("DOMContentLoaded", () => {
