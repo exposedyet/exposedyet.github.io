@@ -152,7 +152,7 @@
     { href: "phishing.html", label: "Phishing", icon: "hook" },
     { href: "scams.html", label: "Scam Alerts", icon: "alert" },
     { href: "footprint.html", label: "Footprint", icon: "userSearch" },
-    { href: "checklist.html", label: "Checklist", icon: "listCheck" },
+    { href: "tools.html", label: "All tools", icon: "sparkles" },
     { href: "about.html", label: "About", icon: "user" },
   ];
   function currentPage() {

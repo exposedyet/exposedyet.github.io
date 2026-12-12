@@ -2526,3 +2526,85 @@ Ticks are saved on this device only. The score only changes when the scan sees t
 Username or gamertag ||| Nome utente / gamertag
 Town or city ||| Città
 Fill in at least one box above ||| Compila almeno un campo qui sopra
+All Free Tools: Scam, Privacy and Password Checkers · ExposedYet ||| Tutti gli strumenti gratuiti: truffe, privacy e password · ExposedYet
+Every free tool on ExposedYet in one place. Check a scam message, link, QR code or phone number, test a password, see what websites know about you and clean up your data. No sign up. ||| Tutti gli strumenti gratuiti di ExposedYet in un unico posto. Controlla un messaggio sospetto, un link, un codice QR o un numero di telefono, testa una password, scopri cosa sanno di te i siti web e ripulisci i tuoi dati. Senza registrazione.
+Every tool, ||| Tutti gli strumenti,
+in one place ||| in un unico posto
+All of them are free and none of them ask you to sign up. Everything you type is read inside your browser and stays on your device. ||| Sono tutti gratuiti e nessuno chiede di registrarsi. Tutto ciò che scrivi viene letto dentro il tuo browser e resta sul tuo dispositivo.
+Something arrived and it feels wrong. Start here. ||| Ti è arrivato qualcosa e ti puzza. Parti da qui.
+Paste a link, a message or a screenshot and see the warning signs, a risk score and what to do next. ||| Incolla un link, un messaggio o uno screenshot e vedi i segnali d'allarme, un punteggio di rischio e cosa fare dopo.
+Check something ||| Controlla qualcosa
+See where a number really comes from, whether it can charge you, and the tricks behind missed call scams. ||| Scopri da dove arriva davvero un numero, se può addebitarti dei costi e i trucchi dietro le truffe delle chiamate perse.
+QR code checker ||| Verifica codice QR
+Scan a QR code with your camera or a photo and see where it actually goes before you open it. ||| Scansiona un codice QR con la fotocamera o da una foto e scopri dove porta davvero prima di aprirlo.
+Paste the hidden part of an email and find out who really sent it and which country it came from. ||| Incolla la parte nascosta di un'email e scopri chi l'ha inviata davvero e da quale paese arriva.
+Analyse an email ||| Analizza un'email
+Can emails be faked from this domain? ||| Si possono falsificare email da questo dominio?
+Check whether a company has protected its domain, or whether anyone can send email pretending to be them. ||| Controlla se un'azienda ha protetto il suo dominio o se chiunque può inviare email fingendosi loro.
+Check a domain ||| Controlla un dominio
+Talk to a scammer safely and find out whether you would have fallen for it. Four real scams to play. ||| Parla con un truffatore in tutta sicurezza e scopri se ci saresti cascato. Quattro truffe reali da giocare.
+Try it ||| Provalo
+What is already out there about me? ||| Cosa c'è già in giro su di me?
+What leaked, what websites can see, and what a stranger could find. ||| Cosa è trapelato, cosa vedono i siti web e cosa potrebbe trovare uno sconosciuto.
+See which data breaches your email appears in, what leaked in each one, and what to do about it. ||| Scopri in quali violazioni di dati compare la tua email, cosa è trapelato in ognuna e cosa fare.
+Test a password against billions of leaked ones and see how fast it could be cracked. It never leaves your device. ||| Confronta una password con miliardi di password trapelate e scopri quanto in fretta potrebbe essere violata. Non lascia mai il tuo dispositivo.
+Privacy exposure scan ||| Scansione dell'esposizione privacy
+See exactly what every website learns about you the moment you arrive, scored out of 100, with the fixes. ||| Scopri esattamente cosa impara su di te ogni sito nel momento in cui arrivi, con un punteggio su 100 e le soluzioni.
+Scan me ||| Scansionami
+Search yourself ||| Cercati
+Run the same searches a stalker would run on your name, email, phone number and username. ||| Esegui le stesse ricerche che farebbe uno stalker sul tuo nome, email, numero di telefono e nome utente.
+Look up any company and see whether it has been breached, when, and what was taken. ||| Cerca qualsiasi azienda e scopri se ha subito una violazione, quando e cosa è stato rubato.
+Look up a company ||| Cerca un'azienda
+What is hidden in my photo? ||| Cosa è nascosto nella mia foto?
+See the exact location, time and device stored inside a photo, then download a clean copy with it removed. ||| Scopri il luogo esatto, l'ora e il dispositivo salvati dentro una foto, poi scarica una copia pulita senza quei dati.
+Check a photo ||| Controlla una foto
+Clean up and lock down ||| Ripulisci e metti in sicurezza
+Shrink what is public and make the important accounts hard to break into. ||| Riduci ciò che è pubblico e rendi difficile entrare negli account importanti.
+Get yourself off people search sites one by one, with a ready made removal letter you can send. ||| Rimuoviti dai siti di ricerca persone uno alla volta, con una lettera di cancellazione già pronta da inviare.
+Track down forgotten accounts tied to your email, then close the ones you do not use any more. ||| Rintraccia gli account dimenticati collegati alla tua email, poi chiudi quelli che non usi più.
+Password and PIN generator ||| Generatore di password e PIN
+Make a password nobody can crack, a passphrase you can actually remember, or a safe PIN. ||| Crea una password che nessuno può violare, una passphrase che ricordi davvero o un PIN sicuro.
+Generate one ||| Generane una
+Clean a link ||| Pulisci un link
+Strip the tracking codes out of a link before you share it, so it cannot follow whoever you send it to. ||| Togli i codici di tracciamento da un link prima di condividerlo, così non segue chi lo riceve.
+The short list of things that genuinely protect you, scored, saved on your device and ticked off at your pace. ||| L'elenco breve delle cose che ti proteggono davvero, con punteggio, salvato sul tuo dispositivo e da spuntare con calma.
+Two factor setup links ||| Link per attivare l'autenticazione a due fattori
+Jump straight to the two factor settings page of the services you actually use. ||| Vai dritto alla pagina delle impostazioni a due fattori dei servizi che usi davvero.
+Turn it on ||| Attivala
+Something has already happened ||| È già successo qualcosa
+Clicked, replied or paid? Start here and work down the list. ||| Hai cliccato, risposto o pagato? Parti da qui e segui l'elenco.
+I think I have been scammed ||| Penso di essere stato truffato
+Tick what happened and get a recovery plan in order, with who to call in your country. ||| Spunta cosa è successo e ottieni un piano di recupero in ordine, con chi chiamare nel tuo paese.
+Get my plan ||| Ottieni il mio piano
+I clicked a scam link ||| Ho cliccato un link truffa
+What actually happens when you open one, and the few cases where you do need to act fast. ||| Cosa succede davvero quando ne apri uno e i pochi casi in cui devi agire in fretta.
+I gave my card details away ||| Ho dato i dati della mia carta
+The first three things to do, in order, and how to get the money back. ||| Le prime tre cose da fare, in ordine, e come riavere i soldi.
+Read it ||| Leggi
+Learn and practise ||| Impara ed esercitati
+Ten minutes here makes the next scam obvious. ||| Dieci minuti qui rendono ovvia la prossima truffa.
+Ten real messages. Can you tell which ones are fake? Most people cannot get all ten. ||| Dieci messaggi reali. Sai dire quali sono falsi? Quasi nessuno li indovina tutti e dieci.
+Updated weekly ||| Aggiornato ogni settimana
+The scam going around right now, pulled apart line by line so you can spot the next one. ||| La truffa che gira in questo momento, smontata riga per riga per riconoscere la prossima.
+See this week ||| Vedi questa settimana
+12 guides ||| 10 guide
+Fake parcel texts, toll fees, Hi Mum, tax office calls and more, each with the red flags and what to do. ||| Falsi SMS di consegna, pedaggi, "Ciao mamma", finte chiamate del fisco e altro, con i segnali d'allarme e cosa fare.
+Browse guides ||| Sfoglia le guide
+Plain English glossary ||| Glossario in parole semplici
+Phishing, two factor, VPN, fingerprinting. Every term on this site explained without jargon. ||| Phishing, due fattori, VPN, fingerprinting. Ogni termine di questo sito spiegato senza gergo.
+Look something up ||| Cerca un termine
+All tools ||| Tutti gli strumenti
+Quick answer ||| Risposta rapida
+A fake bank operator called me ||| Mi ha chiamato un finto operatore della banca
+How the "safe account" trick works, and what to do straight away if you moved money. ||| Come funziona il trucco del "conto sicuro" e cosa fare subito se hai spostato dei soldi.
+I replied to a Hi Mum message ||| Ho risposto a un messaggio "Ciao mamma"
+What to do if you sent money or a code to someone pretending to be family. ||| Cosa fare se hai inviato soldi o un codice a qualcuno che si spacciava per un familiare.
+A real looking scam email pulled apart, flag by flag, so you know what to look for next time. ||| Un'email truffa dall'aspetto reale smontata segnale per segnale, così sai cosa guardare la prossima volta.
+See the flags ||| Vedi i segnali
+5 countries ||| 5 paesi
+Where do I report a scam? ||| Dove segnalo una truffa?
+The right place to report it in Australia, the UK, the US, Italy or anywhere else, with the links. ||| Il posto giusto dove segnalarla in Australia, Regno Unito, Stati Uniti, Italia o altrove, con i link.
+Find my country ||| Trova il mio paese
+Jump to a section ||| Vai a una sezione
+About me ||| Su di me
+It happened ||| È successo

@@ -18,7 +18,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://exposedyet.com/"
 PAGES = ["index.html", "check.html", "passwords.html", "link-checker.html", "phishing.html", "scams.html", "footprint.html",
          "checklist.html", "help.html", "phone-check.html", "remove-my-data.html", "find-my-accounts.html", "scam-simulator.html",
-         "glossary.html", "about.html", "privacy.html", "terms.html", "404.html"]
+         "glossary.html", "tools.html", "about.html", "privacy.html", "terms.html", "404.html"]
 CSP = ("default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; "
        "font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https:; "
        "media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'")
@@ -183,6 +183,9 @@ def build():
         # Italian version
         s = re.sub(r"\n  <!-- seo -->.*?<!-- /seo -->", "", en, flags=re.S)
         s = s.replace('<html lang="en">', '<html lang="it">', 1)
+        # language specific blocks: en-only blocks are dropped, it-only blocks (commented out in English) are opened up
+        s = re.sub(r"[ \t]*<!--en-only-->.*?<!--/en-only-->\n?", "", s, flags=re.S)
+        s = re.sub(r"<!--it-only\n(.*?)[ \t]*/it-only-->", r"\1", s, flags=re.S)
         miss = set()
         s = translate_html(s, exact, miss)
         dm = re.search(r'<meta name="description" content="(.*?)">', s)
