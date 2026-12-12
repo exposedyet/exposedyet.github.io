@@ -1684,6 +1684,9 @@ main :is(p, li, .muted) a:not([class]), .foot-bottom span a:not([class]) { text-
   .sa-views { display: flex; width: 100%; }
   .sa-views .tab { flex: 1; min-width: 0; justify-content: center; padding: 10px 6px; font-size: 13.5px;
     white-space: normal; text-align: center; line-height: 1.25; }
+  /* .tabs is already a two column grid here: give the odd fifth tab the full row */
+  .bn-tabs .tab { white-space: normal; padding: 11px 8px; font-size: 14px; line-height: 1.25; }
+  .bn-tabs .tab:last-child { grid-column: 1 / -1; }
 }
 /* links sitting inside a sentence need more than colour to stand out */
 .bn-facts dd a { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
