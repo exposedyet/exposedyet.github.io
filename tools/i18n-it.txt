@@ -1425,7 +1425,7 @@ RE: ^My privacy exposure score on ExposedYet is (\d+)/100 \((.+)\)\. What is you
 RE: ^highly exposed$ ||| molto esposto
 RE: ^partly exposed$ ||| parzialmente esposto
 RE: ^well protected$ ||| ben protetto
-RE: ^(\d+) breaches loaded\. Data from Have I Been Pwned\.$ ||| $1 violazioni caricate. Dati da Have I Been Pwned.
+RE: ^([\d.,]+) breaches loaded\. Data from Have I Been Pwned\.$ ||| $1 violazioni caricate. Dati da Have I Been Pwned.
 RE: ^No breach found for "(.+)"$ ||| Nessuna violazione trovata per "$1"
 RE: ^SPF result: (.+)$ ||| Risultato SPF: $1
 RE: ^DMARC result: (.+)$ ||| Risultato DMARC: $1
@@ -2738,3 +2738,23 @@ Nothing here yet ||| Ancora niente qui
 The list is checked every morning. ||| L'elenco viene controllato ogni mattina.
 Country ||| Paese
 Checked every morning. ||| Controllato ogni mattina.
+New Attacks ||| New Attacks
+// new attacks ||| // new attacks
+Checked twice a day. ||| Controllato due volte al giorno.
+Updated {date}. Checked twice a day. ||| Aggiornato il {date}. Controllato due volte al giorno.
+The list is checked twice a day. ||| L'elenco viene controllato due volte al giorno.
+Updated twice a day ||| Aggiornato due volte al giorno
+Every tool, in one place ||| Tutti gli strumenti, in un unico posto
+More than 25 free tools and guides, grouped by what you need right now. ||| Più di 25 strumenti e guide gratuiti, raggruppati in base a ciò che ti serve adesso.
+Plain English scam guides, the habits that stop most attacks and answers to common questions. ||| Guide alle truffe in parole semplici, le abitudini che fermano la maggior parte degli attacchi e le risposte alle domande più comuni.
+See all attacks, by country ||| Vedi tutti gli attacchi, per paese
+See all {n} attacks, by country ||| Vedi tutti i {n} attacchi, per paese
+See all tools ||| Vedi tutti gli strumenti
+See every tool in this group ||| Vedi tutti gli strumenti di questo gruppo
+The latest cyber attacks and data breaches ||| Gli ultimi attacchi informatici e violazioni di dati
+What is out there about me? ||| Cosa c'è in giro su di me?
+New Attacks: Cyber Attacks and Data Breaches Right Now · ExposedYet ||| New Attacks: attacchi informatici e violazioni di dati in tempo reale · ExposedYet
+New Attacks: the serious cyber attacks and data breaches happening right now, newest first, in plain English: what happened, who is affected and what to do. Australia, UK, USA, Italy and worldwide. ||| New Attacks: gli attacchi informatici e le violazioni di dati più gravi di questo momento, dal più recente, in parole semplici: cosa è successo, chi è coinvolto e cosa fare. Australia, Regno Unito, USA, Italia e resto del mondo.
+Cyber attacks and data breaches ||| Attacchi informatici e violazioni di dati
+The serious cyber attacks and data breaches in the news, newest first. For each one: what happened, who is affected and what to do. Written in plain English, with a link to the original report. You can also ||| Gli attacchi informatici e le violazioni di dati più gravi nelle notizie, dal più recente. Per ognuno: cosa è successo, chi è coinvolto e cosa fare. In parole semplici, con il link all'articolo originale. Puoi anche
+search any company for past breaches ||| cercare un'azienda tra le violazioni passate

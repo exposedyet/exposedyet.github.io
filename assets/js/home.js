@@ -631,7 +631,7 @@
   let MAP = null, IPLL = null, PENDING = null;
   // On phones the map can sit in a hidden tab: draw it the first time it becomes visible
   window.addEventListener("ey-tab", (e) => {
-    if (e.detail !== "scan" && e.detail !== "all") return;
+    if (e.detail !== "home" && e.detail !== "all") return;
     setTimeout(() => {
       if (PENDING && $("map").offsetWidth > 0) { const p = PENDING; PENDING = null; showMap(p[0], p[1]); return; }
       if (MAP) { try { MAP.invalidateSize(); } catch (x) {} }

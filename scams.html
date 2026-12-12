@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>Cyber Attack and Data Breach News · ExposedYet</title>
-  <meta name="description" content="The serious cyber attacks and data breaches happening right now, newest first, in plain English: what happened, who is affected and what to do. Australia, UK, USA, Italy and worldwide.">
+  <title>New Attacks: Cyber Attacks and Data Breaches Right Now · ExposedYet</title>
+  <meta name="description" content="New Attacks: the serious cyber attacks and data breaches happening right now, newest first, in plain English: what happened, who is affected and what to do. Australia, UK, USA, Italy and worldwide.">
   <meta name="theme-color" content="#050912">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <!-- seo -->
@@ -20,43 +20,66 @@
   <meta property="og:site_name" content="ExposedYet?">
   <meta property="og:locale" content="en_GB">
   <meta property="og:locale:alternate" content="it_IT">
-  <meta property="og:title" content="Cyber Attack and Data Breach News · ExposedYet">
-  <meta property="og:description" content="The serious cyber attacks and data breaches happening right now, newest first, in plain English: what happened, who is affected and what to do. Australia, UK, USA, Italy and worldwide.">
+  <meta property="og:title" content="New Attacks: Cyber Attacks and Data Breaches Right Now · ExposedYet">
+  <meta property="og:description" content="New Attacks: the serious cyber attacks and data breaches happening right now, newest first, in plain English: what happened, who is affected and what to do. Australia, UK, USA, Italy and worldwide.">
   <meta property="og:url" content="https://exposedyet.com/scams.html">
   <meta property="og:image" content="https://exposedyet.com/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Cyber Attack and Data Breach News · ExposedYet">
-  <meta name="twitter:description" content="The serious cyber attacks and data breaches happening right now, newest first, in plain English: what happened, who is affected and what to do. Australia, UK, USA, Italy and worldwide.">
+  <meta name="twitter:title" content="New Attacks: Cyber Attacks and Data Breaches Right Now · ExposedYet">
+  <meta name="twitter:description" content="New Attacks: the serious cyber attacks and data breaches happening right now, newest first, in plain English: what happened, who is affected and what to do. Australia, UK, USA, Italy and worldwide.">
   <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
   <!-- /seo -->
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="assets/js/theme.js?v=35"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=35">
+  <script src="assets/js/theme.js?v=36"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=36">
 </head>
 <body>
   <header id="site-header"></header>
   <main>
     <section class="page-hero">
       <div class="container">
-        <span class="eyebrow"><i data-icon="alert"></i>Cyber news</span>
-        <h1>Attacks and breaches <span class="grad">right now</span></h1>
-        <p class="lead">The serious cyber attacks and data breaches in the news, newest first. For each one: what happened, who is affected and what to do. Written in plain English, with a link to the original report.</p>
+        <span class="eyebrow"><i data-icon="alert"></i>Cyber attacks and data breaches</span>
+        <h1><span class="grad">New Attacks</span></h1>
+        <p class="lead">The serious cyber attacks and data breaches in the news, newest first. For each one: what happened, who is affected and what to do. Written in plain English, with a link to the original report. You can also <a href="#companies">search any company for past breaches</a>.</p>
       </div>
     </section>
     <section style="padding-top:10px">
       <div class="container">
-        <p class="muted bn-stamp" id="nf-stamp">Checked every morning.</p>
+        <p class="muted bn-stamp" id="nf-stamp">Checked twice a day.</p>
         <div class="tabs bn-tabs" id="nf-tabs" role="tablist" aria-label="Country"></div>
         <div id="nf-list"></div>
         <p class="muted bn-note">Figures come from the companies involved or from news reports. Where they rest only on what the attackers claim, or on unnamed sources, we say so. Think you were caught in one? <a href="footprint.html#breach">Check your email</a> or <a href="help.html">follow the recovery steps</a>.</p>
       </div>
     </section>
+
+    <!-- COMPANY BREACH SEARCH (moved here from the footprint page) -->
+    <section class="hub-sec" id="companies">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i data-icon="database"></i>Built in tool</span>
+          <h2 style="margin-top:14px">Has this company been hacked?</h2>
+          <p class="lead">Search more than 900 known data breaches by company or website name. See when it happened, how many accounts leaked and exactly what data was exposed.</p>
+        </div>
+        <div class="card glow">
+          <div class="field">
+            <i data-icon="search"></i>
+            <input type="text" id="br-input" placeholder="Search a company, e.g. Canva, LinkedIn, Adobe, Dropbox" autocomplete="off" aria-label="Company or website name">
+          </div>
+          <div id="br-status" class="muted" style="font-size:13px;margin-top:10px" aria-live="polite">Data from Have I Been Pwned. It loads when you start typing.</div>
+          <div class="breach-grid" id="br-results"></div>
+          <h3 style="margin:26px 0 4px;font-size:18px;display:flex;align-items:center;gap:8px"><i data-icon="clock"></i>Most recently added breaches</h3>
+          <p class="muted" style="font-size:14px;margin:0 0 6px">The newest breaches loaded into Have I Been Pwned. If you use any of these services, change your password there.</p>
+          <div class="breach-grid" id="br-latest"><p class="muted" style="font-size:14px">Loading…</p></div>
+        </div>
+      </div>
+    </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="assets/js/common.js?v=35" defer></script>
-  <script src="assets/js/news.js?v=35" defer></script>
-  <script src="assets/js/news-feed.js?v=35" defer></script>
+  <script src="assets/js/common.js?v=36" defer></script>
+  <script src="assets/js/news.js?v=36" defer></script>
+  <script src="assets/js/news-feed.js?v=36" defer></script>
+  <script src="assets/js/breachdb.js?v=36" defer></script>
 </body>
 </html>

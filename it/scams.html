@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>Notizie su attacchi informatici e violazioni di dati · ExposedYet</title>
-  <meta name="description" content="Gli attacchi informatici e le violazioni di dati più gravi di questo momento, dal più recente, in parole semplici: cosa è successo, chi è coinvolto e cosa fare. Australia, Regno Unito, USA, Italia e resto del mondo.">
+  <title>New Attacks: attacchi informatici e violazioni di dati in tempo reale · ExposedYet</title>
+  <meta name="description" content="New Attacks: gli attacchi informatici e le violazioni di dati più gravi di questo momento, dal più recente, in parole semplici: cosa è successo, chi è coinvolto e cosa fare. Australia, Regno Unito, USA, Italia e resto del mondo.">
   <meta name="theme-color" content="#050912">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <!-- seo -->
@@ -20,44 +20,67 @@
   <meta property="og:site_name" content="ExposedYet?">
   <meta property="og:locale" content="it_IT">
   <meta property="og:locale:alternate" content="en_GB">
-  <meta property="og:title" content="Notizie su attacchi informatici e violazioni di dati · ExposedYet">
-  <meta property="og:description" content="Gli attacchi informatici e le violazioni di dati più gravi di questo momento, dal più recente, in parole semplici: cosa è successo, chi è coinvolto e cosa fare. Australia, Regno Unito, USA, Italia e resto del mondo.">
+  <meta property="og:title" content="New Attacks: attacchi informatici e violazioni di dati in tempo reale · ExposedYet">
+  <meta property="og:description" content="New Attacks: gli attacchi informatici e le violazioni di dati più gravi di questo momento, dal più recente, in parole semplici: cosa è successo, chi è coinvolto e cosa fare. Australia, Regno Unito, USA, Italia e resto del mondo.">
   <meta property="og:url" content="https://exposedyet.com/it/scams.html">
   <meta property="og:image" content="https://exposedyet.com/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Notizie su attacchi informatici e violazioni di dati · ExposedYet">
-  <meta name="twitter:description" content="Gli attacchi informatici e le violazioni di dati più gravi di questo momento, dal più recente, in parole semplici: cosa è successo, chi è coinvolto e cosa fare. Australia, Regno Unito, USA, Italia e resto del mondo.">
+  <meta name="twitter:title" content="New Attacks: attacchi informatici e violazioni di dati in tempo reale · ExposedYet">
+  <meta name="twitter:description" content="New Attacks: gli attacchi informatici e le violazioni di dati più gravi di questo momento, dal più recente, in parole semplici: cosa è successo, chi è coinvolto e cosa fare. Australia, Regno Unito, USA, Italia e resto del mondo.">
   <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
   <!-- /seo -->
   <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="../assets/js/theme.js?v=35"></script>
-  <link rel="stylesheet" href="../assets/css/style.css?v=35">
+  <script src="../assets/js/theme.js?v=36"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=36">
 </head>
 <body>
   <header id="site-header"></header>
   <main>
     <section class="page-hero">
       <div class="container">
-        <span class="eyebrow"><i data-icon="alert"></i>Notizie cyber</span>
-        <h1>Attacchi e violazioni <span class="grad">in questo momento</span></h1>
-        <p class="lead">Gli attacchi informatici e le violazioni di dati più gravi nelle notizie, dal più recente. Per ognuno: cosa è successo, chi è coinvolto e cosa fare. In parole semplici, con il link all'articolo originale.</p>
+        <span class="eyebrow"><i data-icon="alert"></i>Attacchi informatici e violazioni di dati</span>
+        <h1><span class="grad">New Attacks</span></h1>
+        <p class="lead">Gli attacchi informatici e le violazioni di dati più gravi nelle notizie, dal più recente. Per ognuno: cosa è successo, chi è coinvolto e cosa fare. In parole semplici, con il link all'articolo originale. Puoi anche <a href="#companies">cercare un'azienda tra le violazioni passate</a>.</p>
       </div>
     </section>
     <section style="padding-top:10px">
       <div class="container">
-        <p class="muted bn-stamp" id="nf-stamp">Controllato ogni mattina.</p>
+        <p class="muted bn-stamp" id="nf-stamp">Controllato due volte al giorno.</p>
         <div class="tabs bn-tabs" id="nf-tabs" role="tablist" aria-label="Paese"></div>
         <div id="nf-list"></div>
         <p class="muted bn-note">I numeri vengono dalle aziende coinvolte o dalla stampa. Quando si basano solo su quanto dicono gli attaccanti, o su fonti anonime, lo diciamo. Pensi di esserci finito dentro? <a href="footprint.html#breach">Controlla la tua email</a> o <a href="help.html">segui i passi per rimediare</a>.</p>
       </div>
     </section>
+
+    <!-- COMPANY BREACH SEARCH (moved here from the footprint page) -->
+    <section class="hub-sec" id="companies">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><i data-icon="database"></i>Strumento integrato</span>
+          <h2 style="margin-top:14px">Questa azienda è stata violata?</h2>
+          <p class="lead">Cerca tra oltre 900 violazioni di dati note per nome dell'azienda o del sito. Scopri quando è successo, quanti account sono trapelati e quali dati sono stati esposti.</p>
+        </div>
+        <div class="card glow">
+          <div class="field">
+            <i data-icon="search"></i>
+            <input type="text" id="br-input" placeholder="Cerca un&#x27;azienda, es. Canva, LinkedIn, Adobe, Dropbox" autocomplete="off" aria-label="Nome dell&#x27;azienda o del sito">
+          </div>
+          <div id="br-status" class="muted" style="font-size:13px;margin-top:10px" aria-live="polite">Dati da Have I Been Pwned. Si caricano quando inizi a scrivere.</div>
+          <div class="breach-grid" id="br-results"></div>
+          <h3 style="margin:26px 0 4px;font-size:18px;display:flex;align-items:center;gap:8px"><i data-icon="clock"></i>Violazioni aggiunte più di recente</h3>
+          <p class="muted" style="font-size:14px;margin:0 0 6px">Le violazioni più recenti caricate su Have I Been Pwned. Se usi uno di questi servizi, cambia lì la tua password.</p>
+          <div class="breach-grid" id="br-latest"><p class="muted" style="font-size:14px">Caricamento…</p></div>
+        </div>
+      </div>
+    </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="../assets/js/i18n-it.js?v=35" defer></script>
-  <script src="../assets/js/common.js?v=35" defer></script>
-  <script src="../assets/js/news.js?v=35" defer></script>
-  <script src="../assets/js/news-feed.js?v=35" defer></script>
+  <script src="../assets/js/i18n-it.js?v=36" defer></script>
+  <script src="../assets/js/common.js?v=36" defer></script>
+  <script src="../assets/js/news.js?v=36" defer></script>
+  <script src="../assets/js/news-feed.js?v=36" defer></script>
+  <script src="../assets/js/breachdb.js?v=36" defer></script>
 </body>
 </html>

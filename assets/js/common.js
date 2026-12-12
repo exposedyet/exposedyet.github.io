@@ -12,7 +12,7 @@
     goatcounter: "https://exposedyet.goatcounter.com/count",
   };
   let logoN = 0;
-  function logo() { logoN++; return '<svg class="logo-svg" aria-hidden="true" viewBox="0 0 64 64"><defs><linearGradient id="' + 'eyg' + logoN + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".55" stop-color="#3b82f6"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><path d="M32 4 L54 12 V30 C54 45 44 55 32 60 C20 55 10 45 10 30 V12 Z" fill="#06101c" stroke="url(#' + 'eyg' + logoN + ')" stroke-width="3.5" stroke-linejoin="round"/><g fill="none" stroke="url(#' + 'eyg' + logoN + ')" stroke-width="2.4" stroke-linecap="round"><path d="M22 26 a11 11 0 0 1 20 0"/><path d="M19.5 33 a13 13 0 0 1 3 -10"/><path d="M44.5 33 a13 13 0 0 0 -3 -10"/><path d="M25 33 c0-4 3-7 7-7 s7 3 7 7 c0 4 -1 8 -3 11"/><path d="M29 33 c0-1.7 1.3-3 3-3 s3 1.3 3 3 c0 5 -1 9 -4 13"/><path d="M32 33 c0 5 -1.5 9 -4.5 12.5"/><path d="M21 37 c1 4 3 7.5 6 10"/></g></svg>'; }
+  function logo() { logoN++; return '<svg class="logo-svg" aria-hidden="true" viewBox="0 0 64 64"><defs><linearGradient id="' + 'eyg' + logoN + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".55" stop-color="#3b82f6"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><path d="M32 4 L54 12 V30 C54 45 44 55 32 60 C20 55 10 45 10 30 V12 Z" fill="#06101c" stroke="url(#' + 'eyg' + logoN + ')" stroke-width="3.5" stroke-linejoin="round"/><g fill="none" stroke="url(#' + 'eyg' + logoN + ')" stroke-width="2.3" stroke-linecap="round"><path d="M30.2 41 V31.5 a1.8 2.2 0 0 1 3.6 0 V37"/><path d="M26.8 45 V31 a5.2 5.8 0 0 1 10.4 0 V35.5 c0 3 -.6 5.6 -1.9 8"/><path d="M23.4 41.5 V30.5 a8.6 9.2 0 0 1 17.2 0 V36.5 c0 3.6 -.9 7 -2.6 10"/><path d="M20 36.5 V30 a12 12.6 0 0 1 24 0 V33.5"/><path d="M20.4 41 c.9 3.4 2.4 6.2 4.6 8.6"/><path d="M18.4 22.6 a15.4 15.6 0 0 1 27.2 0"/></g></svg>'; }
   const LANG = (document.documentElement.lang || "en").slice(0, 2).toLowerCase();
   const ROOT = LANG === "it" ? "../" : "";
   const LOCALE = LANG === "it" ? "it-IT" : undefined;
@@ -147,13 +147,10 @@
   // ---------- Header & footer ----------
   const NAV = [
     { href: "index.html", label: "Home", icon: "home" },
-    { href: "passwords.html", label: "Passwords", icon: "key" },
     { href: "link-checker.html", label: "Scam Checker", icon: "radar" },
-    { href: "phishing.html", label: "Phishing", icon: "hook" },
-    { href: "scams.html", label: "News", icon: "alert" },
-    { href: "footprint.html", label: "Footprint", icon: "userSearch" },
+    { href: "footprint.html", label: "Am I exposed?", icon: "userSearch" },
+    { href: "scams.html", label: "New Attacks", icon: "alert" },
     { href: "tools.html", label: "All tools", icon: "sparkles" },
-    { href: "about.html", label: "About", icon: "user" },
   ];
   function currentPage() {
     const p = location.pathname.split("/").pop();
@@ -231,10 +228,10 @@
       "<div><h2 class='foot-h'>Tools</h2><ul>" +
       '<li><a href="passwords.html">Password generator</a></li><li><a href="passwords.html#checker">How long to crack?</a></li>' +
       '<li><a href="link-checker.html">Is this link safe?</a></li><li><a href="link-checker.html#message">Check a message or screenshot</a></li><li><a href="link-checker.html#qr">Scan a QR code</a></li>' +
-      '<li><a href="link-checker.html#clean">Clean a tracking link</a></li><li><a href="footprint.html#photo">What does a photo reveal?</a></li><li><a href="phone-check.html">Is this number a scam?</a></li><li><a href="scam-simulator.html">Scam chat simulator</a></li><li><a href="remove-my-data.html">Remove my data</a></li><li><a href="find-my-accounts.html">Find my old accounts</a></li><li><a href="link-checker.html#email">Email header analyser</a></li><li><a href="footprint.html#companies">Has a company been hacked?</a></li><li><a href="index.html#exposure">Privacy exposure score</a></li></ul></div>' +
+      '<li><a href="link-checker.html#clean">Clean a tracking link</a></li><li><a href="footprint.html#photo">What does a photo reveal?</a></li><li><a href="phone-check.html">Is this number a scam?</a></li><li><a href="scam-simulator.html">Scam chat simulator</a></li><li><a href="remove-my-data.html">Remove my data</a></li><li><a href="find-my-accounts.html">Find my old accounts</a></li><li><a href="link-checker.html#email">Email header analyser</a></li><li><a href="scams.html#companies">Has a company been hacked?</a></li><li><a href="index.html#exposure">Privacy exposure score</a></li></ul></div>' +
       "<div><h2 class='foot-h'>Learn</h2><ul>" +
       '<li><a href="help.html">I think I\'ve been scammed</a></li><li><a href="' + (LANG === "it" ? "guide-truffe.html" : "scam-guides.html") + '">Scam guides</a></li><li><a href="phishing.html">Spot phishing</a></li><li><a href="phishing.html#quiz">Phishing quiz</a></li>' +
-      '<li><a href="footprint.html">Your digital footprint</a></li><li><a href="scams.html">Cyber attack news</a></li><li><a href="checklist.html">Security checklist</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="#" data-feedback>Send feedback</a></li><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy &amp; disclaimer</a></li><li><a href="terms.html">Terms &amp; copyright</a></li></ul></div>' +
+      '<li><a href="footprint.html">Your digital footprint</a></li><li><a href="scams.html">New Attacks</a></li><li><a href="checklist.html">Security checklist</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="#" data-feedback>Send feedback</a></li><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy &amp; disclaimer</a></li><li><a href="terms.html">Terms &amp; copyright</a></li></ul></div>' +
       "</div>" +
       '<div class="foot-bottom"><span>&copy; ' + new Date().getFullYear() + " " + SITE.name + "™. " + tr("All rights reserved.") + ' <a href="terms.html">' + tr("Terms") + "</a>. " + tr("Information only. No tool can guarantee a site or message is safe.") + "</span>" +
       '<span>Created by <a href="about.html">Diego Valente</a> · <a href="https://www.linkedin.com/in/diego-valente-cyber" target="_blank" rel="noopener">LinkedIn</a> · <a href="mailto:hello@exposedyet.com">hello@exposedyet.com</a> · No cookies. No ads.</span></div></div>';

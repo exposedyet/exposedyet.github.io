@@ -33,8 +33,8 @@
   <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "ExposedYet?", "url": "https://exposedyet.com/it/", "inLanguage": "it", "description": "Controlla se link, SMS e numeri di telefono sospetti sono truffe, scopri cosa sanno di te i siti web e verifica le tue password. Gratis, privato e facile da usare, senza registrazione.", "author": {"@type": "Person", "name": "Diego Valente", "url": "https://www.linkedin.com/in/diego-valente-cyber"}}, {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "it", "mainEntity": [{"@type": "Question", "name": "È pericoloso che i siti vedano il mio indirizzo IP?", "acceptedAnswer": {"@type": "Answer", "text": "Di solito no. Ogni sito che visiti ha bisogno del tuo indirizzo IP per inviarti la pagina. Mostra il tuo provider e la zona approssimativa, non il tuo nome né la tua casa esatta. Il rischio sta nella combinazione: gli inserzionisti lo collegano ad altri dati per creare un profilo, e i truffatori possono usare la tua città o il tuo provider per rendere credibili i messaggi falsi."}}, {"@type": "Question", "name": "Qualcuno può trovare il mio indirizzo di casa dal mio IP?", "acceptedAnswer": {"@type": "Answer", "text": "Non dal solo indirizzo IP. La localizzazione di solito indica la rete del tuo provider nella tua città, che può trovarsi a chilometri di distanza. Solo il tuo provider può collegare un indirizzo IP a un cliente, e normalmente lo comunica solo alla polizia su richiesta legale."}}, {"@type": "Question", "name": "ExposedYet salva ciò che scrivo?", "acceptedAnswer": {"@type": "Answer", "text": "No. Non ci sono account né database. Gli strumenti per le password funzionano interamente nel tuo browser. Il controllo delle password trapelate invia solo i primi 5 caratteri di un'impronta cifrata (hash) della tua password, mai la password stessa. Consulta la nostra pagina sulla privacy per ogni servizio con cui il sito comunica."}}, {"@type": "Question", "name": "Mi serve una VPN?", "acceptedAnswer": {"@type": "Answer", "text": "Per la maggior parte delle persone a casa, una VPN è facoltativa. Nasconde il tuo indirizzo IP ai siti e ti protegge sul Wi Fi pubblico, ma non ferma phishing, malware o password deboli. Aggiornamenti, autenticazione a due fattori e un gestore di password ti proteggono molto di più. Se ne vuoi una, scegli un fornitore affidabile con una politica no log; Proton VPN ha un piano gratuito."}}, {"@type": "Question", "name": "Il controllo dei link è preciso al 100%?", "acceptedAnswer": {"@type": "Answer", "text": "Nessuno strumento può esserlo. Controlliamo il link alla ricerca dei trucchi usati dai truffatori e lo cerchiamo in database gratuiti di minacce, ma un sito truffa appena creato potrebbe non essere ancora elencato. Considera un buon risultato come \"nessun evidente segnale d'allarme\" e vai sempre tu nell'app o sul sito ufficiale quando ci sono di mezzo soldi o password."}}, {"@type": "Question", "name": "ExposedYet è davvero gratuito?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Niente pubblicità, niente piani a pagamento e nessuna vendita di dati. È un progetto indipendente creato da Diego Valente per aiutare le persone a restare al sicuro online."}}]}]</script>
   <!-- /seo -->
   <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="../assets/js/theme.js?v=35"></script>
-  <link rel="stylesheet" href="../assets/css/style.css?v=35">
+  <script src="../assets/js/theme.js?v=36"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=36">
 </head>
 <body class="m-app mt-home">
   <header id="site-header"></header>
@@ -53,18 +53,25 @@
         </div>
         <p class="hero-more m-hide"><a href="#tools">Oppure guarda tutti gli strumenti gratuiti <i data-icon="arrow"></i></a></p>
 
-        <!-- PHONE APP: live scan summary on the Home tab -->
-        <div class="card m-only m-teaser" data-mtab="home" id="m-teaser">
-          <div class="mt-top"><span class="hud-k">// scansione dal vivo</span><span class="scan-exp" id="mt-exp" hidden></span></div>
-          <div class="mt-ip" id="mt-ip" translate="no">···.···.···.···</div>
-          <div class="muted mt-loc" id="mt-loc">Analisi di cosa vede di te ogni sito…</div>
-          <div class="mt-issue wait" id="mt-issue">Cerco il tuo rischio più grande…</div>
-          <button type="button" class="btn btn-primary btn-sm" data-goto="scan"><i data-icon="radar"></i>Apri la mia scansione completa</button>
+        <!-- PHONE APP: the newest attack on the Home tab, opens the New Attacks tab -->
+        <a class="card alert-banner ab-breach m-only nf-latest" data-mtab="home" href="#attacks" data-goto="attacks" data-ev="home-latest-attack"><span class="ab-txt"><span class="ab-k" id="nf-latest-k">New Attacks</span><b id="nf-latest-t">Gli ultimi attacchi informatici e violazioni di dati</b></span><span class="go"><i data-icon="arrow"></i></span></a>
+
+        <!-- 01 NEW ATTACKS -->
+        <div class="zone-head zone-first" id="attacks" data-mtab="attacks" data-rail="attacks">
+          <span class="zone-n" aria-hidden="true">01</span>
+          <span class="zone-k">// new attacks</span>
+          <h2>New Attacks</h2>
+          <p>Gli attacchi informatici e le violazioni di dati più gravi nelle notizie, dal più recente, con cosa fare se ci sei finito dentro.</p>
+        </div>
+        <div class="nf-home" data-mtab="attacks">
+          <p class="muted bn-stamp" id="nf-stamp">Controllato due volte al giorno.</p>
+          <div class="nf-compact" id="nf-list" data-limit="10"></div>
+          <a class="btn btn-ghost nf-all" href="scams.html" data-ev="home-attacks-all"><i data-icon="alert"></i>Vedi tutti gli attacchi, per paese</a>
         </div>
 
         <!-- 01 AM I EXPOSED? -->
-        <div class="zone-head zone-first" data-mtab="exposed">
-          <span class="zone-n" aria-hidden="true">01</span>
+        <div class="zone-head zone-tab" data-mtab="exposed" data-rail="exposed">
+          <span class="zone-n" aria-hidden="true">02</span>
           <span class="zone-k">// controllo esposizione</span>
           <h2>Sono esposto?</h2>
           <p>Tre controlli gratuiti in pochi secondi. Niente di ciò che scrivi viene salvato.</p>
@@ -108,13 +115,13 @@
         </div>
 
         <!-- LIVE SCAN -->
-        <div class="zone-head" data-mtab="scan">
-          <span class="zone-n" aria-hidden="true">02</span>
+        <div class="zone-head" data-mtab="home" data-rail="scan">
+          <span class="zone-n" aria-hidden="true">03</span>
           <span class="zone-k">// scansione dal vivo</span>
           <h2>Cosa vede di te ogni sito web, proprio adesso</h2>
           <p>Niente da installare e niente da scrivere. Tutto questo viene letto nel momento in cui apri una pagina, da qualsiasi sito.</p>
         </div>
-        <div class="card glow scan" id="scan" data-mtab="scan">
+        <div class="card glow scan" id="scan" data-mtab="home">
           <div class="scan-top">
             <div class="scan-dots"><i></i><i></i><i></i></div>
             <span id="scan-text">exposedyet://scan --target=you</span>
@@ -196,7 +203,7 @@
         </div>
 
         <!-- EXPOSURE SCORE -->
-        <div class="card glow exposure" id="exposure" data-mtab="scan">
+        <div class="card glow exposure" id="exposure" data-mtab="home">
           <div class="exposure-left">
             <div class="ip-label" style="text-align:center">La tua esposizione della privacy</div>
             <div class="gauge" style="margin:10px auto 0">
@@ -232,7 +239,7 @@
         </div>
 
         <!-- SECURITY HEALTH -->
-        <div class="card health" id="health" data-mtab="scan">
+        <div class="card health" id="health" data-mtab="home">
           <div class="health-head">
             <h3><i data-icon="shieldCheck"></i>La tua salute digitale</h3>
             <span class="health-chip" id="health-chip">Controllo in corso…</span>
@@ -245,7 +252,7 @@
 
 
     <!-- WHAT IT MEANS -->
-    <section class="reveal wim" data-mtab="scan">
+    <section class="reveal wim" data-mtab="home">
       <div class="container">
         <div class="section-head">
           <span class="eyebrow"><i data-icon="info"></i>Cosa significa</span>
@@ -271,43 +278,93 @@
     </section>
 
     <!-- TOOLS -->
-    <section id="tools" class="reveal" data-mtab="tools">
+    <section id="tools" class="reveal" data-mtab="home" data-rail="tools">
       <div class="container">
         <div class="zone-head">
-          <span class="zone-n" aria-hidden="true">03</span>
+          <span class="zone-n" aria-hidden="true">04</span>
           <span class="zone-k">// strumenti gratuiti</span>
           <h2>Tutto ciò che serve per restare al sicuro</h2>
           <p>Nessuna registrazione, nessun cookie di tracciamento. I nostri strumenti funzionano nel tuo browser, quindi ciò che scrivi resta sul tuo dispositivo.</p>
         </div>
-        <div class="grid grid-3">
-          <a class="card tool-card c-red" href="footprint.html#breach"><span class="shine"></span><div class="icon-badge c-red"><i data-icon="mail"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Integrato</span></div><h3>La mia email è stata violata?</h3><p>Scopri in quali violazioni di dati compare la tua email e cosa è trapelato, poi ricontrolla su Have I Been Pwned.</p><span class="go">Controlla la mia email <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-violet" href="passwords.html#checker"><span class="shine"></span><div class="icon-badge c-violet"><i data-icon="clock"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Integrato</span></div><h3>La mia password è trapelata?</h3><p>Scopri se la tua password compare in violazioni di dati e in quanto tempo un hacker potrebbe craccarla.</p><span class="go">Prova una password <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-violet" href="footprint.html#search"><span class="shine"></span><div class="icon-badge c-violet"><i data-icon="userSearch"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Integrato</span><span class="tag ext"><i data-icon="external"></i>Link</span></div><h3>Cosa c'è online su di me?</h3><p>Cercati come farebbe uno stalker, poi rimuovi i tuoi dati dai siti di ricerca persone.</p><span class="go">Analizza la mia impronta <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-cyan" href="passwords.html"><span class="shine"></span><div class="icon-badge c-cyan"><i data-icon="key"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Integrato</span></div><h3>Generatore di password e PIN</h3><p>Crea password indecifrabili, passphrase facili da ricordare o PIN sicuri con un clic.</p><span class="go">Genera ora <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-amber" href="link-checker.html"><span class="shine"></span><div class="icon-badge c-amber"><i data-icon="link"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Integrato</span></div><h3>Questo link è sicuro?</h3><p>Incolla un link e cerchiamo i segni di truffa: marchi falsi, lettere false, domini appena creati, minacce note.</p><span class="go">Controlla un link <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-orange" href="link-checker.html#message"><span class="shine"></span><div class="icon-badge c-orange"><i data-icon="message"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Integrato</span><span class="tag">Nuovo</span></div><h3>Questo messaggio è una truffa?</h3><p>Incolla un SMS, un'email, un link o un numero, oppure aggiungi uno screenshot. Evidenziamo ogni trucco da truffa e ti diciamo cosa fare.</p><span class="go">Controlla <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-blue" href="link-checker.html#qr"><span class="shine"></span><div class="icon-badge c-blue"><i data-icon="qr"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Integrato</span></div><h3>Scansiona un codice QR in sicurezza</h3><p>Scopri dove porta davvero un codice QR prima di aprirlo. Funziona con la fotocamera o con uno screenshot.</p><span class="go">Scansiona un codice <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-pink" href="footprint.html#companies"><span class="shine"></span><div class="icon-badge c-pink"><i data-icon="database"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Integrato</span></div><h3>Questa azienda è stata violata?</h3><p>Cerca tra oltre 900 violazioni note per nome dell'azienda e scopri esattamente quali dati sono trapelati.</p><span class="go">Cerca nelle violazioni <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-green" href="phishing.html"><span class="shine"></span><div class="icon-badge c-green"><i data-icon="hook"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Interattivo</span></div><h3>Riconosci il phishing</h3><p>Impara gli 8 campanelli d'allarme di email e SMS truffa, poi mettiti alla prova con il nostro quiz.</p><span class="go">Fai il quiz <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-amber" href="phone-check.html"><span class="shine"></span><div class="icon-badge c-amber"><i data-icon="phoneCall"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Integrato</span><span class="tag">Nuovo</span></div><h3>Questo numero è una truffa?</h3><p>Controlla un numero che ti ha chiamato o scritto: paese, tipo di numero, tariffe a pagamento e truffa dello squillo singolo.</p><span class="go">Controlla un numero <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-cyan" href="scam-simulator.html"><span class="shine"></span><div class="icon-badge c-cyan"><i data-icon="message"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Interattivo</span><span class="tag">Nuovo</span></div><h3>Simulatore di truffe in chat</h3><p>Un truffatore ti scrive e tu scegli le risposte. Riesci a fermare la truffa prima che sia troppo tardi?</p><span class="go">Gioca ora <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-green" href="remove-my-data.html"><span class="shine"></span><div class="icon-badge c-green"><i data-icon="eyeOff"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Passo dopo passo</span><span class="tag">Nuovo</span></div><h3>Rimuovi i miei dati</h3><p>Togliti dai siti di ricerca persone e dai risultati di Google, e invia a qualsiasi azienda una richiesta di cancellazione già pronta.</p><span class="go">Inizia a rimuovere <i data-icon="arrow"></i></span></a>
+        <div class="grid grid-3 tg-grid">
+          <div class="card tg">
+            <a class="tg-head" href="tools.html#scam"><span class="icon-badge c-amber"><i data-icon="radar"></i></span><h3>È una truffa?</h3></a>
+            <p>Ti è arrivato qualcosa e ti puzza. Parti da qui.</p>
+            <ul class="tg-list">
+            <li><a class="tg-l" href="link-checker.html#message">Controlla un messaggio o uno screenshot</a></li>
+            <li><a class="tg-l" href="link-checker.html">Questo link è sicuro?</a></li>
+            <li><a class="tg-l" href="phone-check.html">Questo numero è una truffa?</a></li>
+            <li><a class="tg-l" href="link-checker.html#qr">Scansiona un codice QR in sicurezza</a></li>
+            </ul>
+            <a class="tg-all" href="tools.html#scam">Vedi tutti gli strumenti di questo gruppo <i data-icon="arrow"></i></a>
+          </div>
+          <div class="card tg">
+            <a class="tg-head" href="tools.html#about-me"><span class="icon-badge c-violet"><i data-icon="userSearch"></i></span><h3>Cosa c'è in giro su di me?</h3></a>
+            <p>Cosa è trapelato, cosa vedono i siti web e cosa potrebbe trovare uno sconosciuto.</p>
+            <ul class="tg-list">
+            <li><a class="tg-l" href="footprint.html#breach">La mia email è stata violata?</a></li>
+            <li><a class="tg-l" href="passwords.html#checker">La mia password è trapelata?</a></li>
+            <li><a class="tg-l" href="footprint.html#search">Cosa c'è online su di me?</a></li>
+            <li><a class="tg-l" href="scams.html#companies">Questa azienda è stata violata?</a></li>
+            </ul>
+            <a class="tg-all" href="tools.html#about-me">Vedi tutti gli strumenti di questo gruppo <i data-icon="arrow"></i></a>
+          </div>
+          <div class="card tg">
+            <a class="tg-head" href="tools.html#cleanup"><span class="icon-badge c-green"><i data-icon="shieldCheck"></i></span><h3>Ripulisci e metti in sicurezza</h3></a>
+            <p>Riduci ciò che è pubblico e rendi difficile entrare negli account importanti.</p>
+            <ul class="tg-list">
+            <li><a class="tg-l" href="passwords.html">Generatore di password e PIN</a></li>
+            <li><a class="tg-l" href="remove-my-data.html">Rimuovi i miei dati</a></li>
+            <li><a class="tg-l" href="find-my-accounts.html">Trova i miei vecchi account</a></li>
+            <li><a class="tg-l" href="checklist.html">Checklist di sicurezza</a></li>
+            </ul>
+            <a class="tg-all" href="tools.html#cleanup">Vedi tutti gli strumenti di questo gruppo <i data-icon="arrow"></i></a>
+          </div>
+          <div class="card tg">
+            <a class="tg-head" href="tools.html#happened"><span class="icon-badge c-red"><i data-icon="shieldAlert"></i></span><h3>È già successo qualcosa</h3></a>
+            <p>Hai cliccato, risposto o pagato? Parti da qui e segui l'elenco.</p>
+            <ul class="tg-list">
+            <li><a class="tg-l" href="help.html">Penso di essere stato truffato</a></li>
+            <li><a class="tg-l" href="truffa-finto-operatore-banca.html">Mi ha chiamato un finto operatore della banca</a></li>
+            <li><a class="tg-l" href="truffa-ciao-mamma-whatsapp.html">Ho risposto a un messaggio "Ciao mamma"</a></li>
+
+            <li><a class="tg-l" href="phishing.html#report-seg">Dove segnalo una truffa?</a></li>
+            </ul>
+            <a class="tg-all" href="tools.html#happened">Vedi tutti gli strumenti di questo gruppo <i data-icon="arrow"></i></a>
+          </div>
+          <div class="card tg">
+            <a class="tg-head" href="tools.html#learn"><span class="icon-badge c-pink"><i data-icon="hook"></i></span><h3>Impara ed esercitati</h3></a>
+            <p>Dieci minuti qui rendono ovvia la prossima truffa.</p>
+            <ul class="tg-list">
+            <li><a class="tg-l" href="phishing.html#quiz">Quiz truffa o autentico</a></li>
+            <li><a class="tg-l" href="scam-simulator.html">Simulatore di truffe in chat</a></li>
+            <li><a class="tg-l" href="guide-truffe.html">Guide alle truffe</a></li>
+            <li><a class="tg-l" href="phishing.html#anatomy">8 campanelli d'allarme in un'email falsa</a></li>
+            </ul>
+            <a class="tg-all" href="tools.html#learn">Vedi tutti gli strumenti di questo gruppo <i data-icon="arrow"></i></a>
+          </div>
+          <a class="card tg tg-cta" href="tools.html" data-ev="home-all-tools">
+            <span class="icon-badge c-cyan"><i data-icon="sparkles"></i></span>
+            <h3>Tutti gli strumenti, in un unico posto</h3>
+            <p>Più di 25 strumenti e guide gratuiti, raggruppati in base a ciò che ti serve adesso.</p>
+            <span class="btn btn-primary btn-sm"><i data-icon="sparkles"></i>Vedi tutti gli strumenti</span>
+          </a>
         </div>
       </div>
     </section>
 
     <!-- SCAMS: this week's alert and the common scam guides -->
-    <section class="scam-sec" id="scams-now" data-mtab="learn"><div class="container">
+    <section class="scam-sec" id="scams-now" data-mtab="home" data-rail="learn"><div class="container">
       <div class="zone-head">
-        <span class="zone-n" aria-hidden="true">04</span>
+        <span class="zone-n" aria-hidden="true">05</span>
         <span class="zone-k">// impara</span>
         <h2>Riconosci le truffe prima che ti raggiungano</h2>
-        <p>Gli attacchi e le violazioni nelle notizie di oggi, guide semplici sulle truffe, le abitudini che fermano la maggior parte degli attacchi e le risposte alle domande più comuni.</p>
+        <p>Guide alle truffe in parole semplici, le abitudini che fermano la maggior parte degli attacchi e le risposte alle domande più comuni.</p>
       </div>
-      <a class="card alert-banner ab-breach" href="scams.html"><span class="ab-icon"><i data-icon="alert"></i></span><span class="ab-txt"><span class="ab-k">Notizie cyber</span><b>Attacchi e violazioni in questo momento</b><span class="muted">Gli attacchi informatici e le violazioni di dati più gravi nelle notizie, dal più recente, con cosa fare se ci sei finito dentro.</span></span><span class="go">Vedi le notizie <i data-icon="arrow"></i></span></a><div class="card guides-strip"><div class="gs-head"><h2><i data-icon="alert"></i>Hai ricevuto un messaggio strano? Le truffe più comuni spiegate</h2><a href="guide-truffe.html">Tutte le guide <i data-icon="arrow"></i></a></div><div class="gs-list" id="guides-strip"></div></div></div></section>
+      <div class="card guides-strip"><div class="gs-head"><h2><i data-icon="alert"></i>Hai ricevuto un messaggio strano? Le truffe più comuni spiegate</h2><a href="guide-truffe.html">Tutte le guide <i data-icon="arrow"></i></a></div><div class="gs-list" id="guides-strip"></div></div></div></section>
 
     <!-- STATS -->
-    <section class="reveal" data-mtab="learn">
+    <section class="reveal" data-mtab="home">
       <div class="container">
         <div class="stats">
           <div class="card stat"><div class="num grad"><span data-count="68" data-suffix="%">68%</span></div><div class="lbl">delle violazioni di dati coinvolge un errore umano, come cliccare un link di phishing</div><div class="src">Verizon Data Breach Investigations Report 2024</div></div>
@@ -319,7 +376,7 @@
     </section>
 
     <!-- TOP TIPS -->
-    <section class="reveal tips-sec" data-mtab="learn">
+    <section class="reveal tips-sec" data-mtab="home">
       <div class="container">
         <div class="section-head">
           <span class="eyebrow"><i data-icon="shieldCheck"></i>L'essenziale</span>
@@ -340,7 +397,7 @@
     </section>
 
     <!-- FAQ -->
-    <section class="reveal" id="faq" data-mtab="learn">
+    <section class="reveal" id="faq" data-mtab="home">
       <div class="container" style="max-width:900px">
         <div class="section-head center">
           <span class="eyebrow"><i data-icon="message"></i>Domande</span>
@@ -357,7 +414,7 @@
       </div>
     </section>
 
-    <section class="reveal" data-mtab="learn">
+    <section class="reveal" data-mtab="home">
       <div class="container">
         <div class="card glow cta-band">
           <h2>Quanto sei davvero al sicuro?</h2>
@@ -368,14 +425,17 @@
     </section>
   </main>
 
-  <footer id="site-footer" data-mtab="learn"></footer>
-  <script src="../assets/js/i18n-it.js?v=35" defer></script>
-  <script src="../assets/js/common.js?v=35" defer></script>
-  <script src="../assets/js/home.js?v=35" defer></script>
-  <script src="../assets/js/footprint.js?v=35" defer></script>
-  <script src="../assets/js/homechecks.js?v=35" defer></script>
-  <script src="../assets/js/mobileapp.js?v=35" defer></script>
-  <script src="../assets/js/guides-list.js?v=35" defer></script>
-  <script src="../assets/js/scams.js?v=35" defer></script>
+  <footer id="site-footer" data-mtab="home"></footer>
+  <script src="../assets/js/i18n-it.js?v=36" defer></script>
+  <script src="../assets/js/common.js?v=36" defer></script>
+  <script src="../assets/js/home.js?v=36" defer></script>
+  <script src="../assets/js/breachdb.js?v=36" defer></script>
+  <script src="../assets/js/footprint.js?v=36" defer></script>
+  <script src="../assets/js/homechecks.js?v=36" defer></script>
+  <script src="../assets/js/news.js?v=36" defer></script>
+  <script src="../assets/js/news-feed.js?v=36" defer></script>
+  <script src="../assets/js/mobileapp.js?v=36" defer></script>
+  <script src="../assets/js/guides-list.js?v=36" defer></script>
+  <script src="../assets/js/scams.js?v=36" defer></script>
 </body>
 </html>

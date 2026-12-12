@@ -1,4 +1,5 @@
-/* Cyber incident news: one list, newest first, grouped by month, with country filters. Data in assets/js/news.js */
+/* New Attacks: cyber attacks and data breaches, newest first, grouped by month, with country filters.
+   Data in assets/js/news.js. On the home page the same list is shown short (data-limit) and links to the full entry. */
 (function () {
   "use strict";
   const $ = (id) => document.getElementById(id);
@@ -20,10 +21,21 @@
   function text(x) { return (SS.lang === "it" && x.it) || x.en || {}; }
   function place(code) { return T((COUNTRIES.find((c) => c[0] === code) || ["", "Worldwide"])[1]); }
   function safeUrl(u) { return /^https:\/\//.test(u || "") ? u : ""; }
+  // a stable id for each entry, so the home page can link to it: n-2026-12-12-woolworths
+  const IDS = new Map();
+  function idOf(x) {
+    if (IDS.has(x)) return IDS.get(x);
+    const base = "n-" + x.d + "-" + (String(x.org || "x").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 40) || "x");
+    let id = base, i = 2;
+    const used = new Set(IDS.values());
+    while (used.has(id)) id = base + "-" + i++;
+    IDS.set(x, id);
+    return id;
+  }
 
   function card(x) {
     const t = text(x), u = safeUrl(x.u);
-    return '<article class="bn-item nf-item" data-c="' + esc(x.c) + '">' +
+    return '<article class="bn-item nf-item" id="' + esc(idOf(x)) + '" data-c="' + esc(x.c) + '">' +
       '<div class="nf-meta"><span class="tag nf-k nf-' + esc(x.k) + '">' + esc(T(KIND[x.k] || "Cyber attack")) + "</span>" +
       '<span class="nf-place">' + SS.icon("globe") + esc(place(x.c)) + "</span>" +
       '<time class="bn-when" datetime="' + esc(x.d) + '">' + esc(date(x.d)) + "</time>" +
@@ -36,6 +48,31 @@
       "</dl>" +
       (u ? '<p class="nf-src">' + esc(T("Source")) + ': <a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer" data-ev="news-source">' + esc(x.src || new URL(u).hostname) + "</a></p>" : "") +
       "</article>";
+  }
+
+  // short card for the home page: what happened in a few lines, the full entry is one tap away
+  function mini(x) {
+    const t = text(x);
+    return '<a class="nf-c" href="scams.html#' + esc(idOf(x)) + '" data-ev="home-attack">' +
+      '<span class="nf-meta"><span class="tag nf-k nf-' + esc(x.k) + '">' + esc(T(KIND[x.k] || "Cyber attack")) + "</span>" +
+      '<span class="nf-place">' + SS.icon("globe") + esc(place(x.c)) + "</span>" +
+      '<time class="bn-when" datetime="' + esc(x.d) + '">' + esc(date(x.d, { day: "numeric", month: "short" })) + "</time></span>" +
+      '<span class="nf-ct"><span class="nf-org">' + esc(x.org) + "</span> " + esc(t.t) + "</span>" +
+      '<span class="nf-cs">' + esc(t.s) + "</span>" +
+      (x.un ? '<span class="tag nf-un">' + esc(T("Not fully confirmed")) + "</span>" : "") + "</a>";
+  }
+  function renderShort(host) {
+    const all = items();
+    const n = Math.max(1, parseInt(host.dataset.limit, 10) || 6);
+    host.innerHTML = all.slice(0, n).map(mini).join("");
+    SS.hydrateIcons(host);
+    const more = document.querySelector(".nf-all");
+    if (more && all.length > n) more.lastChild.textContent = T("See all {n} attacks, by country", { n: all.length });
+    const k = $("nf-latest-k"), t = $("nf-latest-t"), x = all[0];
+    if (k && t && x) {
+      k.textContent = T("New Attacks") + " · " + date(x.d, { day: "numeric", month: "short" });
+      t.textContent = x.org + ": " + text(x).t;
+    }
   }
 
   function render(code) {
@@ -86,19 +123,27 @@
     const el = $("nf-stamp");
     if (!el) return;
     const u = window.NEWS && window.NEWS.updated;
-    if (u) el.textContent = T("Updated {date}. Checked every morning.", { date: date(u) });
+    if (u) el.textContent = T("Updated {date}. Checked twice a day.", { date: date(u) });
   }
 
   document.addEventListener("DOMContentLoaded", () => {
     const host = $("nf-list");
     if (!host) return;
     if (!items().length) {
-      host.innerHTML = '<div class="alert info"><i data-icon="info"></i><div><h3>' + esc(T("Nothing here yet")) + "</h3><p>" + esc(T("The list is checked every morning.")) + "</p></div></div>";
+      host.innerHTML = '<div class="alert info"><i data-icon="info"></i><div><h3>' + esc(T("Nothing here yet")) + "</h3><p>" + esc(T("The list is checked twice a day.")) + "</p></div></div>";
       SS.hydrateIcons(host);
       return;
     }
     stamp();
+    if (host.dataset.limit) { renderShort(host); return; }
     buildTabs();
     render("ALL");
+    // a link from the home page to one entry: the list is drawn after the browser looked for it, so scroll to it now
+    const h = decodeURIComponent(location.hash.slice(1));
+    const el = h && /^n-/.test(h) && document.getElementById(h);
+    if (el) {
+      el.classList.add("nf-hit");
+      requestAnimationFrame(() => el.scrollIntoView({ block: "start" }));
+    }
   });
 })();

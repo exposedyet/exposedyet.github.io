@@ -33,8 +33,8 @@
   <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "ExposedYet?", "url": "https://exposedyet.com/", "inLanguage": "en", "description": "Check suspicious links, texts and phone numbers for scams, see what websites know about you, and test your passwords. Free, private and easy to use, with no sign up.", "author": {"@type": "Person", "name": "Diego Valente", "url": "https://www.linkedin.com/in/diego-valente-cyber"}}, {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Is it dangerous that websites can see my IP address?", "acceptedAnswer": {"@type": "Answer", "text": "Usually not. Every website you visit needs your IP address to send the page back to you. It shows your internet provider and rough area, not your name or exact home. The risk is in combination: advertisers link it with other data to build a profile, and scammers can use your city or provider to make fake messages look believable."}}, {"@type": "Question", "name": "Can someone find my home address from my IP address?", "acceptedAnswer": {"@type": "Answer", "text": "Not from the IP address alone. Location lookups usually point to your provider's network in your city, which can be kilometres away. Only your internet provider can link an IP address to a customer, and they normally share that only with police under a legal request."}}, {"@type": "Question", "name": "Does ExposedYet store what I type?", "acceptedAnswer": {"@type": "Answer", "text": "No. There are no accounts and no database. The password tools run entirely in your browser. The password leak check only sends the first 5 characters of a scrambled fingerprint (hash) of your password, never the password itself. See our privacy page for every service the site talks to."}}, {"@type": "Question", "name": "Do I need a VPN?", "acceptedAnswer": {"@type": "Answer", "text": "For most people at home, a VPN is optional. It hides your IP address from websites and protects you on public Wi Fi, but it does not stop phishing, malware or weak passwords. Updates, two factor authentication and a password manager protect you far more. If you want one, choose a reputable provider with a no logs policy; Proton VPN has a free plan."}}, {"@type": "Question", "name": "Is the link checker 100% accurate?", "acceptedAnswer": {"@type": "Answer", "text": "No tool can be. We check the link for the tricks scammers use and look it up in free threat databases, but a brand new scam site may not be listed anywhere yet. Treat a good result as \"no obvious red flags\", and always go to the official app or website yourself when money or passwords are involved."}}, {"@type": "Question", "name": "Is ExposedYet really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. There are no ads, no paid plans and no data selling. It is an independent project created by Diego Valente to help people stay safe online."}}]}]</script>
   <!-- /seo -->
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="assets/js/theme.js?v=35"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=35">
+  <script src="assets/js/theme.js?v=36"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=36">
 </head>
 <body class="m-app mt-home">
   <header id="site-header"></header>
@@ -53,18 +53,25 @@
         </div>
         <p class="hero-more m-hide"><a href="#tools">Or browse all free tools <i data-icon="arrow"></i></a></p>
 
-        <!-- PHONE APP: live scan summary on the Home tab -->
-        <div class="card m-only m-teaser" data-mtab="home" id="m-teaser">
-          <div class="mt-top"><span class="hud-k">// live scan</span><span class="scan-exp" id="mt-exp" hidden></span></div>
-          <div class="mt-ip" id="mt-ip" translate="no">···.···.···.···</div>
-          <div class="muted mt-loc" id="mt-loc">Scanning what every website can see about you…</div>
-          <div class="mt-issue wait" id="mt-issue">Looking for your biggest risk…</div>
-          <button type="button" class="btn btn-primary btn-sm" data-goto="scan"><i data-icon="radar"></i>Open my full scan</button>
+        <!-- PHONE APP: the newest attack on the Home tab, opens the New Attacks tab -->
+        <a class="card alert-banner ab-breach m-only nf-latest" data-mtab="home" href="#attacks" data-goto="attacks" data-ev="home-latest-attack"><span class="ab-txt"><span class="ab-k" id="nf-latest-k">New Attacks</span><b id="nf-latest-t">The latest cyber attacks and data breaches</b></span><span class="go"><i data-icon="arrow"></i></span></a>
+
+        <!-- 01 NEW ATTACKS -->
+        <div class="zone-head zone-first" id="attacks" data-mtab="attacks" data-rail="attacks">
+          <span class="zone-n" aria-hidden="true">01</span>
+          <span class="zone-k">// new attacks</span>
+          <h2>New Attacks</h2>
+          <p>The serious cyber attacks and data breaches in the news, newest first, with what to do if you were caught in one.</p>
+        </div>
+        <div class="nf-home" data-mtab="attacks">
+          <p class="muted bn-stamp" id="nf-stamp">Checked twice a day.</p>
+          <div class="nf-compact" id="nf-list" data-limit="10"></div>
+          <a class="btn btn-ghost nf-all" href="scams.html" data-ev="home-attacks-all"><i data-icon="alert"></i>See all attacks, by country</a>
         </div>
 
         <!-- 01 AM I EXPOSED? -->
-        <div class="zone-head zone-first" data-mtab="exposed">
-          <span class="zone-n" aria-hidden="true">01</span>
+        <div class="zone-head zone-tab" data-mtab="exposed" data-rail="exposed">
+          <span class="zone-n" aria-hidden="true">02</span>
           <span class="zone-k">// exposure check</span>
           <h2>Am I exposed?</h2>
           <p>Three free checks in seconds. Nothing you type is stored.</p>
@@ -108,13 +115,13 @@
         </div>
 
         <!-- LIVE SCAN -->
-        <div class="zone-head" data-mtab="scan">
-          <span class="zone-n" aria-hidden="true">02</span>
+        <div class="zone-head" data-mtab="home" data-rail="scan">
+          <span class="zone-n" aria-hidden="true">03</span>
           <span class="zone-k">// live scan</span>
           <h2>What every website can see about you, right now</h2>
           <p>Nothing to install and nothing to type. All of this is read the moment you open a page, by any website.</p>
         </div>
-        <div class="card glow scan" id="scan" data-mtab="scan">
+        <div class="card glow scan" id="scan" data-mtab="home">
           <div class="scan-top">
             <div class="scan-dots"><i></i><i></i><i></i></div>
             <span id="scan-text">exposedyet://scan --target=you</span>
@@ -196,7 +203,7 @@
         </div>
 
         <!-- EXPOSURE SCORE -->
-        <div class="card glow exposure" id="exposure" data-mtab="scan">
+        <div class="card glow exposure" id="exposure" data-mtab="home">
           <div class="exposure-left">
             <div class="ip-label" style="text-align:center">Your privacy exposure</div>
             <div class="gauge" style="margin:10px auto 0">
@@ -232,7 +239,7 @@
         </div>
 
         <!-- SECURITY HEALTH -->
-        <div class="card health" id="health" data-mtab="scan">
+        <div class="card health" id="health" data-mtab="home">
           <div class="health-head">
             <h3><i data-icon="shieldCheck"></i>Your security health</h3>
             <span class="health-chip" id="health-chip">Checking…</span>
@@ -245,7 +252,7 @@
 
 
     <!-- WHAT IT MEANS -->
-    <section class="reveal wim" data-mtab="scan">
+    <section class="reveal wim" data-mtab="home">
       <div class="container">
         <div class="section-head">
           <span class="eyebrow"><i data-icon="info"></i>What this means</span>
@@ -271,43 +278,98 @@
     </section>
 
     <!-- TOOLS -->
-    <section id="tools" class="reveal" data-mtab="tools">
+    <section id="tools" class="reveal" data-mtab="home" data-rail="tools">
       <div class="container">
         <div class="zone-head">
-          <span class="zone-n" aria-hidden="true">03</span>
+          <span class="zone-n" aria-hidden="true">04</span>
           <span class="zone-k">// free tools</span>
           <h2>Everything you need to stay safe</h2>
           <p>No sign up, no tracking cookies. Our tools run inside your browser, so what you type stays on your device.</p>
         </div>
-        <div class="grid grid-3">
-          <a class="card tool-card c-red" href="footprint.html#breach"><span class="shine"></span><div class="icon-badge c-red"><i data-icon="mail"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Has my email been hacked?</h3><p>See which data breaches your email appears in and exactly what leaked, then double check on Have I Been Pwned.</p><span class="go">Check my email <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-violet" href="passwords.html#checker"><span class="shine"></span><div class="icon-badge c-violet"><i data-icon="clock"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Has my password leaked?</h3><p>See if your password appears in data breaches, and how fast a hacker could crack it.</p><span class="go">Test a password <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-violet" href="footprint.html#search"><span class="shine"></span><div class="icon-badge c-violet"><i data-icon="userSearch"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span><span class="tag ext"><i data-icon="external"></i>Links</span></div><h3>What is online about me?</h3><p>Search yourself like a stalker would, then remove your data from people search sites.</p><span class="go">Scan my footprint <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-cyan" href="passwords.html"><span class="shine"></span><div class="icon-badge c-cyan"><i data-icon="key"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Password &amp; PIN generator</h3><p>Create uncrackable passwords, easy to remember passphrases or safe PINs in one click.</p><span class="go">Generate now <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-amber" href="link-checker.html"><span class="shine"></span><div class="icon-badge c-amber"><i data-icon="link"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Is this link safe?</h3><p>Paste a link and we check it for scam signs: fake brand names, fake letters, brand new domains, known threats.</p><span class="go">Check a link <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-orange" href="link-checker.html#message"><span class="shine"></span><div class="icon-badge c-orange"><i data-icon="message"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span><span class="tag">New</span></div><h3>Is this text a scam?</h3><p>Paste a text, email, link or phone number, or add a screenshot. We highlight every scam trick and tell you what to do next.</p><span class="go">Check this <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-blue" href="link-checker.html#qr"><span class="shine"></span><div class="icon-badge c-blue"><i data-icon="qr"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Scan a QR code safely</h3><p>See where a QR code really goes before you open it. Works with your camera or a screenshot.</p><span class="go">Scan a code <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-pink" href="footprint.html#companies"><span class="shine"></span><div class="icon-badge c-pink"><i data-icon="database"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span></div><h3>Has this company been hacked?</h3><p>Search 900+ known data breaches by company name and see exactly what data leaked.</p><span class="go">Search breaches <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-green" href="phishing.html"><span class="shine"></span><div class="icon-badge c-green"><i data-icon="hook"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Interactive</span></div><h3>Spot the phish</h3><p>Learn the 8 red flags of scam emails and texts, then test yourself with our quiz.</p><span class="go">Take the quiz <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-amber" href="phone-check.html"><span class="shine"></span><div class="icon-badge c-amber"><i data-icon="phoneCall"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Built in</span><span class="tag">New</span></div><h3>Is this number a scam?</h3><p>Check a phone number that called or texted you: country, type, premium rates and one ring scam warnings.</p><span class="go">Check a number <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-cyan" href="scam-simulator.html"><span class="shine"></span><div class="icon-badge c-cyan"><i data-icon="message"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Interactive</span><span class="tag">New</span></div><h3>Scam chat simulator</h3><p>A scammer texts you and you choose the replies. Can you stop the scam before it is too late?</p><span class="go">Play now <i data-icon="arrow"></i></span></a>
-          <a class="card tool-card c-green" href="remove-my-data.html"><span class="shine"></span><div class="icon-badge c-green"><i data-icon="eyeOff"></i></div><div class="tags"><span class="tag"><i data-icon="check"></i>Step by step</span><span class="tag">New</span></div><h3>Remove my data</h3><p>Opt out of people search sites and Google results, and send a ready made deletion request to any company.</p><span class="go">Start removing <i data-icon="arrow"></i></span></a>
+        <div class="grid grid-3 tg-grid">
+          <div class="card tg">
+            <a class="tg-head" href="tools.html#scam"><span class="icon-badge c-amber"><i data-icon="radar"></i></span><h3>Is this a scam?</h3></a>
+            <p>Something arrived and it feels wrong. Start here.</p>
+            <ul class="tg-list">
+            <li><a class="tg-l" href="link-checker.html#message">Check a message or screenshot</a></li>
+            <li><a class="tg-l" href="link-checker.html">Is this link safe?</a></li>
+            <li><a class="tg-l" href="phone-check.html">Is this number a scam?</a></li>
+            <li><a class="tg-l" href="link-checker.html#qr">Scan a QR code safely</a></li>
+            </ul>
+            <a class="tg-all" href="tools.html#scam">See every tool in this group <i data-icon="arrow"></i></a>
+          </div>
+          <div class="card tg">
+            <a class="tg-head" href="tools.html#about-me"><span class="icon-badge c-violet"><i data-icon="userSearch"></i></span><h3>What is out there about me?</h3></a>
+            <p>What leaked, what websites can see, and what a stranger could find.</p>
+            <ul class="tg-list">
+            <li><a class="tg-l" href="footprint.html#breach">Has my email been hacked?</a></li>
+            <li><a class="tg-l" href="passwords.html#checker">Has my password leaked?</a></li>
+            <li><a class="tg-l" href="footprint.html#search">What is online about me?</a></li>
+            <li><a class="tg-l" href="scams.html#companies">Has this company been hacked?</a></li>
+            </ul>
+            <a class="tg-all" href="tools.html#about-me">See every tool in this group <i data-icon="arrow"></i></a>
+          </div>
+          <div class="card tg">
+            <a class="tg-head" href="tools.html#cleanup"><span class="icon-badge c-green"><i data-icon="shieldCheck"></i></span><h3>Clean up and lock down</h3></a>
+            <p>Shrink what is public and make the important accounts hard to break into.</p>
+            <ul class="tg-list">
+            <li><a class="tg-l" href="passwords.html">Password and PIN generator</a></li>
+            <li><a class="tg-l" href="remove-my-data.html">Remove my data</a></li>
+            <li><a class="tg-l" href="find-my-accounts.html">Find my old accounts</a></li>
+            <li><a class="tg-l" href="checklist.html">Security checklist</a></li>
+            </ul>
+            <a class="tg-all" href="tools.html#cleanup">See every tool in this group <i data-icon="arrow"></i></a>
+          </div>
+          <div class="card tg">
+            <a class="tg-head" href="tools.html#happened"><span class="icon-badge c-red"><i data-icon="shieldAlert"></i></span><h3>Something has already happened</h3></a>
+            <p>Clicked, replied or paid? Start here and work down the list.</p>
+            <ul class="tg-list">
+            <li><a class="tg-l" href="help.html">I think I have been scammed</a></li>
+<!--en-only-->
+            <li><a class="tg-l" href="i-clicked-a-scam-link.html">I clicked a scam link</a></li>
+            <li><a class="tg-l" href="gave-card-details-to-scammer.html">I gave my card details away</a></li>
+<!--/en-only-->
+<!--it-only
+            <li><a class="tg-l" href="truffa-finto-operatore-banca.html">A fake bank operator called me</a></li>
+            <li><a class="tg-l" href="truffa-ciao-mamma-whatsapp.html">I replied to a Hi Mum message</a></li>
+            /it-only-->
+            <li><a class="tg-l" href="phishing.html#report-seg">Where do I report a scam?</a></li>
+            </ul>
+            <a class="tg-all" href="tools.html#happened">See every tool in this group <i data-icon="arrow"></i></a>
+          </div>
+          <div class="card tg">
+            <a class="tg-head" href="tools.html#learn"><span class="icon-badge c-pink"><i data-icon="hook"></i></span><h3>Learn and practise</h3></a>
+            <p>Ten minutes here makes the next scam obvious.</p>
+            <ul class="tg-list">
+            <li><a class="tg-l" href="phishing.html#quiz">Scam or legit quiz</a></li>
+            <li><a class="tg-l" href="scam-simulator.html">Scam chat simulator</a></li>
+            <li><a class="tg-l" href="scam-guides.html">Scam guides</a></li>
+            <li><a class="tg-l" href="phishing.html#anatomy">8 red flags in one fake email</a></li>
+            </ul>
+            <a class="tg-all" href="tools.html#learn">See every tool in this group <i data-icon="arrow"></i></a>
+          </div>
+          <a class="card tg tg-cta" href="tools.html" data-ev="home-all-tools">
+            <span class="icon-badge c-cyan"><i data-icon="sparkles"></i></span>
+            <h3>Every tool, in one place</h3>
+            <p>More than 25 free tools and guides, grouped by what you need right now.</p>
+            <span class="btn btn-primary btn-sm"><i data-icon="sparkles"></i>See all tools</span>
+          </a>
         </div>
       </div>
     </section>
 
     <!-- SCAMS: this week's alert and the common scam guides -->
-    <section class="scam-sec" id="scams-now" data-mtab="learn"><div class="container">
+    <section class="scam-sec" id="scams-now" data-mtab="home" data-rail="learn"><div class="container">
       <div class="zone-head">
-        <span class="zone-n" aria-hidden="true">04</span>
+        <span class="zone-n" aria-hidden="true">05</span>
         <span class="zone-k">// learn</span>
         <h2>Spot scams before they reach you</h2>
-        <p>The attacks and breaches in the news right now, plain English scam guides, the habits that stop most attacks and answers to common questions.</p>
+        <p>Plain English scam guides, the habits that stop most attacks and answers to common questions.</p>
       </div>
-      <a class="card alert-banner ab-breach" href="scams.html"><span class="ab-icon"><i data-icon="alert"></i></span><span class="ab-txt"><span class="ab-k">Cyber news</span><b>Attacks and breaches right now</b><span class="muted">The serious cyber attacks and data breaches in the news, newest first, with what to do if you were caught in one.</span></span><span class="go">See the news <i data-icon="arrow"></i></span></a><div class="card guides-strip"><div class="gs-head"><h2><i data-icon="alert"></i>Got a strange message? Common scams explained</h2><a href="scam-guides.html">All scam guides <i data-icon="arrow"></i></a></div><div class="gs-list" id="guides-strip"></div></div></div></section>
+      <div class="card guides-strip"><div class="gs-head"><h2><i data-icon="alert"></i>Got a strange message? Common scams explained</h2><a href="scam-guides.html">All scam guides <i data-icon="arrow"></i></a></div><div class="gs-list" id="guides-strip"></div></div></div></section>
 
     <!-- STATS -->
-    <section class="reveal" data-mtab="learn">
+    <section class="reveal" data-mtab="home">
       <div class="container">
         <div class="stats">
           <div class="card stat"><div class="num grad"><span data-count="68" data-suffix="%">68%</span></div><div class="lbl">of data breaches involve a human mistake, like clicking a phishing link</div><div class="src">Verizon Data Breach Investigations Report 2024</div></div>
@@ -319,7 +381,7 @@
     </section>
 
     <!-- TOP TIPS -->
-    <section class="reveal tips-sec" data-mtab="learn">
+    <section class="reveal tips-sec" data-mtab="home">
       <div class="container">
         <div class="section-head">
           <span class="eyebrow"><i data-icon="shieldCheck"></i>The essentials</span>
@@ -340,7 +402,7 @@
     </section>
 
     <!-- FAQ -->
-    <section class="reveal" id="faq" data-mtab="learn">
+    <section class="reveal" id="faq" data-mtab="home">
       <div class="container" style="max-width:900px">
         <div class="section-head center">
           <span class="eyebrow"><i data-icon="message"></i>Questions</span>
@@ -357,7 +419,7 @@
       </div>
     </section>
 
-    <section class="reveal" data-mtab="learn">
+    <section class="reveal" data-mtab="home">
       <div class="container">
         <div class="card glow cta-band">
           <h2>How secure are you, really?</h2>
@@ -368,13 +430,16 @@
     </section>
   </main>
 
-  <footer id="site-footer" data-mtab="learn"></footer>
-  <script src="assets/js/common.js?v=35" defer></script>
-  <script src="assets/js/home.js?v=35" defer></script>
-  <script src="assets/js/footprint.js?v=35" defer></script>
-  <script src="assets/js/homechecks.js?v=35" defer></script>
-  <script src="assets/js/mobileapp.js?v=35" defer></script>
-  <script src="assets/js/guides-list.js?v=35" defer></script>
-  <script src="assets/js/scams.js?v=35" defer></script>
+  <footer id="site-footer" data-mtab="home"></footer>
+  <script src="assets/js/common.js?v=36" defer></script>
+  <script src="assets/js/home.js?v=36" defer></script>
+  <script src="assets/js/breachdb.js?v=36" defer></script>
+  <script src="assets/js/footprint.js?v=36" defer></script>
+  <script src="assets/js/homechecks.js?v=36" defer></script>
+  <script src="assets/js/news.js?v=36" defer></script>
+  <script src="assets/js/news-feed.js?v=36" defer></script>
+  <script src="assets/js/mobileapp.js?v=36" defer></script>
+  <script src="assets/js/guides-list.js?v=36" defer></script>
+  <script src="assets/js/scams.js?v=36" defer></script>
 </body>
 </html>
