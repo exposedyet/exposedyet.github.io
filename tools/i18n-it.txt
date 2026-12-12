@@ -2615,6 +2615,73 @@ moved ||| spostata
 Checking a message or a screenshot is now part of the Scam Checker, together with links, QR codes and email headers. ||| Controllare un messaggio o uno screenshot ora fa parte della Verifica truffe, insieme a link, codici QR e intestazioni email.
 Open the Scam Checker ||| Apri la Verifica truffe
 Message or screenshot ||| Messaggio o screenshot
-Paste the suspicious text message, email or chat message ||| Incolla il messaggio sospetto, l'email o il messaggio di chat
 Check a message or screenshot ||| Controlla un messaggio o uno screenshot
 Check a link ||| Controlla un link
+What to look at ||| Cosa vuoi vedere
+Scams and breaches ||| Truffe e violazioni
+right now ||| in questo momento
+Every week we pull apart a scam that is hitting people right now. Alongside it, the companies whose data has just leaked, so you can see whether you were caught in one. ||| Ogni settimana smontiamo una truffa che sta colpendo le persone in questo momento. Accanto, le aziende i cui dati sono appena trapelati, così puoi vedere se sei stato coinvolto.
+Recent breaches ||| Violazioni recenti
+Who has just been breached ||| Chi ha appena subito una violazione
+Companies whose data has recently turned up in public. Newest first. For each one: what happened, how to find out whether you were caught in it, and the one thing worth doing. ||| Aziende i cui dati sono finiti di recente in pubblico. Dalla più recente. Per ognuna: cosa è successo, come scoprire se sei stato coinvolto e l'unica cosa che vale la pena fare.
+We group these by the company website address, so a company with a .com address shows under Everywhere else even if it is based near you. A breach only appears once it is public and confirmed, which is often months after it happened. ||| Le raggruppiamo in base all'indirizzo del sito dell'azienda, quindi un'azienda con un indirizzo .com compare sotto Nel resto del mondo anche se ha sede vicino a te. Una violazione compare solo quando è pubblica e confermata, spesso mesi dopo che è avvenuta.
+United Kingdom ||| Regno Unito
+United States ||| Stati Uniti
+Everywhere else ||| Nel resto del mondo
+email addresses ||| indirizzi email
+passwords ||| password
+full names ||| nomi completi
+usernames ||| nomi utente
+phone numbers ||| numeri di telefono
+home addresses ||| indirizzi di casa
+dates of birth ||| date di nascita
+card or bank details ||| dati della carta o del conto
+ID document numbers ||| numeri di documenti d'identità
+security questions ||| domande di sicurezza
+IP addresses ||| indirizzi IP
+locations ||| posizioni
+social media profiles ||| profili sui social
+job details ||| dati sul lavoro
+gender ||| genere
+health details ||| dati sulla salute
+account details ||| dati dell'account
+and ||| e
+What happened ||| Cosa è successo
+When it happened: {date}. ||| Quando è avvenuta: {date}.
+Made public {date} ||| Reso pubblico il {date}
+{site} was breached. ||| {site} ha subito una violazione.
+What was taken: {what}. ||| Cosa è stato rubato: {what}.
+{n} accounts are in the list. ||| Nell'elenco ci sono {n} account.
+This one came from malware on people's own devices, not from the company. ||| Questi dati arrivano da malware sui dispositivi delle persone, non dall'azienda.
+Were you caught in it? ||| Sei stato coinvolto?
+Put your email address into the breach check. It will tell you if this one lists you. ||| Inserisci il tuo indirizzo email nel controllo violazioni. Ti dirà se questa ti include.
+What to do ||| Cosa fare
+Change that password, and anywhere you reused it ||| Cambia quella password, e ovunque tu l'abbia riusata
+Passwords were taken. If you used the same one anywhere else, change it there too: that is how one breach turns into several. ||| Sono state rubate delle password. Se hai usato la stessa altrove, cambiala anche lì: è così che una violazione ne diventa molte.
+Check and build a password ||| Controlla e crea una password
+Watch your statements ||| Controlla i movimenti del conto
+Card or bank details were taken. Check your statements for payments you do not recognise and tell your bank straight away if you see one. ||| Sono stati rubati dati della carta o del conto. Controlla i movimenti alla ricerca di pagamenti che non riconosci e avvisa subito la banca se ne trovi uno.
+What to do about money ||| Cosa fare per i soldi
+Treat your ID as exposed ||| Considera i tuoi documenti come esposti
+ID document numbers were taken. You cannot reset those, so expect convincing approaches that quote your real details, and be slow to trust anyone who already knows them. ||| Sono stati rubati numeri di documenti d'identità. Non puoi azzerarli, quindi aspettati contatti convincenti che citano i tuoi dati veri, e non fidarti in fretta di chi già li conosce.
+Identity recovery steps ||| Passi per recuperare l'identità
+Expect scam calls and texts ||| Aspettati chiamate e SMS truffa
+Phone numbers were taken. There is nothing to change, but calls and texts that already know your name are more likely from here. ||| Sono stati rubati numeri di telefono. Non c'è niente da cambiare, ma da qui in poi è più probabile ricevere chiamate e SMS che già conoscono il tuo nome.
+Nothing to change, but be careful who you trust ||| Niente da cambiare, ma attenzione a chi ti fidi
+Health details were taken. There is nothing you can reset. Be wary of anyone contacting you who seems to know about your care. ||| Sono stati rubati dati sulla salute. Non c'è niente che tu possa azzerare. Diffida di chi ti contatta e sembra sapere delle tue cure.
+Nothing to change here ||| Qui non c'è niente da cambiare
+Names, addresses or dates of birth were taken. You cannot reset those, so there is no password to change. What they are worth to a scammer is sounding convincing, so treat calls and letters that quote your details with more suspicion, not less. ||| Sono stati rubati nomi, indirizzi o date di nascita. Non puoi azzerarli, quindi non c'è nessuna password da cambiare. A un truffatore servono per sembrare credibile, quindi tratta con più sospetto, non meno, chiamate e lettere che citano i tuoi dati.
+Expect more phishing ||| Aspettati più phishing
+Email addresses were taken. There is nothing to change, but more convincing scam email is likely, so check anything that asks you to log in or pay. ||| Sono stati rubati indirizzi email. Non c'è niente da cambiare, ma è probabile ricevere email truffa più convincenti: controlla tutto ciò che ti chiede di accedere o pagare.
+Check a message or link ||| Controlla un messaggio o un link
+There is nothing you need to do ||| Non c'è niente che tu debba fare
+Nothing was taken that you can change or reset. It is worth knowing about, and that is all. ||| Non è stato rubato niente che tu possa cambiare o azzerare. Vale la pena saperlo, e basta.
+Nothing collected yet ||| Ancora niente da mostrare
+This list is refreshed every morning. Until the first run finishes there is nothing to show here. ||| Questo elenco si aggiorna ogni mattina. Finché il primo aggiornamento non è completato, qui non c'è niente.
+You can look up a company yourself ||| Puoi cercare un'azienda tu stesso
+Nothing recent here ||| Niente di recente qui
+No breach of a {place} website has been added to the list lately. ||| Di recente non è stata aggiunta nessuna violazione di un sito di questa area: {place}.
+Updated {date}. Source: Have I Been Pwned. ||| Aggiornato il {date}. Fonte: Have I Been Pwned.
+Source: Have I Been Pwned. ||| Fonte: Have I Been Pwned.
+Country ||| Paese
+Get your details taken down ||| Fai rimuovere i tuoi dati

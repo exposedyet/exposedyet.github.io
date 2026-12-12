@@ -32,8 +32,8 @@
   <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
   <!-- /seo -->
   <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="../assets/js/theme.js?v=32"></script>
-  <link rel="stylesheet" href="../assets/css/style.css?v=32">
+  <script src="../assets/js/theme.js?v=33"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=33">
 </head>
 <body>
   <header id="site-header"></header>
@@ -41,13 +41,28 @@
     <section class="page-hero">
       <div class="container">
         <span class="eyebrow"><i data-icon="alert"></i>Allerta truffe</span>
-        <h1>La truffa <span class="grad">della settimana</span></h1>
-        <p class="lead">Ogni settimana spieghiamo una truffa che sta colpendo le persone in questo momento: come funziona, com'è fatto il messaggio, i campanelli d'allarme e cosa fare esattamente.</p>
+        <h1>Truffe e violazioni <span class="grad">in questo momento</span></h1>
+        <p class="lead">Ogni settimana smontiamo una truffa che sta colpendo le persone in questo momento. Accanto, le aziende i cui dati sono appena trapelati, così puoi vedere se sei stato coinvolto.</p>
         <div class="hero-cta"><a class="btn btn-ghost" href="guide-truffe.html"><i data-icon="listCheck"></i>Tutte le truffe più comuni spiegate</a><a class="btn btn-ghost" href="scam-simulator.html"><i data-icon="message"></i>Prova il simulatore di truffe in chat</a></div>
       </div>
     </section>
     <section style="padding-top:10px">
-      <div class="container" id="alerts"></div>
+      <div class="container">
+        <div class="seg sa-views" id="sa-views" role="tablist" aria-label="Cosa vuoi vedere">
+          <button class="tab on" type="button" role="tab" aria-selected="true" data-v="week"><i data-icon="alert"></i>Truffa della settimana</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-v="breaches"><i data-icon="database"></i>Violazioni recenti</button>
+        </div>
+      </div>
+      <div class="container" id="sa-week"><div id="alerts"></div></div>
+
+      <div class="container" id="sa-breaches" hidden>
+        <h2 style="margin-top:0">Chi ha appena subito una violazione</h2>
+        <p class="muted" style="margin:-6px 0 4px">Aziende i cui dati sono finiti di recente in pubblico. Dalla più recente. Per ognuna: cosa è successo, come scoprire se sei stato coinvolto e l'unica cosa che vale la pena fare.</p>
+        <p class="muted bn-stamp" id="bn-stamp"></p>
+        <div class="tabs bn-tabs" id="bn-tabs" role="tablist" aria-label="Paese"></div>
+        <div class="bn-list" id="bn-list"></div>
+        <p class="muted bn-note">Le raggruppiamo in base all'indirizzo del sito dell'azienda, quindi un'azienda con un indirizzo .com compare sotto Nel resto del mondo anche se ha sede vicino a te. Una violazione compare solo quando è pubblica e confermata, spesso mesi dopo che è avvenuta.</p>
+      </div>
       <div class="container">
         <div class="card cta-band" style="margin-top:40px">
           <h2>Hai visto una truffa di cui dovremmo parlare?</h2>
@@ -58,9 +73,11 @@
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="../assets/js/i18n-it.js?v=32" defer></script>
-  <script src="../assets/js/common.js?v=32" defer></script>
-  <script src="../assets/js/scam-alerts.js?v=32" defer></script>
-  <script src="../assets/js/scams.js?v=32" defer></script>
+  <script src="../assets/js/i18n-it.js?v=33" defer></script>
+  <script src="../assets/js/common.js?v=33" defer></script>
+  <script src="../assets/js/scam-alerts.js?v=33" defer></script>
+  <script src="../assets/js/breaches.js?v=33" defer></script>
+  <script src="../assets/js/breach-news.js?v=33" defer></script>
+  <script src="../assets/js/scams.js?v=33" defer></script>
 </body>
 </html>

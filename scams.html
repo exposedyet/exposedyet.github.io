@@ -32,8 +32,8 @@
   <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
   <!-- /seo -->
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="assets/js/theme.js?v=32"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=32">
+  <script src="assets/js/theme.js?v=33"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=33">
 </head>
 <body>
   <header id="site-header"></header>
@@ -41,13 +41,28 @@
     <section class="page-hero">
       <div class="container">
         <span class="eyebrow"><i data-icon="alert"></i>Scam alerts</span>
-        <h1>Scam of <span class="grad">the week</span></h1>
-        <p class="lead">Every week we explain a scam that is hitting people right now: how it works, what the message looks like, the red flags and exactly what to do.</p>
+        <h1>Scams and breaches <span class="grad">right now</span></h1>
+        <p class="lead">Every week we pull apart a scam that is hitting people right now. Alongside it, the companies whose data has just leaked, so you can see whether you were caught in one.</p>
         <div class="hero-cta"><a class="btn btn-ghost" href="scam-guides.html"><i data-icon="listCheck"></i>All common scams explained</a><a class="btn btn-ghost" href="scam-simulator.html"><i data-icon="message"></i>Try the scam chat simulator</a></div>
       </div>
     </section>
     <section style="padding-top:10px">
-      <div class="container" id="alerts"></div>
+      <div class="container">
+        <div class="seg sa-views" id="sa-views" role="tablist" aria-label="What to look at">
+          <button class="tab on" type="button" role="tab" aria-selected="true" data-v="week"><i data-icon="alert"></i>Scam of the week</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-v="breaches"><i data-icon="database"></i>Recent breaches</button>
+        </div>
+      </div>
+      <div class="container" id="sa-week"><div id="alerts"></div></div>
+
+      <div class="container" id="sa-breaches" hidden>
+        <h2 style="margin-top:0">Who has just been breached</h2>
+        <p class="muted" style="margin:-6px 0 4px">Companies whose data has recently turned up in public. Newest first. For each one: what happened, how to find out whether you were caught in it, and the one thing worth doing.</p>
+        <p class="muted bn-stamp" id="bn-stamp"></p>
+        <div class="tabs bn-tabs" id="bn-tabs" role="tablist" aria-label="Country"></div>
+        <div class="bn-list" id="bn-list"></div>
+        <p class="muted bn-note">We group these by the company website address, so a company with a .com address shows under Everywhere else even if it is based near you. A breach only appears once it is public and confirmed, which is often months after it happened.</p>
+      </div>
       <div class="container">
         <div class="card cta-band" style="margin-top:40px">
           <h2>Seen a scam we should cover?</h2>
@@ -58,8 +73,10 @@
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="assets/js/common.js?v=32" defer></script>
-  <script src="assets/js/scam-alerts.js?v=32" defer></script>
-  <script src="assets/js/scams.js?v=32" defer></script>
+  <script src="assets/js/common.js?v=33" defer></script>
+  <script src="assets/js/scam-alerts.js?v=33" defer></script>
+  <script src="assets/js/breaches.js?v=33" defer></script>
+  <script src="assets/js/breach-news.js?v=33" defer></script>
+  <script src="assets/js/scams.js?v=33" defer></script>
 </body>
 </html>

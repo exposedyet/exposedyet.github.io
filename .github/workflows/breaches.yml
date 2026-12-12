@@ -1,0 +1,39 @@
+name: Update the breach list
+
+# Collects recent data breaches every morning and commits the trimmed list.
+# Note: GitHub switches scheduled workflows off after 60 days with no activity
+# in the repository. If that happens, re-enable it on the Actions tab, or just
+# run it by hand from there with "Run workflow".
+
+on:
+  schedule:
+    - cron: "17 19 * * *"   # 19:17 UTC, early morning in Australia
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: breaches
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Collect the breaches
+        run: python3 tools/breaches.py
+
+      - name: Commit if anything changed
+        run: |
+          if git diff --quiet -- assets/js/breaches.js; then
+            echo "No change today."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/js/breaches.js
+          git commit -m "Update the breach list"
+          git push
