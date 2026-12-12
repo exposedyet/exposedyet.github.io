@@ -1699,3 +1699,7 @@ main :is(p, li, .muted) a:not([class]), .foot-bottom span a:not([class]) { text-
 .nf-src { margin: 14px 0 0; font-size: 14px; color: var(--dim); }
 .nf-src a, .bn-note a { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 @media (max-width: 600px) { .nf-item h3 { font-size: 17px; } }
+/* hold the space the news list will fill, so the page does not jump while it loads */
+#nf-tabs:empty { min-height: 62px; }
+#nf-list:empty { min-height: 120vh; }
+@media (max-width: 600px) { #nf-tabs:empty { min-height: 200px; } }

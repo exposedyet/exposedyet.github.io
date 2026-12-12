@@ -86,7 +86,6 @@
     const el = $("nf-stamp");
     if (!el) return;
     const u = window.NEWS && window.NEWS.updated;
-    el.hidden = !u;
     if (u) el.textContent = T("Updated {date}. Checked every morning.", { date: date(u) });
   }
 

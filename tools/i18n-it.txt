@@ -2737,3 +2737,4 @@ Updated {date}. Checked every morning. ||| Aggiornato il {date}. Controllato ogn
 Nothing here yet ||| Ancora niente qui
 The list is checked every morning. ||| L'elenco viene controllato ogni mattina.
 Country ||| Paese
+Checked every morning. ||| Controllato ogni mattina.
