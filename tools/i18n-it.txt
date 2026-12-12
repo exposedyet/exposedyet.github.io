@@ -2686,3 +2686,4 @@ Source: Have I Been Pwned. ||| Fonte: Have I Been Pwned.
 Country ||| Paese
 Get your details taken down ||| Fai rimuovere i tuoi dati
 Worldwide ||| Nel mondo
+Worth knowing ||| Da sapere

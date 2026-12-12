@@ -1691,3 +1691,8 @@ main :is(p, li, .muted) a:not([class]), .foot-bottom span a:not([class]) { text-
 /* links sitting inside a sentence need more than colour to stand out */
 .bn-facts dd a { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .bn-facts dd a:hover, .bn-facts dd a:focus-visible { text-decoration-thickness: 2px; }
+/* a line written by hand about a breach that matters more than the rest */
+.bn-picked { border-color: rgba(120, 210, 255, .45); }
+.bn-said { margin: 12px 0 0; padding: 12px 14px; border-radius: 12px; font-size: 15px;
+  background: rgba(60, 170, 255, .10); border: 1px solid rgba(120, 210, 255, .28); }
+.bn-said b { color: var(--cyan); }

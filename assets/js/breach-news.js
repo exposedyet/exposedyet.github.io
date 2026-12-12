@@ -73,6 +73,7 @@
   }
 
   const data = () => (window.BREACHES && window.BREACHES.items) || [];
+  const note = (title) => ((window.BREACH_NOTES && window.BREACH_NOTES.notes) || {})[title] || "";
   function num(n) {
     try { return n.toLocaleString(SS.locale); } catch (e) { return String(n); }
   }
@@ -93,10 +94,12 @@
   function card(b) {
     const act = ACTION[pick(b.k)] || ACTION.none;
     const accounts = b.n ? num(b.n) : "";
-    return '<article class="bn-item">' +
+    const said = note(b.t);
+    return '<article class="bn-item' + (said ? " bn-picked" : "") + '">' +
       '<div class="bn-head"><h3>' + esc(b.t) + "</h3>" +
       '<span class="bn-when">' + esc(T("Made public {date}", { date: when(b.d) })) + "</span></div>" +
       (b.w ? '<p class="bn-site mono">' + esc(b.w) + "</p>" : "") +
+      (said ? '<p class="bn-said"><b>' + esc(T("Worth knowing")) + ".</b> " + esc(T(said)) + "</p>" : "") +
       '<dl class="bn-facts">' +
       "<dt>" + esc(T("What happened")) + "</dt><dd>" +
       esc(T("{site} was breached.", { site: b.t })) + " " +
