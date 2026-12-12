@@ -147,34 +147,6 @@
     }
     return out + esc(text.slice(pos));
   }
-  function runMessage() {
-    const text = $("msg-input").value.trim();
-    if (!text) { $("msg-input").focus(); return; }
-    SS.event("tool-message-check", true);
-    const res = analyseMessage(text.slice(0, 20000));
-    $("msg-result").hidden = false;
-    const v = gaugeSet("m-val", "m-num", res.score);
-    const verdict = $("m-verdict"), sub = $("m-sub");
-    if (v >= 60) { verdict.textContent = "Very likely a scam"; sub.textContent = "This message has several strong scam signs. Do not tap links, call numbers or reply. Delete it, and report it if you can."; }
-    else if (v >= 30) { verdict.textContent = "Suspicious: be very careful"; sub.textContent = "Several warning signs. Contact the company or person directly using details you already trust."; }
-    else if (v >= 10) { verdict.textContent = "Some warning signs"; sub.textContent = "A few things to double check. Were you expecting this message?"; }
-    else { verdict.textContent = "No obvious scam signs"; sub.textContent = "That is not a guarantee. Think about who sent it and whether you expected it."; }
-    verdict.style.color = color(v);
-    $("m-preview").innerHTML = highlight(text.slice(0, 20000), res.marks);
-    $("m-findings").innerHTML = findingsHTML(res.findings);
-    const lb = $("m-links");
-    if (res.linkResults.length) {
-      lb.innerHTML = '<h3 style="margin:22px 0 10px;font-size:17px;display:flex;align-items:center;gap:8px">' + SS.icon("link") + "Links in this message</h3>" +
-        res.linkResults.map((x) => {
-          const sc = x.r ? x.r.score : null;
-          const host = x.r ? x.r.a.host : x.link;
-          return '<div class="msg-link"><span class="score-pill" style="--c:' + (sc == null ? "var(--dim)" : color(sc)) + '">' + (sc == null ? "?" : sc) + '</span><div class="ml-txt" translate="no"><div class="mono">' + esc(host) + '</div><div class="muted" style="font-size:12px;word-break:break-all">' + esc(x.link.slice(0, 120)) + "</div></div>" +
-            '<button type="button" class="btn btn-ghost btn-sm" data-check="' + esc(x.link) + '">' + SS.icon("radar") + "Full check</button></div>";
-        }).join("") + '<p class="muted" style="font-size:12px;margin-top:8px">The number is a quick risk score from the link text alone. "Full check" also looks up domain age and threat databases.</p>';
-    } else lb.innerHTML = "";
-    $("msg-result").scrollIntoView({ behavior: "smooth", block: "start" });
-  }
-  const MSG_EXAMPLE = "Linkt: Our records show you have an unpaid toll of $3.95. To avoid a $150 penalty, please pay within 24 hours: https://linkt-au-tollpay.com/pay\nReply YES if the link is not clickable.";
 
   // ================= QR CODE =================
   let stream = null, scanning = false;
@@ -504,13 +476,10 @@
     const h = location.hash.replace("#", "");
     if (TABS.includes(h)) show(h, false);
     const pre = new URLSearchParams(location.search).get("msg");
-    if (pre) { show("message", false); $("msg-input").value = pre.slice(0, 5000); setTimeout(runMessage, 50); }
     const preUrl = new URLSearchParams(location.search).get("url");
     if (preUrl && !pre) { show("link", false); setTimeout(() => checkLinkInTab(preUrl.slice(0, 2000)), 50); }
     window.addEventListener("hashchange", () => { const x = location.hash.replace("#", ""); if (TABS.includes(x)) { show(x, false); document.querySelector(".tabs").scrollIntoView({ behavior: "smooth", block: "start" }); } });
 
-    $("msg-form").addEventListener("submit", (e) => { e.preventDefault(); runMessage(); });
-    $("msg-example").addEventListener("click", () => { $("msg-input").value = SS.tr(MSG_EXAMPLE); runMessage(); });
     $("eh-form").addEventListener("submit", (e) => { e.preventDefault(); runHeaders(); });
     $("eh-example").addEventListener("click", () => { $("eh-input").value = EH_EXAMPLE; runHeaders(); });
     $("sp-form").addEventListener("submit", (e) => { e.preventDefault(); runSpoof(); });

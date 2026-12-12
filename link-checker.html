@@ -32,8 +32,8 @@
   <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
   <!-- /seo -->
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="assets/js/theme.js?v=31"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=31">
+  <script src="assets/js/theme.js?v=32"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=32">
 </head>
 <body>
   <header id="site-header"></header>
@@ -48,10 +48,9 @@
 
     <section style="padding-top:20px">
       <div class="container">
-        <a class="ck-banner" href="check.html" data-ev="checker-to-check-this"><span class="qi"><i data-icon="smartphone"></i></span><span><b>Got a screenshot?</b> Use Check this: it reads the screenshot on your device and checks everything in it.</span><i data-icon="arrow"></i></a>
         <div class="tabs" role="tablist" aria-label="Scam checker tools">
           <button class="tab on" role="tab" aria-selected="true" data-tab="link" id="t-link"><i data-icon="link"></i><span>Link</span></button>
-          <button class="tab" role="tab" aria-selected="false" data-tab="message" id="t-message"><i data-icon="message"></i><span>Message</span></button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="message" id="t-message"><i data-icon="message"></i><span>Message or screenshot</span></button>
           <button class="tab" role="tab" aria-selected="false" data-tab="qr" id="t-qr"><i data-icon="qr"></i><span>QR code</span></button>
           <button class="tab" role="tab" aria-selected="false" data-tab="email" id="t-email"><i data-icon="mail"></i><span>Email headers</span></button>
           <button class="tab" role="tab" aria-selected="false" data-tab="clean" id="t-clean"><i data-icon="sparkles"></i><span>Clean link</span></button>
@@ -59,6 +58,7 @@
 
         <!-- LINK -->
         <div class="tab-panel" id="p-link" role="tabpanel" aria-labelledby="t-link">
+          <h2 class="sr-only">Check a link</h2>
           <form class="card glow tool-box" id="lc-form" autocomplete="off">
             <div class="field">
               <i data-icon="link"></i>
@@ -101,32 +101,51 @@
 
         <!-- MESSAGE -->
         <div class="tab-panel" id="p-message" role="tabpanel" aria-labelledby="t-message" hidden>
-          <form class="card glow tool-box" id="msg-form" autocomplete="off">
-            <label for="msg-input" class="tool-label"><i data-icon="message"></i>Paste the suspicious text message, email or chat message</label>
-            <textarea id="msg-input" rows="7" placeholder="e.g. Linkt: You have an unpaid toll of $3.95. Pay within 24 hours to avoid a $150 fine: linkt-au-pay.com" spellcheck="false"></textarea>
+          <h2 class="sr-only">Check a message or screenshot</h2>
+          <form class="card glow tool-box" id="ck-form" autocomplete="off">
+            <label for="ck-text" class="tool-label"><i data-icon="message"></i>Paste the suspicious text message, email or chat message</label>
+            <textarea id="ck-text" rows="6" placeholder="e.g. Linkt: You have an unpaid toll of $3.95. Pay within 24 hours to avoid a $150 fine: linkt-au-pay.com" spellcheck="false"></textarea>
+            <p class="muted ck-read-note" id="ck-read-note" hidden>This is the text we read from your screenshot. Fix any mistakes, then press Check this again.</p>
+            <label class="photo-drop ck-drop" id="ck-drop" for="ck-file">
+              <i data-icon="download"></i>
+              <b>Or add a screenshot</b>
+              <span class="muted">Tap to choose, drop it here, or paste it. It never leaves your device.</span>
+              <input type="file" id="ck-file" accept="image/*" hidden>
+            </label>
+            <div class="ck-thumb" id="ck-thumb" hidden></div>
             <div class="tool-actions">
-              <button class="btn btn-primary" type="submit"><i data-icon="radar"></i>Check message</button>
-              <button class="btn btn-ghost" type="button" id="msg-example"><i data-icon="sparkles"></i>Try an example</button>
+              <button class="btn btn-primary" type="submit" id="ck-go"><i data-icon="radar"></i>Check this</button>
+              <button class="btn btn-ghost" type="button" id="ck-example"><i data-icon="sparkles"></i>Try an example</button>
+              <button class="btn btn-ghost" type="button" id="ck-example-shot"><i data-icon="smartphone"></i>Try an example screenshot</button>
             </div>
-            <div class="privacy-note"><i data-icon="lock"></i>Your message never leaves your device. Remove personal details if you want to be extra safe.</div>
+            <div class="ck-progress" id="ck-progress" hidden aria-live="polite"><span id="ck-progress-label">…</span><div class="rm-bar"><i id="ck-progress-bar"></i></div></div>
+            <div class="privacy-note"><i data-icon="shieldCheck"></i>Read entirely on your device. Your screenshot and text are never uploaded or stored.</div>
           </form>
-          <div id="msg-result" class="tool-box" style="margin-top:24px" hidden aria-live="polite">
-            <div class="card">
-              <div class="gauge-wrap">
-                <div class="gauge">
-                  <svg viewBox="0 0 220 220"><circle class="track" cx="110" cy="110" r="94"/><circle class="val" id="m-val" cx="110" cy="110" r="94" stroke-dasharray="590.6" stroke-dashoffset="590.6"/></svg>
-                  <div class="center-txt"><div class="n" id="m-num">0</div><div class="l">Scam score</div></div>
-                </div>
-                <div>
-                  <div class="verdict" id="m-verdict">…</div>
-                  <p class="muted" id="m-sub"></p>
-                  <div class="legend"><span><i class="hl hl-bad"></i>Strong scam sign</span><span><i class="hl hl-warn"></i>Warning sign</span><span><i class="hl hl-link"></i>Link</span></div>
-                </div>
-              </div>
-              <div class="msg-preview" id="m-preview" translate="no"></div>
-              <div class="findings" id="m-findings"></div>
-              <div id="m-links"></div>
+          <div id="ck-result" class="tool-box" style="margin-top:24px" hidden aria-live="polite"></div>
+
+          <div class="card ck-next tool-box" id="ck-next" hidden>
+            <h3 class="help-h"><span class="step-n"><i data-icon="alert"></i></span>Have you already clicked, replied or paid?</h3>
+            <p class="muted">Tick everything that happened and we will give you a step by step recovery plan.</p>
+            <div class="chips" id="ck-chips">
+              <button type="button" class="chip-btn" data-k="link" aria-pressed="false"><i data-icon="link"></i>I tapped the link or opened a file</button>
+              <button type="button" class="chip-btn" data-k="password" aria-pressed="false"><i data-icon="key"></i>I typed a password</button>
+              <button type="button" class="chip-btn" data-k="card" aria-pressed="false"><i data-icon="lock"></i>I gave card or bank details</button>
+              <button type="button" class="chip-btn" data-k="money" aria-pressed="false"><i data-icon="zap"></i>I sent money, crypto or gift cards</button>
+              <button type="button" class="chip-btn" data-k="code" aria-pressed="false"><i data-icon="hash"></i>I shared a code sent to my phone</button>
+              <button type="button" class="chip-btn" data-k="remote" aria-pressed="false"><i data-icon="monitor"></i>I installed an app they asked for</button>
+              <button type="button" class="chip-btn" data-k="id" aria-pressed="false"><i data-icon="user"></i>I shared ID or personal details</button>
             </div>
+            <div class="tool-actions" style="margin-top:16px">
+              <a class="btn btn-primary disabled" id="ck-plan" href="help.html" aria-disabled="true" data-ev="check-get-plan"><i data-icon="listCheck"></i>Get my recovery plan</a>
+              <button type="button" class="btn btn-ghost" id="ck-nothing" data-ev="check-nothing-yet"><i data-icon="checkCircle"></i>No, I have not done anything</button>
+            </div>
+            <div class="alert good ck-safe" id="ck-safe" hidden><i data-icon="checkCircle"></i><div><h3>Good news: nothing has happened yet</h3><p>Do not tap the link, reply or call the number. Block the sender, report the message, then delete it. If it claims to be a company you use, check in their official app or by typing their website yourself.</p></div></div>
+          </div>
+
+          <div class="grid grid-3 ck-tips">
+            <div class="card"><div class="icon-badge c-cyan"><i data-icon="smartphone"></i></div><h3>Screenshots work best</h3><p class="muted">On iPhone press the side and volume up buttons together. On Android press power and volume down. Then add the picture here.</p></div>
+            <div class="card"><div class="icon-badge c-violet"><i data-icon="lock"></i></div><h3>Private by design</h3><p class="muted">The text reader runs in your browser. It downloads once (about 7 MB) and then works without sending your screenshot anywhere.</p></div>
+            <div class="card"><div class="icon-badge c-amber"><i data-icon="info"></i></div><h3>No tool is perfect</h3><p class="muted">A low score does not prove something is safe. When money or passwords are involved, contact the company directly using details you already trust.</p></div>
           </div>
         </div>
 
@@ -232,11 +251,13 @@
     <section class="reveal" style="padding-top:0"><div class="container"><div class="card guides-strip"><div class="gs-head"><h2><i data-icon="alert"></i>Got a strange message? Common scams explained</h2><a href="scam-guides.html">All scam guides <i data-icon="arrow"></i></a></div><div class="gs-list" id="guides-strip"></div></div></div></section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="assets/js/common.js?v=31" defer></script>
-  <script src="assets/js/linkcheck.js?v=31" defer></script>
-  <script src="assets/js/scamtools.js?v=31" defer></script>
-  <script src="assets/js/cleanlink.js?v=31" defer></script>
-  <script src="assets/js/guides-list.js?v=31" defer></script>
-  <script src="assets/js/scams.js?v=31" defer></script>
+  <script src="assets/js/common.js?v=32" defer></script>
+  <script src="assets/js/linkcheck.js?v=32" defer></script>
+  <script src="assets/js/scamtools.js?v=32" defer></script>
+  <script src="assets/js/phone.js?v=32" defer></script>
+  <script src="assets/js/check.js?v=32" defer></script>
+  <script src="assets/js/cleanlink.js?v=32" defer></script>
+  <script src="assets/js/guides-list.js?v=32" defer></script>
+  <script src="assets/js/scams.js?v=32" defer></script>
 </body>
 </html>

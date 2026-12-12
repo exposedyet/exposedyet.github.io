@@ -32,8 +32,8 @@
   <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
   <!-- /seo -->
   <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="../assets/js/theme.js?v=31"></script>
-  <link rel="stylesheet" href="../assets/css/style.css?v=31">
+  <script src="../assets/js/theme.js?v=32"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=32">
 </head>
 <body>
   <header id="site-header"></header>
@@ -48,10 +48,9 @@
 
     <section style="padding-top:20px">
       <div class="container">
-        <a class="ck-banner" href="check.html" data-ev="checker-to-check-this"><span class="qi"><i data-icon="smartphone"></i></span><span><b>Hai uno screenshot?</b> Usa Controlla: legge lo screenshot sul tuo dispositivo e controlla tutto ciò che contiene.</span><i data-icon="arrow"></i></a>
         <div class="tabs" role="tablist" aria-label="Strumenti di verifica truffe">
           <button class="tab on" role="tab" aria-selected="true" data-tab="link" id="t-link"><i data-icon="link"></i><span>Link</span></button>
-          <button class="tab" role="tab" aria-selected="false" data-tab="message" id="t-message"><i data-icon="message"></i><span>Messaggio</span></button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="message" id="t-message"><i data-icon="message"></i><span>Messaggio o screenshot</span></button>
           <button class="tab" role="tab" aria-selected="false" data-tab="qr" id="t-qr"><i data-icon="qr"></i><span>Codice QR</span></button>
           <button class="tab" role="tab" aria-selected="false" data-tab="email" id="t-email"><i data-icon="mail"></i><span>Intestazioni email</span></button>
           <button class="tab" role="tab" aria-selected="false" data-tab="clean" id="t-clean"><i data-icon="sparkles"></i><span>Pulisci link</span></button>
@@ -59,6 +58,7 @@
 
         <!-- LINK -->
         <div class="tab-panel" id="p-link" role="tabpanel" aria-labelledby="t-link">
+          <h2 class="sr-only">Controlla un link</h2>
           <form class="card glow tool-box" id="lc-form" autocomplete="off">
             <div class="field">
               <i data-icon="link"></i>
@@ -101,32 +101,51 @@
 
         <!-- MESSAGE -->
         <div class="tab-panel" id="p-message" role="tabpanel" aria-labelledby="t-message" hidden>
-          <form class="card glow tool-box" id="msg-form" autocomplete="off">
-            <label for="msg-input" class="tool-label"><i data-icon="message"></i>Incolla l'SMS, l'email o il messaggio di chat sospetto</label>
-            <textarea id="msg-input" rows="7" placeholder="es. Autostrade: risulta un pedaggio non pagato di 3,95 €. Paga entro 24 ore per evitare una multa di 150 €: autostrade-pedaggi-it.com" spellcheck="false"></textarea>
+          <h2 class="sr-only">Controlla un messaggio o uno screenshot</h2>
+          <form class="card glow tool-box" id="ck-form" autocomplete="off">
+            <label for="ck-text" class="tool-label"><i data-icon="message"></i>Incolla il messaggio sospetto, l'email o il messaggio di chat</label>
+            <textarea id="ck-text" rows="6" placeholder="es. Autostrade: risulta un pedaggio non pagato di 3,95 €. Paga entro 24 ore per evitare una multa di 150 €: autostrade-pedaggi-it.com" spellcheck="false"></textarea>
+            <p class="muted ck-read-note" id="ck-read-note" hidden>Questo è il testo letto dallo screenshot. Correggi eventuali errori, poi premi di nuovo Controlla.</p>
+            <label class="photo-drop ck-drop" id="ck-drop" for="ck-file">
+              <i data-icon="download"></i>
+              <b>Oppure aggiungi uno screenshot</b>
+              <span class="muted">Tocca per scegliere, trascinalo qui o incollalo. Non lascia mai il tuo dispositivo.</span>
+              <input type="file" id="ck-file" accept="image/*" hidden>
+            </label>
+            <div class="ck-thumb" id="ck-thumb" hidden></div>
             <div class="tool-actions">
-              <button class="btn btn-primary" type="submit"><i data-icon="radar"></i>Controlla il messaggio</button>
-              <button class="btn btn-ghost" type="button" id="msg-example"><i data-icon="sparkles"></i>Prova un esempio</button>
+              <button class="btn btn-primary" type="submit" id="ck-go"><i data-icon="radar"></i>Controlla</button>
+              <button class="btn btn-ghost" type="button" id="ck-example"><i data-icon="sparkles"></i>Prova un esempio</button>
+              <button class="btn btn-ghost" type="button" id="ck-example-shot"><i data-icon="smartphone"></i>Prova uno screenshot di esempio</button>
             </div>
-            <div class="privacy-note"><i data-icon="lock"></i>Il tuo messaggio non lascia mai il tuo dispositivo. Rimuovi i dati personali se vuoi essere ancora più tranquillo.</div>
+            <div class="ck-progress" id="ck-progress" hidden aria-live="polite"><span id="ck-progress-label">…</span><div class="rm-bar"><i id="ck-progress-bar"></i></div></div>
+            <div class="privacy-note"><i data-icon="shieldCheck"></i>Letto interamente sul tuo dispositivo. Screenshot e testo non vengono mai caricati né salvati.</div>
           </form>
-          <div id="msg-result" class="tool-box" style="margin-top:24px" hidden aria-live="polite">
-            <div class="card">
-              <div class="gauge-wrap">
-                <div class="gauge">
-                  <svg viewBox="0 0 220 220"><circle class="track" cx="110" cy="110" r="94"/><circle class="val" id="m-val" cx="110" cy="110" r="94" stroke-dasharray="590.6" stroke-dashoffset="590.6"/></svg>
-                  <div class="center-txt"><div class="n" id="m-num">0</div><div class="l">Punteggio truffa</div></div>
-                </div>
-                <div>
-                  <div class="verdict" id="m-verdict">…</div>
-                  <p class="muted" id="m-sub"></p>
-                  <div class="legend"><span><i class="hl hl-bad"></i>Forte segnale di truffa</span><span><i class="hl hl-warn"></i>Segnale d'allarme</span><span><i class="hl hl-link"></i>Link</span></div>
-                </div>
-              </div>
-              <div class="msg-preview" id="m-preview" translate="no"></div>
-              <div class="findings" id="m-findings"></div>
-              <div id="m-links"></div>
+          <div id="ck-result" class="tool-box" style="margin-top:24px" hidden aria-live="polite"></div>
+
+          <div class="card ck-next tool-box" id="ck-next" hidden>
+            <h3 class="help-h"><span class="step-n"><i data-icon="alert"></i></span>Hai già cliccato, risposto o pagato?</h3>
+            <p class="muted">Seleziona tutto ciò che è successo e ti daremo un piano di recupero passo dopo passo.</p>
+            <div class="chips" id="ck-chips">
+              <button type="button" class="chip-btn" data-k="link" aria-pressed="false"><i data-icon="link"></i>Ho toccato il link o aperto un file</button>
+              <button type="button" class="chip-btn" data-k="password" aria-pressed="false"><i data-icon="key"></i>Ho inserito una password</button>
+              <button type="button" class="chip-btn" data-k="card" aria-pressed="false"><i data-icon="lock"></i>Ho dato i dati della carta o del conto</button>
+              <button type="button" class="chip-btn" data-k="money" aria-pressed="false"><i data-icon="zap"></i>Ho inviato soldi, criptovalute o carte regalo</button>
+              <button type="button" class="chip-btn" data-k="code" aria-pressed="false"><i data-icon="hash"></i>Ho condiviso un codice arrivato sul telefono</button>
+              <button type="button" class="chip-btn" data-k="remote" aria-pressed="false"><i data-icon="monitor"></i>Ho installato un'app che mi hanno chiesto</button>
+              <button type="button" class="chip-btn" data-k="id" aria-pressed="false"><i data-icon="user"></i>Ho condiviso documenti o dati personali</button>
             </div>
+            <div class="tool-actions" style="margin-top:16px">
+              <a class="btn btn-primary disabled" id="ck-plan" href="help.html" aria-disabled="true" data-ev="check-get-plan"><i data-icon="listCheck"></i>Ricevi il mio piano di recupero</a>
+              <button type="button" class="btn btn-ghost" id="ck-nothing" data-ev="check-nothing-yet"><i data-icon="checkCircle"></i>No, non ho fatto nulla</button>
+            </div>
+            <div class="alert good ck-safe" id="ck-safe" hidden><i data-icon="checkCircle"></i><div><h3>Buone notizie: non è ancora successo nulla</h3><p>Non toccare il link, non rispondere e non chiamare il numero. Blocca il mittente, segnala il messaggio e poi cancellalo. Se dice di essere un'azienda che usi, controlla nell'app ufficiale o scrivendo tu l'indirizzo del sito.</p></div></div>
+          </div>
+
+          <div class="grid grid-3 ck-tips">
+            <div class="card"><div class="icon-badge c-cyan"><i data-icon="smartphone"></i></div><h3>Gli screenshot funzionano meglio</h3><p class="muted">Su iPhone premi insieme il tasto laterale e il volume su. Su Android premi accensione e volume giù. Poi aggiungi l'immagine qui.</p></div>
+            <div class="card"><div class="icon-badge c-violet"><i data-icon="lock"></i></div><h3>Privato per scelta</h3><p class="muted">Il lettore di testo funziona nel tuo browser. Si scarica una volta (circa 8 MB) e poi funziona senza inviare lo screenshot da nessuna parte.</p></div>
+            <div class="card"><div class="icon-badge c-amber"><i data-icon="info"></i></div><h3>Nessuno strumento è perfetto</h3><p class="muted">Un punteggio basso non prova che sia sicuro. Quando ci sono di mezzo soldi o password, contatta direttamente l'azienda usando recapiti di cui ti fidi già.</p></div>
           </div>
         </div>
 
@@ -232,12 +251,14 @@
     <section class="reveal" style="padding-top:0"><div class="container"><div class="card guides-strip"><div class="gs-head"><h2><i data-icon="alert"></i>Hai ricevuto un messaggio strano? Le truffe più comuni spiegate</h2><a href="guide-truffe.html">Tutte le guide <i data-icon="arrow"></i></a></div><div class="gs-list" id="guides-strip"></div></div></div></section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="../assets/js/i18n-it.js?v=31" defer></script>
-  <script src="../assets/js/common.js?v=31" defer></script>
-  <script src="../assets/js/linkcheck.js?v=31" defer></script>
-  <script src="../assets/js/scamtools.js?v=31" defer></script>
-  <script src="../assets/js/cleanlink.js?v=31" defer></script>
-  <script src="../assets/js/guides-list.js?v=31" defer></script>
-  <script src="../assets/js/scams.js?v=31" defer></script>
+  <script src="../assets/js/i18n-it.js?v=32" defer></script>
+  <script src="../assets/js/common.js?v=32" defer></script>
+  <script src="../assets/js/linkcheck.js?v=32" defer></script>
+  <script src="../assets/js/scamtools.js?v=32" defer></script>
+  <script src="../assets/js/phone.js?v=32" defer></script>
+  <script src="../assets/js/check.js?v=32" defer></script>
+  <script src="../assets/js/cleanlink.js?v=32" defer></script>
+  <script src="../assets/js/guides-list.js?v=32" defer></script>
+  <script src="../assets/js/scams.js?v=32" defer></script>
 </body>
 </html>

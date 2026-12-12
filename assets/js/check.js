@@ -145,7 +145,7 @@
       html += '<h3 class="ck-h">' + SS.icon("link") + esc(T("Links inside")) + "</h3>" + res.linkResults.map((x) => {
         const sc = x.r ? x.r.score : null;
         return '<div class="msg-link"><span class="score-pill" style="--c:' + (sc == null ? "var(--dim)" : M.color(sc)) + '">' + (sc == null ? "?" : sc) + '</span><div class="ml-txt" translate="no"><div class="mono">' + esc(x.r ? x.r.a.host : x.link) + '</div><div class="muted" style="font-size:12px;word-break:break-all">' + esc(x.link.slice(0, 120)) + "</div></div>" +
-          '<a class="btn btn-ghost btn-sm" data-ev="check-full-link" href="link-checker.html?url=' + encodeURIComponent(x.link) + '">' + SS.icon("radar") + esc(T("Full check")) + "</a></div>";
+          '<button type="button" class="btn btn-ghost btn-sm" data-ev="check-full-link" data-check="' + esc(x.link) + '">' + SS.icon("radar") + esc(T("Full check")) + "</button></div>";
       }).join("");
     }
     if (phones.length) {
@@ -269,14 +269,13 @@
         run();
       } catch (e) { SS.toast(T("Could not load the example")); }
     });
-    document.addEventListener("click", (e) => {
-      const c = e.target.closest("[data-check]");
-      if (c) { location.href = "link-checker.html?url=" + encodeURIComponent(c.dataset.check); return; }
-      const cp = e.target.closest("[data-copy]");
-      if (cp) SS.copyText(cp.dataset.copy);
-    });
     nextSteps();
-    const pre = new URLSearchParams(location.search).get("text");
-    if (pre) { $("ck-text").value = pre.slice(0, 5000); run(); }
+    const q = new URLSearchParams(location.search);
+    const pre = q.get("text") || q.get("msg");
+    if (pre) {
+      if (window.ScamTabs) window.ScamTabs.show("message", false);
+      $("ck-text").value = pre.slice(0, 5000);
+      run();
+    }
   });
 })();

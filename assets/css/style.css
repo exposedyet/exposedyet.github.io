@@ -1652,3 +1652,4 @@ main :is(p, li, .muted) a:not([class]), .foot-bottom span a:not([class]) { text-
   color: var(--muted); border: 1px solid var(--line-strong); background: rgba(var(--ink), 0.45); }
 .hub-jump a:hover, .hub-jump a:focus-visible { color: var(--text); border-color: var(--cyan); text-decoration: none; }
 .hub-sec { scroll-margin-top: 84px; }
+.ck-tips { margin-top: 24px; }

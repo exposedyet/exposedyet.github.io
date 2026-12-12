@@ -2608,3 +2608,13 @@ Find my country ||| Trova il mio paese
 Jump to a section ||| Vai a una sezione
 About me ||| Su di me
 It happened ||| È successo
+Scam Checker · ExposedYet ||| Verifica truffe · ExposedYet
+Check a scam message, screenshot, link, QR code or email headers in one place. ||| Controlla un messaggio truffa, uno screenshot, un link, un codice QR o le intestazioni di un'email in un unico posto.
+This page has ||| Questa pagina si è
+moved ||| spostata
+Checking a message or a screenshot is now part of the Scam Checker, together with links, QR codes and email headers. ||| Controllare un messaggio o uno screenshot ora fa parte della Verifica truffe, insieme a link, codici QR e intestazioni email.
+Open the Scam Checker ||| Apri la Verifica truffe
+Message or screenshot ||| Messaggio o screenshot
+Paste the suspicious text message, email or chat message ||| Incolla il messaggio sospetto, l'email o il messaggio di chat
+Check a message or screenshot ||| Controlla un messaggio o uno screenshot
+Check a link ||| Controlla un link

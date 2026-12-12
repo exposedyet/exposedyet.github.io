@@ -19,6 +19,8 @@ BASE = "https://exposedyet.com/"
 PAGES = ["index.html", "check.html", "passwords.html", "link-checker.html", "phishing.html", "scams.html", "footprint.html",
          "checklist.html", "help.html", "phone-check.html", "remove-my-data.html", "find-my-accounts.html", "scam-simulator.html",
          "glossary.html", "tools.html", "about.html", "privacy.html", "terms.html", "404.html"]
+# pages kept only so old links and search results still work: they point at their replacement
+REDIRECTS = {"check.html": "link-checker.html#message"}
 CSP = ("default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; "
        "font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https:; "
        "media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'")
@@ -65,7 +67,12 @@ def seo_block(s, name, lang):
     s = s.replace('<meta name="viewport" content="width=device-width, initial-scale=1">',
                   '<meta name="viewport" content="width=device-width, initial-scale=1">\n  <meta http-equiv="Content-Security-Policy" content="' + CSP + '">\n  <meta name="referrer" content="strict-origin-when-cross-origin">', 1)
     b = ["  <!-- seo -->"]
-    if name == "404.html":
+    if name in REDIRECTS:
+        target = BASE + ("it/" if lang == "it" else "") + REDIRECTS[name]
+        b.append('  <meta name="robots" content="noindex, follow">')
+        b.append('  <link rel="canonical" href="' + target.split("#")[0] + '">')
+        b.append('  <meta http-equiv="refresh" content="0; url=' + REDIRECTS[name] + '">')
+    elif name == "404.html":
         b.append('  <meta name="robots" content="noindex">')
     else:
         b += ['  <link rel="canonical" href="' + url + '">',
@@ -206,7 +213,7 @@ def build():
     # sitemap with language alternates
     xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for name in PAGES:
-        if name == "404.html":
+        if name == "404.html" or name in REDIRECTS:
             continue
         p = "" if name == "index.html" else name
         for loc in (BASE + p, BASE + "it/" + p):
