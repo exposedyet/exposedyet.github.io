@@ -33,8 +33,8 @@
   <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "ExposedYet?", "url": "https://exposedyet.com/", "inLanguage": "en", "description": "Check suspicious links, texts and phone numbers for scams, see what websites know about you, and test your passwords. Free, private and easy to use, with no sign up.", "author": {"@type": "Person", "name": "Diego Valente", "url": "https://www.linkedin.com/in/diego-valente-cyber"}}, {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Is it dangerous that websites can see my IP address?", "acceptedAnswer": {"@type": "Answer", "text": "Usually not. Every website you visit needs your IP address to send the page back to you. It shows your internet provider and rough area, not your name or exact home. The risk is in combination: advertisers link it with other data to build a profile, and scammers can use your city or provider to make fake messages look believable."}}, {"@type": "Question", "name": "Can someone find my home address from my IP address?", "acceptedAnswer": {"@type": "Answer", "text": "Not from the IP address alone. Location lookups usually point to your provider's network in your city, which can be kilometres away. Only your internet provider can link an IP address to a customer, and they normally share that only with police under a legal request."}}, {"@type": "Question", "name": "Does ExposedYet store what I type?", "acceptedAnswer": {"@type": "Answer", "text": "No. There are no accounts and no database. The password tools run entirely in your browser. The password leak check only sends the first 5 characters of a scrambled fingerprint (hash) of your password, never the password itself. See our privacy page for every service the site talks to."}}, {"@type": "Question", "name": "Do I need a VPN?", "acceptedAnswer": {"@type": "Answer", "text": "For most people at home, a VPN is optional. It hides your IP address from websites and protects you on public Wi Fi, but it does not stop phishing, malware or weak passwords. Updates, two factor authentication and a password manager protect you far more. If you want one, choose a reputable provider with a no logs policy; Proton VPN has a free plan."}}, {"@type": "Question", "name": "Is the link checker 100% accurate?", "acceptedAnswer": {"@type": "Answer", "text": "No tool can be. We check the link for the tricks scammers use and look it up in free threat databases, but a brand new scam site may not be listed anywhere yet. Treat a good result as \"no obvious red flags\", and always go to the official app or website yourself when money or passwords are involved."}}, {"@type": "Question", "name": "Is ExposedYet really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. There are no ads, no paid plans and no data selling. It is an independent project created by Diego Valente to help people stay safe online."}}]}]</script>
   <!-- /seo -->
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="assets/js/theme.js?v=29"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=29">
+  <script src="assets/js/theme.js?v=30"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=30">
 </head>
 <body class="m-app mt-home">
   <header id="site-header"></header>
@@ -205,15 +205,17 @@
             </div>
             <div class="verdict center" id="x-verdict" style="font-size:22px;margin-top:10px">Calculating…</div>
             <p class="muted center" style="font-size:13px" id="x-sub">Higher means more of you is visible to every website.</p>
+            <div class="x-prog" id="x-prog" hidden></div>
             <div class="x-radar-wrap" id="x-radar-wrap" hidden>
               <div class="ip-label" style="text-align:center">Where you are exposed</div>
               <div class="x-radar" id="x-radar"></div>
             </div>
-            <div class="center"><button class="btn btn-ghost btn-sm" id="x-share" disabled><i data-icon="users"></i>Share my score</button></div>
+            <div class="x-actions"><button type="button" class="btn btn-primary btn-sm" id="x-rescan" disabled><i data-icon="refresh"></i>Scan again</button><button type="button" class="btn btn-ghost btn-sm" id="x-share" disabled><i data-icon="users"></i>Share my score</button></div>
           </div>
           <div class="exposure-right">
             <h3 style="display:flex;align-items:center;gap:10px;margin-bottom:4px"><i data-icon="eye"></i>What gives you away, and how to fix it</h3>
             <p class="muted" style="font-size:14px;margin:0">Each item adds to your score. Fix the red and amber ones to lower it.</p>
+            <div class="x-check" id="x-check" hidden></div>
             <div class="findings" id="x-list"></div>
             <button type="button" class="m-more x-more" data-expand="exposure" aria-expanded="false"><span class="m-open"><i data-icon="arrow"></i>Show all findings</span><span class="m-close">Show fewer findings</span></button>
             <div class="fp-box">
@@ -367,13 +369,13 @@
   </main>
 
   <footer id="site-footer" data-mtab="learn"></footer>
-  <script src="assets/js/common.js?v=29" defer></script>
-  <script src="assets/js/home.js?v=29" defer></script>
-  <script src="assets/js/footprint.js?v=29" defer></script>
-  <script src="assets/js/homechecks.js?v=29" defer></script>
-  <script src="assets/js/mobileapp.js?v=29" defer></script>
-  <script src="assets/js/scam-alerts.js?v=29" defer></script>
-  <script src="assets/js/guides-list.js?v=29" defer></script>
-  <script src="assets/js/scams.js?v=29" defer></script>
+  <script src="assets/js/common.js?v=30" defer></script>
+  <script src="assets/js/home.js?v=30" defer></script>
+  <script src="assets/js/footprint.js?v=30" defer></script>
+  <script src="assets/js/homechecks.js?v=30" defer></script>
+  <script src="assets/js/mobileapp.js?v=30" defer></script>
+  <script src="assets/js/scam-alerts.js?v=30" defer></script>
+  <script src="assets/js/guides-list.js?v=30" defer></script>
+  <script src="assets/js/scams.js?v=30" defer></script>
 </body>
 </html>

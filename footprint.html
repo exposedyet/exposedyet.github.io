@@ -32,8 +32,8 @@
   <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
   <!-- /seo -->
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="assets/js/theme.js?v=29"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=29">
+  <script src="assets/js/theme.js?v=30"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=30">
 </head>
 <body>
   <header id="site-header"></header>
@@ -127,13 +127,16 @@
           <p class="lead">Fill in what you want to check. We build expert Google searches for you. Each button opens a new tab. Nothing is sent to us. Found yourself on people search sites? <a href="remove-my-data.html">Remove your data step by step</a>.</p>
         </div>
         <div class="card">
-          <div class="grid grid-3" style="gap:12px">
-            <div class="field"><i data-icon="user"></i><input id="s-name" placeholder="Full name"></div>
-            <div class="field"><i data-icon="mail"></i><input id="s-email" placeholder="Email address"></div>
-            <div class="field"><i data-icon="phone"></i><input id="s-phone" placeholder="Phone number"></div>
-            <div class="field"><i data-icon="users"></i><input id="s-user" placeholder="Username / gamertag"></div>
-            <div class="field"><i data-icon="pin"></i><input id="s-city" placeholder="Town or city (optional)"></div>
-          </div>
+          <form id="s-form" autocomplete="off">
+            <div class="grid grid-3" style="gap:12px">
+              <div class="field"><i data-icon="user"></i><input id="s-name" placeholder="Full name" aria-label="Full name"></div>
+              <div class="field"><i data-icon="mail"></i><input id="s-email" placeholder="Email address" aria-label="Email address"></div>
+              <div class="field"><i data-icon="phone"></i><input id="s-phone" placeholder="Phone number" aria-label="Phone number"></div>
+              <div class="field"><i data-icon="users"></i><input id="s-user" placeholder="Username / gamertag" aria-label="Username or gamertag"></div>
+              <div class="field"><i data-icon="pin"></i><input id="s-city" placeholder="Town or city (optional)" aria-label="Town or city"></div>
+            </div>
+            <div class="center" style="margin-top:14px"><button class="btn btn-primary" type="submit" id="s-go"><i data-icon="search"></i>Search me</button></div>
+          </form>
           <div class="search-buttons" id="search-buttons"><p class="muted" style="grid-column:1/-1;margin:0">Start typing above and search buttons will appear here.</p></div>
         </div>
       </div>
@@ -177,8 +180,8 @@
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="assets/js/common.js?v=29" defer></script>
-  <script src="assets/js/footprint.js?v=29" defer></script>
-  <script src="assets/js/photo.js?v=29" defer></script>
+  <script src="assets/js/common.js?v=30" defer></script>
+  <script src="assets/js/footprint.js?v=30" defer></script>
+  <script src="assets/js/photo.js?v=30" defer></script>
 </body>
 </html>

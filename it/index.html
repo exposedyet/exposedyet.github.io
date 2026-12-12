@@ -33,8 +33,8 @@
   <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "ExposedYet?", "url": "https://exposedyet.com/it/", "inLanguage": "it", "description": "Controlla se link, SMS e numeri di telefono sospetti sono truffe, scopri cosa sanno di te i siti web e verifica le tue password. Gratis, privato e facile da usare, senza registrazione.", "author": {"@type": "Person", "name": "Diego Valente", "url": "https://www.linkedin.com/in/diego-valente-cyber"}}, {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "it", "mainEntity": [{"@type": "Question", "name": "È pericoloso che i siti vedano il mio indirizzo IP?", "acceptedAnswer": {"@type": "Answer", "text": "Di solito no. Ogni sito che visiti ha bisogno del tuo indirizzo IP per inviarti la pagina. Mostra il tuo provider e la zona approssimativa, non il tuo nome né la tua casa esatta. Il rischio sta nella combinazione: gli inserzionisti lo collegano ad altri dati per creare un profilo, e i truffatori possono usare la tua città o il tuo provider per rendere credibili i messaggi falsi."}}, {"@type": "Question", "name": "Qualcuno può trovare il mio indirizzo di casa dal mio IP?", "acceptedAnswer": {"@type": "Answer", "text": "Non dal solo indirizzo IP. La localizzazione di solito indica la rete del tuo provider nella tua città, che può trovarsi a chilometri di distanza. Solo il tuo provider può collegare un indirizzo IP a un cliente, e normalmente lo comunica solo alla polizia su richiesta legale."}}, {"@type": "Question", "name": "ExposedYet salva ciò che scrivo?", "acceptedAnswer": {"@type": "Answer", "text": "No. Non ci sono account né database. Gli strumenti per le password funzionano interamente nel tuo browser. Il controllo delle password trapelate invia solo i primi 5 caratteri di un'impronta cifrata (hash) della tua password, mai la password stessa. Consulta la nostra pagina sulla privacy per ogni servizio con cui il sito comunica."}}, {"@type": "Question", "name": "Mi serve una VPN?", "acceptedAnswer": {"@type": "Answer", "text": "Per la maggior parte delle persone a casa, una VPN è facoltativa. Nasconde il tuo indirizzo IP ai siti e ti protegge sul Wi Fi pubblico, ma non ferma phishing, malware o password deboli. Aggiornamenti, autenticazione a due fattori e un gestore di password ti proteggono molto di più. Se ne vuoi una, scegli un fornitore affidabile con una politica no log; Proton VPN ha un piano gratuito."}}, {"@type": "Question", "name": "Il controllo dei link è preciso al 100%?", "acceptedAnswer": {"@type": "Answer", "text": "Nessuno strumento può esserlo. Controlliamo il link alla ricerca dei trucchi usati dai truffatori e lo cerchiamo in database gratuiti di minacce, ma un sito truffa appena creato potrebbe non essere ancora elencato. Considera un buon risultato come \"nessun evidente segnale d'allarme\" e vai sempre tu nell'app o sul sito ufficiale quando ci sono di mezzo soldi o password."}}, {"@type": "Question", "name": "ExposedYet è davvero gratuito?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Niente pubblicità, niente piani a pagamento e nessuna vendita di dati. È un progetto indipendente creato da Diego Valente per aiutare le persone a restare al sicuro online."}}]}]</script>
   <!-- /seo -->
   <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="../assets/js/theme.js?v=29"></script>
-  <link rel="stylesheet" href="../assets/css/style.css?v=29">
+  <script src="../assets/js/theme.js?v=30"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=30">
 </head>
 <body class="m-app mt-home">
   <header id="site-header"></header>
@@ -205,15 +205,17 @@
             </div>
             <div class="verdict center" id="x-verdict" style="font-size:22px;margin-top:10px">Calcolo in corso…</div>
             <p class="muted center" style="font-size:13px" id="x-sub">Più è alto, più ogni sito può vedere di te.</p>
+            <div class="x-prog" id="x-prog" hidden></div>
             <div class="x-radar-wrap" id="x-radar-wrap" hidden>
               <div class="ip-label" style="text-align:center">Dove sei esposto</div>
               <div class="x-radar" id="x-radar"></div>
             </div>
-            <div class="center"><button class="btn btn-ghost btn-sm" id="x-share" disabled><i data-icon="users"></i>Condividi il mio punteggio</button></div>
+            <div class="x-actions"><button type="button" class="btn btn-primary btn-sm" id="x-rescan" disabled><i data-icon="refresh"></i>Scansiona di nuovo</button><button type="button" class="btn btn-ghost btn-sm" id="x-share" disabled><i data-icon="users"></i>Condividi il mio punteggio</button></div>
           </div>
           <div class="exposure-right">
             <h3 style="display:flex;align-items:center;gap:10px;margin-bottom:4px"><i data-icon="eye"></i>Cosa ti rende riconoscibile e come rimediare</h3>
             <p class="muted" style="font-size:14px;margin:0">Ogni voce aumenta il punteggio. Correggi quelle rosse e arancioni per abbassarlo.</p>
+            <div class="x-check" id="x-check" hidden></div>
             <div class="findings" id="x-list"></div>
             <button type="button" class="m-more x-more" data-expand="exposure" aria-expanded="false"><span class="m-open"><i data-icon="arrow"></i>Mostra tutti i risultati</span><span class="m-close">Mostra meno risultati</span></button>
             <div class="fp-box">
@@ -367,14 +369,14 @@
   </main>
 
   <footer id="site-footer" data-mtab="learn"></footer>
-  <script src="../assets/js/i18n-it.js?v=29" defer></script>
-  <script src="../assets/js/common.js?v=29" defer></script>
-  <script src="../assets/js/home.js?v=29" defer></script>
-  <script src="../assets/js/footprint.js?v=29" defer></script>
-  <script src="../assets/js/homechecks.js?v=29" defer></script>
-  <script src="../assets/js/mobileapp.js?v=29" defer></script>
-  <script src="../assets/js/scam-alerts.js?v=29" defer></script>
-  <script src="../assets/js/guides-list.js?v=29" defer></script>
-  <script src="../assets/js/scams.js?v=29" defer></script>
+  <script src="../assets/js/i18n-it.js?v=30" defer></script>
+  <script src="../assets/js/common.js?v=30" defer></script>
+  <script src="../assets/js/home.js?v=30" defer></script>
+  <script src="../assets/js/footprint.js?v=30" defer></script>
+  <script src="../assets/js/homechecks.js?v=30" defer></script>
+  <script src="../assets/js/mobileapp.js?v=30" defer></script>
+  <script src="../assets/js/scam-alerts.js?v=30" defer></script>
+  <script src="../assets/js/guides-list.js?v=30" defer></script>
+  <script src="../assets/js/scams.js?v=30" defer></script>
 </body>
 </html>

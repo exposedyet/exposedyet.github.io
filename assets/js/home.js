@@ -793,10 +793,14 @@
       : total >= 40 ? "You have some protection. A couple of quick fixes would lower your exposure further."
       : "Nice work. You are hiding more than most people. Remember: no setup makes you invisible.";
     const order = { bad: 0, warn: 1, good: 2 };
-    $("x-list").innerHTML = items.slice().sort((a, b) => order[a.level] - order[b.level] || b.pts - a.pts).map((i, k) =>
-      '<div class="finding ' + i.level + '" style="animation-delay:' + k * 60 + 'ms"><div class="fi">' + SS.icon(i.level === "good" ? "checkCircle" : i.level === "bad" ? "xCircle" : "alert") + "</div><div><h4>" + esc(i.title) + "</h4><p>" + i.text + "</p>" +
-      (i.fix && i.level !== "good" ? '<div class="fix"><b>Fix:</b> ' + i.fix + "</div>" : "") + '</div><div class="pts">' + (i.pts ? "+" + i.pts : "") + "</div></div>"
-    ).join("");
+    const ticks = DEMO ? {} : fixesGet();
+    let step = 0;
+    $("x-list").innerHTML = items.slice().sort((a, b) => order[a.level] - order[b.level] || b.pts - a.pts).map((i, k) => {
+      const can = !DEMO && fixable(i), done = can && !!ticks[i.title];
+      if (can) step++;
+      return '<div class="finding ' + i.level + (can ? " can-tick" : "") + (done ? " ticked" : "") + '" style="animation-delay:' + k * 60 + 'ms"><div class="fi">' + SS.icon(i.level === "good" ? "checkCircle" : i.level === "bad" ? "xCircle" : "alert") + "</div><div><h4>" + (can ? '<span class="xc-step" aria-hidden="true">' + step + "</span>" : "") + esc(i.title) + "</h4><p>" + i.text + "</p>" +
+        (i.fix && i.level !== "good" ? '<div class="fix"><b>Fix:</b> ' + i.fix + "</div>" : "") + (can ? tickBtn(i.title, done) : "") + '</div><div class="pts">' + (i.pts ? "+" + i.pts : "") + "</div></div>";
+    }).join("");
     drawRadar(items);
     $("exposure").classList.toggle("x-le3", items.length <= 3);
     $("exposure").classList.toggle("x-le5", items.length <= 5);
@@ -811,6 +815,126 @@
         sub: SS.tr("Lower is better. Check what every website can see about you, free."), file: "exposedyet-exposure-score",
         text: SS.tr("My privacy exposure score on ExposedYet is " + total + "/100 (" + verdictEn + "). What is yours?"), url: location.origin + location.pathname.replace(/index\.html$/, "") });
     };
+  }
+
+  // ---------- Progress: your last scores and the fix it checklist, saved only on this device ----------
+  const SCAN_KEY = "ey-scan", FIX_KEY = "ey-fixes";
+  const NO_TICK = { "Device details are always shared": 1 };
+  const fixable = (i) => i.level !== "good" && i.pts > 0 && !!i.fix && !NO_TICK[i.title];
+  let CHANGES = null;
+  function fixesGet() { const f = SS.store(FIX_KEY); return f && typeof f === "object" && !Array.isArray(f) ? f : {}; }
+  function tickBtn(title, done) {
+    return '<button type="button" class="fix-tick" data-t="' + esc(title) + '" aria-pressed="' + (done ? "true" : "false") + '"><span class="ft-box" aria-hidden="true">' + SS.icon("check") + "</span><span class=\"ft-l\">" + esc(SS.tr(done ? "Done" : "Mark as done")) + '</span><span class="sr-only">: ' + esc(SS.tr(title)) + "</span></button>";
+  }
+  function ago(t) {
+    const sec = Math.max(0, (Date.now() - t) / 1000);
+    if (sec < 60) return SS.tr("just now");
+    try {
+      const rtf = new Intl.RelativeTimeFormat(SS.lang === "it" ? "it-IT" : "en", { numeric: "auto" });
+      const m = sec / 60, h = m / 60, d = h / 24;
+      if (m < 60) return rtf.format(-Math.round(m), "minute");
+      if (h < 24) return rtf.format(-Math.round(h), "hour");
+      if (d < 45) return rtf.format(-Math.round(d), "day");
+      return rtf.format(-Math.round(d / 30), "month");
+    } catch (e) { return new Date(t).toLocaleDateString(SS.locale); }
+  }
+  function spark(hist) {
+    if (hist.length < 3) return "";
+    const W = 168, H = 40, P = 5, n = hist.length;
+    // zoom to the scores you actually had (at least a 20 point window) so a small drop still shows
+    const vals = hist.map((h) => h.s), mid = (Math.max(...vals) + Math.min(...vals)) / 2;
+    const span = Math.max(20, Math.max(...vals) - Math.min(...vals) + 8);
+    const lo = Math.max(0, Math.min(100 - span, mid - span / 2));
+    const x = (i) => P + (i * (W - 2 * P)) / (n - 1), y = (v) => P + ((lo + span - v) * (H - 2 * P)) / span;
+    const pts = hist.map((h, i) => x(i).toFixed(1) + "," + y(h.s).toFixed(1)).join(" ");
+    const dots = hist.map((h, i) => '<circle cx="' + x(i).toFixed(1) + '" cy="' + y(h.s).toFixed(1) + '" r="' + (i === n - 1 ? 3.6 : 2.4) + '" fill="' + (i === n - 1 ? xColor(h.s) : "var(--muted)") + '"/>').join("");
+    return '<div class="xp-spark"><span class="xp-k">' + esc(SS.tr("Your last {n} scans", { n: n })) + '</span><svg viewBox="0 0 ' + W + " " + H + '" width="' + W + '" height="' + H + '" role="img" aria-label="' + esc(hist.map((h) => h.s).join(", ")) + '"><polyline points="' + pts + '" fill="none" stroke="var(--cyan)" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" opacity=".7"/>' + dots + "</svg></div>";
+  }
+  function renderProg(hist, total) {
+    const box = $("x-prog");
+    if (!box) return;
+    box.hidden = false;
+    const last = hist.length >= 2 ? hist[hist.length - 2] : null;
+    if (!last) {
+      box.innerHTML = '<p class="xp-first">' + SS.icon("save") + "<span>" + esc(SS.tr("Your score is saved on this device. Fix something below, then press Scan again to see it drop.")) + "</span></p>";
+      return;
+    }
+    const d = total - last.s, cls = d < 0 ? "good" : d > 0 ? "bad" : "same";
+    const note = d < 0 ? SS.tr("{n} points lower than last time. Nice work, you are less exposed.", { n: -d })
+      : d > 0 ? SS.tr("{n} points higher than last time. See what is new in the list.", { n: d }) : SS.tr("Same score as last time.");
+    box.innerHTML = '<div class="xp-row">' +
+      '<div class="xp-cell"><span class="xp-k">' + esc(SS.tr("Last scan")) + "</span><b>" + last.s + "</b><small>" + esc(ago(last.t)) + "</small></div>" +
+      '<span class="xp-arrow" aria-hidden="true">' + SS.icon("arrow") + "</span>" +
+      '<div class="xp-cell"><span class="xp-k">' + esc(SS.tr("Now")) + '</span><b style="color:' + xColor(total) + '">' + total + "</b><small>" + esc(SS.tr("this scan")) + "</small></div>" +
+      '<span class="xp-delta ' + cls + '">' + (d < 0 ? "↓ " + -d : d > 0 ? "↑ " + d : "=") + "</span></div>" +
+      '<p class="xp-note ' + cls + '">' + esc(note) + "</p>" + spark(hist);
+  }
+  function renderCheck() {
+    const box = $("x-check");
+    if (!box) return;
+    const all = [...document.querySelectorAll("#x-list .fix-tick")];
+    if (!all.length) { box.hidden = true; return; }
+    const done = all.filter((b) => b.getAttribute("aria-pressed") === "true").length, n = all.length;
+    const chips = (list, cls, label) => list.length ? '<div class="xc-chg ' + cls + '"><span class="xc-lab">' + esc(SS.tr(label)) + "</span>" + list.map((t) => '<span class="xc-chip">' + esc(SS.tr(t)) + "</span>").join("") + "</div>" : "";
+    box.hidden = false;
+    box.innerHTML = '<div class="xc-head"><span class="xc-k">' + SS.icon("listCheck") + esc(SS.tr("Fix it checklist")) + '</span><span class="xc-n">' + esc(SS.tr("{d} of {n} done", { d: done, n: n })) + "</span></div>" +
+      '<div class="xc-bar" role="progressbar" aria-valuemin="0" aria-valuemax="' + n + '" aria-valuenow="' + done + '" aria-label="' + esc(SS.tr("Fix it checklist")) + '"><i style="width:' + Math.round((done / n) * 100) + '%"></i></div>' +
+      '<p class="xc-note">' + esc(SS.tr(done === n ? "All done. Press Scan again to see your new score." : "Work through the numbered steps. Tick each one when done, then press Scan again.")) + " " + esc(SS.tr("Ticks are saved on this device only. The score only changes when the scan sees the fix.")) + "</p>" +
+      (CHANGES ? chips(CHANGES.gone, "good", "No longer detected") + chips(CHANGES.added, "warn", "New this time") : "");
+  }
+  function progress(items, total) {
+    const issues = items.filter((i) => i.level !== "good" && i.pts > 0).map((i) => i.title);
+    const saved = SS.store(SCAN_KEY);
+    const hist = saved && Array.isArray(saved.h) ? saved.h.filter((x) => x && isFinite(x.s) && isFinite(x.t)).map((x) => ({ t: +x.t, s: Math.max(0, Math.min(100, Math.round(+x.s))) })) : [];
+    const prev = saved && Array.isArray(saved.f) ? saved.f.filter((t) => typeof t === "string") : null;
+    const nh = hist.concat([{ t: Date.now(), s: total }]).slice(-10);
+    SS.store(SCAN_KEY, { v: 1, h: nh, f: issues });
+    if (prev && hist.length) CHANGES = { gone: prev.filter((t) => issues.indexOf(t) < 0), added: issues.filter((t) => prev.indexOf(t) < 0) };
+    // a tick on something the scan no longer sees has done its job
+    const ticks = fixesGet();
+    let drop = false;
+    Object.keys(ticks).forEach((t) => { if (issues.indexOf(t) < 0) { delete ticks[t]; drop = true; } });
+    if (drop) SS.store(FIX_KEY, ticks);
+    renderProg(nh, total);
+    renderCheck();
+  }
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest && e.target.closest("#x-list .fix-tick");
+    if (!b) return;
+    const t = b.dataset.t, ticks = fixesGet(), on = !ticks[t];
+    if (on) ticks[t] = Date.now(); else delete ticks[t];
+    SS.store(FIX_KEY, ticks);
+    b.setAttribute("aria-pressed", on ? "true" : "false");
+    b.querySelector(".ft-l").textContent = SS.tr(on ? "Done" : "Mark as done");
+    const f = b.closest(".finding"); if (f) f.classList.toggle("ticked", on);
+    if (on) SS.event("fix-tick", true);
+    renderCheck();
+  });
+  // read once and clear straight away, so a scan that fails can never leave the flag behind
+  const RESCAN = (() => { try { const r = sessionStorage.getItem("ey-rescan") === "1"; sessionStorage.removeItem("ey-rescan"); return r; } catch (e) { return false; } })();
+  function rescanButton() {
+    const b = $("x-rescan");
+    if (!b) return;
+    if (DEMO) { b.hidden = true; return; }
+    b.disabled = false;
+    b.onclick = () => {
+      SS.event("rescan");
+      try { sessionStorage.setItem("ey-rescan", "1"); } catch (e) {}
+      try { history.scrollRestoration = "manual"; } catch (e) {}
+      b.disabled = true;
+      setTimeout(() => location.reload(), 150);
+    };
+  }
+  function goTo(el) {
+    if (!el) return;
+    const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - 84), behavior: calm ? "auto" : "smooth" });
+  }
+  function afterRescan() {
+    try { history.scrollRestoration = "auto"; } catch (e) {}
+    goTo($("exposure"));
+    const p = $("x-prog");
+    if (p) { p.classList.remove("xp-flash"); void p.offsetWidth; p.classList.add("xp-flash"); }
   }
 
   // ---------- Run ----------
@@ -1031,6 +1155,8 @@
     geoDemo();
     demoUi();
     detectionHud();
+    // after "Scan again" on a computer, show the scan as it runs (phones reopen the Scan tab by themselves)
+    if (RESCAN && !document.body.classList.contains("m-app")) goTo(document.querySelector('.zone-head[data-mtab="scan"]') || $("scan"));
     // Network checks start first, then the local checks run in short steps so the page stays responsive
     const network = Promise.all([lookupIP(), webrtcIPs(), detectBlocker()]);
     await pause();
@@ -1178,6 +1304,8 @@
     log("warn", "Browser fingerprint created: {id}", { id: $("fp-id").textContent });
     renderExposure(items);
     const total = Math.min(100, items.reduce((a, i) => a + i.pts, 0));
+    if (!DEMO) progress(items, total);
+    rescanButton();
     log(total >= 70 ? "bad" : total >= 40 ? "warn" : "ok", "Scan complete. Privacy exposure {n}/100", { n: total });
     const lvl = total >= 70 ? "bad" : total >= 40 ? "warn" : "ok";
     const mexp = $("mt-exp");
@@ -1189,6 +1317,7 @@
     const chip = $("scan-exp");
     if (chip) { chip.hidden = false; chip.className = "scan-exp " + (total >= 70 ? "bad" : total >= 40 ? "warn" : "ok"); chip.innerHTML = '<span class="se-k">' + esc(SS.tr("EXPOSURE")) + "</span><b>" + total + "</b><span>/100</span>"; }
     scanDone(!!info);
+    if (RESCAN) afterRescan();
   }
 
   // Let the browser paint the first screen before the scan starts its work

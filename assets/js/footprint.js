@@ -143,11 +143,24 @@
     box.innerHTML = items.map(([t, u, ic]) => '<a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer">' + SS.icon(ic) + esc(t) + "</a>").join("");
   }
 
+  // Pressing the Search key on a phone keyboard, or the Search me button, takes you to the searches that were built
+  function goToSearches() {
+    const box = $("search-buttons"), first = box && box.querySelector("a");
+    if (!first) { $("s-name").focus(); SS.toast(T("Fill in at least one box above")); return; }
+    SS.event("tool-search-yourself", true);
+    const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: Math.max(0, box.getBoundingClientRect().top + window.scrollY - 90), behavior: calm ? "auto" : "smooth" });
+    box.classList.remove("sb-flash"); void box.offsetWidth; box.classList.add("sb-flash");
+    setTimeout(() => { try { first.focus({ preventScroll: true }); } catch (e) { first.focus(); } }, calm ? 0 : 350);
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     if (!$("email-go")) return;
     $("email-go").addEventListener("click", emailGo);
     $("email").addEventListener("keydown", (e) => { if (e.key === "Enter") emailGo(); });
     ["s-name", "s-email", "s-phone", "s-user", "s-city"].forEach((id) => $(id).addEventListener("input", build));
+    const sf = $("s-form");
+    if (sf) sf.addEventListener("submit", (e) => { e.preventDefault(); build(); goToSearches(); });
     // hand offs from the home page (kept in this tab only, never in the address bar)
     let he = null, hn = null;
     try { he = sessionStorage.getItem("ey-email-handoff"); hn = sessionStorage.getItem("ey-name-handoff"); sessionStorage.removeItem("ey-email-handoff"); sessionStorage.removeItem("ey-name-handoff"); } catch (x) {}
@@ -239,6 +252,8 @@
     let t;
     input.addEventListener("input", () => { clearTimeout(t); t = setTimeout(() => search(input.value), 200); });
     input.addEventListener("focus", () => load().catch(() => {}), { once: true });
+    // the Search key searches now and puts the phone keyboard away, instead of doing nothing
+    input.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); clearTimeout(t); search(input.value); input.blur(); } });
     const sec = $("companies");
     if ("IntersectionObserver" in window) {
       const io = new IntersectionObserver((en) => { if (en[0].isIntersecting) { io.disconnect(); latest(); } }, { rootMargin: "200px" });
