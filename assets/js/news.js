@@ -5,8 +5,92 @@
    src = source name, u = source link.
    Written in our own words from the source. Never add an item without a real source. */
 window.NEWS = {
-  updated: "2026-12-13",
+  updated: "2026-12-14",
   items: [
+    {
+      d: "2026-12-12", c: "UK", org: "UK Atomic Energy Authority", k: "attack",
+      en: { t: "UK Atomic Energy Authority suspends some work after a cyber incident",
+        s: "The UK Atomic Energy Authority, which runs fusion research, paused some operations and switched off some Microsoft services after a cyber incident found earlier in the week. On Saturday it said the incident is contained and it is starting a phased return to normal. It says its sites remain safe, and the National Cyber Security Centre is helping. It has not said whether any data was taken.",
+        who: "Staff and partners of the UK Atomic Energy Authority. No impact on the public has been reported.",
+        todo: "Nothing to do for the public. Ignore messages about the incident that ask for logins or payments." },
+      it: { t: "L'autorità britannica per l'energia atomica sospende alcune attività dopo un incidente informatico",
+        s: "La UK Atomic Energy Authority, che si occupa di ricerca sulla fusione, ha sospeso alcune attività e spento alcuni servizi Microsoft dopo un incidente informatico scoperto all'inizio della settimana. Sabato ha detto che l'incidente è contenuto e che sta iniziando un ritorno graduale alla normalità. Dice che i suoi siti restano sicuri, e il National Cyber Security Centre la sta aiutando. Non ha detto se siano stati presi dati.",
+        who: "Personale e partner della UK Atomic Energy Authority. Non sono segnalate conseguenze per i cittadini.",
+        todo: "I cittadini non devono fare nulla. Ignora i messaggi sull'incidente che chiedono credenziali o pagamenti." },
+      src: "ITV News", u: "https://www.itv.com/news/2026-12-12/cybersecurity-incident-that-hit-uks-nuclear-agency-contained"
+    },
+    {
+      d: "2026-12-11", c: "UK", org: "Labour Party", k: "attack",
+      en: { t: "Labour Party takes campaign systems offline after a cyber incident",
+        s: "The UK Labour Party took eight digital tools offline after a cyber incident, including Contact Creator, which holds contact details of members and supporters. It has reported the incident to the Information Commissioner's Office and the National Cyber Security Centre. It is not yet known whether any personal data was taken, and the party says it will contact anyone affected directly.",
+        who: "Possibly Labour members, supporters and volunteers. Nothing about stolen data is confirmed yet.",
+        todo: "Be wary of emails, texts or calls that claim to come from Labour and ask for donations, logins or personal details. Contact the party through its official website." },
+      it: { t: "Il Partito Laburista spegne i sistemi della campagna dopo un incidente informatico",
+        s: "Il Partito Laburista britannico ha messo offline otto strumenti digitali dopo un incidente informatico, tra cui Contact Creator, che contiene i contatti di iscritti e sostenitori. Ha segnalato l'incidente all'autorità per la privacy (ICO) e al National Cyber Security Centre. Non si sa ancora se siano stati presi dati personali, e il partito dice che contatterà direttamente chi è coinvolto.",
+        who: "Forse iscritti, sostenitori e volontari laburisti. Non c'è ancora nulla di confermato sul furto di dati.",
+        todo: "Diffida di email, SMS o chiamate che dicono di arrivare dal Partito Laburista e chiedono donazioni, credenziali o dati personali. Contatta il partito dal sito ufficiale." },
+      src: "Breach News", u: "https://breachnews.com/cyber-attacks/labour-party-cyber-incident-digital-tools-offline/"
+    },
+    {
+      d: "2026-12-10", c: "AU", org: "Boost Juice", k: "breach",
+      en: { t: "About 15,000 Boost Juice rewards members' details exposed",
+        s: "Retail Zoo, which runs Boost Juice, says a cyber incident at an outside company that supports its Vibe Rewards loyalty program affected about 15,000 customers. Reported details include names, dates of birth, gender, mobile numbers, emails and postcodes. No passwords or payment details were accessed, and stores and app ordering are working as normal.",
+        who: "About 15,000 Boost Juice Vibe Rewards members in Australia.",
+        todo: "Treat unexpected texts or emails that use your name or birthday with care, especially rewards or prize offers. Check any notice in the Boost app or on the official website." },
+      it: { t: "Esposti i dati di circa 15.000 iscritti al programma fedeltà di Boost Juice",
+        s: "Retail Zoo, che gestisce Boost Juice, dice che un incidente informatico presso una società esterna che supporta il programma fedeltà Vibe Rewards ha coinvolto circa 15.000 clienti. Tra i dati segnalati ci sono nomi, date di nascita, genere, numeri di cellulare, email e codici postali. Non sono stati raggiunti password o dati di pagamento, e negozi e ordini dall'app funzionano normalmente.",
+        who: "Circa 15.000 iscritti a Boost Juice Vibe Rewards in Australia.",
+        todo: "Fai attenzione a SMS o email inattesi che usano il tuo nome o la tua data di nascita, soprattutto offerte di premi. Verifica ogni avviso nell'app Boost o sul sito ufficiale." },
+      src: "Ticker News", u: "https://tickernews.co/boost-juice-rewards-program-hacked-15000-members-affected/"
+    },
+    {
+      d: "2026-12-09", c: "AU", org: "TFE Hotels", k: "breach",
+      en: { t: "Adina, Vibe and Travelodge guest booking details accessed",
+        s: "TFE Hotels, which runs Adina, Vibe and Travelodge hotels, says an outside party got into guest reservation details on 7 December through a third party platform behind its guest app. Names, contact details, stay dates and booking references may have been seen. Card, bank and ID details were not involved, and its own systems were not affected. The app has been restricted for now.",
+        who: "Guests of TFE Hotels brands, including Adina, Vibe, Travelodge and Hannah St Hotel. The number has not been given.",
+        todo: "Be wary of emails, texts, WhatsApp messages or calls that quote your booking. Scammers may ask you to pay again or confirm card details. Check any request directly with the hotel." },
+      it: { t: "Consultati i dati di prenotazione degli ospiti di Adina, Vibe e Travelodge",
+        s: "TFE Hotels, che gestisce gli hotel Adina, Vibe e Travelodge, dice che il 7 dicembre una parte esterna è entrata nei dati delle prenotazioni tramite una piattaforma di terzi usata dalla sua app per gli ospiti. Potrebbero essere stati visti nomi, contatti, date del soggiorno e codici di prenotazione. Carte, dati bancari e documenti non sono coinvolti, e i sistemi interni non sono stati colpiti. L'app per ora è limitata.",
+        who: "Ospiti dei marchi TFE Hotels, tra cui Adina, Vibe, Travelodge e Hannah St Hotel. Il numero non è stato comunicato.",
+        todo: "Diffida di email, SMS, messaggi WhatsApp o chiamate che citano la tua prenotazione. I truffatori possono chiederti di pagare di nuovo o di confermare la carta. Verifica ogni richiesta direttamente con l'hotel." },
+      src: "Travel Weekly", u: "https://travelweekly.com.au/tfe-hotels-confirms-data-breach-with-hannah-st-hotel-and-adina-guests-among-those-notified/"
+    },
+    {
+      d: "2026-12-09", c: "AU", org: "McPherson's", k: "attack",
+      en: { t: "Cyber attack stops McPherson's from sending out orders",
+        s: "McPherson's, the company behind brands such as Manicare and Swisspers, told the ASX that someone got unauthorised access to its IT systems. Orders placed from 9 December could not be sent out. It says the incident is contained and specialists are investigating, but it has not yet said whether customer or other personal data was reached.",
+        who: "Shops and customers waiting on McPherson's orders. Whether any personal data was taken is not known yet.",
+        todo: "Expect delays on orders. Be wary of messages about McPherson's orders or invoices that ask you to pay or change bank details." },
+      it: { t: "Un attacco informatico blocca le spedizioni di McPherson's",
+        s: "McPherson's, l'azienda dietro marchi come Manicare e Swisspers, ha comunicato alla Borsa australiana che qualcuno ha avuto accesso non autorizzato ai suoi sistemi informatici. Gli ordini effettuati dal 9 dicembre non sono potuti partire. Dice che l'incidente è contenuto e che degli esperti stanno indagando, ma non ha ancora detto se siano stati raggiunti dati dei clienti o altri dati personali.",
+        who: "Negozi e clienti in attesa di ordini McPherson's. Non si sa ancora se siano stati presi dati personali.",
+        todo: "Aspettati ritardi negli ordini. Diffida dei messaggi su ordini o fatture McPherson's che chiedono di pagare o di cambiare coordinate bancarie." },
+      src: "SmartCompany", u: "https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/"
+    },
+    {
+      d: "2026-12-09", c: "AU", org: "Megaport", k: "attack",
+      en: { t: "Megaport finds attackers in servers it runs for customers",
+        s: "Network company Megaport told the ASX it is investigating a cyber incident in its Latitude.sh computing environment, where it rents servers to customers. At least five servers were compromised, out of about 13,000 customer servers checked so far. Its core network is separate and was not affected, and it has told the Australian Cyber Security Centre.",
+        who: "Businesses that rent Latitude.sh servers from Megaport. Megaport has not said whether personal data was taken.",
+        todo: "If your business uses Latitude.sh, check your servers for unusual activity and change any passwords and keys stored on them. Home users do not need to do anything." },
+      it: { t: "Megaport trova degli attaccanti nei server che gestisce per i clienti",
+        s: "La società di rete Megaport ha comunicato alla Borsa australiana di indagare su un incidente informatico nel suo ambiente di calcolo Latitude.sh, dove affitta server ai clienti. Almeno cinque server sono stati compromessi, su circa 13.000 server dei clienti controllati finora. La rete principale è separata e non è stata colpita, e l'azienda ha avvisato l'Australian Cyber Security Centre.",
+        who: "Le aziende che affittano server Latitude.sh da Megaport. Megaport non ha detto se siano stati presi dati personali.",
+        todo: "Se la tua azienda usa Latitude.sh, controlla i server per attività insolite e cambia password e chiavi salvate su di essi. Gli utenti privati non devono fare nulla." },
+      src: "Megaport ASX announcement", u: "https://announcements.asx.com.au/asxpdf/20261209/pdf/077n3ls9tdxg8n.pdf"
+    },
+    {
+      d: "2026-12-09", c: "UK", org: "Hargreaves Lansdown", k: "breach",
+      en: { t: "Hargreaves Lansdown confirms customers' personal data was accessed",
+        s: "UK investment platform Hargreaves Lansdown says an unauthorised third party accessed some customers' data, including names, dates of birth, National Insurance numbers and account information. It says client money and investments are safe, the access has stopped and the Information Commissioner's Office has been told. It has not said how many customers are affected.",
+        who: "Some Hargreaves Lansdown customers. The number has not been given.",
+        todo: "Expect scam calls and emails that know your details and pretend to be Hargreaves Lansdown. Never move money or share login codes because of a call. Log in through the official app instead." },
+      it: { t: "Hargreaves Lansdown conferma l'accesso ai dati personali dei clienti",
+        s: "La piattaforma di investimenti britannica Hargreaves Lansdown dice che una terza parte non autorizzata ha avuto accesso ai dati di alcuni clienti, tra cui nomi, date di nascita, numeri di previdenza sociale (National Insurance) e dati dei conti. Dice che denaro e investimenti dei clienti sono al sicuro, che l'accesso è cessato e che l'autorità per la privacy (ICO) è stata informata. Non ha detto quanti clienti siano coinvolti.",
+        who: "Alcuni clienti di Hargreaves Lansdown. Il numero non è stato comunicato.",
+        todo: "Aspettati chiamate ed email truffa che conoscono i tuoi dati e fingono di essere Hargreaves Lansdown. Non spostare mai denaro e non condividere codici di accesso per una telefonata. Entra invece dall'app ufficiale." },
+      src: "ITV News", u: "https://www.itv.com/news/2026-12-09/investment-giant-hargreaves-lansdown-hit-by-cyber-attack"
+    },
     {
       d: "2026-12-12", c: "AU", org: "Tasmanian Government", k: "attack",
       en: { t: "Hackers get into an internal Tasmanian Government IT system",
