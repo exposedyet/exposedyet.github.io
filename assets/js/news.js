@@ -8,6 +8,78 @@ window.NEWS = {
   updated: "2026-12-14",
   items: [
     {
+      d: "2026-12-14", c: "AU", org: "Origin Energy (1Bill)", k: "attack",
+      en: { t: "Origin Energy takes its 1Bill app offline after unauthorised access",
+        s: "Origin Energy says its subsidiary 1Bill, an app that helps households manage their bills, found unauthorised access to its customer systems during security testing. 1Bill's app and systems were taken offline as a precaution. Origin has not yet said how the attackers got in or what customer data was reached, and says the investigation is ongoing.",
+        who: "People who use or have used the 1Bill app. Origin has not said whether its own energy accounts are affected.",
+        todo: "Be wary of emails, texts or calls about your bills, refunds or payments that mention 1Bill or Origin. Do not click payment links in them. Log in through the official app or website instead." },
+      it: { t: "Origin Energy spegne l'app 1Bill dopo un accesso non autorizzato",
+        s: "Origin Energy dice che la sua controllata 1Bill, un'app che aiuta le famiglie a gestire le bollette, ha scoperto un accesso non autorizzato ai sistemi dei clienti durante dei test di sicurezza. App e sistemi di 1Bill sono stati spenti per precauzione. Origin non ha ancora detto come sono entrati gli attaccanti né quali dati dei clienti sono stati raggiunti, e dice che le indagini sono in corso.",
+        who: "Chi usa o ha usato l'app 1Bill. Origin non ha detto se siano coinvolti i propri conti per l'energia.",
+        todo: "Diffida di email, SMS o chiamate su bollette, rimborsi o pagamenti che citano 1Bill o Origin. Non cliccare i link di pagamento al loro interno. Entra invece dall'app o dal sito ufficiale." },
+      src: "Bloomberg", u: "https://www.bloomberg.com/news/articles/2026-12-13/origin-energy-investigates-cyber-breach-at-1bill-subsidiary"
+    },
+    {
+      d: "2026-12-14", c: "AU", org: "Australian Finance Group", k: "attack",
+      en: { t: "Mortgage group AFG takes broker system offline after suspicious activity",
+        s: "Australian Finance Group, a large mortgage broking group, says it found suspicious activity on 12 December and took its BrokerEngine system offline. The system is still unavailable and AFG expects the disruption to last through the week. It has not said whether any customer data was accessed.",
+        who: "Mortgage brokers who use AFG systems, and possibly their home loan customers. Nothing about stolen data is confirmed.",
+        todo: "Expect delays if your broker uses AFG. Be wary of messages about your home loan that ask you to pay, sign in or change bank details. Call your broker on a number you already know." },
+      it: { t: "Il gruppo di mutui AFG spegne un sistema per i mediatori dopo attività sospette",
+        s: "Australian Finance Group, un grande gruppo di mediazione di mutui, dice di aver scoperto attività sospette il 12 dicembre e di aver spento il suo sistema BrokerEngine. Il sistema è ancora non disponibile e AFG prevede disagi per tutta la settimana. Non ha detto se siano stati raggiunti dati dei clienti.",
+        who: "I mediatori che usano i sistemi AFG, e forse i loro clienti con un mutuo. Non c'è nulla di confermato sul furto di dati.",
+        todo: "Aspettati ritardi se il tuo mediatore usa AFG. Diffida dei messaggi sul mutuo che chiedono di pagare, accedere o cambiare coordinate bancarie. Chiama il tuo mediatore a un numero che conosci già." },
+      src: "SmartCompany", u: "https://www.smartcompany.com.au/economy/live-update-cybersecurity-incidents-breaches-december-14/"
+    },
+    {
+      d: "2026-12-13", c: "AU", org: "Monash IVF", k: "breach",
+      en: { t: "Hackers publish Monash IVF patient data after the ransom deadline",
+        s: "Monash IVF confirmed late on Sunday 13 December that the hackers carried out their threat and published stolen patient data online after it refused to pay. A NSW Supreme Court order already bans anyone from accessing or sharing the data, and the company warns that doing so risks contempt of court. Clinics remain open and stored eggs, sperm and embryos are safe. Monash IVF has not confirmed how many people are in the leak.",
+        who: "Monash IVF patients, donors and people who made fertility enquiries.",
+        todo: "Do not search for or open the leaked files. Expect scam or blackmail messages that mention your treatment, and do not pay or reply. Report them to Monash IVF using contact details you already know, and to the police." },
+      it: { t: "Gli hacker pubblicano i dati dei pazienti di Monash IVF dopo la scadenza del riscatto",
+        s: "Monash IVF ha confermato nella tarda serata di domenica 13 dicembre che gli hacker hanno messo in atto la minaccia e pubblicato online i dati dei pazienti rubati, dopo il rifiuto di pagare. Un'ordinanza della Corte Suprema del NSW vieta già a chiunque di consultare o condividere i dati, e l'azienda avverte che farlo espone al reato di oltraggio alla corte. Le cliniche restano aperte e ovuli, sperma ed embrioni conservati sono al sicuro. Monash IVF non ha confermato quante persone siano nella fuga di dati.",
+        who: "Pazienti e donatori di Monash IVF e persone che hanno chiesto informazioni sulla fertilità.",
+        todo: "Non cercare e non aprire i file trapelati. Aspettati messaggi truffa o di ricatto che citano le tue cure, e non pagare né rispondere. Segnalali a Monash IVF usando contatti che conosci già, e alla polizia." },
+      src: "Capital Brief", u: "https://www.capitalbrief.com/briefing/hackers-leak-monash-ivf-patient-data-despite-court-injunction-fa9850a6-f668-4b6f-8c08-2a5a4d5bd963/"
+    },
+    {
+      d: "2026-12-11", c: "US", org: "Avant", k: "breach",
+      en: { t: "Online lender Avant breach affects nearly 11 million people",
+        s: "US online lender Avant told the Oregon Department of Justice that a breach affected 10,986,148 people. An outside party used a vendor's login details to reach stored data, starting on 8 April, and Avant only spotted signs of it on 27 October. Depending on the person, names, dates of birth, Social Security numbers, contact details, government ID and bank account and routing numbers may be involved. Notices started going out on 7 December.",
+        who: "About 11 million current and past Avant customers and applicants in the US.",
+        todo: "If you get a notice, take up the free credit monitoring, freeze your credit with the three credit bureaus and watch your bank account. Expect loan and debt scams that know your details." },
+      it: { t: "La violazione del prestatore online Avant coinvolge quasi 11 milioni di persone",
+        s: "Il prestatore online statunitense Avant ha comunicato al Dipartimento di Giustizia dell'Oregon che una violazione ha coinvolto 10.986.148 persone. Una parte esterna ha usato le credenziali di un fornitore per raggiungere i dati salvati, a partire dall'8 aprile, e Avant se ne è accorta solo il 27 ottobre. A seconda della persona, possono essere coinvolti nomi, date di nascita, numeri di previdenza sociale (SSN), contatti, documenti d'identità e coordinate bancarie. Le notifiche sono partite il 7 dicembre.",
+        who: "Circa 11 milioni di clienti e richiedenti, attuali e passati, di Avant negli USA.",
+        todo: "Se ricevi una notifica, attiva il monitoraggio del credito gratuito, blocca il credito presso le tre agenzie e controlla il conto. Aspettati truffe su prestiti e debiti che conoscono i tuoi dati." },
+      src: "SecurityWeek", u: "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/"
+    },
+    {
+      d: "2026-12-10", c: "US", org: "FBI", k: "breach",
+      en: { t: "FBI jobs portal hack exposed at least 100,000 people",
+        s: "The FBI has told Congress that a September hack of its recruitment portal exposed the personal information of at least 100,000 people, and that the real number is likely higher. A letter from Representative Jamie Raskin says the records include security clearance material for White House staff, federal judges and congressional staff. The FBI blames a contractor that did not install a security patch on an outside platform.",
+        who: "People who applied for FBI jobs or went through related background checks. The final number is not known.",
+        todo: "If you applied to the FBI, watch for official notices and be wary of messages that quote your application. Consider a credit freeze with the three credit bureaus." },
+      it: { t: "L'attacco al portale lavoro dell'FBI ha esposto almeno 100.000 persone",
+        s: "L'FBI ha comunicato al Congresso che un attacco di settembre al suo portale per le assunzioni ha esposto i dati personali di almeno 100.000 persone, e che il numero reale è probabilmente più alto. Una lettera del deputato Jamie Raskin dice che i documenti includono materiale per i nulla osta di sicurezza di personale della Casa Bianca, giudici federali e staff del Congresso. L'FBI dà la colpa a un appaltatore che non ha installato un aggiornamento di sicurezza su una piattaforma esterna.",
+        who: "Chi si è candidato per lavorare all'FBI o ha fatto i relativi controlli. Il numero finale non è noto.",
+        todo: "Se ti sei candidato all'FBI, attendi avvisi ufficiali e diffida dei messaggi che citano la tua candidatura. Valuta un blocco del credito presso le tre agenzie." },
+      src: "TechCrunch", u: "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+    },
+    {
+      d: "2026-12-08", c: "WW", org: "NHN Payco", k: "breach",
+      en: { t: "South Korean payment app Payco breach hits about 5.7 million users",
+        s: "NHN Payco, a South Korean digital wallet and payment service, says malware planted by an unauthorised party exposed data of about 5.7 million users and 360,000 merchants. Reports say names, addresses, phone numbers and account numbers are involved, but the company says payment information was not taken. It removed the malware, fixed the weaknesses and reported the breach to Korean regulators. The figures are early and may change.",
+        who: "Payco users and merchants in South Korea.",
+        todo: "If you use Payco, change your password, turn on two step sign in and be wary of texts or calls that claim to be from Payco or your bank." },
+      it: { t: "La violazione dell'app di pagamento coreana Payco colpisce circa 5,7 milioni di utenti",
+        s: "NHN Payco, un servizio sudcoreano di portafoglio digitale e pagamenti, dice che un malware installato da una parte non autorizzata ha esposto i dati di circa 5,7 milioni di utenti e 360.000 esercenti. Secondo le fonti sono coinvolti nomi, indirizzi, numeri di telefono e numeri di conto, ma l'azienda dice che i dati di pagamento non sono stati presi. Ha rimosso il malware, corretto le falle e segnalato la violazione alle autorità coreane. I numeri sono preliminari e potrebbero cambiare.",
+        who: "Utenti ed esercenti Payco in Corea del Sud.",
+        todo: "Se usi Payco, cambia la password, attiva la verifica in due passaggi e diffida di SMS o chiamate che dicono di arrivare da Payco o dalla tua banca." },
+      src: "The Korea Times", u: "https://koreatimes.co.kr/southkorea/law-crime/20261208/personal-info-of-some-57-mil-digital-wallet-service-users-breached-in-cyberattack"
+    },
+    {
       d: "2026-12-12", c: "UK", org: "UK Atomic Energy Authority", k: "attack",
       en: { t: "UK Atomic Energy Authority suspends some work after a cyber incident",
         s: "The UK Atomic Energy Authority, which runs fusion research, paused some operations and switched off some Microsoft services after a cyber incident found earlier in the week. On Saturday it said the incident is contained and it is starting a phased return to normal. It says its sites remain safe, and the National Cyber Security Centre is helping. It has not said whether any data was taken.",
@@ -358,14 +430,14 @@ window.NEWS = {
     {
       d: "2026-12-08", c: "AU", org: "Woolworths", k: "outage",
       en: { t: "Second attack shuts Woolworths online shopping",
-        s: "Days after its customer database breach, a second incident forced Woolworths to shut online shopping, Everyday Rewards and Big W online. Stores stayed open. By 12 December, Everyday Rewards points could be used in store again.",
+        s: "Days after its customer database breach, a second cyber attack found on 8 December forced Woolworths to take its online shopping and some systems used by stores offline. Stores stayed open. Woolworths says the shutdown cost about 180 million dollars in sales between 8 and 13 December. Online shopping is still down and there is no date for it to return.",
         who: "Woolworths and Big W online shoppers and Everyday Rewards members.",
         todo: "Shop in store or wait for the official all clear. Ignore texts offering refunds or bonus points for the disruption." },
       it: { t: "Un secondo attacco blocca la spesa online di Woolworths",
-        s: "Pochi giorni dopo la violazione del database clienti, un secondo incidente ha costretto Woolworths a chiudere la spesa online, Everyday Rewards e Big W online. I negozi sono rimasti aperti. Dal 12 dicembre i punti Everyday Rewards si possono di nuovo usare in negozio.",
+        s: "Pochi giorni dopo la violazione del database clienti, un secondo attacco informatico scoperto l'8 dicembre ha costretto Woolworths a spegnere la spesa online e alcuni sistemi usati dai negozi. I negozi sono rimasti aperti. Woolworths dice che il blocco è costato circa 180 milioni di dollari di vendite tra l'8 e il 13 dicembre. La spesa online è ancora ferma e non c'è una data per il ritorno.",
         who: "Chi fa acquisti online da Woolworths e Big W e i membri Everyday Rewards.",
         todo: "Fai la spesa in negozio o aspetta la comunicazione ufficiale. Ignora gli SMS che offrono rimborsi o punti extra per il disservizio." },
-      src: "Canstar", u: "https://www.canstar.com.au/news/woolworths-shuts-down-website-second-cyber-attack/"
+      src: "iTnews", u: "https://www.itnews.com.au/news/woolworths-takes-initial-180m-hit-from-cyber-attacks-631086"
     },
     {
       d: "2026-12-06", c: "WW", org: "LG Energy Solution", k: "attack", un: true,
