@@ -5,8 +5,56 @@
    src = source name, u = source link.
    Written in our own words from the source. Never add an item without a real source. */
 window.NEWS = {
-  updated: "2026-12-14",
+  updated: "2026-12-15",
   items: [
+    {
+      d: "2026-12-14", c: "AU", org: "Bunnings", k: "breach",
+      en: { t: "Bunnings finds a second breach, this time in its online order systems",
+        s: "Wesfarmers told the ASX that Bunnings found further unauthorised access, this time to the systems that process online orders on its websites, apps and Bunnings Marketplace in Australia and New Zealand. Names, home addresses, emails, phone numbers and order details were accessed. Dates of birth, passwords and card details were not. Bunnings says it is linked to the same cause as its earlier breach of about 70,000 records, and it is still working out how many customers are affected.",
+        who: "Bunnings online and Marketplace customers in Australia and New Zealand. The number is not known yet.",
+        todo: "Expect fake delivery, refund or order messages that quote your real order. Do not click links in them. Check orders only in the Bunnings app or website you already use." },
+      it: { t: "Bunnings scopre una seconda violazione, questa volta nei sistemi degli ordini online",
+        s: "Wesfarmers ha comunicato alla Borsa australiana che Bunnings ha scoperto un altro accesso non autorizzato, questa volta ai sistemi che gestiscono gli ordini online su siti, app e Bunnings Marketplace in Australia e Nuova Zelanda. Sono stati raggiunti nomi, indirizzi di casa, email, numeri di telefono e dettagli degli ordini. Date di nascita, password e dati delle carte no. Bunnings dice che la causa è la stessa della violazione precedente di circa 70.000 record, e sta ancora verificando quanti clienti siano coinvolti.",
+        who: "Clienti online e del Marketplace di Bunnings in Australia e Nuova Zelanda. Il numero non è ancora noto.",
+        todo: "Aspettati falsi messaggi su consegne, rimborsi o ordini che citano un tuo ordine reale. Non cliccare i link. Controlla gli ordini solo nell'app o sul sito Bunnings che usi già." },
+      src: "iTnews", u: "https://www.itnews.com.au/news/bunnings-hack-hit-more-systems-in-ecommerce-stack-631099"
+    },
+    {
+      d: "2026-12-14", c: "UK", org: "AJ Bell", k: "breach",
+      en: { t: "AJ Bell says some customer data was accessed in a cyber attack",
+        s: "UK investment platform AJ Bell says information about a small number of customers was reached by an unauthorised third party in an attack late last week. It took some online services offline over the weekend, and they are now running again. It says customer money and investments are secure, and it is working with the Information Commissioner's Office, the Financial Conduct Authority and the National Cyber Security Centre. It has not said what data was involved.",
+        who: "A small number of AJ Bell customers. AJ Bell is contacting them directly.",
+        todo: "Be especially careful with unexpected calls, emails or support messages that claim to be from AJ Bell. Never move money or share login codes because of one. Log in through the official app instead." },
+      it: { t: "AJ Bell dice che alcuni dati dei clienti sono stati consultati in un attacco informatico",
+        s: "La piattaforma di investimenti britannica AJ Bell dice che una terza parte non autorizzata ha raggiunto informazioni su un piccolo numero di clienti in un attacco alla fine della settimana scorsa. Nel fine settimana ha spento alcuni servizi online, che ora funzionano di nuovo. Dice che denaro e investimenti dei clienti sono al sicuro e che collabora con l'autorità per la privacy (ICO), l'autorità finanziaria (FCA) e il National Cyber Security Centre. Non ha detto quali dati siano coinvolti.",
+        who: "Un piccolo numero di clienti AJ Bell. L'azienda li sta contattando direttamente.",
+        todo: "Fai molta attenzione a chiamate, email o messaggi di assistenza inattesi che dicono di arrivare da AJ Bell. Non spostare mai denaro e non condividere codici di accesso per uno di questi. Entra invece dall'app ufficiale." },
+      src: "ITV News", u: "https://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack"
+    },
+    {
+      d: "2026-12-14", c: "UK", org: "New Look", k: "attack",
+      en: { t: "New Look shuts its website and app after a cyber incident",
+        s: "Fashion retailer New Look stopped online trading after a cyber incident on Friday 11 December, and its website and app were still offline on 14 December. Stores are open. It says the shutdown is a precaution, outside security experts are helping and the authorities have been told. There is no date yet for online shopping to return, and it has not said whether customer data was taken.",
+        who: "New Look online shoppers in the UK. Nothing about stolen data is confirmed.",
+        todo: "Shop in store or wait for New Look to reopen online. Ignore emails or texts about New Look refunds, orders or discounts that ask you to log in or pay through a link." },
+      it: { t: "New Look spegne sito e app dopo un incidente informatico",
+        s: "La catena di moda New Look ha fermato le vendite online dopo un incidente informatico venerdì 11 dicembre, e il 14 dicembre sito e app erano ancora offline. I negozi sono aperti. Dice che lo spegnimento è una precauzione, che esperti di sicurezza esterni la stanno aiutando e che le autorità sono state informate. Non c'è ancora una data per il ritorno degli acquisti online, e non ha detto se siano stati presi dati dei clienti.",
+        who: "Chi fa acquisti online da New Look nel Regno Unito. Non c'è nulla di confermato sul furto di dati.",
+        todo: "Compra in negozio o aspetta la riapertura online. Ignora email o SMS su rimborsi, ordini o sconti New Look che chiedono di accedere o pagare tramite un link." },
+      src: "ITV News", u: "https://www.itv.com/news/2026-12-14/new-look-investigating-cyber-incident-with-website-and-app-down"
+    },
+    {
+      d: "2026-12-11", c: "US", org: "Deloitte", k: "breach",
+      en: { t: "Deloitte says hackers reached US staff payroll records",
+        s: "Deloitte's US firm says an unauthorised party got into internal payroll records, an incident it detected on 21 September. In November it found that names, Social Security numbers, dates of birth, bank details and pay information may be involved, plus some corporate card numbers without expiry dates or security codes. Deloitte says no client data or client systems were affected. It has not said how many people are affected or how the attackers got in.",
+        who: "Current and past Deloitte employees in the US. Clients are not affected, Deloitte says.",
+        todo: "If you work or worked for Deloitte in the US, take up the free credit monitoring, freeze your credit with the three credit bureaus and watch your bank account for unknown payments." },
+      it: { t: "Deloitte dice che degli hacker hanno raggiunto i dati delle buste paga dei dipendenti USA",
+        s: "La filiale statunitense di Deloitte dice che una parte non autorizzata è entrata nei dati interni delle buste paga, un incidente scoperto il 21 settembre. A novembre ha stabilito che possono essere coinvolti nomi, numeri di previdenza sociale (SSN), date di nascita, coordinate bancarie e dati sulla retribuzione, oltre ad alcuni numeri di carte aziendali senza data di scadenza né codice di sicurezza. Deloitte dice che dati e sistemi dei clienti non sono stati toccati. Non ha detto quante persone siano coinvolte né come siano entrati gli attaccanti.",
+        who: "Dipendenti attuali e passati di Deloitte negli USA. Secondo Deloitte, i clienti non sono coinvolti.",
+        todo: "Se lavori o hai lavorato per Deloitte negli USA, attiva il monitoraggio del credito gratuito, blocca il credito presso le tre agenzie e controlla il conto per pagamenti sconosciuti." },
+      src: "BleepingComputer", u: "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
+    },
     {
       d: "2026-12-14", c: "AU", org: "Origin Energy (1Bill)", k: "attack",
       en: { t: "Origin Energy takes its 1Bill app offline after unauthorised access",
