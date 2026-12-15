@@ -5,8 +5,56 @@
    src = source name, u = source link.
    Written in our own words from the source. Never add an item without a real source. */
 window.NEWS = {
-  updated: "2026-12-15",
+  updated: "2026-12-16",
   items: [
+    {
+      d: "2026-12-15", c: "US", org: "MetLife", k: "breach",
+      en: { t: "MetLife confirms data was exposed in a November cyber attack",
+        s: "Insurer MetLife told US regulators that a cyber attack on 18 November exposed information in its US group benefits portal, which employers and their staff use to manage workplace benefits. Systems were offline for a few hours and are running again, and benefits were not affected. It has not said what data was taken or how many people will be notified.",
+        who: "Employees who get workplace benefits through MetLife in the US. The number is not known.",
+        todo: "Watch for a letter or email from MetLife. Be wary of calls or messages about your benefits or claims that ask for login details, bank details or payment." },
+      it: { t: "MetLife conferma che dei dati sono stati esposti in un attacco informatico di novembre",
+        s: "La compagnia assicurativa MetLife ha comunicato alle autorità USA che un attacco informatico del 18 novembre ha esposto informazioni nel suo portale statunitense per i benefit di gruppo, usato da aziende e dipendenti per gestire i benefit aziendali. I sistemi sono rimasti offline per alcune ore e ora funzionano di nuovo, e i benefit non sono stati toccati. Non ha detto quali dati siano stati presi né quante persone saranno avvisate.",
+        who: "Dipendenti che ricevono benefit aziendali tramite MetLife negli USA. Il numero non è noto.",
+        todo: "Attendi una lettera o un'email da MetLife. Diffida di chiamate o messaggi sui tuoi benefit o rimborsi che chiedono credenziali, coordinate bancarie o pagamenti." },
+      src: "TechCrunch", u: "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/"
+    },
+    {
+      d: "2026-12-15", c: "WW", org: "Trend Micro", k: "breach",
+      en: { t: "Security firm Trend Micro breached through the NemesIIS flaw",
+        s: "Cybersecurity company Trend Micro says attackers used the NemesIIS flaw in Microsoft web servers to steal customer information from one of its servers. The data comes from its partner portal and includes names, company names, emails, usernames and portal passwords. Trend Micro has reset the affected passwords and has seen no logins with them. It says its products and services were not affected, and it has not said how many customers are involved.",
+        who: "Trend Micro partners and business customers who use its partner portal.",
+        todo: "If you use the Trend Micro partner portal, change any password you reused elsewhere. Be wary of emails that pretend to be from Trend Micro and ask you to log in." },
+      it: { t: "L'azienda di sicurezza Trend Micro violata tramite la falla NemesIIS",
+        s: "L'azienda di sicurezza informatica Trend Micro dice che degli attaccanti hanno usato la falla NemesIIS dei server web Microsoft per rubare dati dei clienti da uno dei suoi server. I dati provengono dal portale per i partner e includono nomi, nomi delle aziende, email, nomi utente e password del portale. Trend Micro ha reimpostato le password coinvolte e non ha visto accessi con esse. Dice che prodotti e servizi non sono stati toccati, e non ha detto quanti clienti siano coinvolti.",
+        who: "Partner e clienti aziendali di Trend Micro che usano il portale per i partner.",
+        todo: "Se usi il portale partner di Trend Micro, cambia ogni password che usi anche altrove. Diffida delle email che fingono di arrivare da Trend Micro e chiedono di accedere." },
+      src: "BleepingComputer", u: "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+    },
+    {
+      d: "2026-12-14", c: "US", org: "US government websites", k: "attack", un: true,
+      en: { t: "AI hacking tool used to break into dozens of US government websites",
+        s: "Security firms say attackers used the NemesIIS flaw in Microsoft web servers, together with an AI powered hacking tool called Artex, to break into at least 80 US government systems within days of the flaw becoming public. The firms have not named the agencies, and it is not known who is behind the attacks. These figures come from security researchers and may change.",
+        who: "US federal, state and local government agencies. No impact on the public has been confirmed.",
+        todo: "Nothing for the public to do right now. Be wary of messages that claim to come from a government agency and ask you to log in or pay through a link." },
+      it: { t: "Uno strumento di hacking con IA usato per violare decine di siti del governo USA",
+        s: "Diverse aziende di sicurezza dicono che degli attaccanti hanno usato la falla NemesIIS dei server web Microsoft, insieme a uno strumento di hacking basato sull'IA chiamato Artex, per entrare in almeno 80 sistemi governativi statunitensi pochi giorni dopo la scoperta della falla. Le aziende non hanno indicato le agenzie, e non si sa chi ci sia dietro. Questi numeri vengono da ricercatori di sicurezza e potrebbero cambiare.",
+        who: "Agenzie governative federali, statali e locali degli USA. Non sono confermati effetti sui cittadini.",
+        todo: "Per ora i cittadini non devono fare nulla. Diffida dei messaggi che dicono di arrivare da un ente pubblico e chiedono di accedere o pagare tramite un link." },
+      src: "TechCrunch", u: "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+    },
+    {
+      d: "2026-12-09", c: "IT", org: "ASL 2 Savona", k: "attack", un: true,
+      en: { t: "Ransomware gang claims theft of Savona health authority scans",
+        s: "The Rhysida ransomware group claims it stole about 193,000 diagnostic exams, with images and reports from 2004 to 2026, from the Savona local health authority in Liguria, and is asking for a ransom in bitcoin. Liguria Digitale, the regional IT company, says it is helping manage the emergency. The health authority says no theft has been confirmed and patients have not been harmed. The gang's claims have not been verified.",
+        who: "Possibly patients who had scans or diagnostic tests with ASL 2 Savona. Nothing is confirmed yet.",
+        todo: "Do not search for or open leaked files. Be wary of calls, emails or texts that mention your medical tests and ask for money or personal details." },
+      it: { t: "Una gang ransomware rivendica il furto di esami dell'ASL di Savona",
+        s: "Il gruppo ransomware Rhysida sostiene di aver rubato circa 193.000 esami diagnostici, con immagini e referti dal 2004 al 2026, all'ASL 2 di Savona in Liguria, e chiede un riscatto in bitcoin. Liguria Digitale, la società informatica della Regione, dice di collaborare alla gestione dell'emergenza. L'ASL afferma che non ci sono furti confermati né danni per gli utenti. Le affermazioni della gang non sono state verificate.",
+        who: "Forse pazienti che hanno fatto esami diagnostici con l'ASL 2 di Savona. Non c'è ancora nulla di confermato.",
+        todo: "Non cercare e non aprire file trapelati. Diffida di chiamate, email o SMS che citano i tuoi esami medici e chiedono denaro o dati personali." },
+      src: "Cybersecurity360", u: "https://www.cybersecurity360.it/nuove-minacce/grave-attacco-allasl-di-savona-i-rischi-per-i-pazienti/"
+    },
     {
       d: "2026-12-15", c: "AU", org: "Austin Health", k: "breach",
       en: { t: "Austin Health investigates a cyber incident that exposed internal information",
