@@ -5,8 +5,80 @@
    src = source name, u = source link.
    Written in our own words from the source. Never add an item without a real source. */
 window.NEWS = {
-  updated: "2026-12-16",
+  updated: "2026-12-17",
   items: [
+    {
+      d: "2026-12-16", c: "AU", org: "Origin Energy (customer portal)", k: "breach",
+      en: { t: "Origin Energy finds a second breach, this time in its customer portal",
+        s: "Origin Energy told the ASX that someone got into customer information through its online customer portal. Early checks show names, addresses and phone numbers were accessed. Origin says this is separate from the 1Bill breach it disclosed on 14 December. It says it found how the system was accessed and has secured it, but it has not said how many customers are affected.",
+        who: "Origin Energy customers who use the online portal. The number has not been given.",
+        todo: "Be wary of emails, texts and calls that claim to be from Origin, especially about bills, refunds or overdue payments. Pay bills only through the Origin website or app you already use." },
+      it: { t: "Origin Energy scopre una seconda violazione, questa volta nel portale clienti",
+        s: "Origin Energy ha comunicato all'ASX che qualcuno ha avuto accesso ai dati dei clienti tramite il portale online. Le prime verifiche indicano che sono stati consultati nomi, indirizzi e numeri di telefono. Origin dice che è un caso separato dalla violazione di 1Bill resa nota il 14 dicembre. Dice di aver capito come è avvenuto l'accesso e di aver messo in sicurezza il sistema, ma non ha detto quanti clienti siano coinvolti.",
+        who: "Clienti di Origin Energy che usano il portale online. Il numero non è stato comunicato.",
+        todo: "Diffida di email, SMS e chiamate che sembrano di Origin, soprattutto se parlano di bollette, rimborsi o pagamenti scaduti. Paga le bollette solo dal sito o dall'app di Origin che usi già." },
+      src: "Insurance Journal", u: "https://www.insurancejournal.com/news/international/2026/12/16/896067.htm"
+    },
+    {
+      d: "2026-12-16", c: "AU", org: "Corrective Services NSW", k: "breach",
+      en: { t: "Prisoner records accessed in a Corrective Services NSW booking system",
+        s: "Corrective Services NSW says an attacker got into Just Connect, the system people use to book visits and online training, through an unsecured connection point (API). The minister said the data includes names and where offenders are or were held, with more than 500,000 unique data sets, some of them out of date. He said visitor, victim and staff details were not accessed. The commissioner said the attacker probably had access for about nine hours. The system has been taken offline.",
+        who: "Current and past offenders in NSW. The government says visitors, victims and staff were not affected.",
+        todo: "If you or a family member has been in NSW custody, be wary of messages or calls that mention prison records or ask for money or details. If you are worried about your safety, contact Corrective Services NSW or the police on numbers you already know." },
+      it: { t: "Consultati dati di detenuti in un sistema di prenotazione di Corrective Services NSW",
+        s: "Corrective Services NSW dice che un attaccante è entrato in Just Connect, il sistema usato per prenotare visite e formazione online, tramite un punto di accesso non protetto (API). Secondo il ministro, i dati comprendono nomi e luoghi in cui i detenuti si trovano o si trovavano, con oltre 500.000 insiemi di dati unici, alcuni non aggiornati. Ha detto che non sono stati consultati dati di visitatori, vittime e personale. Il commissario ha detto che l'attaccante ha avuto accesso per circa nove ore. Il sistema è stato spento.",
+        who: "Detenuti attuali ed ex detenuti nel NSW. Il governo dice che visitatori, vittime e personale non sono coinvolti.",
+        todo: "Se tu o un familiare siete stati detenuti nel NSW, diffida di messaggi o chiamate che citano dati carcerari o chiedono soldi o informazioni. Se temi per la tua sicurezza, contatta Corrective Services NSW o la polizia a numeri che conosci già." },
+      src: "ABC News", u: "https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080"
+    },
+    {
+      d: "2026-12-16", c: "IT", org: "Brunello Cucinelli", k: "attack", un: true,
+      en: { t: "Brunello Cucinelli confirms an attack as a criminal group claims data theft",
+        s: "Italian fashion house Brunello Cucinelli says it found a cyber incident on 15 December on the server that hosts its investor website. It says stores and business systems kept working normally. A group called Emperador claims it stole job applications, shipping and order details and investor alert sign ups, and is asking for a ransom. The company is checking these claims with the police, CSIRT Italia and the data protection authority.",
+        who: "Possibly people who applied for jobs, placed orders or signed up for investor alerts. Nothing is confirmed yet.",
+        todo: "If you have shopped with or applied to Brunello Cucinelli, be wary of emails about orders, deliveries or job offers that ask for payment or personal details." },
+      it: { t: "Brunello Cucinelli conferma un attacco, un gruppo criminale rivendica il furto di dati",
+        s: "La casa di moda Brunello Cucinelli dice di aver scoperto il 15 dicembre un incidente informatico sul server che ospita il sito per gli investitori. Dice che negozi e sistemi aziendali hanno continuato a funzionare normalmente. Un gruppo chiamato Emperador sostiene di aver rubato candidature di lavoro, dati di spedizioni e ordini e iscrizioni agli avvisi per gli investitori, e chiede un riscatto. L'azienda sta verificando queste affermazioni con la Polizia di Stato, il CSIRT Italia e il Garante privacy.",
+        who: "Forse chi si è candidato, ha fatto ordini o si è iscritto agli avvisi per gli investitori. Non c'è ancora nulla di confermato.",
+        todo: "Se hai fatto acquisti o ti sei candidato da Brunello Cucinelli, diffida di email su ordini, consegne o offerte di lavoro che chiedono pagamenti o dati personali." },
+      src: "ANSA", u: "https://www.ansa.it/umbria/notizie/2026/12/16/attacco-informatico-emperador-a-cucinelli-nessun-impatto-sulloperativita_7619b9ac-09e6-4134-88aa-dcd361a70763.html"
+    },
+    {
+      d: "2026-12-15", c: "IT", org: "Mondo Convenienza", k: "breach",
+      en: { t: "Mondo Convenienza customer order details copied",
+        s: "Italian furniture retailer Mondo Convenienza says an attacker got into its systems on 29 November and copied order data, including names, phone numbers and email addresses. It found out on 5 December. Card details and website passwords were not accessed. The company has told the data protection authority and the police.",
+        who: "Mondo Convenienza customers who placed orders. The number has not been given.",
+        todo: "Be wary of emails, calls or texts that mention your order or delivery and ask for payment or personal details. Contact Mondo Convenienza only through its official website or a store." },
+      it: { t: "Copiati i dati degli ordini dei clienti di Mondo Convenienza",
+        s: "Mondo Convenienza dice che un attaccante è entrato nei suoi sistemi il 29 novembre e ha copiato dati degli ordini, tra cui nomi, numeri di telefono e indirizzi email. L'azienda se ne è accorta il 5 dicembre. Non sono stati consultati dati delle carte né password del sito. L'azienda ha avvisato il Garante privacy e le forze dell'ordine.",
+        who: "Clienti di Mondo Convenienza che hanno fatto ordini. Il numero non è stato comunicato.",
+        todo: "Diffida di email, chiamate o SMS che citano il tuo ordine o la consegna e chiedono pagamenti o dati personali. Contatta Mondo Convenienza solo dal sito ufficiale o in negozio." },
+      src: "ANSA", u: "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/attacco-hacker-a-mondo-convenienza-acquisiti-dati-su-ordini-clienti_7b595bd2-bc2d-40da-b41a-debbfa9f5913.html"
+    },
+    {
+      d: "2026-12-11", c: "UK", org: "Tesco (Whoosh)", k: "breach",
+      en: { t: "Tesco Whoosh customer details exposed in a delivery partner breach",
+        s: "Tesco says a breach at one of the delivery partners for its Whoosh rapid delivery service may have exposed the names, addresses, phone numbers and dates of birth of some Whoosh customers. Payment details and account passwords were not affected, and Tesco says its own systems were not hit. Tesco has moved Whoosh orders to other delivery firms and has not said how many people are affected.",
+        who: "Some Tesco Whoosh customers. Tesco has contacted those who may be affected.",
+        todo: "Be wary of calls, texts or emails that claim to be Tesco or a delivery firm, especially ones that know your address or birthday. Never give your password or card details to someone who contacts you. Check your account only through the official app or website." },
+      it: { t: "Esposti i dati dei clienti Tesco Whoosh tramite un partner delle consegne",
+        s: "Tesco dice che una violazione presso uno dei partner delle consegne del servizio rapido Whoosh potrebbe aver esposto nomi, indirizzi, numeri di telefono e date di nascita di alcuni clienti Whoosh. Dati di pagamento e password non sono coinvolti, e Tesco dice che i suoi sistemi non sono stati colpiti. Tesco ha affidato gli ordini Whoosh ad altre aziende di consegna e non ha detto quante persone siano coinvolte.",
+        who: "Alcuni clienti Tesco Whoosh. Tesco ha contattato chi potrebbe essere coinvolto.",
+        todo: "Diffida di chiamate, SMS o email che sembrano di Tesco o di un corriere, soprattutto se conoscono il tuo indirizzo o la tua data di nascita. Non dare mai password o dati della carta a chi ti contatta. Controlla il tuo account solo dall'app o dal sito ufficiale." },
+      src: "Grocery Gazette", u: "https://www.grocerygazette.co.uk/2026/12/11/tesco-diverts-whoosh-orders-after-delivery-partner-hit-by-data-breach/"
+    },
+    {
+      d: "2026-12-08", c: "AU", org: "nib (World Nomads)", k: "breach",
+      en: { t: "World Nomads travel insurance customer details accessed",
+        s: "nib says someone got into a web service it runs for World Nomads travel insurance. It found the access on 8 December, took the service offline and says the incident is contained. First and last names, dates of birth and email addresses were accessed. nib says no bank or card details, medical, travel or claims information was involved, and its health insurance customers are not affected. nib sold World Nomads in September but still runs this service for the new owner.",
+        who: "World Nomads travel insurance customers. The number has not been given.",
+        todo: "Be wary of emails about your policy, claims or refunds that ask you to click a link or pay. Log in only through the World Nomads website you already use. Watch for scams that use your date of birth to sound real." },
+      it: { t: "Consultati i dati dei clienti dell'assicurazione viaggi World Nomads",
+        s: "nib dice che qualcuno è entrato in un servizio web che gestisce per l'assicurazione viaggi World Nomads. Ha scoperto l'accesso l'8 dicembre, ha spento il servizio e dice che l'incidente è contenuto. Sono stati consultati nomi, cognomi, date di nascita e indirizzi email. nib dice che non sono coinvolti dati bancari o di carte, né dati medici, di viaggio o sui sinistri, e che i clienti della sua assicurazione sanitaria non sono colpiti. nib ha venduto World Nomads a settembre ma gestisce ancora questo servizio per il nuovo proprietario.",
+        who: "Clienti dell'assicurazione viaggi World Nomads. Il numero non è stato comunicato.",
+        todo: "Diffida di email su polizza, sinistri o rimborsi che chiedono di cliccare un link o di pagare. Accedi solo dal sito di World Nomads che usi già. Attenzione alle truffe che usano la tua data di nascita per sembrare vere." },
+      src: "Cyber Daily", u: "https://www.cyberdaily.au/security/14592-nib-confirms-world-nomads-cyber-incident-service-taken-offline"
+    },
     {
       d: "2026-12-16", c: "AU", org: "Universal Store", k: "breach",
       en: { t: "Universal Store confirms a breach of customer and staff data",
@@ -718,14 +790,14 @@ window.NEWS = {
     {
       d: "2026-12-08", c: "AU", org: "Woolworths", k: "outage",
       en: { t: "Second attack shuts Woolworths online shopping",
-        s: "Days after its customer database breach, a second cyber attack found on 8 December forced Woolworths to take its online shopping and some systems used by stores offline. Stores stayed open. Woolworths says the shutdown cost about 180 million dollars in sales between 8 and 13 December. Online shopping is still down and there is no date for it to return.",
+        s: "Days after its customer database breach, a second cyber attack found on 8 December forced Woolworths to take its online shopping and some systems used by stores offline. Stores stayed open. Woolworths says the shutdown cost about 180 million dollars in sales between 8 and 13 December. On 16 December it said online shopping will not come back until the new year, and will return in stages once it is safe.",
         who: "Woolworths and Big W online shoppers and Everyday Rewards members.",
         todo: "Shop in store or wait for the official all clear. Ignore texts offering refunds or bonus points for the disruption." },
       it: { t: "Un secondo attacco blocca la spesa online di Woolworths",
-        s: "Pochi giorni dopo la violazione del database clienti, un secondo attacco informatico scoperto l'8 dicembre ha costretto Woolworths a spegnere la spesa online e alcuni sistemi usati dai negozi. I negozi sono rimasti aperti. Woolworths dice che il blocco è costato circa 180 milioni di dollari di vendite tra l'8 e il 13 dicembre. La spesa online è ancora ferma e non c'è una data per il ritorno.",
+        s: "Pochi giorni dopo la violazione del database clienti, un secondo attacco informatico scoperto l'8 dicembre ha costretto Woolworths a spegnere la spesa online e alcuni sistemi usati dai negozi. I negozi sono rimasti aperti. Woolworths dice che il blocco è costato circa 180 milioni di dollari di vendite tra l'8 e il 13 dicembre. Il 16 dicembre ha detto che la spesa online non tornerà prima del nuovo anno e riprenderà per gradi quando sarà sicura.",
         who: "Chi fa acquisti online da Woolworths e Big W e i membri Everyday Rewards.",
         todo: "Fai la spesa in negozio o aspetta la comunicazione ufficiale. Ignora gli SMS che offrono rimborsi o punti extra per il disservizio." },
-      src: "iTnews", u: "https://www.itnews.com.au/news/woolworths-takes-initial-180m-hit-from-cyber-attacks-631086"
+      src: "ABC News", u: "https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788"
     },
     {
       d: "2026-12-06", c: "WW", org: "LG Energy Solution", k: "attack", un: true,
@@ -778,14 +850,14 @@ window.NEWS = {
     {
       d: "2026-12-04", c: "AU", org: "Woolworths", k: "breach",
       en: { t: "Woolworths Everyday Rewards database breached",
-        s: "Woolworths said criminals got into a database of about 14 million customer and member records. Names, dates of birth, home addresses, emails, phone numbers and Everyday Rewards card numbers were exposed. Cards, bank details and passwords were not. 14 million is the number of records, and Woolworths is still working out how many people that is. A sample of the data was posted online.",
+        s: "Woolworths said criminals got into a database of about 14 million customer and member records. Names, dates of birth, home addresses, emails, phone numbers and Everyday Rewards card numbers were exposed. Cards, bank details and passwords were not. 14 million is the number of records, and Woolworths is still working out how many people that is. A sample of the data was posted online. On 16 December Woolworths said a court order bans anyone from accessing or sharing the stolen data. A researcher says the data was briefly open on the internet and holds more than Woolworths has disclosed, such as pet insurance telehealth records and parcel tracking records. Woolworths says these reports are unverified.",
         who: "Everyday Rewards members and Woolworths customers.",
         todo: "Woolworths will never ask for your password or send you a link to log in. Use only the official app. IDCARE gives free help on 1800 595 160." },
       it: { t: "Violato il database Everyday Rewards di Woolworths",
-        s: "Woolworths ha detto che dei criminali sono entrati in un database con circa 14 milioni di record di clienti e iscritti. Sono stati esposti nomi, date di nascita, indirizzi, email, numeri di telefono e numeri delle tessere Everyday Rewards. Carte, conti e password no. 14 milioni è il numero di record, e Woolworths sta ancora verificando quante persone sono. Un campione dei dati è stato pubblicato online.",
+        s: "Woolworths ha detto che dei criminali sono entrati in un database con circa 14 milioni di record di clienti e iscritti. Sono stati esposti nomi, date di nascita, indirizzi, email, numeri di telefono e numeri delle tessere Everyday Rewards. Carte, conti e password no. 14 milioni è il numero di record, e Woolworths sta ancora verificando quante persone sono. Un campione dei dati è stato pubblicato online. Il 16 dicembre Woolworths ha detto che un ordine del tribunale vieta a chiunque di accedere ai dati rubati o di diffonderli. Un ricercatore dice che i dati sono rimasti per poco tempo aperti su internet e contengono più di quanto Woolworths abbia dichiarato, come dati del servizio veterinario online dell'assicurazione per animali e dati di tracciamento dei pacchi. Woolworths dice che queste notizie non sono verificate.",
         who: "Membri Everyday Rewards e clienti Woolworths.",
         todo: "Woolworths non ti chiederà mai la password e non ti manderà link per accedere. Usa solo l'app ufficiale. IDCARE offre aiuto gratuito al 1800 595 160." },
-      src: "BleepingComputer", u: "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
+      src: "ABC News", u: "https://www.abc.net.au/news/2026-12-16/stolen-data-from-woolworths-hack-allegedly-made-public/107505124"
     },
     {
       d: "2026-12-04", c: "AU", org: "Monash IVF", k: "breach",
