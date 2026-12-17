@@ -8,6 +8,30 @@ window.NEWS = {
   updated: "2026-12-17",
   items: [
     {
+      d: "2026-12-16", c: "US", org: "US Justice Department", k: "breach", un: true,
+      en: { t: "US Justice Department emergency alert system breached",
+        s: "The US Justice Department says a legacy system was hit and is now offline. Security firm Gambit Security says attackers broke into the department's emergency alert system, which is used to contact staff in emergencies, through the NemesIIS flaw in Microsoft IIS servers. Gambit believes the stolen data includes staff phone numbers and text messages. The department has not confirmed what, if anything, was taken.",
+        who: "Possibly Justice Department staff whose details were in the alert system.",
+        todo: "Nothing to do for most people. If you run Microsoft IIS servers, install the patch Microsoft released on 8 December for NemesIIS and check for signs of a break in." },
+      it: { t: "Violato il sistema di allerta d'emergenza del Dipartimento di Giustizia USA",
+        s: "Il Dipartimento di Giustizia degli Stati Uniti dice che è stato colpito un vecchio sistema, ora spento. L'azienda di sicurezza Gambit Security dice che gli attaccanti sono entrati nel sistema di allerta d'emergenza, usato per avvisare il personale, sfruttando la falla NemesIIS dei server Microsoft IIS. Gambit ritiene che i dati rubati comprendano numeri di telefono e messaggi di testo del personale. Il Dipartimento non ha confermato cosa sia stato eventualmente sottratto.",
+        who: "Forse il personale del Dipartimento di Giustizia i cui dati erano nel sistema di allerta.",
+        todo: "Per la maggior parte delle persone non serve fare nulla. Se gestisci server Microsoft IIS, installa la correzione per NemesIIS pubblicata da Microsoft l'8 dicembre e controlla se ci sono segni di intrusione." },
+      src: "BleepingComputer", u: "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+    },
+    {
+      d: "2026-12-16", c: "WW", org: "OMEGA", k: "breach",
+      en: { t: "OMEGA online store customer details exposed",
+        s: "Swiss watchmaker OMEGA says attackers used a flaw in a third party module that linked its online store to payment providers. Names, email addresses, phone numbers and purchase amounts for orders placed between 2017 and 2021 were exposed. Card details, bank details and passwords were not. OMEGA shut its online store and fixed the flaw. It has not said how many customers are affected.",
+        who: "People who bought from the OMEGA online store between 2017 and 2021. The number has not been given.",
+        todo: "Be wary of emails or calls about your watch, an order or a refund. Change your MyOmega password, and change it anywhere else you used the same one." },
+      it: { t: "Esposti i dati dei clienti del negozio online di OMEGA",
+        s: "L'orologiaio svizzero OMEGA dice che gli attaccanti hanno sfruttato una falla in un modulo di terze parti che collegava il negozio online ai sistemi di pagamento. Sono stati esposti nomi, indirizzi email, numeri di telefono e importi degli acquisti per gli ordini fatti tra il 2017 e il 2021. Carte, conti e password no. OMEGA ha chiuso il negozio online e ha corretto la falla. Non ha detto quanti clienti siano coinvolti.",
+        who: "Chi ha comprato dal negozio online di OMEGA tra il 2017 e il 2021. Il numero non è stato comunicato.",
+        todo: "Diffida di email o chiamate sul tuo orologio, su un ordine o su un rimborso. Cambia la password di MyOmega e cambiala ovunque hai usato la stessa." },
+      src: "BleepingComputer", u: "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
+    },
+    {
       d: "2026-12-16", c: "AU", org: "Origin Energy (customer portal)", k: "breach",
       en: { t: "Origin Energy finds a second breach, this time in its customer portal",
         s: "Origin Energy told the ASX that someone got into customer information through its online customer portal. Early checks show names, addresses and phone numbers were accessed. Origin says this is separate from the 1Bill breach it disclosed on 14 December. It says it found how the system was accessed and has secured it, but it has not said how many customers are affected.",
@@ -92,14 +116,14 @@ window.NEWS = {
       src: "SmartCompany", u: "https://www.smartcompany.com.au/retail/universal-store-confirms-data-breach-involving-customers-and-employees/"
     },
     {
-      d: "2026-12-16", c: "AU", org: "Yotpo (Rip Curl, Kathmandu, Purebaby)", k: "breach",
-      en: { t: "Yotpo breach exposes shoppers of Rip Curl, Kathmandu, Purebaby and other brands",
-        s: "Yotpo, a company that runs product reviews and loyalty programs for online shops, says someone accessed one of its internal systems and downloaded order data. KMD Brands, which owns Rip Curl, Kathmandu and Oboz, says customer names, emails and postal addresses may be exposed. Purebaby, Sportscraft and Antler have sent similar notices. Passwords and payment details were not affected.",
-        who: "Online shoppers of Rip Curl, Kathmandu, Oboz, Purebaby, Sportscraft, Antler and other shops that use Yotpo.",
+      d: "2026-12-16", c: "AU", org: "Yotpo (David Jones, Rip Curl, Kathmandu, LSKD and more)", k: "breach",
+      en: { t: "Yotpo breach exposes shoppers of David Jones, Rip Curl, Kathmandu, LSKD and other brands",
+        s: "Yotpo, a company that runs product reviews and loyalty programs for online shops, says someone accessed one of its internal systems and downloaded order data. Depending on the shop, this may include names, emails, phone numbers and order details. The list of brands that have warned customers keeps growing and now includes David Jones, LSKD, Quad Lock, Kathmandu, Rip Curl, Purebaby, Sportscraft, Antler, Kikki.K and P.E Nation. Yotpo says the breach was contained by 14 December. Passwords and payment details were not affected.",
+        who: "Online shoppers of David Jones, LSKD, Quad Lock, Kathmandu, Rip Curl, Oboz, Purebaby, Sportscraft, Antler and other shops that use Yotpo, in Australia and overseas.",
         todo: "Expect fake emails about orders, reviews or rewards that use your name and address. Do not click their links. Go to the shop's website directly to check any order." },
-      it: { t: "La violazione di Yotpo espone i clienti di Rip Curl, Kathmandu, Purebaby e altri marchi",
-        s: "Yotpo, un'azienda che gestisce recensioni e programmi fedeltà per i negozi online, dice che qualcuno è entrato in uno dei suoi sistemi interni e ha scaricato dati degli ordini. KMD Brands, proprietaria di Rip Curl, Kathmandu e Oboz, dice che potrebbero essere esposti nomi, email e indirizzi postali dei clienti. Purebaby, Sportscraft e Antler hanno inviato avvisi simili. Password e dati di pagamento non sono stati toccati.",
-        who: "Chi compra online da Rip Curl, Kathmandu, Oboz, Purebaby, Sportscraft, Antler e altri negozi che usano Yotpo.",
+      it: { t: "La violazione di Yotpo espone i clienti di David Jones, Rip Curl, Kathmandu, LSKD e altri marchi",
+        s: "Yotpo, un'azienda che gestisce recensioni e programmi fedeltà per i negozi online, dice che qualcuno è entrato in uno dei suoi sistemi interni e ha scaricato dati degli ordini. A seconda del negozio possono esserci nomi, email, numeri di telefono e dettagli degli ordini. L'elenco dei marchi che hanno avvisato i clienti continua a crescere e ora comprende David Jones, LSKD, Quad Lock, Kathmandu, Rip Curl, Purebaby, Sportscraft, Antler, Kikki.K e P.E Nation. Yotpo dice che la violazione è stata contenuta entro il 14 dicembre. Password e dati di pagamento non sono stati toccati.",
+        who: "Chi compra online da David Jones, LSKD, Quad Lock, Kathmandu, Rip Curl, Oboz, Purebaby, Sportscraft, Antler e altri negozi che usano Yotpo, in Australia e all'estero.",
         todo: "Aspettati email false su ordini, recensioni o premi che usano il tuo nome e indirizzo. Non cliccare i link. Vai direttamente sul sito del negozio per controllare gli ordini." },
       src: "SmartCompany", u: "https://www.smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more/"
     },
@@ -610,14 +634,14 @@ window.NEWS = {
     {
       d: "2026-12-12", c: "IT", org: "Provincia di Bolzano", k: "attack",
       en: { t: "Cyber attack takes some Bolzano province services offline",
-        s: "The South Tyrol provincial government and its IT company, Informatica Alto Adige, were hit by a cyber attack. Some online services were switched off while the problem is dealt with. No data leak has been reported so far.",
+        s: "The South Tyrol provincial government and its IT company, Informatica Alto Adige, were hit by a cyber attack. Some online services were switched off while the problem was dealt with. On 16 December the province said the attack was contained and most services were back, with a few still limited. It says there is no sign of a data leak so far.",
         who: "Residents and businesses using the province's online services.",
         todo: "Nothing to do for now. Use only the official province website, and ignore emails or calls about the attack that ask for logins or payments." },
       it: { t: "Attacco informatico, alcuni servizi della Provincia di Bolzano offline",
-        s: "La Provincia autonoma di Bolzano e la sua società informatica, Informatica Alto Adige, hanno subito un attacco informatico. Alcuni servizi online sono stati spenti mentre si risolve il problema. Finora non è stata segnalata alcuna fuga di dati.",
+        s: "La Provincia autonoma di Bolzano e la sua società informatica, Informatica Alto Adige, hanno subito un attacco informatico. Alcuni servizi online sono stati spenti mentre si risolveva il problema. Il 16 dicembre la Provincia ha detto che l'attacco è stato contenuto e che la maggior parte dei servizi è di nuovo disponibile, mentre alcuni hanno ancora limitazioni. Dice che finora non ci sono indicazioni di fughe di dati.",
         who: "Cittadini e imprese che usano i servizi online della Provincia.",
         todo: "Per ora non serve fare nulla. Usa solo il sito ufficiale della Provincia e ignora email o telefonate sull'attacco che chiedono credenziali o pagamenti." },
-      src: "Espansione TV", u: "https://www.espansionetv.it/2026/12/12/attacco-informatico-alla-provincia-di-bolzano-alcuni-servizi-offline/"
+      src: "ANSA", u: "https://www.ansa.it/trentino/notizie/2026/12/16/attacco-informatico-alla-provincia-di-bolzano-servizi-ripristinati_713633cc-5a22-402b-a538-99c4b3e3f439.html"
     },
     {
       d: "2026-12-12", c: "UK", org: "Jet2", k: "breach",
