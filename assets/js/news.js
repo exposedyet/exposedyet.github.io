@@ -8,6 +8,42 @@ window.NEWS = {
   updated: "2026-12-17",
   items: [
     {
+      d: "2026-12-02", c: "US", org: "Osaic Wealth", k: "breach",
+      en: { t: "Osaic Wealth breach exposes data of 3.3 million people",
+        s: "US wealth management firm Osaic says an attacker was in its systems between 1 and 9 November and accessed client data. A filing with the Texas breach portal lists 3,336,120 people in total. Names, Social Security numbers and account numbers were exposed. Osaic says passwords and details that allow direct access to accounts were not. It has fixed the weakness and is offering free credit monitoring.",
+        who: "Osaic Wealth clients in the US. About 3.3 million people.",
+        todo: "If you get a letter from Osaic, sign up for the free credit monitoring. Consider a credit freeze, watch your accounts and be wary of calls or emails about your investments." },
+      it: { t: "La violazione di Osaic Wealth espone i dati di 3,3 milioni di persone",
+        s: "La società statunitense di gestione patrimoniale Osaic dice che un attaccante è stato nei suoi sistemi tra l'1 e il 9 novembre e ha avuto accesso ai dati dei clienti. Una comunicazione al portale delle violazioni del Texas indica 3.336.120 persone in totale. Sono stati esposti nomi, numeri di previdenza sociale (Social Security) e numeri di conto. Osaic dice che password e dati che permettono di accedere direttamente ai conti non sono coinvolti. Ha corretto la falla e offre il monitoraggio del credito gratuito.",
+        who: "Clienti di Osaic Wealth negli Stati Uniti. Circa 3,3 milioni di persone.",
+        todo: "Se ricevi una lettera da Osaic, attiva il monitoraggio del credito gratuito. Valuta il blocco del credito, controlla i tuoi conti e diffida di chiamate o email sui tuoi investimenti." },
+      src: "BleepingComputer", u: "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"
+    },
+    {
+      d: "2026-12-02", c: "WW", org: "Foxconn", k: "attack", un: true,
+      en: { t: "Foxconn confirms servers were hacked as a gang demands 15 million dollars",
+        s: "Electronics maker Foxconn confirmed that some of its servers were compromised and says its systems are now secure, with no files locked by ransomware. A group called WhiteArmor claims it stole more than 30,000 files and is demanding a 15 million dollar ransom, threatening to publish the data on 19 December. Foxconn has not said whether any data was taken.",
+        who: "Possibly Foxconn staff and business partners. Nothing about customers is confirmed.",
+        todo: "Nothing to do for most people. If you work with Foxconn, be wary of unexpected emails about invoices, payments or file sharing." },
+      it: { t: "Foxconn conferma l'attacco ai server, una banda chiede 15 milioni di dollari",
+        s: "Il produttore di elettronica Foxconn ha confermato che alcuni suoi server sono stati compromessi e dice che ora i sistemi sono sicuri, senza file bloccati da ransomware. Un gruppo chiamato WhiteArmor sostiene di aver rubato oltre 30.000 file e chiede un riscatto di 15 milioni di dollari, minacciando di pubblicare i dati il 19 dicembre. Foxconn non ha detto se siano stati sottratti dati.",
+        who: "Forse dipendenti e partner commerciali di Foxconn. Non c'è nulla di confermato sui clienti.",
+        todo: "Per la maggior parte delle persone non serve fare nulla. Se lavori con Foxconn, diffida di email inattese su fatture, pagamenti o condivisione di file." },
+      src: "The Record", u: "https://therecord.media/accenture-foxconn-ransomware-cyber"
+    },
+    {
+      d: "2026-11-26", c: "UK", org: "DWP (Universal Credit)", k: "outage",
+      en: { t: "Cyber attack takes DWP and Universal Credit online services offline",
+        s: "The UK Department for Work and Pensions took some online services offline on 26 November after spotting a deliberate attempt to break into its systems, which it later said was helped by AI tools. Universal Credit online came back from 2 December, and other services such as State Pension, PIP and Pension Credit applications returned over the following days. Benefit and pension payments kept going. Investigators say they have found no evidence that customer data or passwords were taken, but the inquiry is ongoing.",
+        who: "People in the UK who use DWP online services, including Universal Credit.",
+        todo: "Log in only through GOV.UK. DWP will not text or email you a link asking for bank details. Ignore messages that offer catch up payments or say your benefits are blocked because of the attack." },
+      it: { t: "Un attacco informatico spegne i servizi online del DWP e di Universal Credit",
+        s: "Il Department for Work and Pensions britannico ha spento alcuni servizi online il 26 novembre dopo aver notato un tentativo deliberato di entrare nei suoi sistemi, che in seguito ha detto essere stato aiutato da strumenti di intelligenza artificiale. Universal Credit online è tornato dal 2 dicembre, e altri servizi come le domande per pensione statale, PIP e Pension Credit sono tornati nei giorni successivi. I pagamenti di sussidi e pensioni sono continuati. Gli investigatori dicono di non aver trovato prove del furto di dati o password dei clienti, ma l'indagine è ancora aperta.",
+        who: "Chi nel Regno Unito usa i servizi online del DWP, compreso Universal Credit.",
+        todo: "Accedi solo da GOV.UK. Il DWP non ti manderà SMS o email con link che chiedono dati bancari. Ignora i messaggi che offrono arretrati o dicono che i tuoi sussidi sono bloccati a causa dell'attacco." },
+      src: "LBC", u: "https://www.lbc.co.uk/article/dwp-cyber-attack-services-online-5Hjdp49_2/"
+    },
+    {
       d: "2026-12-16", c: "US", org: "US Justice Department", k: "breach", un: true,
       en: { t: "US Justice Department emergency alert system breached",
         s: "The US Justice Department says a legacy system was hit and is now offline. Security firm Gambit Security says attackers broke into the department's emergency alert system, which is used to contact staff in emergencies, through the NemesIIS flaw in Microsoft IIS servers. Gambit believes the stolen data includes staff phone numbers and text messages. The department has not confirmed what, if anything, was taken.",
