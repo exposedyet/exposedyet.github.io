@@ -5,8 +5,20 @@
    src = source name, u = source link.
    Written in our own words from the source. Never add an item without a real source. */
 window.NEWS = {
-  updated: "2026-12-17",
+  updated: "2026-12-18",
   items: [
+    {
+      d: "2026-12-15", c: "AU", org: "ForHealth", k: "breach",
+      en: { t: "ForHealth medical group confirms a cyber incident",
+        s: "ForHealth, a Sydney based group that runs more than 95 medical centres, says it found a cyber security incident on 8 December. Early checks show some personal information was accessed, and outside experts are still working out what was taken and how many people are affected. It spoke out a day after an extortion group claimed the attack online.",
+        who: "Patients of ForHealth medical centres. The number of people affected has not been given.",
+        todo: "Be careful with calls, texts and emails that mention your doctor, appointments or Medicare, especially from numbers or addresses you do not know. Never share bank details or codes with someone who contacts you first." },
+      it: { t: "Il gruppo medico ForHealth conferma un incidente informatico",
+        s: "ForHealth, gruppo con sede a Sydney che gestisce più di 95 centri medici, dice di aver scoperto un incidente di sicurezza informatica l'8 dicembre. Le prime verifiche indicano che sono stati consultati alcuni dati personali, e esperti esterni stanno ancora capendo cosa è stato preso e quante persone sono coinvolte. L'azienda ha parlato il giorno dopo che un gruppo di estorsori aveva rivendicato l'attacco online.",
+        who: "Pazienti dei centri medici ForHealth. Il numero delle persone coinvolte non è stato comunicato.",
+        todo: "Fai attenzione a chiamate, SMS ed email che parlano del tuo medico, di appuntamenti o di Medicare, soprattutto da numeri o indirizzi che non conosci. Non dare mai dati bancari o codici a chi ti contatta per primo." },
+      src: "Cyber Daily", u: "https://www.cyberdaily.au/security/14590-exclusive-aussie-healthcare-provider-forhealth-discloses-cyber-security-incident"
+    },
     {
       d: "2026-12-02", c: "US", org: "Osaic Wealth", k: "breach",
       en: { t: "Osaic Wealth breach exposes data of 3.3 million people",
