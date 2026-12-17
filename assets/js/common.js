@@ -110,6 +110,8 @@
     server: '<rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/>',
     clock: '<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
     fingerprint: '<path d="M2 12C2 6.5 6.5 2 12 2a10 10 0 0 1 8 4"/><path d="M5 19.5C5.5 18 6 15 6 12c0-.7.12-1.37.34-2"/><path d="M17.29 21.02c.12-.6.43-2.3.5-3.02"/><path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4"/><path d="M8.65 22c.21-.66.45-1.32.57-2"/><path d="M14 13.12c0 2.38 0 6.38-1 8.88"/><path d="M2 16h.01"/><path d="M21.8 16c.2-2 .131-5.354 0-6"/><path d="M9 6.8a6 6 0 0 1 9 5.2c0 .47 0 1.17-.02 2"/>',
+    share: '<path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="m16 6-4-4-4 4"/><path d="M12 2v13"/>',
+    plus: '<path d="M12 5v14"/><path d="M5 12h14"/>',
     download: '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/>',
     menu: '<path d="M4 6h16M4 12h16M4 18h16"/>',
     bug: '<rect x="8" y="6" width="8" height="14" rx="4"/><path d="m19 7-3 2M5 7l3 2M19 19l-3-2M5 19l3-2M20 13h-4M4 13h4M10 4l1 2M14 4l-1 2"/>',
@@ -225,18 +227,25 @@
       '<div class="container"><div class="foot-grid">' +
       '<div><a class="brand" href="index.html"><span class="brand-logo">' + logo() + "</span><span>Exposed<b>Yet?</b><sup class='tm'>™</sup></span></a>" +
       '<p style="margin-top:12px;max-width:420px">Free tools and plain English guides to help you stay safe online. Everything runs in your browser. No accounts, no cookies, no ads, and we never store anything you type.</p>' +
-      '<div class="install-app" id="install-app" hidden><button class="btn btn-primary btn-sm" type="button" id="install-btn"><i data-icon="download"></i>Install the free app</button>' +
-      '<p class="muted" id="install-tip">Works offline. Share any suspicious text or link to ExposedYet to check it.</p></div></div>' +
-      "<div><h2 class='foot-h'>Tools</h2><ul>" +
+      '<div class="install-app" id="install-app" hidden><button class="btn btn-primary btn-sm" type="button" data-install><i data-icon="download"></i>Install the free app</button>' +
+      '<p class="muted">Opens in one tap from your home screen and works offline.</p></div></div>' +
+      "<details class='foot-acc'><summary class='foot-h'>Tools</summary><ul>" +
       '<li><a href="passwords.html">Password generator</a></li><li><a href="passwords.html#checker">How long to crack?</a></li>' +
       '<li><a href="link-checker.html">Is this link safe?</a></li><li><a href="link-checker.html#message">Check a message or screenshot</a></li><li><a href="link-checker.html#qr">Scan a QR code</a></li>' +
-      '<li><a href="link-checker.html#clean">Clean a tracking link</a></li><li><a href="footprint.html#photo">What does a photo reveal?</a></li><li><a href="phone-check.html">Is this number a scam?</a></li><li><a href="scam-simulator.html">Scam chat simulator</a></li><li><a href="remove-my-data.html">Remove my data</a></li><li><a href="find-my-accounts.html">Find my old accounts</a></li><li><a href="link-checker.html#email">Email header analyser</a></li><li><a href="scams.html#companies">Has a company been hacked?</a></li><li><a href="index.html#exposure">Privacy exposure score</a></li></ul></div>' +
-      "<div><h2 class='foot-h'>Learn</h2><ul>" +
+      '<li><a href="link-checker.html#clean">Clean a tracking link</a></li><li><a href="footprint.html#photo">What does a photo reveal?</a></li><li><a href="phone-check.html">Is this number a scam?</a></li><li><a href="scam-simulator.html">Scam chat simulator</a></li><li><a href="remove-my-data.html">Remove my data</a></li><li><a href="find-my-accounts.html">Find my old accounts</a></li><li><a href="link-checker.html#email">Email header analyser</a></li><li><a href="scams.html#companies">Has a company been hacked?</a></li><li><a href="index.html#exposure">Privacy exposure score</a></li></ul></details>' +
+      "<details class='foot-acc'><summary class='foot-h'>Learn</summary><ul>" +
       '<li><a href="help.html">I think I\'ve been scammed</a></li><li><a href="' + (LANG === "it" ? "guide-truffe.html" : "scam-guides.html") + '">Scam guides</a></li><li><a href="phishing.html">Spot phishing</a></li><li><a href="phishing.html#quiz">Phishing quiz</a></li>' +
-      '<li><a href="footprint.html">Your digital footprint</a></li><li><a href="scams.html">New Attacks</a></li><li><a href="checklist.html">Security checklist</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="#" data-feedback>Send feedback</a></li><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy &amp; disclaimer</a></li><li><a href="terms.html">Terms &amp; copyright</a></li></ul></div>' +
+      '<li><a href="footprint.html">Your digital footprint</a></li><li><a href="scams.html">New Attacks</a></li><li><a href="checklist.html">Security checklist</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="#" data-feedback>Send feedback</a></li><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy &amp; disclaimer</a></li><li><a href="terms.html">Terms &amp; copyright</a></li></ul></details>' +
       "</div>" +
       '<div class="foot-bottom"><span>&copy; ' + new Date().getFullYear() + " " + SITE.name + "™. " + tr("All rights reserved.") + ' <a href="terms.html">' + tr("Terms") + "</a>. " + tr("Information only. No tool can guarantee a site or message is safe.") + "</span>" +
       '<span>Created by <a href="about.html">Diego Valente</a> · <a href="https://www.linkedin.com/in/diego-valente-cyber" target="_blank" rel="noopener">LinkedIn</a> · <a href="mailto:hello@exposedyet.com">hello@exposedyet.com</a> · No cookies. No ads.</span></div></div>';
+  }
+
+  function footAcc() {
+    const wide = window.matchMedia("(min-width: 761px)");
+    const set = () => document.querySelectorAll(".foot-acc").forEach((d) => { d.open = wide.matches; });
+    set();
+    if (wide.addEventListener) wide.addEventListener("change", set);
   }
 
   // ---------- Animated network background ----------
@@ -394,24 +403,61 @@
     try { await navigator.clipboard.writeText(o.text + " " + o.url); toast(tr("Image saved and message copied. Paste it with the image.")); } catch (e) { toast(tr("Image saved")); }
   }
 
+  // a link to a folded section (like #faq) opens it
+  function openHashDetails() { const id = decodeURIComponent(location.hash.slice(1)); if (!id) return; const el = document.getElementById(id); if (el && el.tagName === "DETAILS") el.open = true; }
+  addEventListener("hashchange", openHashDetails);
   // ---------- Install as an app (no store needed) ----------
   let installEvt = null;
   function standalone() { return (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone === true; }
-  addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); installEvt = e; showInstall(); });
-  addEventListener("appinstalled", () => { installEvt = null; const b = document.getElementById("install-app"); if (b) b.hidden = true; countEvent("app-installed"); });
-  function showInstall() {
-    const box = document.getElementById("install-app");
-    if (!box || standalone()) return;
-    const btn = document.getElementById("install-btn"), tip = document.getElementById("install-tip");
-    const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-    if (installEvt) {
-      btn.hidden = false; box.hidden = false;
-      btn.onclick = async () => { const e = installEvt; installEvt = null; if (!e) return; e.prompt(); try { const r = await e.userChoice; countEvent(r && r.outcome === "accepted" ? "install-accepted" : "install-dismissed"); } catch (x) {} box.hidden = true; };
-    } else if (ios) {
-      btn.hidden = true; box.hidden = false;
-      tip.textContent = tr("Get the app on iPhone: open this site in Safari, tap the Share button, then Add to Home Screen.");
-    }
+  function plat() {
+    const ua = navigator.userAgent;
+    return { ios: /iphone|ipad|ipod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1), android: /android/i.test(ua) };
   }
+  addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); installEvt = e; showInstall(); });
+  addEventListener("appinstalled", () => { installEvt = null; document.querySelectorAll("#install-app, #app-cta").forEach((b) => { b.hidden = true; }); countEvent("app-installed"); });
+  // the button shows on every phone (iPhone gets the steps, Android the real install), and on computers only when the browser can install
+  function showInstall() {
+    if (standalone()) return;
+    const p = plat(), can = !!installEvt || p.ios || p.android;
+    document.querySelectorAll("#install-app, #app-cta").forEach((b) => { b.hidden = !can; });
+  }
+  async function doInstall() {
+    countEvent("install-click");
+    if (installEvt) {
+      const e = installEvt; installEvt = null;
+      e.prompt();
+      try { const r = await e.userChoice; countEvent(r && r.outcome === "accepted" ? "install-accepted" : "install-dismissed"); } catch (x) {}
+      return;
+    }
+    installSheet();
+  }
+  function installSheet() {
+    const old = document.getElementById("inst-sheet");
+    if (old) old.remove();
+    const p = plat();
+    const steps = p.ios ? [
+      ["share", tr("Tap the Share button"), tr("The square with an arrow, at the bottom of Safari. If you cannot see it, tap the three dots first.")],
+      ["plus", tr("Tap Add to Home Screen"), tr("Scroll down the list if you do not see it straight away.")],
+      ["check", tr("Tap Add"), tr("ExposedYet is now on your home screen and opens like any app.")]
+    ] : [
+      ["menu", tr("Open the browser menu"), tr("The three dots at the top right of Chrome, or the menu button in your browser.")],
+      ["download", tr("Tap Install app or Add to Home screen"), tr("The name changes a little between browsers.")],
+      ["check", tr("Tap Install"), tr("ExposedYet is now on your home screen and opens like any app.")]
+    ];
+    const ov = document.createElement("div");
+    ov.className = "inst-ov"; ov.id = "inst-sheet";
+    ov.innerHTML = '<div class="inst-sheet" role="dialog" aria-modal="true" aria-labelledby="inst-h">' +
+      '<div class="inst-top"><span class="brand-logo">' + logo() + '</span><div><b id="inst-h">' + tr("Install ExposedYet") + "</b><small>" + tr("Free, no app store, no sign up. Takes 10 seconds.") + '</small></div><button type="button" class="icon-btn inst-x" aria-label="' + tr("Close") + '">' + icon("x") + "</button></div>" +
+      '<ol class="inst-steps">' + steps.map((st, i) => '<li><span class="inst-n">' + (i + 1) + '</span><span class="inst-ic">' + icon(st[0]) + "</span><span><b>" + st[1] + "</b><small>" + st[2] + "</small></span></li>").join("") + "</ol>" +
+      '<button type="button" class="btn btn-primary inst-ok">' + tr("Got it") + "</button></div>";
+    document.body.appendChild(ov);
+    const close = () => { ov.remove(); document.removeEventListener("keydown", esc1); };
+    const esc1 = (e) => { if (e.key === "Escape") close(); };
+    ov.addEventListener("click", (e) => { if (e.target === ov || e.target.closest(".inst-x, .inst-ok")) close(); });
+    document.addEventListener("keydown", esc1);
+    ov.querySelector(".inst-ok").focus();
+  }
+  document.addEventListener("click", (e) => { const b = e.target.closest("[data-install]"); if (b) { e.preventDefault(); doInstall(); } });
 
   window.SS = { icon, hydrateIcons, toast, copyText, esc, fetchTimeout, store, countUp, SITE, tr, lang: LANG, locale: LOCALE, root: ROOT, shareCard, event: countEvent };
 
@@ -500,6 +546,8 @@
     // Below the fold and decorative parts wait for the next task, so the first screen is ready sooner
     setTimeout(() => {
       renderFooter();
+      footAcc();
+      openHashDetails();
       showInstall();
       renderFeedback();
       countVisit();

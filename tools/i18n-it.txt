@@ -2763,3 +2763,54 @@ Works offline. Share any suspicious text or link to ExposedYet to check it. ||| 
 Get the app on iPhone: open this site in Safari, tap the Share button, then Add to Home Screen. ||| Installa l'app su iPhone: apri questo sito in Safari, tocca il pulsante Condividi e poi Aggiungi alla schermata Home.
 Loading the latest attacks... ||| Caricamento degli ultimi attacchi...
 Could not load the list. Open New Attacks to see it. ||| Impossibile caricare l'elenco. Apri New Attacks per vederlo.
+Free scam checker ||| Controllo truffe gratuito
+Got a strange message? ||| Hai ricevuto un messaggio strano?
+Check it before you tap ||| Controllalo prima di toccare
+Paste a text, email, link or phone number. In seconds you will know if it looks like a scam and what to do. It is checked on your device and never stored. ||| Incolla un SMS, una email, un link o un numero di telefono. In pochi secondi saprai se sembra una truffa e cosa fare. Il controllo avviene sul tuo dispositivo e nulla viene salvato.
+Suspicious message, link or phone number ||| Messaggio, link o numero di telefono sospetto
+Paste the message, link or phone number here ||| Incolla qui il messaggio, il link o il numero di telefono
+Paste ||| Incolla
+Check it ||| Controlla
+Screenshot ||| Screenshot
+Caller ||| Chiamata
+The latest cyber attacks and data breaches ||| Gli ultimi attacchi informatici e furti di dati
+Get the free app ||| Scarica l'app gratuita
+One tap from your home screen. Share any odd text to it. ||| A un tocco dalla schermata Home. Condividi con lei qualsiasi messaggio strano.
+Has my email leaked? ||| La mia email è stata rubata?
+Make a strong password ||| Crea una password sicura
+Scam or legit quiz ||| Quiz: truffa o messaggio vero?
+All free tools ||| Tutti gli strumenti gratuiti
+What every website can see about you ||| Cosa vede di te ogni sito web
+Nothing to install and nothing to type. Any website reads this the moment you open it. ||| Niente da installare e niente da scrivere. Qualsiasi sito legge questi dati appena lo apri.
+Should I be worried? What this means ||| Devo preoccuparmi? Cosa significa
+Not really, but it is useful to know. Advertisers combine these details to build a profile of you, and scammers use your city and provider to make fake messages look believable. ||| Non proprio, ma è utile saperlo. Gli inserzionisti combinano questi dati per creare un tuo profilo, e i truffatori usano la tua città e il tuo operatore per rendere credibili i messaggi falsi.
+Your IP address ||| Il tuo indirizzo IP
+is like a return address for your connection. It shows your provider and rough area, not your home. Only your provider can link it to you, for example when police ask. ||| è come l'indirizzo del mittente della tua connessione. Mostra il tuo operatore e la zona approssimativa, non la tua casa. Solo il tuo operatore può collegarlo a te, per esempio su richiesta della polizia.
+Your browser fingerprint ||| L'impronta del tuo browser
+is your screen, graphics card, fonts and settings combined. It can follow you across sites even without cookies. Firefox, Brave and Safari reduce it. ||| è la combinazione di schermo, scheda grafica, font e impostazioni. Può seguirti da un sito all'altro anche senza cookie. Firefox, Brave e Safari la riducono.
+How to hide it: ||| Come nasconderli:
+a reputable VPN hides your IP from websites (it does not make you anonymous). A privacy browser and an ad blocker like uBlock Origin cut tracking a lot. ||| una VPN affidabile nasconde il tuo IP ai siti (non ti rende anonimo). Un browser attento alla privacy e un blocco pubblicità come uBlock Origin riducono molto il tracciamento.
+Every free tool ||| Tutti gli strumenti gratuiti
+Grouped by what you need right now. Tap a group to open it. Our tools run in your browser, so what you type stays on your device. ||| Raggruppati in base a ciò che ti serve ora. Tocca un gruppo per aprirlo. I nostri strumenti funzionano nel browser, quindi ciò che scrivi resta sul tuo dispositivo.
+Plain English scam guides, the habits that stop most attacks and answers to common questions. ||| Guide semplici sulle truffe, le abitudini che fermano la maggior parte degli attacchi e le risposte alle domande più comuni.
+Common scams explained ||| Le truffe più comuni spiegate
+Get your personal security score in about 5 minutes. ||| Ottieni il tuo punteggio di sicurezza personale in circa 5 minuti.
+Paste a message, link or phone number first ||| Prima incolla un messaggio, un link o un numero di telefono
+Nothing copied yet ||| Non hai ancora copiato nulla
+Press and hold in the box, then tap Paste ||| Tieni premuto nel riquadro, poi tocca Incolla
+Opens in one tap from your home screen and works offline. ||| Si apre con un tocco dalla schermata Home e funziona anche offline.
+Install ExposedYet ||| Installa ExposedYet
+Free, no app store, no sign up. Takes 10 seconds. ||| Gratis, senza app store e senza registrazione. Bastano 10 secondi.
+Got it ||| Ho capito
+Tap the Share button ||| Tocca il pulsante Condividi
+The square with an arrow, at the bottom of Safari. If you cannot see it, tap the three dots first. ||| Il quadrato con la freccia, in basso in Safari. Se non lo vedi, tocca prima i tre puntini.
+Tap Add to Home Screen ||| Tocca Aggiungi alla schermata Home
+Scroll down the list if you do not see it straight away. ||| Scorri l'elenco se non lo vedi subito.
+Tap Add ||| Tocca Aggiungi
+ExposedYet is now on your home screen and opens like any app. ||| ExposedYet ora è nella schermata Home e si apre come qualsiasi app.
+Open the browser menu ||| Apri il menu del browser
+The three dots at the top right of Chrome, or the menu button in your browser. ||| I tre puntini in alto a destra in Chrome, o il pulsante menu del tuo browser.
+Tap Install app or Add to Home screen ||| Tocca Installa app o Aggiungi a schermata Home
+The name changes a little between browsers. ||| Il nome cambia un po' da un browser all'altro.
+Tap Install ||| Tocca Installa
+Learn ||| Impara

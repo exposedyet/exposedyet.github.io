@@ -2,10 +2,10 @@
 (function () {
   "use strict";
   const mq = window.matchMedia("(max-width: 760px)");
-  const TABS = [["home", "home", "Home"], ["exposed", "database", "Exposed?"], ["attacks", "alert", "New Attacks"]];
+  const TABS = [["home", "radar", "Check"], ["exposed", "database", "Exposed?"], ["attacks", "alert", "New Attacks"], ["more", "sparkles", "Tools"]];
   const NAMES = TABS.map((t) => t[0]);
-  // links inside the page that belong to a tab: the scan, tools and learn sections all live on Home
-  const ANCHOR_TAB = { scan: "home", exposure: "home", health: "home", tools: "home", "scams-now": "home", faq: "home" };
+  // links inside the page that belong to a tab
+  const ANCHOR_TAB = { top: "home", check: "home", scan: "exposed", exposure: "exposed", health: "exposed", tools: "more", "scams-now": "more", faq: "more" };
   let bar = null, cur = null;
   const CALM = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -143,6 +143,13 @@
       if (!open) b.scrollIntoView({ block: "center" });
       else window.dispatchEvent(new CustomEvent("ey-tab", { detail: "home" }));
     }));
+    // tool groups open and close in place on phones (cascade), instead of leaving the page
+    document.querySelectorAll(".tg-head").forEach((h) => h.addEventListener("click", (e) => {
+      if (!document.body.classList.contains("m-app")) return;
+      e.preventDefault();
+      const c = h.closest(".tg"), open = c.classList.toggle("open");
+      h.setAttribute("aria-expanded", open ? "true" : "false");
+    }));
     document.querySelectorAll(".tips-sec .tip").forEach((c) => {
       c.setAttribute("tabindex", "0");
       const toggle = () => { if (document.body.classList.contains("m-app")) c.classList.toggle("open"); };
@@ -157,5 +164,35 @@
     if (dq.matches) railOn();
     const onDesk = (e) => { if (e.matches) railOn(); else railOff(); };
     if (dq.addEventListener) dq.addEventListener("change", onDesk); else if (dq.addListener) dq.addListener(onDesk);
+  });
+})();
+
+/* Check box on the Check tab: sends a link, a phone number or a whole message to the right tool */
+(function () {
+  "use strict";
+  const $ = (id) => document.getElementById(id);
+  function target(v) {
+    const digits = v.replace(/\D/g, "");
+    if (/^[+(]?\d[\d\s().-]{5,}$/.test(v) && digits.length >= 6 && digits.length <= 15) return "phone-check.html?n=" + encodeURIComponent(v);
+    if (!/\s/.test(v) && /^(https?:\/\/)?[^\s/]+\.[a-z]{2,}([/?#].*)?$/i.test(v)) return "link-checker.html?url=" + encodeURIComponent(v);
+    return "link-checker.html?text=" + encodeURIComponent(v.slice(0, 5000));
+  }
+  document.addEventListener("DOMContentLoaded", () => {
+    const f = $("chk-form"), inp = $("chk-in");
+    if (!f || !inp) return;
+    f.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const v = inp.value.trim();
+      if (!v) { inp.focus(); SS.toast(SS.tr("Paste a message, link or phone number first")); return; }
+      location.href = target(v);
+    });
+    const paste = $("chk-paste");
+    if (paste && navigator.clipboard && navigator.clipboard.readText) {
+      paste.hidden = false;
+      paste.addEventListener("click", async () => {
+        try { const t = await navigator.clipboard.readText(); if (t) { inp.value = t.slice(0, 5000); inp.focus(); } else SS.toast(SS.tr("Nothing copied yet")); }
+        catch (e) { inp.focus(); SS.toast(SS.tr("Press and hold in the box, then tap Paste")); }
+      });
+    }
   });
 })();

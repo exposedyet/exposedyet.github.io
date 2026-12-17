@@ -33,28 +33,52 @@
   <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "ExposedYet?", "url": "https://exposedyet.com/", "inLanguage": "en", "description": "Check suspicious links, texts and phone numbers for scams, see what websites know about you, and test your passwords. Free, private and easy to use, with no sign up.", "author": {"@type": "Person", "name": "Diego Valente", "url": "https://www.linkedin.com/in/diego-valente-cyber"}}, {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Is it dangerous that websites can see my IP address?", "acceptedAnswer": {"@type": "Answer", "text": "Usually not. Every website you visit needs your IP address to send the page back to you. It shows your internet provider and rough area, not your name or exact home. The risk is in combination: advertisers link it with other data to build a profile, and scammers can use your city or provider to make fake messages look believable."}}, {"@type": "Question", "name": "Can someone find my home address from my IP address?", "acceptedAnswer": {"@type": "Answer", "text": "Not from the IP address alone. Location lookups usually point to your provider's network in your city, which can be kilometres away. Only your internet provider can link an IP address to a customer, and they normally share that only with police under a legal request."}}, {"@type": "Question", "name": "Does ExposedYet store what I type?", "acceptedAnswer": {"@type": "Answer", "text": "No. There are no accounts and no database. The password tools run entirely in your browser. The password leak check only sends the first 5 characters of a scrambled fingerprint (hash) of your password, never the password itself. See our privacy page for every service the site talks to."}}, {"@type": "Question", "name": "Do I need a VPN?", "acceptedAnswer": {"@type": "Answer", "text": "For most people at home, a VPN is optional. It hides your IP address from websites and protects you on public Wi Fi, but it does not stop phishing, malware or weak passwords. Updates, two factor authentication and a password manager protect you far more. If you want one, choose a reputable provider with a no logs policy; Proton VPN has a free plan."}}, {"@type": "Question", "name": "Is the link checker 100% accurate?", "acceptedAnswer": {"@type": "Answer", "text": "No tool can be. We check the link for the tricks scammers use and look it up in free threat databases, but a brand new scam site may not be listed anywhere yet. Treat a good result as \"no obvious red flags\", and always go to the official app or website yourself when money or passwords are involved."}}, {"@type": "Question", "name": "Is ExposedYet really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. There are no ads, no paid plans and no data selling. It is an independent project created by Diego Valente to help people stay safe online."}}]}]</script>
   <!-- /seo -->
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="assets/js/theme.js?v=37"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=37">
+  <script src="assets/js/theme.js?v=38"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=38">
 </head>
 <body class="m-app mt-home">
   <header id="site-header"></header>
 
   <main>
-    <!-- HERO -->
-    <section class="hero">
+    <section class="hero hero-check" id="top">
       <div class="container">
-        <span class="eyebrow" data-mtab="home"><span class="dot"></span>Live security check</span>
-        <h1 data-mtab="home">See what every website<br><span class="grad">already knows about you</span></h1>
-        <p class="lead" data-mtab="home">The moment you open a web page, it can see your IP address, rough location, internet provider, device and browser. Here is exactly what we can see right now, and free tools to lock down the rest.</p>
-        <div class="quick quick-3" data-mtab="home">
-          <a class="quick-btn primary" data-ev="home-check-this" href="link-checker.html#message"><span class="qi"><i data-icon="radar"></i></span><span><b>Check something suspicious</b><small>A message, link, number or screenshot</small></span></a>
-          <a class="quick-btn urgent" data-ev="home-scammed" href="help.html"><span class="qi"><i data-icon="alert"></i></span><span><b>I think I've been scammed</b><small>What to do right now</small></span></a>
-          <a class="quick-btn" data-ev="home-am-i-exposed" href="#exposed"><span class="qi"><i data-icon="database"></i></span><span><b>Has my email or password leaked?</b><small>Free breach check, plus what is online about you</small></span></a>
+        <!-- CHECK: the main tool, first thing on every screen -->
+        <div class="chk-wrap" data-mtab="home">
+          <div class="chk-main" id="check">
+            <span class="eyebrow"><span class="dot"></span>Free scam checker</span>
+            <h1>Got a strange message?<br><span class="grad">Check it before you tap</span></h1>
+            <p class="lead">Paste a text, email, link or phone number. In seconds you will know if it looks like a scam and what to do. It is checked on your device and never stored.</p>
+            <form class="card glow chk-box" id="chk-form" action="link-checker.html" method="get" autocomplete="off">
+              <label for="chk-in" class="sr-only">Suspicious message, link or phone number</label>
+              <textarea id="chk-in" name="text" rows="3" maxlength="5000" spellcheck="false" placeholder="Paste the message, link or phone number here"></textarea>
+              <div class="chk-row">
+                <button type="button" class="btn btn-ghost" id="chk-paste" hidden><i data-icon="copy"></i>Paste</button>
+                <button type="submit" class="btn btn-primary" id="chk-go" data-ev="home-check-go"><i data-icon="radar"></i>Check it</button>
+              </div>
+              <div class="chk-alt">
+                <a href="link-checker.html#message" data-ev="home-check-shot"><i data-icon="smartphone"></i>Screenshot</a>
+                <a href="link-checker.html#qr" data-ev="home-check-qr"><i data-icon="qr"></i>QR code</a>
+                <a href="phone-check.html" data-ev="home-check-phone"><i data-icon="phoneCall"></i>Caller</a>
+                <a href="link-checker.html#email" data-ev="home-check-email"><i data-icon="mail"></i>Email</a>
+              </div>
+            </form>
+          </div>
+          <div class="chk-side">
+            <a class="quick-btn urgent" data-ev="home-scammed" href="help.html"><span class="qi"><i data-icon="alert"></i></span><span><b>I think I've been scammed</b><small>What to do right now, step by step</small></span></a>
+            <a class="card alert-banner ab-breach nf-latest" href="#attacks" data-goto="attacks" data-ev="home-latest-attack"><span class="ab-txt"><span class="ab-k" id="nf-latest-k">New Attacks</span><b id="nf-latest-t">The latest cyber attacks and data breaches</b></span><span class="go"><i data-icon="arrow"></i></span></a>
+            <div class="card app-cta" id="app-cta" hidden>
+              <span class="icon-badge c-cyan"><i data-icon="smartphone"></i></span>
+              <div><b>Get the free app</b><small>One tap from your home screen. Share any odd text to it.</small></div>
+              <button type="button" class="btn btn-primary btn-sm" data-install>Install</button>
+            </div>
+            <div class="home-tiles">
+              <a class="ht" href="#exposed" data-goto="exposed" data-ev="home-am-i-exposed"><i data-icon="database"></i><b>Has my email leaked?</b></a>
+              <a class="ht" href="passwords.html" data-ev="home-tile-pw"><i data-icon="key"></i><b>Make a strong password</b></a>
+              <a class="ht" href="phishing.html#quiz" data-ev="home-tile-quiz"><i data-icon="hook"></i><b>Scam or legit quiz</b></a>
+              <a class="ht" href="tools.html" data-goto="tools" data-ev="home-all-tools"><i data-icon="sparkles"></i><b>All free tools</b></a>
+            </div>
+          </div>
         </div>
-        <p class="hero-more m-hide"><a href="#tools">Or browse all free tools <i data-icon="arrow"></i></a></p>
-
-        <!-- PHONE APP: the newest attack on the Home tab, opens the New Attacks tab -->
-        <a class="card alert-banner ab-breach m-only nf-latest" data-mtab="home" href="#attacks" data-goto="attacks" data-ev="home-latest-attack"><span class="ab-txt"><span class="ab-k" id="nf-latest-k">New Attacks</span><b id="nf-latest-t">The latest cyber attacks and data breaches</b></span><span class="go"><i data-icon="arrow"></i></span></a>
 
         <!-- 01 NEW ATTACKS -->
         <div class="zone-head zone-first" id="attacks" data-mtab="attacks" data-rail="attacks">
@@ -65,16 +89,16 @@
         </div>
         <div class="nf-home" data-mtab="attacks">
           <p class="muted bn-stamp" id="nf-stamp">Checked twice a day.</p>
-          <div class="nf-compact" id="nf-list" data-limit="10" data-src="assets/js/news.js?v=37"></div>
+          <div class="nf-compact" id="nf-list" data-limit="10" data-src="assets/js/news.js?v=38"></div>
           <a class="btn btn-ghost nf-all" href="scams.html" data-ev="home-attacks-all"><i data-icon="alert"></i>See all attacks, by country</a>
         </div>
 
-        <!-- 01 AM I EXPOSED? -->
+        <!-- 02 AM I EXPOSED? -->
         <div class="zone-head zone-tab" data-mtab="exposed" data-rail="exposed">
           <span class="zone-n" aria-hidden="true">02</span>
           <span class="zone-k">// exposure check</span>
           <h2>Am I exposed?</h2>
-          <p>Three free checks in seconds. Nothing you type is stored.</p>
+          <p>Has your email or password leaked, and what can a stranger find? Nothing you type is stored.</p>
         </div>
         <div class="card hx" id="exposed" data-mtab="exposed">
           <div class="hx-head">
@@ -114,14 +138,13 @@
           </div>
         </div>
 
-        <!-- LIVE SCAN -->
-        <div class="zone-head" data-mtab="home" data-rail="scan">
-          <span class="zone-n" aria-hidden="true">03</span>
+
+        <div class="zone-head zone-sub" data-mtab="exposed" data-rail="scan">
           <span class="zone-k">// live scan</span>
-          <h2>What every website can see about you, right now</h2>
-          <p>Nothing to install and nothing to type. All of this is read the moment you open a page, by any website.</p>
+          <h2>What every website can see about you</h2>
+          <p>Nothing to install and nothing to type. Any website reads this the moment you open it.</p>
         </div>
-        <div class="card glow scan" id="scan" data-mtab="home">
+        <div class="card glow scan" id="scan" data-mtab="exposed">
           <div class="scan-top">
             <div class="scan-dots"><i></i><i></i><i></i></div>
             <span id="scan-text">exposedyet://scan --target=you</span>
@@ -203,7 +226,7 @@
         </div>
 
         <!-- EXPOSURE SCORE -->
-        <div class="card glow exposure" id="exposure" data-mtab="home">
+        <div class="card glow exposure" id="exposure" data-mtab="exposed">
           <div class="exposure-left">
             <div class="ip-label" style="text-align:center">Your privacy exposure</div>
             <div class="gauge" style="margin:10px auto 0">
@@ -239,7 +262,7 @@
         </div>
 
         <!-- SECURITY HEALTH -->
-        <div class="card health" id="health" data-mtab="home">
+        <div class="card health" id="health" data-mtab="exposed">
           <div class="health-head">
             <h3><i data-icon="shieldCheck"></i>Your security health</h3>
             <span class="health-chip" id="health-chip">Checking…</span>
@@ -247,44 +270,27 @@
           <p class="muted" style="font-size:14px;margin:0">Is your browser and system still getting security fixes? Out of date software is one of the easiest ways for attackers to get in.</p>
           <div class="findings" id="health-list"></div>
         </div>
+
+        <details class="card wim-box" data-mtab="exposed">
+          <summary><i data-icon="info"></i>Should I be worried? What this means</summary>
+          <p class="muted">Not really, but it is useful to know. Advertisers combine these details to build a profile of you, and scammers use your city and provider to make fake messages look believable.</p>
+          <ul class="wim-list">
+            <li><b>Your IP address</b> is like a return address for your connection. It shows your provider and rough area, not your home. Only your provider can link it to you, for example when police ask.</li>
+            <li><b>Your browser fingerprint</b> is your screen, graphics card, fonts and settings combined. It can follow you across sites even without cookies. Firefox, Brave and Safari reduce it.</li>
+            <li><b>How to hide it:</b> a reputable VPN hides your IP from websites (it does not make you anonymous). A privacy browser and an ad blocker like uBlock Origin cut tracking a lot.</li>
+          </ul>
+        </details>
       </div>
     </section>
 
-
-    <!-- WHAT IT MEANS -->
-    <section class="reveal wim" data-mtab="home">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow"><i data-icon="info"></i>What this means</span>
-          <h2 style="margin-top:14px">Should you be worried?</h2>
-          <p class="lead">Not really, but it is useful to know. Every site you visit gets this information automatically. Advertisers combine it to build a profile of you, and scammers use your city and provider to make fake messages look believable.</p>
-        </div>
-        <div class="grid grid-3">
-          <div class="card"><div class="icon-badge c-cyan"><i data-icon="globe"></i></div><h3>Your IP address</h3><p class="muted">Like a return address for your internet connection. It reveals your provider and rough area, not your exact home. Your provider can link it to you, so police can request it.</p></div>
-          <div class="card"><div class="icon-badge c-violet"><i data-icon="fingerprint"></i></div><h3>Browser fingerprint</h3><p class="muted">Your screen size, graphics card, fonts and settings combine into a fingerprint that can follow you across sites, even without cookies. Privacy browsers like Firefox, Brave and Safari reduce this.</p></div>
-          <div class="card"><div class="icon-badge c-green"><i data-icon="shieldCheck"></i></div><h3>How to hide it</h3><p class="muted">A reputable VPN hides your IP from websites (it does not make you anonymous). A privacy focused browser and an ad blocker like uBlock Origin cut tracking a lot.</p></div>
-        </div>
-        <div class="card" style="margin-top:20px">
-          <h3 style="display:flex;align-items:center;gap:10px"><i data-icon="search"></i>Go deeper with these free scanners</h3>
-          <div class="search-buttons" id="deep-links">
-            <a href="https://coveryourtracks.eff.org" target="_blank" rel="noopener"><i data-icon="fingerprint"></i>EFF Cover Your Tracks: how unique is your browser?</a>
-            <a href="https://browserleaks.com" target="_blank" rel="noopener"><i data-icon="eye"></i>BrowserLeaks: every detail your browser leaks</a>
-            <a href="https://ipleak.net" target="_blank" rel="noopener"><i data-icon="wifi"></i>ipleak.net: VPN and DNS leak test</a>
-            <a href="https://www.dnsleaktest.com" target="_blank" rel="noopener"><i data-icon="server"></i>DNS Leak Test: who sees the sites you visit</a>
-            <a id="shodan-link" href="https://www.shodan.io" target="_blank" rel="noopener"><i data-icon="radar"></i>Shodan: is anything on your network exposed?</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- TOOLS -->
-    <section id="tools" class="reveal" data-mtab="home" data-rail="tools">
+    <!-- 03 TOOLS -->
+    <section id="tools" data-mtab="more" data-rail="tools">
       <div class="container">
         <div class="zone-head">
-          <span class="zone-n" aria-hidden="true">04</span>
+          <span class="zone-n" aria-hidden="true">03</span>
           <span class="zone-k">// free tools</span>
-          <h2>Everything you need to stay safe</h2>
-          <p>No sign up, no tracking cookies. Our tools run inside your browser, so what you type stays on your device.</p>
+          <h2>Every free tool</h2>
+          <p>Grouped by what you need right now. Tap a group to open it. Our tools run in your browser, so what you type stays on your device.</p>
         </div>
         <div class="grid grid-3 tg-grid">
           <div class="card tg">
@@ -358,36 +364,22 @@
       </div>
     </section>
 
-    <!-- SCAMS: this week's alert and the common scam guides -->
-    <section class="scam-sec" id="scams-now" data-mtab="home" data-rail="learn"><div class="container">
-      <div class="zone-head">
-        <span class="zone-n" aria-hidden="true">05</span>
-        <span class="zone-k">// learn</span>
-        <h2>Spot scams before they reach you</h2>
-        <p>Plain English scam guides, the habits that stop most attacks and answers to common questions.</p>
-      </div>
-      <div class="card guides-strip"><div class="gs-head"><h2><i data-icon="alert"></i>Got a strange message? Common scams explained</h2><a href="scam-guides.html">All scam guides <i data-icon="arrow"></i></a></div><div class="gs-list" id="guides-strip"></div></div></div></section>
-
-    <!-- STATS -->
-    <section class="reveal" data-mtab="home">
+    <!-- 04 LEARN -->
+    <section class="scam-sec" id="scams-now" data-mtab="more" data-rail="learn">
       <div class="container">
-        <div class="stats">
-          <div class="card stat"><div class="num grad"><span data-count="68" data-suffix="%">68%</span></div><div class="lbl">of data breaches involve a human mistake, like clicking a phishing link</div><div class="src">Verizon Data Breach Investigations Report 2024</div></div>
-          <div class="card stat"><div class="num grad">$<span data-count="16" data-suffix=".6B">16.6B</span></div><div class="lbl">lost to reported cybercrime in the US in a single year</div><div class="src">FBI Internet Crime Report 2024</div></div>
-          <div class="card stat"><div class="num grad"><span data-count="99" data-suffix=".9%">99.9%</span></div><div class="lbl">of automated account attacks are stopped by two factor authentication</div><div class="src">Microsoft Security</div></div>
-          <div class="card stat"><div class="num grad"><span data-count="15" data-suffix="B+">15B+</span></div><div class="lbl">breached accounts listed on Have I Been Pwned</div><div class="src">haveibeenpwned.com</div></div>
+        <div class="zone-head">
+          <span class="zone-n" aria-hidden="true">04</span>
+          <span class="zone-k">// learn</span>
+          <h2>Spot scams before they reach you</h2>
+          <p>Plain English scam guides, the habits that stop most attacks and answers to common questions.</p>
         </div>
-      </div>
-    </section>
-
-    <!-- TOP TIPS -->
-    <section class="reveal tips-sec" data-mtab="home">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow"><i data-icon="shieldCheck"></i>The essentials</span>
-          <h2 style="margin-top:14px">8 habits that stop most attacks</h2>
-          <p class="lead">You do not need to be an expert. These simple steps protect you from the vast majority of real world hacks and scams.</p>
-        </div>
+        <details class="card learn-acc guides-strip" open>
+          <summary><i data-icon="alert"></i>Common scams explained</summary>
+          <div class="gs-list" id="guides-strip"></div>
+          <a class="tg-all" href="scam-guides.html">All scam guides <i data-icon="arrow"></i></a>
+        </details>
+        <details class="card learn-acc tips-sec">
+          <summary><i data-icon="shieldCheck"></i>8 habits that stop most attacks</summary>
         <div class="grid grid-4">
           <div class="card tip"><div class="icon-badge c-cyan"><i data-icon="refresh"></i></div><div class="num">01</div><h3>Update everything</h3><p>Turn on automatic updates for your phone, computer, browser and apps. Most hacks use holes that were already fixed.</p></div>
           <div class="card tip"><div class="icon-badge c-violet"><i data-icon="smartphone"></i></div><div class="num">02</div><h3>Turn on 2FA</h3><p>Add a second step (an app code or passkey) to email, banking and social media. A stolen password alone is then useless.</p></div>
@@ -398,16 +390,9 @@
           <div class="card tip"><div class="icon-badge c-orange"><i data-icon="package"></i></div><div class="num">07</div><h3>Install from official stores</h3><p>Only download apps from the App Store, Google Play or the developer's real website. Avoid "cracked" software.</p></div>
           <div class="card tip"><div class="icon-badge c-red"><i data-icon="phoneCall"></i></div><div class="num">08</div><h3>Never share codes</h3><p>No real bank, delivery firm or tech company will ever ask you to read out a verification code. Hang up.</p></div>
         </div>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section class="reveal" id="faq" data-mtab="home">
-      <div class="container" style="max-width:900px">
-        <div class="section-head center">
-          <span class="eyebrow"><i data-icon="message"></i>Questions</span>
-          <h2 style="margin-top:14px">Frequently asked questions</h2>
-        </div>
+        </details>
+        <details class="card learn-acc" id="faq">
+          <summary><i data-icon="message"></i>Frequently asked questions</summary>
         <div class="faq">
           <details><summary>Is it dangerous that websites can see my IP address?</summary><p>Usually not. Every website you visit needs your IP address to send the page back to you. It shows your internet provider and rough area, not your name or exact home. The risk is in combination: advertisers link it with other data to build a profile, and scammers can use your city or provider to make fake messages look believable.</p></details>
           <details><summary>Can someone find my home address from my IP address?</summary><p>Not from the IP address alone. Location lookups usually point to your provider's network in your city, which can be kilometres away. Only your internet provider can link an IP address to a customer, and they normally share that only with police under a legal request.</p></details>
@@ -416,29 +401,21 @@
           <details><summary>Is the link checker 100% accurate?</summary><p>No tool can be. We check the link for the tricks scammers use and look it up in free threat databases, but a brand new scam site may not be listed anywhere yet. Treat a good result as "no obvious red flags", and always go to the official app or website yourself when money or passwords are involved.</p></details>
           <details><summary>Is ExposedYet really free?</summary><p>Yes. There are no ads, no paid plans and no data selling. It is an independent project created by <a href="about.html">Diego Valente</a> to help people stay safe online.</p></details>
         </div>
-      </div>
-    </section>
-
-    <section class="reveal" data-mtab="home">
-      <div class="container">
-        <div class="card glow cta-band">
-          <h2>How secure are you, really?</h2>
-          <p class="lead" style="margin:0 auto 22px">Work through our interactive checklist and get your personal security score in about 5 minutes.</p>
-          <a class="btn btn-primary" href="checklist.html"><i data-icon="listCheck"></i>Get my security score</a>
-        </div>
+        </details>
+        <a class="card glow cta-band cta-slim" href="checklist.html" data-ev="home-checklist"><span class="icon-badge c-green"><i data-icon="listCheck"></i></span><span><b>How secure are you, really?</b><small>Get your personal security score in about 5 minutes.</small></span><i data-icon="arrow"></i></a>
       </div>
     </section>
   </main>
 
-  <footer id="site-footer" data-mtab="home"></footer>
-  <script src="assets/js/common.js?v=37" defer></script>
-  <script src="assets/js/home.js?v=37" defer></script>
-  <script src="assets/js/breachdb.js?v=37" defer></script>
-  <script src="assets/js/footprint.js?v=37" defer></script>
-  <script src="assets/js/homechecks.js?v=37" defer></script>
-  <script src="assets/js/news-feed.js?v=37" defer></script>
-  <script src="assets/js/mobileapp.js?v=37" defer></script>
-  <script src="assets/js/guides-list.js?v=37" defer></script>
-  <script src="assets/js/scams.js?v=37" defer></script>
+  <footer id="site-footer" data-mtab="more"></footer>
+  <script src="assets/js/common.js?v=38" defer></script>
+  <script src="assets/js/home.js?v=38" defer></script>
+  <script src="assets/js/breachdb.js?v=38" defer></script>
+  <script src="assets/js/footprint.js?v=38" defer></script>
+  <script src="assets/js/homechecks.js?v=38" defer></script>
+  <script src="assets/js/news-feed.js?v=38" defer></script>
+  <script src="assets/js/mobileapp.js?v=38" defer></script>
+  <script src="assets/js/guides-list.js?v=38" defer></script>
+  <script src="assets/js/scams.js?v=38" defer></script>
 </body>
 </html>
