@@ -1,20 +1,115 @@
 {
+  "id": "./",
   "name": "ExposedYet? Free Online Security Tools",
   "short_name": "ExposedYet",
-  "description": "See what websites know about you, test passwords, check scam links, messages and QR codes.",
+  "description": "Check suspicious links, texts, QR codes and phone numbers for scams, test passwords, and see the latest cyber attacks. Free and private, no sign up.",
+  "lang": "en",
+  "dir": "ltr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
   "background_color": "#050912",
   "theme_color": "#050912",
-  "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  "categories": [
+    "security",
+    "utilities",
+    "education"
   ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "assets/img/shot-phone-1.png",
+      "sizes": "540x1170",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Check a suspicious text message"
+    },
+    {
+      "src": "assets/img/shot-phone-2.png",
+      "sizes": "540x1170",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "New cyber attacks and data breaches"
+    },
+    {
+      "src": "assets/img/shot-wide-1.png",
+      "sizes": "1280x800",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "ExposedYet home page"
+    }
+  ],
+  "share_target": {
+    "action": "link-checker.html",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  },
   "shortcuts": [
-    { "name": "Scam checker", "url": "link-checker.html", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
-    { "name": "Check a message", "url": "link-checker.html#message", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
-    { "name": "Password generator", "url": "passwords.html", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+    {
+      "name": "Scam checker",
+      "url": "link-checker.html",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Check a message",
+      "url": "link-checker.html#message",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Password generator",
+      "url": "passwords.html",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "New Attacks",
+      "url": "scams.html",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
   ]
 }

@@ -475,7 +475,7 @@
     });
     const h = location.hash.replace("#", "");
     if (TABS.includes(h)) show(h, false);
-    const pre = new URLSearchParams(location.search).get("msg");
+    const pre = new URLSearchParams(location.search).get("msg") || new URLSearchParams(location.search).get("text");
     const preUrl = new URLSearchParams(location.search).get("url");
     if (preUrl && !pre) { show("link", false); setTimeout(() => checkLinkInTab(preUrl.slice(0, 2000)), 50); }
     window.addEventListener("hashchange", () => { const x = location.hash.replace("#", ""); if (TABS.includes(x)) { show(x, false); document.querySelector(".tabs").scrollIntoView({ behavior: "smooth", block: "start" }); } });

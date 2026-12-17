@@ -1735,3 +1735,8 @@ main :is(p, li, .muted) a:not([class]), .foot-bottom span a:not([class]) { text-
 .tg-cta .icon-badge { margin: 0; }
 .tg-cta h3 { margin: 0; font-size: 20px; }
 .tg-cta p { margin: 0 0 6px; }
+
+/* install the app (footer) */
+.install-app { margin-top: 16px; max-width: 420px; }
+.install-app p { margin-top: 8px; font-size: 13px; }
+.nf-wait { padding: 12px 0; }

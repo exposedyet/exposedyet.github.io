@@ -2758,3 +2758,8 @@ New Attacks: the serious cyber attacks and data breaches happening right now, ne
 Cyber attacks and data breaches ||| Attacchi informatici e violazioni di dati
 The serious cyber attacks and data breaches in the news, newest first. For each one: what happened, who is affected and what to do. Written in plain English, with a link to the original report. You can also ||| Gli attacchi informatici e le violazioni di dati più gravi nelle notizie, dal più recente. Per ognuno: cosa è successo, chi è coinvolto e cosa fare. In parole semplici, con il link all'articolo originale. Puoi anche
 search any company for past breaches ||| cercare un'azienda tra le violazioni passate
+Install the free app ||| Installa l'app gratuita
+Works offline. Share any suspicious text or link to ExposedYet to check it. ||| Funziona anche offline. Condividi con ExposedYet qualsiasi SMS o link sospetto per controllarlo.
+Get the app on iPhone: open this site in Safari, tap the Share button, then Add to Home Screen. ||| Installa l'app su iPhone: apri questo sito in Safari, tocca il pulsante Condividi e poi Aggiungi alla schermata Home.
+Loading the latest attacks... ||| Caricamento degli ultimi attacchi...
+Could not load the list. Open New Attacks to see it. ||| Impossibile caricare l'elenco. Apri New Attacks per vederlo.

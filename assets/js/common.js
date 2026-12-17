@@ -224,7 +224,9 @@
     host.innerHTML =
       '<div class="container"><div class="foot-grid">' +
       '<div><a class="brand" href="index.html"><span class="brand-logo">' + logo() + "</span><span>Exposed<b>Yet?</b><sup class='tm'>™</sup></span></a>" +
-      '<p style="margin-top:12px;max-width:420px">Free tools and plain English guides to help you stay safe online. Everything runs in your browser. No accounts, no cookies, no ads, and we never store anything you type.</p></div>' +
+      '<p style="margin-top:12px;max-width:420px">Free tools and plain English guides to help you stay safe online. Everything runs in your browser. No accounts, no cookies, no ads, and we never store anything you type.</p>' +
+      '<div class="install-app" id="install-app" hidden><button class="btn btn-primary btn-sm" type="button" id="install-btn"><i data-icon="download"></i>Install the free app</button>' +
+      '<p class="muted" id="install-tip">Works offline. Share any suspicious text or link to ExposedYet to check it.</p></div></div>' +
       "<div><h2 class='foot-h'>Tools</h2><ul>" +
       '<li><a href="passwords.html">Password generator</a></li><li><a href="passwords.html#checker">How long to crack?</a></li>' +
       '<li><a href="link-checker.html">Is this link safe?</a></li><li><a href="link-checker.html#message">Check a message or screenshot</a></li><li><a href="link-checker.html#qr">Scan a QR code</a></li>' +
@@ -392,6 +394,25 @@
     try { await navigator.clipboard.writeText(o.text + " " + o.url); toast(tr("Image saved and message copied. Paste it with the image.")); } catch (e) { toast(tr("Image saved")); }
   }
 
+  // ---------- Install as an app (no store needed) ----------
+  let installEvt = null;
+  function standalone() { return (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone === true; }
+  addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); installEvt = e; showInstall(); });
+  addEventListener("appinstalled", () => { installEvt = null; const b = document.getElementById("install-app"); if (b) b.hidden = true; countEvent("app-installed"); });
+  function showInstall() {
+    const box = document.getElementById("install-app");
+    if (!box || standalone()) return;
+    const btn = document.getElementById("install-btn"), tip = document.getElementById("install-tip");
+    const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    if (installEvt) {
+      btn.hidden = false; box.hidden = false;
+      btn.onclick = async () => { const e = installEvt; installEvt = null; if (!e) return; e.prompt(); try { const r = await e.userChoice; countEvent(r && r.outcome === "accepted" ? "install-accepted" : "install-dismissed"); } catch (x) {} box.hidden = true; };
+    } else if (ios) {
+      btn.hidden = true; box.hidden = false;
+      tip.textContent = tr("Get the app on iPhone: open this site in Safari, tap the Share button, then Add to Home Screen.");
+    }
+  }
+
   window.SS = { icon, hydrateIcons, toast, copyText, esc, fetchTimeout, store, countUp, SITE, tr, lang: LANG, locale: LOCALE, root: ROOT, shareCard, event: countEvent };
 
   // ---------- Feedback button ----------
@@ -479,6 +500,7 @@
     // Below the fold and decorative parts wait for the next task, so the first screen is ready sooner
     setTimeout(() => {
       renderFooter();
+      showInstall();
       renderFeedback();
       countVisit();
       hydrateIcons();

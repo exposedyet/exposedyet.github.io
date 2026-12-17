@@ -126,9 +126,34 @@
     if (u) el.textContent = T("Updated {date}. Checked twice a day.", { date: date(u) });
   }
 
+  // the home page shows only 10 entries, so it loads the full list (data-src) after the page is ready
+  function later(host, done) {
+    host.innerHTML = '<p class="muted nf-wait">' + esc(T("Loading the latest attacks...")) + "</p>";
+    let started = false;
+    const go = () => {
+      if (started) return; started = true;
+      const s = document.createElement("script");
+      s.src = host.dataset.src; s.async = true;
+      s.onload = done;
+      s.onerror = () => { host.innerHTML = '<p class="muted">' + esc(T("Could not load the list. Open New Attacks to see it.")) + "</p>"; };
+      document.body.appendChild(s);
+    };
+    if ("IntersectionObserver" in window) {
+      const io = new IntersectionObserver((en) => { if (en.some((e) => e.isIntersecting)) { io.disconnect(); go(); } }, { rootMargin: "800px 0px" });
+      io.observe(host);
+    }
+    const idle = window.requestIdleCallback || ((f) => setTimeout(f, 1500));
+    addEventListener("load", () => idle(go, { timeout: 4000 }));
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     const host = $("nf-list");
     if (!host) return;
+    if (!window.NEWS && host.dataset.src) { later(host, start); return; }
+    start();
+  });
+  function start() {
+    const host = $("nf-list");
     if (!items().length) {
       host.innerHTML = '<div class="alert info"><i data-icon="info"></i><div><h3>' + esc(T("Nothing here yet")) + "</h3><p>" + esc(T("The list is checked twice a day.")) + "</p></div></div>";
       SS.hydrateIcons(host);
@@ -145,5 +170,5 @@
       el.classList.add("nf-hit");
       requestAnimationFrame(() => el.scrollIntoView({ block: "start" }));
     }
-  });
+  }
 })();

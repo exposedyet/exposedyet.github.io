@@ -271,7 +271,9 @@
     });
     nextSteps();
     const q = new URLSearchParams(location.search);
-    const pre = q.get("text") || q.get("msg");
+    let pre = q.get("text") || q.get("msg");
+    const sharedUrl = q.get("url");
+    if (pre && sharedUrl && !pre.includes(sharedUrl)) pre += "\n" + sharedUrl;
     if (pre) {
       if (window.ScamTabs) window.ScamTabs.show("message", false);
       $("ck-text").value = pre.slice(0, 5000);
