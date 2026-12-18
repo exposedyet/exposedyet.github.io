@@ -13,6 +13,7 @@ if (location.hash === "#companies") location.replace("scams.html#companies");
     return '<button type="button" class="btn btn-hibp" data-ev="email-hibp-doublecheck" id="em-hibp">' + SS.icon("shieldCheck") + "<span>" + esc(T("Double check on Have I Been Pwned")) + "<small>" + esc(T("The largest breach database. Your email is copied, just paste it.")) + "</small></span>" + SS.icon("external") + "</button>";
   }
   function bindHibp(e) {
+    document.querySelectorAll(".em-scan").forEach((x) => x.addEventListener("click", () => { try { sessionStorage.setItem("ey-scan-handoff", JSON.stringify({ e: e })); } catch (z) {} }));
     const b = $("em-hibp");
     if (b) b.addEventListener("click", () => { if (e) SS.copyText(e); window.open("https://haveibeenpwned.com/", "_blank", "noopener"); });
   }
@@ -48,7 +49,8 @@ if (location.hash === "#companies") location.replace("scams.html#companies");
   let busy = false;
   // opts: { input, box, btn, compact } so the home page can run the same check in a smaller format
   async function emailCheck(opts) {
-    const input = opts.input, box = opts.box, btn = opts.btn, compact = !!opts.compact;
+    const input = opts.input, box = opts.box, btn = opts.btn, compact = !!opts.compact, noNext = !!opts.noNext;
+    const done = (r) => { if (typeof opts.onDone === "function") { try { opts.onDone(r); } catch (x) {} } };
     const e = input.value.trim();
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e)) { input.focus(); SS.toast(T("Enter a valid email address")); return; }
     if (busy) return;
@@ -70,11 +72,11 @@ if (location.hash === "#companies") location.replace("scams.html#companies");
       const msg = status === 429 ? T("Too many checks from your connection right now. Wait a few minutes and try again, or use Have I Been Pwned.")
         : T("The breach database could not be reached from your browser. An ad blocker or network filter may be blocking it. You can still check on Have I Been Pwned.");
       box.innerHTML = '<div class="alert warn">' + SS.icon("alert") + "<div><h4>" + esc(T("Could not check right now")) + "</h4><p>" + esc(msg) + '</p><div class="tool-actions" style="margin-top:10px">' + hibpButton(e) + "</div></div></div>";
-      bindHibp(e); return;
+      bindHibp(e); done(null); return;
     }
     if (!list.length) {
-      box.innerHTML = '<div class="alert good">' + SS.icon("checkCircle") + "<div><h4>" + esc(T("Good news: no known breaches found")) + "</h4><p>" + esc(T("This email is not in the breaches this database knows about. That is not a guarantee: Have I Been Pwned is larger and may know breaches this one does not, and some breaches are never made public. Press Double check to be sure.")) + '</p><div class="tool-actions" style="margin-top:10px">' + hibpButton(e) + "</div></div></div>" + (compact ? "" : nextSteps());
-      bindHibp(e); return;
+      box.innerHTML = '<div class="alert good">' + SS.icon("checkCircle") + "<div><h4>" + esc(T("Good news: no known breaches found")) + "</h4><p>" + esc(T("This email is not in the breaches this database knows about. That is not a guarantee: Have I Been Pwned is larger and may know breaches this one does not, and some breaches are never made public. Press Double check to be sure.")) + '</p><div class="tool-actions" style="margin-top:10px">' + hibpButton(e) + (compact ? '<a class="btn btn-ghost btn-sm em-scan" href="scan-me.html">' + SS.icon("radar") + esc(T("Run my full Scan me")) + "</a>" : "") + "</div></div></div>" + (compact || noNext ? "" : nextSteps());
+      bindHibp(e); done({ n: 0, pw: 0, hot: [] }); return;
     }
     // enrich with Have I Been Pwned details where the names match
     let all = [];
@@ -98,14 +100,15 @@ if (location.hash === "#companies") location.replace("scams.html#companies");
     if (compact) {
       const shown = matched.map((b) => b.Title).concat(other);
       html += '<div class="em-chips" translate="no">' + shown.slice(0, 10).map((x) => '<span class="em-chip">' + esc(x) + "</span>").join("") + (shown.length > 10 ? '<span class="em-chip more">+' + (shown.length - 10) + "</span>" : "") + "</div>" +
-        '<div class="tool-actions" style="margin-top:14px"><a class="btn btn-primary btn-sm" id="em-full" href="footprint.html#breach">' + SS.icon("database") + esc(T("See the full report")) + '</a><a class="btn btn-ghost btn-sm" href="find-my-accounts.html">' + SS.icon("search") + esc(T("Find your forgotten accounts")) + "</a></div>";
+        '<div class="tool-actions" style="margin-top:14px"><a class="btn btn-primary btn-sm em-scan" href="scan-me.html">' + SS.icon("radar") + esc(T("Run my full Scan me")) + '</a><a class="btn btn-ghost btn-sm" id="em-full" href="footprint.html#breach">' + SS.icon("database") + esc(T("See the full report")) + "</a></div>";
     } else {
       if (matched.length) html += '<div class="breach-grid">' + matched.map(window.Breaches.card).join("") + "</div>";
       if (other.length) html += '<p class="muted em-other">' + esc(T("Also found in:")) + ' <span translate="no">' + other.map(esc).join(", ") + "</span></p>";
-      html += nextSteps();
+      if (!noNext) html += nextSteps();
     }
     box.innerHTML = html;
     bindHibp(e);
+    done({ n: n, pw: matched.filter((b) => (b.DataClasses || []).indexOf("Passwords") >= 0).length, hot: hot, names: matched.map((b) => b.Title).concat(other) });
     const full = document.getElementById("em-full");
     if (full) full.addEventListener("click", () => { try { sessionStorage.setItem("ey-email-handoff", e); } catch (x) {} });
   }

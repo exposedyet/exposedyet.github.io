@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Scansionami: scansione gratuita di ciò che c'è online su di te · ExposedYet</title>
+  <meta name="description" content="Una scansione gratuita per email, nome, telefono e nome utente. Scopri i furti di dati che ti riguardano, cosa trova uno sconosciuto su Google e sui siti di ricerca persone, il tuo punteggio di esposizione e come rimediare.">
+  <meta name="theme-color" content="#050912">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <!-- seo -->
+  <link rel="canonical" href="https://exposedyet.com/it/scan-me.html">
+  <link rel="alternate" hreflang="en" href="https://exposedyet.com/scan-me.html">
+  <link rel="alternate" hreflang="it" href="https://exposedyet.com/it/scan-me.html">
+  <link rel="alternate" hreflang="x-default" href="https://exposedyet.com/scan-me.html">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ExposedYet?">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:title" content="Scansionami: scansione gratuita di ciò che c&#x27;è online su di te · ExposedYet">
+  <meta property="og:description" content="Una scansione gratuita per email, nome, telefono e nome utente. Scopri i furti di dati che ti riguardano, cosa trova uno sconosciuto su Google e sui siti di ricerca persone, il tuo punteggio di esposizione e come rimediare.">
+  <meta property="og:url" content="https://exposedyet.com/it/scan-me.html">
+  <meta property="og:image" content="https://exposedyet.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scansionami: scansione gratuita di ciò che c&#x27;è online su di te · ExposedYet">
+  <meta name="twitter:description" content="Una scansione gratuita per email, nome, telefono e nome utente. Scopri i furti di dati che ti riguardano, cosa trova uno sconosciuto su Google e sui siti di ricerca persone, il tuo punteggio di esposizione e come rimediare.">
+  <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
+  <!-- /seo -->
+  <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="../assets/js/theme.js?v=39"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=39">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <section class="page-hero sm-hero">
+      <div class="container">
+        <span class="eyebrow"><i data-icon="radar"></i>Scansione completa</span>
+        <h1>Scansionami: <span class="grad">cosa c'è in giro su di te?</span></h1>
+        <p class="lead">Una sola scansione per email, nome, telefono e nome utente. Controlliamo noi i furti di dati, poi ti guidiamo nelle ricerche che farebbe uno sconosciuto. Segna cosa trovi e ottieni il tuo punteggio di esposizione e l'elenco delle cose da sistemare.</p>
+      </div>
+    </section>
+
+    <section class="hub-sec" style="padding-top:8px">
+      <div class="container">
+        <form class="card glow sm-form" id="sm-form" autocomplete="off" novalidate>
+          <div class="sm-fields">
+            <label class="sm-f"><span>Email</span><span class="field"><i data-icon="mail"></i><input type="email" id="sm-email" placeholder="you@example.com" autocomplete="email" inputmode="email"></span></label>
+            <label class="sm-f"><span>Nome e cognome</span><span class="field"><i data-icon="user"></i><input type="text" id="sm-name" placeholder="Mario Rossi" autocomplete="name"></span></label>
+            <label class="sm-f"><span>Città o paese <small>(facoltativo)</small></span><span class="field"><i data-icon="pin"></i><input type="text" id="sm-city" placeholder="Milano" autocomplete="address-level2"></span></label>
+            <label class="sm-f"><span>Numero di telefono <small>(facoltativo)</small></span><span class="field"><i data-icon="phone"></i><input type="tel" id="sm-phone" placeholder="0412 345 678" autocomplete="tel" inputmode="tel"></span></label>
+            <label class="sm-f"><span>Nome utente <small>(facoltativo)</small></span><span class="field"><i data-icon="users"></i><input type="text" id="sm-user" placeholder="janec88" autocapitalize="off" spellcheck="false"></span></label>
+            <label class="sm-f"><span>Dove vivi</span><span class="field"><i data-icon="globe"></i><select id="sm-country"><option value="au">Australia</option><option value="uk">Regno Unito</option><option value="us">Stati Uniti</option><option value="it">Italia</option><option value="other">Altrove</option></select></span></label>
+          </div>
+          <button class="btn btn-primary sm-go" type="submit" id="sm-go" data-ev="scanme-start"><i data-icon="radar"></i>Avvia la scansione</button>
+          <div class="privacy-note"><i data-icon="lock"></i>Viene inviata solo la tua email, al database gratuito XposedOrNot. Tutto il resto rimane in questa pagina e serve solo a creare le ricerche che si aprono su Google quando le tocchi. Nulla viene salvato.</div>
+        </form>
+
+        <div id="sm-out" hidden>
+          <div class="card sm-dash" id="sm-dash" aria-live="polite"></div>
+
+          <div class="sm-step" id="sm-s1">
+            <div class="sm-step-h"><span class="sm-n">1</span><div><h2>Furti di dati</h2><p class="muted">Aziende attaccate che hanno perso la tua email, e cosa è uscito insieme.</p></div></div>
+            <div id="sm-breach" class="hx-result"></div>
+            <form class="card sm-pw" id="sm-pw-form" autocomplete="off">
+              <b>Controlla anche una password che usi</b>
+              <div class="field"><i data-icon="key"></i><input type="password" id="sm-pw" placeholder="Scrivi una password da controllare" autocomplete="off" spellcheck="false" aria-label="Password da controllare"><button class="btn btn-primary btn-sm" type="submit">Controlla</button></div>
+              <div class="privacy-note"><i data-icon="lock"></i>La tua password non lascia mai il dispositivo. Solo i primi 5 caratteri di un codice cifrato vengono inviati a Have I Been Pwned.</div>
+              <div id="sm-pw-result" class="hx-result" hidden aria-live="polite"></div>
+            </form>
+          </div>
+
+          <div class="sm-step" id="sm-s2">
+            <div class="sm-step-h"><span class="sm-n">2</span><div><h2>Cosa trova uno sconosciuto su Google</h2><p class="muted">Tocca Apri, guarda la prima pagina di risultati e poi segna cosa hai visto. Solo tu puoi riconoscere i risultati che parlano davvero di te, quindi qui servono i tuoi occhi.</p></div></div>
+            <div class="sm-list" id="sm-google"></div>
+          </div>
+
+          <div class="sm-step" id="sm-s3">
+            <div class="sm-step-h"><span class="sm-n">3</span><div><h2>Siti di ricerca persone</h2><p class="muted">Siti che vendono indirizzo, numero di telefono e parenti. Se ci sei, il pulsante Rimuovi ti porta alla pagina di cancellazione.</p></div></div>
+            <div class="sm-list" id="sm-brokers"></div>
+          </div>
+
+          <div class="sm-step" id="sm-s4">
+            <div class="sm-step-h"><span class="sm-n">4</span><div><h2>Le cose da sistemare</h2><p class="muted">Create in base ai tuoi risultati. Parti dall'alto.</p></div></div>
+            <div id="sm-fix" class="sm-fix"></div>
+          </div>
+
+          <div class="sm-step" id="sm-s5">
+            <div class="sm-step-h"><span class="sm-n">5</span><div><h2>Vuoi un secondo parere?</h2><p class="muted">Questi servizi esterni fanno le loro scansioni. Sono aziende separate: ciò che scrivi lì arriva a loro, secondo la loro informativa sulla privacy.</p></div></div>
+            <div class="sm-ext">
+              <a class="card sm-x" href="https://monitor.mozilla.org/" target="_blank" rel="noopener" data-ev="scanme-ext-mozilla"><b>Mozilla Monitor</b><small>Scansione gratuita dei furti di dati e avvisi, dai creatori di Firefox. La rimozione dai data broker è a pagamento e copre solo gli Stati Uniti.</small><span class="go">Apri <i data-icon="external"></i></span></a>
+              <a class="card sm-x" href="https://haveibeenpwned.com/" target="_blank" rel="noopener" data-ev="scanme-ext-hibp"><b>Have I Been Pwned</b><small>Il più grande database gratuito di furti di dati. Incolla la tua email per vedere tutti quelli che conosce.</small><span class="go">Apri <i data-icon="external"></i></span></a>
+              <a class="card sm-x" href="https://pentester.com/" target="_blank" rel="noopener" data-ev="scanme-ext-pentester"><b>Pentester</b><small>Scansione gratuita della tua email tra furti di dati, dark web e data broker. Vende piani di rimozione a pagamento, ma non devi comprare nulla per vedere la scansione.</small><span class="go">Apri <i data-icon="external"></i></span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="../assets/js/i18n-it.js?v=39" defer></script>
+  <script src="../assets/js/common.js?v=39" defer></script>
+  <script src="../assets/js/breachdb.js?v=39" defer></script>
+  <script src="../assets/js/footprint.js?v=39" defer></script>
+  <script src="../assets/js/scanme.js?v=39" defer></script>
+</body>
+</html>

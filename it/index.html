@@ -33,8 +33,8 @@
   <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "ExposedYet?", "url": "https://exposedyet.com/it/", "inLanguage": "it", "description": "Controlla se link, SMS e numeri di telefono sospetti sono truffe, scopri cosa sanno di te i siti web e verifica le tue password. Gratis, privato e facile da usare, senza registrazione.", "author": {"@type": "Person", "name": "Diego Valente", "url": "https://www.linkedin.com/in/diego-valente-cyber"}}, {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "it", "mainEntity": [{"@type": "Question", "name": "È pericoloso che i siti vedano il mio indirizzo IP?", "acceptedAnswer": {"@type": "Answer", "text": "Di solito no. Ogni sito che visiti ha bisogno del tuo indirizzo IP per inviarti la pagina. Mostra il tuo provider e la zona approssimativa, non il tuo nome né la tua casa esatta. Il rischio sta nella combinazione: gli inserzionisti lo collegano ad altri dati per creare un profilo, e i truffatori possono usare la tua città o il tuo provider per rendere credibili i messaggi falsi."}}, {"@type": "Question", "name": "Qualcuno può trovare il mio indirizzo di casa dal mio IP?", "acceptedAnswer": {"@type": "Answer", "text": "Non dal solo indirizzo IP. La localizzazione di solito indica la rete del tuo provider nella tua città, che può trovarsi a chilometri di distanza. Solo il tuo provider può collegare un indirizzo IP a un cliente, e normalmente lo comunica solo alla polizia su richiesta legale."}}, {"@type": "Question", "name": "ExposedYet salva ciò che scrivo?", "acceptedAnswer": {"@type": "Answer", "text": "No. Non ci sono account né database. Gli strumenti per le password funzionano interamente nel tuo browser. Il controllo delle password trapelate invia solo i primi 5 caratteri di un'impronta cifrata (hash) della tua password, mai la password stessa. Consulta la nostra pagina sulla privacy per ogni servizio con cui il sito comunica."}}, {"@type": "Question", "name": "Mi serve una VPN?", "acceptedAnswer": {"@type": "Answer", "text": "Per la maggior parte delle persone a casa, una VPN è facoltativa. Nasconde il tuo indirizzo IP ai siti e ti protegge sul Wi Fi pubblico, ma non ferma phishing, malware o password deboli. Aggiornamenti, autenticazione a due fattori e un gestore di password ti proteggono molto di più. Se ne vuoi una, scegli un fornitore affidabile con una politica no log; Proton VPN ha un piano gratuito."}}, {"@type": "Question", "name": "Il controllo dei link è preciso al 100%?", "acceptedAnswer": {"@type": "Answer", "text": "Nessuno strumento può esserlo. Controlliamo il link alla ricerca dei trucchi usati dai truffatori e lo cerchiamo in database gratuiti di minacce, ma un sito truffa appena creato potrebbe non essere ancora elencato. Considera un buon risultato come \"nessun evidente segnale d'allarme\" e vai sempre tu nell'app o sul sito ufficiale quando ci sono di mezzo soldi o password."}}, {"@type": "Question", "name": "ExposedYet è davvero gratuito?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Niente pubblicità, niente piani a pagamento e nessuna vendita di dati. È un progetto indipendente creato da Diego Valente per aiutare le persone a restare al sicuro online."}}]}]</script>
   <!-- /seo -->
   <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="../assets/js/theme.js?v=38"></script>
-  <link rel="stylesheet" href="../assets/css/style.css?v=38">
+  <script src="../assets/js/theme.js?v=39"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=39">
 </head>
 <body class="m-app mt-home">
   <header id="site-header"></header>
@@ -45,37 +45,50 @@
         <!-- CHECK: the main tool, first thing on every screen -->
         <div class="chk-wrap" data-mtab="home">
           <div class="chk-main" id="check">
-            <span class="eyebrow"><span class="dot"></span>Controllo truffe gratuito</span>
-            <h1>Hai ricevuto un messaggio strano?<br><span class="grad">Controllalo prima di toccare</span></h1>
-            <p class="lead">Incolla un SMS, una email, un link o un numero di telefono. In pochi secondi saprai se sembra una truffa e cosa fare. Il controllo avviene sul tuo dispositivo e nulla viene salvato.</p>
-            <form class="card glow chk-box" id="chk-form" action="link-checker.html" method="get" autocomplete="off">
-              <label for="chk-in" class="sr-only">Messaggio, link o numero di telefono sospetto</label>
-              <textarea id="chk-in" name="text" rows="3" maxlength="5000" spellcheck="false" placeholder="Incolla qui il messaggio, il link o il numero di telefono"></textarea>
-              <div class="chk-row">
-                <button type="button" class="btn btn-ghost" id="chk-paste" hidden><i data-icon="copy"></i>Incolla</button>
-                <button type="submit" class="btn btn-primary" id="chk-go" data-ev="home-check-go"><i data-icon="radar"></i>Controlla</button>
+            <span class="eyebrow"><span class="dot"></span>Gratis, senza registrazione</span>
+            <h1>Ti hanno hackerato?<br><span class="grad">Scoprilo in 10 secondi</span></h1>
+            <p class="lead">Scopri se la tua email o una password che usi è finita in un furto di dati. Nulla di ciò che scrivi viene salvato.</p>
+            <div class="card glow hx hx-hero" id="exposed">
+              <div class="hx-head">
+                <div class="hx-tabs" role="tablist" aria-label="Controlli di esposizione">
+                  <button type="button" class="hx-tab on" role="tab" aria-selected="true" data-t="email"><i data-icon="mail"></i>La mia email</button>
+                  <button type="button" class="hx-tab" role="tab" aria-selected="false" data-t="password"><i data-icon="key"></i>La mia password</button>
+                </div>
               </div>
-              <div class="chk-alt">
-                <a href="link-checker.html#message" data-ev="home-check-shot"><i data-icon="smartphone"></i>Screenshot</a>
-                <a href="link-checker.html#qr" data-ev="home-check-qr"><i data-icon="qr"></i>Codice QR</a>
-                <a href="phone-check.html" data-ev="home-check-phone"><i data-icon="phoneCall"></i>Chiamata</a>
-                <a href="link-checker.html#email" data-ev="home-check-email"><i data-icon="mail"></i>Email</a>
+              <div class="hx-panel" data-p="email">
+                <form class="field" id="hx-email-form" autocomplete="off">
+                  <i data-icon="mail"></i>
+                  <input type="email" id="hx-email" placeholder="you@example.com" autocomplete="email" aria-label="Indirizzo email">
+                  <button class="btn btn-primary" type="submit" id="hx-email-go"><i data-icon="search"></i>Controlla</button>
+                </form>
+                <div class="privacy-note"><i data-icon="lock"></i>Non vediamo e non salviamo mai la tua email. Viene controllata in modo sicuro da XposedOrNot, un database gratuito di violazioni.</div>
+                <div id="hx-email-result" class="hx-result" hidden aria-live="polite"></div>
               </div>
-            </form>
+              <div class="hx-panel" data-p="password" hidden>
+                <form class="field" id="hx-pw-form" autocomplete="off">
+                  <i data-icon="key"></i>
+                  <input type="password" id="hx-pw" placeholder="Scrivi una password da controllare" autocomplete="off" spellcheck="false" aria-label="Password da controllare">
+                  <button type="button" class="icon-btn hx-eye" id="hx-pw-show" aria-label="Mostra password"><i data-icon="eye"></i></button>
+                  <button class="btn btn-primary" type="submit" id="hx-pw-go"><i data-icon="search"></i>Controlla</button>
+                </form>
+                <div class="privacy-note"><i data-icon="lock"></i>La tua password non lascia mai il dispositivo. Solo i primi 5 caratteri di un codice cifrato vengono inviati a Have I Been Pwned.</div>
+                <div id="hx-pw-result" class="hx-result" hidden aria-live="polite"></div>
+              </div>
+            </div>
           </div>
           <div class="chk-side">
-            <a class="quick-btn urgent" data-ev="home-scammed" href="help.html"><span class="qi"><i data-icon="alert"></i></span><span><b>Credo di aver subito una truffa</b><small>What to do right now, step by step</small></span></a>
+            <div class="do-grid">
+              <a class="do-card c-violet" href="scan-me.html" data-ev="home-do-scanme"><span class="icon-badge c-violet"><i data-icon="radar"></i></span><b>Scansionami</b><small>Scansione completa di ciò che c'è online su di te, con punteggio e cose da sistemare</small></a>
+              <a class="do-card c-pink" href="remove-my-data.html" data-ev="home-do-remove"><span class="icon-badge c-pink"><i data-icon="eyeOff"></i></span><b>Toglimi da Google</b><small>Nascondi telefono, indirizzo ed email da Google e dai siti di ricerca persone</small></a>
+              <a class="do-card c-cyan" href="#scan" data-goto="scan" data-ev="home-do-dashboard"><span class="icon-badge c-cyan"><i data-icon="fingerprint"></i></span><b>Dashboard dal vivo</b><small>Cosa vede di te ogni sito web, con un punteggio su 100</small></a>
+              <a class="do-card c-amber" href="link-checker.html" data-ev="home-do-scamcheck"><span class="icon-badge c-amber"><i data-icon="hook"></i></span><b>È una truffa?</b><small>Controlla un SMS, una email, un link o un codice QR</small></a>
+            </div>
             <a class="card alert-banner ab-breach nf-latest" href="#attacks" data-goto="attacks" data-ev="home-latest-attack"><span class="ab-txt"><span class="ab-k" id="nf-latest-k">New Attacks</span><b id="nf-latest-t">Gli ultimi attacchi informatici e furti di dati</b></span><span class="go"><i data-icon="arrow"></i></span></a>
+            <a class="quick-btn urgent" data-ev="home-scammed" href="help.html"><span class="qi"><i data-icon="alert"></i></span><span><b>Credo di aver subito una truffa</b><small>Cosa fare subito, passo per passo</small></span></a>
             <div class="card app-cta" id="app-cta" hidden>
               <span class="icon-badge c-cyan"><i data-icon="smartphone"></i></span>
               <div><b>Scarica l'app gratuita</b><small>A un tocco dalla schermata Home. Condividi con lei qualsiasi messaggio strano.</small></div>
               <button type="button" class="btn btn-primary btn-sm" data-install>Installa</button>
-            </div>
-            <div class="home-tiles">
-              <a class="ht" href="#exposed" data-goto="exposed" data-ev="home-am-i-exposed"><i data-icon="database"></i><b>La mia email è stata rubata?</b></a>
-              <a class="ht" href="passwords.html" data-ev="home-tile-pw"><i data-icon="key"></i><b>Crea una password sicura</b></a>
-              <a class="ht" href="phishing.html#quiz" data-ev="home-tile-quiz"><i data-icon="hook"></i><b>Quiz: truffa o messaggio vero?</b></a>
-              <a class="ht" href="tools.html" data-goto="tools" data-ev="home-all-tools"><i data-icon="sparkles"></i><b>Tutti gli strumenti gratuiti</b></a>
             </div>
           </div>
         </div>
@@ -89,62 +102,17 @@
         </div>
         <div class="nf-home" data-mtab="attacks">
           <p class="muted bn-stamp" id="nf-stamp">Controllato due volte al giorno.</p>
-          <div class="nf-compact" id="nf-list" data-limit="10" data-src="../assets/js/news.js?v=38"></div>
+          <div class="nf-compact" id="nf-list" data-limit="10" data-src="../assets/js/news.js?v=39"></div>
           <a class="btn btn-ghost nf-all" href="scams.html" data-ev="home-attacks-all"><i data-icon="alert"></i>Vedi tutti gli attacchi, per paese</a>
         </div>
 
-        <!-- 02 AM I EXPOSED? -->
-        <div class="zone-head zone-tab" data-mtab="exposed" data-rail="exposed">
-          <span class="zone-n" aria-hidden="true">02</span>
-          <span class="zone-k">// controllo esposizione</span>
-          <h2>Sono esposto?</h2>
-          <p>Has your email or password leaked, and what can a stranger find? Nothing you type is stored.</p>
-        </div>
-        <div class="card hx" id="exposed" data-mtab="exposed">
-          <div class="hx-head">
-            <div class="hx-tabs" role="tablist" aria-label="Exposure checks">
-              <button type="button" class="hx-tab on" role="tab" aria-selected="true" data-t="email"><i data-icon="mail"></i>La mia email</button>
-              <button type="button" class="hx-tab" role="tab" aria-selected="false" data-t="password"><i data-icon="key"></i>La mia password</button>
-              <button type="button" class="hx-tab" role="tab" aria-selected="false" data-t="name"><i data-icon="userSearch"></i>Il mio nome</button>
-            </div>
-          </div>
-          <div class="hx-panel" data-p="email">
-            <form class="field" id="hx-email-form" autocomplete="off">
-              <i data-icon="mail"></i>
-              <input type="email" id="hx-email" placeholder="you@example.com" autocomplete="email" aria-label="Indirizzo email">
-              <button class="btn btn-primary" type="submit" id="hx-email-go"><i data-icon="search"></i>Controlla</button>
-            </form>
-            <div class="privacy-note"><i data-icon="lock"></i>Non vediamo e non salviamo mai la tua email. Viene controllata in modo sicuro da XposedOrNot, un database gratuito di violazioni.</div>
-            <div id="hx-email-result" class="hx-result" hidden aria-live="polite"></div>
-          </div>
-          <div class="hx-panel" data-p="password" hidden>
-            <form class="field" id="hx-pw-form" autocomplete="off">
-              <i data-icon="key"></i>
-              <input type="password" id="hx-pw" placeholder="Scrivi una password da controllare" autocomplete="off" spellcheck="false" aria-label="Password da controllare">
-              <button type="button" class="icon-btn hx-eye" id="hx-pw-show" aria-label="Mostra password"><i data-icon="eye"></i></button>
-              <button class="btn btn-primary" type="submit" id="hx-pw-go"><i data-icon="search"></i>Controlla</button>
-            </form>
-            <div class="privacy-note"><i data-icon="lock"></i>La tua password non lascia mai il dispositivo. Solo i primi 5 caratteri di un codice cifrato vengono inviati a Have I Been Pwned.</div>
-            <div id="hx-pw-result" class="hx-result" hidden aria-live="polite"></div>
-          </div>
-          <div class="hx-panel" data-p="name" hidden>
-            <form class="hx-name" id="hx-name-form" autocomplete="off">
-              <div class="field"><i data-icon="user"></i><input type="text" id="hx-name" placeholder="Nome e cognome" aria-label="Nome e cognome"></div>
-              <div class="field"><i data-icon="pin"></i><input type="text" id="hx-city" placeholder="Città (facoltativa)" aria-label="City"></div>
-              <button class="btn btn-primary" type="submit"><i data-icon="search"></i>Cercami</button>
-            </form>
-            <div class="privacy-note"><i data-icon="lock"></i>Apre ricerche Google in nuove schede, come farebbe uno stalker. Non ci viene inviato nulla.</div>
-            <div id="hx-name-result" class="hx-result" hidden aria-live="polite"></div>
-          </div>
-        </div>
-
-
-        <div class="zone-head zone-sub" data-mtab="exposed" data-rail="scan">
-          <span class="zone-k">// scansione dal vivo</span>
+        <!-- 02 LIVE DASHBOARD -->
+        <div class="zone-head zone-sub" data-mtab="dash" data-rail="scan">
+          <span class="zone-k">// dashboard dal vivo</span>
           <h2>Cosa vede di te ogni sito web</h2>
           <p>Niente da installare e niente da scrivere. Qualsiasi sito legge questi dati appena lo apri.</p>
         </div>
-        <div class="card glow scan" id="scan" data-mtab="exposed">
+        <div class="card glow scan" id="scan" data-mtab="dash">
           <div class="scan-top">
             <div class="scan-dots"><i></i><i></i><i></i></div>
             <span id="scan-text">exposedyet://scan --target=you</span>
@@ -226,7 +194,7 @@
         </div>
 
         <!-- EXPOSURE SCORE -->
-        <div class="card glow exposure" id="exposure" data-mtab="exposed">
+        <div class="card glow exposure" id="exposure" data-mtab="dash">
           <div class="exposure-left">
             <div class="ip-label" style="text-align:center">La tua esposizione della privacy</div>
             <div class="gauge" style="margin:10px auto 0">
@@ -262,7 +230,7 @@
         </div>
 
         <!-- SECURITY HEALTH -->
-        <div class="card health" id="health" data-mtab="exposed">
+        <div class="card health" id="health" data-mtab="dash">
           <div class="health-head">
             <h3><i data-icon="shieldCheck"></i>La tua salute digitale</h3>
             <span class="health-chip" id="health-chip">Controllo in corso…</span>
@@ -271,7 +239,7 @@
           <div class="findings" id="health-list"></div>
         </div>
 
-        <details class="card wim-box" data-mtab="exposed">
+        <details class="card wim-box" data-mtab="dash">
           <summary><i data-icon="info"></i>Devo preoccuparmi? Cosa significa</summary>
           <p class="muted">Non proprio, ma è utile saperlo. Gli inserzionisti combinano questi dati per creare un tuo profilo, e i truffatori usano la tua città e il tuo operatore per rendere credibili i messaggi falsi.</p>
           <ul class="wim-list">
@@ -292,6 +260,23 @@
           <h2>Tutti gli strumenti gratuiti</h2>
           <p>Raggruppati in base a ciò che ti serve ora. Tocca un gruppo per aprirlo. I nostri strumenti funzionano nel browser, quindi ciò che scrivi resta sul tuo dispositivo.</p>
         </div>
+        <div class="card glow scam-box" id="scam-box">
+          <h3><i data-icon="hook"></i>Questo messaggio è una truffa?</h3>
+            <form class="chk-box" id="chk-form" action="link-checker.html" method="get" autocomplete="off">
+              <label for="chk-in" class="sr-only">Messaggio, link o numero di telefono sospetto</label>
+              <textarea id="chk-in" name="text" rows="3" maxlength="5000" spellcheck="false" placeholder="Incolla qui il messaggio, il link o il numero di telefono"></textarea>
+              <div class="chk-row">
+                <button type="button" class="btn btn-ghost" id="chk-paste" hidden><i data-icon="copy"></i>Incolla</button>
+                <button type="submit" class="btn btn-primary" id="chk-go" data-ev="home-check-go"><i data-icon="radar"></i>Controlla</button>
+              </div>
+              <div class="chk-alt">
+                <a href="link-checker.html#message" data-ev="home-check-shot"><i data-icon="smartphone"></i>Screenshot</a>
+                <a href="link-checker.html#qr" data-ev="home-check-qr"><i data-icon="qr"></i>Codice QR</a>
+                <a href="phone-check.html" data-ev="home-check-phone"><i data-icon="phoneCall"></i>Chiamata</a>
+                <a href="link-checker.html#email" data-ev="home-check-email"><i data-icon="mail"></i>Email</a>
+              </div>
+            </form>
+        </div>
         <div class="grid grid-3 tg-grid">
           <div class="card tg">
             <a class="tg-head" href="tools.html#scam"><span class="icon-badge c-amber"><i data-icon="radar"></i></span><h3>È una truffa?</h3></a>
@@ -308,9 +293,10 @@
             <a class="tg-head" href="tools.html#about-me"><span class="icon-badge c-violet"><i data-icon="userSearch"></i></span><h3>Cosa c'è in giro su di me?</h3></a>
             <p>Cosa è trapelato, cosa vedono i siti web e cosa potrebbe trovare uno sconosciuto.</p>
             <ul class="tg-list">
+            <li><a class="tg-l" href="scan-me.html">Scansionami: cosa c'è online su di me</a></li>
             <li><a class="tg-l" href="footprint.html#breach">La mia email è stata violata?</a></li>
             <li><a class="tg-l" href="passwords.html#checker">La mia password è trapelata?</a></li>
-            <li><a class="tg-l" href="footprint.html#search">Cosa c'è online su di me?</a></li>
+            <li><a class="tg-l" href="remove-my-data.html#google">Toglimi da Google</a></li>
             <li><a class="tg-l" href="scams.html#companies">Questa azienda è stata violata?</a></li>
             </ul>
             <a class="tg-all" href="tools.html#about-me">Vedi tutti gli strumenti di questo gruppo <i data-icon="arrow"></i></a>
@@ -403,15 +389,15 @@
   </main>
 
   <footer id="site-footer" data-mtab="more"></footer>
-  <script src="../assets/js/i18n-it.js?v=38" defer></script>
-  <script src="../assets/js/common.js?v=38" defer></script>
-  <script src="../assets/js/home.js?v=38" defer></script>
-  <script src="../assets/js/breachdb.js?v=38" defer></script>
-  <script src="../assets/js/footprint.js?v=38" defer></script>
-  <script src="../assets/js/homechecks.js?v=38" defer></script>
-  <script src="../assets/js/news-feed.js?v=38" defer></script>
-  <script src="../assets/js/mobileapp.js?v=38" defer></script>
-  <script src="../assets/js/guides-list.js?v=38" defer></script>
-  <script src="../assets/js/scams.js?v=38" defer></script>
+  <script src="../assets/js/i18n-it.js?v=39" defer></script>
+  <script src="../assets/js/common.js?v=39" defer></script>
+  <script src="../assets/js/home.js?v=39" defer></script>
+  <script src="../assets/js/breachdb.js?v=39" defer></script>
+  <script src="../assets/js/footprint.js?v=39" defer></script>
+  <script src="../assets/js/homechecks.js?v=39" defer></script>
+  <script src="../assets/js/news-feed.js?v=39" defer></script>
+  <script src="../assets/js/mobileapp.js?v=39" defer></script>
+  <script src="../assets/js/guides-list.js?v=39" defer></script>
+  <script src="../assets/js/scams.js?v=39" defer></script>
 </body>
 </html>

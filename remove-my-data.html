@@ -32,8 +32,8 @@
   <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
   <!-- /seo -->
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="assets/js/theme.js?v=38"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=38">
+  <script src="assets/js/theme.js?v=39"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=39">
 </head>
 <body>
   <header id="site-header"></header>
@@ -41,11 +41,25 @@
     <section class="page-hero">
       <div class="container">
         <span class="eyebrow"><i data-icon="eyeOff"></i>Data removal</span>
-        <h1>Remove yourself from <span class="grad">people search sites</span></h1>
+        <h1>Remove yourself from <span class="grad">Google and people search sites</span></h1>
         <p class="lead">Websites called data brokers collect your name, address, phone number and relatives, and show or sell them to anyone. You can ask them to remove you for free. Tick each one as you go: your progress is saved on this device only.</p>
       </div>
     </section>
-    <section style="padding-top:20px">
+    <section class="rm-google-sec" id="google" style="padding-top:20px">
+      <div class="container">
+        <div class="card glow rm-google">
+          <div class="rm-g-head"><span class="icon-badge c-pink"><i data-icon="eyeOff"></i></span><div><h2>Remove your phone, address and email from Google</h2><p class="muted">Google has a free tool that finds search results showing your contact details and removes them on request. It also alerts you when new ones appear.</p></div></div>
+          <ol class="rm-g-steps">
+            <li><b>Open Results about you</b><span>Sign in with your Google account.</span></li>
+            <li><b>Add your details</b><span>Your name, phone numbers, home address and email.</span></li>
+            <li><b>Tap Remove on each result</b><span>Google reviews each request, usually within a few days.</span></li>
+          </ol>
+          <div class="tool-actions"><a class="btn btn-primary" href="https://myactivity.google.com/results-about-you" target="_blank" rel="noopener" data-ev="remove-google-rays"><i data-icon="external"></i>Open Results about you</a><a class="btn btn-ghost" href="scan-me.html" data-ev="remove-scanme"><i data-icon="radar"></i>Not sure what is out there? Scan me</a></div>
+          <p class="muted rm-g-note"><i data-icon="info"></i>Google only hides the result from its search. The page itself stays online, so also opt out of the sites below or send the deletion letter.</p>
+        </div>
+      </div>
+    </section>
+    <section style="padding-top:14px">
       <div class="container">
         <div class="card glow">
           <div class="rm-top">
@@ -106,7 +120,7 @@
     </section>
   </main>
   <footer id="site-footer"></footer>
-  <script src="assets/js/common.js?v=38" defer></script>
-  <script src="assets/js/removal.js?v=38" defer></script>
+  <script src="assets/js/common.js?v=39" defer></script>
+  <script src="assets/js/removal.js?v=39" defer></script>
 </body>
 </html>

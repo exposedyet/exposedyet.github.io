@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Scan Me: Free Deep Scan of What Is Online About You · ExposedYet</title>
+  <meta name="description" content="One free scan for your email, name, phone and username. See your data breaches, what a stranger finds on Google and people search sites, your exposure score and exactly how to fix it.">
+  <meta name="theme-color" content="#050912">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <!-- seo -->
+  <link rel="canonical" href="https://exposedyet.com/scan-me.html">
+  <link rel="alternate" hreflang="en" href="https://exposedyet.com/scan-me.html">
+  <link rel="alternate" hreflang="it" href="https://exposedyet.com/it/scan-me.html">
+  <link rel="alternate" hreflang="x-default" href="https://exposedyet.com/scan-me.html">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ExposedYet?">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:title" content="Scan Me: Free Deep Scan of What Is Online About You · ExposedYet">
+  <meta property="og:description" content="One free scan for your email, name, phone and username. See your data breaches, what a stranger finds on Google and people search sites, your exposure score and exactly how to fix it.">
+  <meta property="og:url" content="https://exposedyet.com/scan-me.html">
+  <meta property="og:image" content="https://exposedyet.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scan Me: Free Deep Scan of What Is Online About You · ExposedYet">
+  <meta name="twitter:description" content="One free scan for your email, name, phone and username. See your data breaches, what a stranger finds on Google and people search sites, your exposure score and exactly how to fix it.">
+  <meta name="twitter:image" content="https://exposedyet.com/og-image.png">
+  <!-- /seo -->
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="assets/js/theme.js?v=39"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=39">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <section class="page-hero sm-hero">
+      <div class="container">
+        <span class="eyebrow"><i data-icon="radar"></i>Deep scan</span>
+        <h1>Scan me: <span class="grad">what is out there about you?</span></h1>
+        <p class="lead">One scan for your email, name, phone and username. We check data breaches for you, then guide you through the searches a stranger would run. Mark what you find and get your exposure score and a fix list.</p>
+      </div>
+    </section>
+
+    <section class="hub-sec" style="padding-top:8px">
+      <div class="container">
+        <form class="card glow sm-form" id="sm-form" autocomplete="off" novalidate>
+          <div class="sm-fields">
+            <label class="sm-f"><span>Email</span><span class="field"><i data-icon="mail"></i><input type="email" id="sm-email" placeholder="you@example.com" autocomplete="email" inputmode="email"></span></label>
+            <label class="sm-f"><span>Full name</span><span class="field"><i data-icon="user"></i><input type="text" id="sm-name" placeholder="Jane Citizen" autocomplete="name"></span></label>
+            <label class="sm-f"><span>City or town <small>(optional)</small></span><span class="field"><i data-icon="pin"></i><input type="text" id="sm-city" placeholder="Sydney" autocomplete="address-level2"></span></label>
+            <label class="sm-f"><span>Phone number <small>(optional)</small></span><span class="field"><i data-icon="phone"></i><input type="tel" id="sm-phone" placeholder="0412 345 678" autocomplete="tel" inputmode="tel"></span></label>
+            <label class="sm-f"><span>Username <small>(optional)</small></span><span class="field"><i data-icon="users"></i><input type="text" id="sm-user" placeholder="janec88" autocapitalize="off" spellcheck="false"></span></label>
+            <label class="sm-f"><span>Where you live</span><span class="field"><i data-icon="globe"></i><select id="sm-country"><option value="au">Australia</option><option value="uk">United Kingdom</option><option value="us">United States</option><option value="it">Italy</option><option value="other">Somewhere else</option></select></span></label>
+          </div>
+          <button class="btn btn-primary sm-go" type="submit" id="sm-go" data-ev="scanme-start"><i data-icon="radar"></i>Start my scan</button>
+          <div class="privacy-note"><i data-icon="lock"></i>Only your email is sent, to the free XposedOrNot breach database. Everything else stays on this page and only builds the searches that open in Google when you tap them. Nothing is stored.</div>
+        </form>
+
+        <div id="sm-out" hidden>
+          <div class="card sm-dash" id="sm-dash" aria-live="polite"></div>
+
+          <div class="sm-step" id="sm-s1">
+            <div class="sm-step-h"><span class="sm-n">1</span><div><h2>Data breaches</h2><p class="muted">Hacked companies that leaked your email, and what leaked with it.</p></div></div>
+            <div id="sm-breach" class="hx-result"></div>
+            <form class="card sm-pw" id="sm-pw-form" autocomplete="off">
+              <b>Also check a password you use</b>
+              <div class="field"><i data-icon="key"></i><input type="password" id="sm-pw" placeholder="Type a password to test" autocomplete="off" spellcheck="false" aria-label="Password to check"><button class="btn btn-primary btn-sm" type="submit">Check</button></div>
+              <div class="privacy-note"><i data-icon="lock"></i>Your password never leaves your device. Only the first 5 characters of a scrambled code are sent to Have I Been Pwned.</div>
+              <div id="sm-pw-result" class="hx-result" hidden aria-live="polite"></div>
+            </form>
+          </div>
+
+          <div class="sm-step" id="sm-s2">
+            <div class="sm-step-h"><span class="sm-n">2</span><div><h2>What a stranger finds on Google</h2><p class="muted">Tap Open, look at the first page of results, then mark what you saw. Only you can see real people results, so this part needs your eyes.</p></div></div>
+            <div class="sm-list" id="sm-google"></div>
+          </div>
+
+          <div class="sm-step" id="sm-s3">
+            <div class="sm-step-h"><span class="sm-n">3</span><div><h2>People search sites</h2><p class="muted">Sites that sell your address, phone number and relatives. If you are listed, the Remove button takes you to the opt out page.</p></div></div>
+            <div class="sm-list" id="sm-brokers"></div>
+          </div>
+
+          <div class="sm-step" id="sm-s4">
+            <div class="sm-step-h"><span class="sm-n">4</span><div><h2>Your fix list</h2><p class="muted">Built from your results. Start at the top.</p></div></div>
+            <div id="sm-fix" class="sm-fix"></div>
+          </div>
+
+          <div class="sm-step" id="sm-s5">
+            <div class="sm-step-h"><span class="sm-n">5</span><div><h2>Want a second opinion?</h2><p class="muted">These outside services run their own scans. They are separate companies: what you type there goes to them, under their own privacy policy.</p></div></div>
+            <div class="sm-ext">
+              <a class="card sm-x" href="https://monitor.mozilla.org/" target="_blank" rel="noopener" data-ev="scanme-ext-mozilla"><b>Mozilla Monitor</b><small>Free breach scan and alerts from the makers of Firefox. Its data broker removal is a paid extra and covers the USA only.</small><span class="go">Open <i data-icon="external"></i></span></a>
+              <a class="card sm-x" href="https://haveibeenpwned.com/" target="_blank" rel="noopener" data-ev="scanme-ext-hibp"><b>Have I Been Pwned</b><small>The largest free database of data breaches. Paste your email to see every breach it knows.</small><span class="go">Open <i data-icon="external"></i></span></a>
+              <a class="card sm-x" href="https://pentester.com/" target="_blank" rel="noopener" data-ev="scanme-ext-pentester"><b>Pentester</b><small>Free email scan of breaches, the dark web and data brokers. It sells paid removal plans, so you do not have to buy anything to see the scan.</small><span class="go">Open <i data-icon="external"></i></span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="assets/js/common.js?v=39" defer></script>
+  <script src="assets/js/breachdb.js?v=39" defer></script>
+  <script src="assets/js/footprint.js?v=39" defer></script>
+  <script src="assets/js/scanme.js?v=39" defer></script>
+</body>
+</html>

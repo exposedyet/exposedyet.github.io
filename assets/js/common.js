@@ -149,8 +149,8 @@
   // ---------- Header & footer ----------
   const NAV = [
     { href: "index.html", label: "Home", icon: "home" },
-    { href: "link-checker.html", label: "Scam Checker", icon: "radar" },
-    { href: "footprint.html", label: "Am I exposed?", icon: "userSearch" },
+    { href: "scan-me.html", label: "Scan me", icon: "radar" },
+    { href: "remove-my-data.html", label: "Remove me", icon: "eyeOff" },
     { href: "scams.html", label: "New Attacks", icon: "alert" },
     { href: "tools.html", label: "All tools", icon: "sparkles" },
   ];
@@ -232,7 +232,7 @@
       "<details class='foot-acc'><summary class='foot-h'>Tools</summary><ul>" +
       '<li><a href="passwords.html">Password generator</a></li><li><a href="passwords.html#checker">How long to crack?</a></li>' +
       '<li><a href="link-checker.html">Is this link safe?</a></li><li><a href="link-checker.html#message">Check a message or screenshot</a></li><li><a href="link-checker.html#qr">Scan a QR code</a></li>' +
-      '<li><a href="link-checker.html#clean">Clean a tracking link</a></li><li><a href="footprint.html#photo">What does a photo reveal?</a></li><li><a href="phone-check.html">Is this number a scam?</a></li><li><a href="scam-simulator.html">Scam chat simulator</a></li><li><a href="remove-my-data.html">Remove my data</a></li><li><a href="find-my-accounts.html">Find my old accounts</a></li><li><a href="link-checker.html#email">Email header analyser</a></li><li><a href="scams.html#companies">Has a company been hacked?</a></li><li><a href="index.html#exposure">Privacy exposure score</a></li></ul></details>' +
+      '<li><a href="link-checker.html#clean">Clean a tracking link</a></li><li><a href="footprint.html#photo">What does a photo reveal?</a></li><li><a href="phone-check.html">Is this number a scam?</a></li><li><a href="scam-simulator.html">Scam chat simulator</a></li><li><a href="scan-me.html">Scan me</a></li><li><a href="remove-my-data.html">Remove me from Google</a></li><li><a href="find-my-accounts.html">Find my old accounts</a></li><li><a href="link-checker.html#email">Email header analyser</a></li><li><a href="scams.html#companies">Has a company been hacked?</a></li><li><a href="index.html#exposure">Privacy exposure score</a></li></ul></details>' +
       "<details class='foot-acc'><summary class='foot-h'>Learn</summary><ul>" +
       '<li><a href="help.html">I think I\'ve been scammed</a></li><li><a href="' + (LANG === "it" ? "guide-truffe.html" : "scam-guides.html") + '">Scam guides</a></li><li><a href="phishing.html">Spot phishing</a></li><li><a href="phishing.html#quiz">Phishing quiz</a></li>' +
       '<li><a href="footprint.html">Your digital footprint</a></li><li><a href="scams.html">New Attacks</a></li><li><a href="checklist.html">Security checklist</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="#" data-feedback>Send feedback</a></li><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy &amp; disclaimer</a></li><li><a href="terms.html">Terms &amp; copyright</a></li></ul></details>' +

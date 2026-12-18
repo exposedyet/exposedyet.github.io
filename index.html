@@ -33,8 +33,8 @@
   <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "ExposedYet?", "url": "https://exposedyet.com/", "inLanguage": "en", "description": "Check suspicious links, texts and phone numbers for scams, see what websites know about you, and test your passwords. Free, private and easy to use, with no sign up.", "author": {"@type": "Person", "name": "Diego Valente", "url": "https://www.linkedin.com/in/diego-valente-cyber"}}, {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Is it dangerous that websites can see my IP address?", "acceptedAnswer": {"@type": "Answer", "text": "Usually not. Every website you visit needs your IP address to send the page back to you. It shows your internet provider and rough area, not your name or exact home. The risk is in combination: advertisers link it with other data to build a profile, and scammers can use your city or provider to make fake messages look believable."}}, {"@type": "Question", "name": "Can someone find my home address from my IP address?", "acceptedAnswer": {"@type": "Answer", "text": "Not from the IP address alone. Location lookups usually point to your provider's network in your city, which can be kilometres away. Only your internet provider can link an IP address to a customer, and they normally share that only with police under a legal request."}}, {"@type": "Question", "name": "Does ExposedYet store what I type?", "acceptedAnswer": {"@type": "Answer", "text": "No. There are no accounts and no database. The password tools run entirely in your browser. The password leak check only sends the first 5 characters of a scrambled fingerprint (hash) of your password, never the password itself. See our privacy page for every service the site talks to."}}, {"@type": "Question", "name": "Do I need a VPN?", "acceptedAnswer": {"@type": "Answer", "text": "For most people at home, a VPN is optional. It hides your IP address from websites and protects you on public Wi Fi, but it does not stop phishing, malware or weak passwords. Updates, two factor authentication and a password manager protect you far more. If you want one, choose a reputable provider with a no logs policy; Proton VPN has a free plan."}}, {"@type": "Question", "name": "Is the link checker 100% accurate?", "acceptedAnswer": {"@type": "Answer", "text": "No tool can be. We check the link for the tricks scammers use and look it up in free threat databases, but a brand new scam site may not be listed anywhere yet. Treat a good result as \"no obvious red flags\", and always go to the official app or website yourself when money or passwords are involved."}}, {"@type": "Question", "name": "Is ExposedYet really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. There are no ads, no paid plans and no data selling. It is an independent project created by Diego Valente to help people stay safe online."}}]}]</script>
   <!-- /seo -->
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="assets/js/theme.js?v=38"></script>
-  <link rel="stylesheet" href="assets/css/style.css?v=38">
+  <script src="assets/js/theme.js?v=39"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=39">
 </head>
 <body class="m-app mt-home">
   <header id="site-header"></header>
@@ -45,37 +45,50 @@
         <!-- CHECK: the main tool, first thing on every screen -->
         <div class="chk-wrap" data-mtab="home">
           <div class="chk-main" id="check">
-            <span class="eyebrow"><span class="dot"></span>Free scam checker</span>
-            <h1>Got a strange message?<br><span class="grad">Check it before you tap</span></h1>
-            <p class="lead">Paste a text, email, link or phone number. In seconds you will know if it looks like a scam and what to do. It is checked on your device and never stored.</p>
-            <form class="card glow chk-box" id="chk-form" action="link-checker.html" method="get" autocomplete="off">
-              <label for="chk-in" class="sr-only">Suspicious message, link or phone number</label>
-              <textarea id="chk-in" name="text" rows="3" maxlength="5000" spellcheck="false" placeholder="Paste the message, link or phone number here"></textarea>
-              <div class="chk-row">
-                <button type="button" class="btn btn-ghost" id="chk-paste" hidden><i data-icon="copy"></i>Paste</button>
-                <button type="submit" class="btn btn-primary" id="chk-go" data-ev="home-check-go"><i data-icon="radar"></i>Check it</button>
+            <span class="eyebrow"><span class="dot"></span>Free, no sign up</span>
+            <h1>Have you been hacked?<br><span class="grad">Check in 10 seconds</span></h1>
+            <p class="lead">See if your email or a password you use is in a data breach. Nothing you type is stored.</p>
+            <div class="card glow hx hx-hero" id="exposed">
+              <div class="hx-head">
+                <div class="hx-tabs" role="tablist" aria-label="Exposure checks">
+                  <button type="button" class="hx-tab on" role="tab" aria-selected="true" data-t="email"><i data-icon="mail"></i>My email</button>
+                  <button type="button" class="hx-tab" role="tab" aria-selected="false" data-t="password"><i data-icon="key"></i>My password</button>
+                </div>
               </div>
-              <div class="chk-alt">
-                <a href="link-checker.html#message" data-ev="home-check-shot"><i data-icon="smartphone"></i>Screenshot</a>
-                <a href="link-checker.html#qr" data-ev="home-check-qr"><i data-icon="qr"></i>QR code</a>
-                <a href="phone-check.html" data-ev="home-check-phone"><i data-icon="phoneCall"></i>Caller</a>
-                <a href="link-checker.html#email" data-ev="home-check-email"><i data-icon="mail"></i>Email</a>
+              <div class="hx-panel" data-p="email">
+                <form class="field" id="hx-email-form" autocomplete="off">
+                  <i data-icon="mail"></i>
+                  <input type="email" id="hx-email" placeholder="you@example.com" autocomplete="email" aria-label="Email address">
+                  <button class="btn btn-primary" type="submit" id="hx-email-go"><i data-icon="search"></i>Check</button>
+                </form>
+                <div class="privacy-note"><i data-icon="lock"></i>We never see or store your email. It is checked securely by XposedOrNot, a free breach database.</div>
+                <div id="hx-email-result" class="hx-result" hidden aria-live="polite"></div>
               </div>
-            </form>
+              <div class="hx-panel" data-p="password" hidden>
+                <form class="field" id="hx-pw-form" autocomplete="off">
+                  <i data-icon="key"></i>
+                  <input type="password" id="hx-pw" placeholder="Type a password to test" autocomplete="off" spellcheck="false" aria-label="Password to check">
+                  <button type="button" class="icon-btn hx-eye" id="hx-pw-show" aria-label="Show password"><i data-icon="eye"></i></button>
+                  <button class="btn btn-primary" type="submit" id="hx-pw-go"><i data-icon="search"></i>Check</button>
+                </form>
+                <div class="privacy-note"><i data-icon="lock"></i>Your password never leaves your device. Only the first 5 characters of a scrambled code are sent to Have I Been Pwned.</div>
+                <div id="hx-pw-result" class="hx-result" hidden aria-live="polite"></div>
+              </div>
+            </div>
           </div>
           <div class="chk-side">
-            <a class="quick-btn urgent" data-ev="home-scammed" href="help.html"><span class="qi"><i data-icon="alert"></i></span><span><b>I think I've been scammed</b><small>What to do right now, step by step</small></span></a>
+            <div class="do-grid">
+              <a class="do-card c-violet" href="scan-me.html" data-ev="home-do-scanme"><span class="icon-badge c-violet"><i data-icon="radar"></i></span><b>Scan me</b><small>Deep scan of what is online about you, with a score and fix list</small></a>
+              <a class="do-card c-pink" href="remove-my-data.html" data-ev="home-do-remove"><span class="icon-badge c-pink"><i data-icon="eyeOff"></i></span><b>Remove me from Google</b><small>Hide your phone, address and email from Google and people search sites</small></a>
+              <a class="do-card c-cyan" href="#scan" data-goto="scan" data-ev="home-do-dashboard"><span class="icon-badge c-cyan"><i data-icon="fingerprint"></i></span><b>Live dashboard</b><small>What every website can see about you, scored out of 100</small></a>
+              <a class="do-card c-amber" href="link-checker.html" data-ev="home-do-scamcheck"><span class="icon-badge c-amber"><i data-icon="hook"></i></span><b>Is this a scam?</b><small>Check a text, email, link or QR code</small></a>
+            </div>
             <a class="card alert-banner ab-breach nf-latest" href="#attacks" data-goto="attacks" data-ev="home-latest-attack"><span class="ab-txt"><span class="ab-k" id="nf-latest-k">New Attacks</span><b id="nf-latest-t">The latest cyber attacks and data breaches</b></span><span class="go"><i data-icon="arrow"></i></span></a>
+            <a class="quick-btn urgent" data-ev="home-scammed" href="help.html"><span class="qi"><i data-icon="alert"></i></span><span><b>I think I've been scammed</b><small>What to do right now, step by step</small></span></a>
             <div class="card app-cta" id="app-cta" hidden>
               <span class="icon-badge c-cyan"><i data-icon="smartphone"></i></span>
               <div><b>Get the free app</b><small>One tap from your home screen. Share any odd text to it.</small></div>
               <button type="button" class="btn btn-primary btn-sm" data-install>Install</button>
-            </div>
-            <div class="home-tiles">
-              <a class="ht" href="#exposed" data-goto="exposed" data-ev="home-am-i-exposed"><i data-icon="database"></i><b>Has my email leaked?</b></a>
-              <a class="ht" href="passwords.html" data-ev="home-tile-pw"><i data-icon="key"></i><b>Make a strong password</b></a>
-              <a class="ht" href="phishing.html#quiz" data-ev="home-tile-quiz"><i data-icon="hook"></i><b>Scam or legit quiz</b></a>
-              <a class="ht" href="tools.html" data-goto="tools" data-ev="home-all-tools"><i data-icon="sparkles"></i><b>All free tools</b></a>
             </div>
           </div>
         </div>
@@ -89,62 +102,17 @@
         </div>
         <div class="nf-home" data-mtab="attacks">
           <p class="muted bn-stamp" id="nf-stamp">Checked twice a day.</p>
-          <div class="nf-compact" id="nf-list" data-limit="10" data-src="assets/js/news.js?v=38"></div>
+          <div class="nf-compact" id="nf-list" data-limit="10" data-src="assets/js/news.js?v=39"></div>
           <a class="btn btn-ghost nf-all" href="scams.html" data-ev="home-attacks-all"><i data-icon="alert"></i>See all attacks, by country</a>
         </div>
 
-        <!-- 02 AM I EXPOSED? -->
-        <div class="zone-head zone-tab" data-mtab="exposed" data-rail="exposed">
-          <span class="zone-n" aria-hidden="true">02</span>
-          <span class="zone-k">// exposure check</span>
-          <h2>Am I exposed?</h2>
-          <p>Has your email or password leaked, and what can a stranger find? Nothing you type is stored.</p>
-        </div>
-        <div class="card hx" id="exposed" data-mtab="exposed">
-          <div class="hx-head">
-            <div class="hx-tabs" role="tablist" aria-label="Exposure checks">
-              <button type="button" class="hx-tab on" role="tab" aria-selected="true" data-t="email"><i data-icon="mail"></i>My email</button>
-              <button type="button" class="hx-tab" role="tab" aria-selected="false" data-t="password"><i data-icon="key"></i>My password</button>
-              <button type="button" class="hx-tab" role="tab" aria-selected="false" data-t="name"><i data-icon="userSearch"></i>My name</button>
-            </div>
-          </div>
-          <div class="hx-panel" data-p="email">
-            <form class="field" id="hx-email-form" autocomplete="off">
-              <i data-icon="mail"></i>
-              <input type="email" id="hx-email" placeholder="you@example.com" autocomplete="email" aria-label="Email address">
-              <button class="btn btn-primary" type="submit" id="hx-email-go"><i data-icon="search"></i>Check</button>
-            </form>
-            <div class="privacy-note"><i data-icon="lock"></i>We never see or store your email. It is checked securely by XposedOrNot, a free breach database.</div>
-            <div id="hx-email-result" class="hx-result" hidden aria-live="polite"></div>
-          </div>
-          <div class="hx-panel" data-p="password" hidden>
-            <form class="field" id="hx-pw-form" autocomplete="off">
-              <i data-icon="key"></i>
-              <input type="password" id="hx-pw" placeholder="Type a password to test" autocomplete="off" spellcheck="false" aria-label="Password to check">
-              <button type="button" class="icon-btn hx-eye" id="hx-pw-show" aria-label="Show password"><i data-icon="eye"></i></button>
-              <button class="btn btn-primary" type="submit" id="hx-pw-go"><i data-icon="search"></i>Check</button>
-            </form>
-            <div class="privacy-note"><i data-icon="lock"></i>Your password never leaves your device. Only the first 5 characters of a scrambled code are sent to Have I Been Pwned.</div>
-            <div id="hx-pw-result" class="hx-result" hidden aria-live="polite"></div>
-          </div>
-          <div class="hx-panel" data-p="name" hidden>
-            <form class="hx-name" id="hx-name-form" autocomplete="off">
-              <div class="field"><i data-icon="user"></i><input type="text" id="hx-name" placeholder="Your full name" aria-label="Your full name"></div>
-              <div class="field"><i data-icon="pin"></i><input type="text" id="hx-city" placeholder="City (optional)" aria-label="City"></div>
-              <button class="btn btn-primary" type="submit"><i data-icon="search"></i>Search me</button>
-            </form>
-            <div class="privacy-note"><i data-icon="lock"></i>Opens Google searches in new tabs, like a stalker would. Nothing is sent to us.</div>
-            <div id="hx-name-result" class="hx-result" hidden aria-live="polite"></div>
-          </div>
-        </div>
-
-
-        <div class="zone-head zone-sub" data-mtab="exposed" data-rail="scan">
-          <span class="zone-k">// live scan</span>
+        <!-- 02 LIVE DASHBOARD -->
+        <div class="zone-head zone-sub" data-mtab="dash" data-rail="scan">
+          <span class="zone-k">// live dashboard</span>
           <h2>What every website can see about you</h2>
           <p>Nothing to install and nothing to type. Any website reads this the moment you open it.</p>
         </div>
-        <div class="card glow scan" id="scan" data-mtab="exposed">
+        <div class="card glow scan" id="scan" data-mtab="dash">
           <div class="scan-top">
             <div class="scan-dots"><i></i><i></i><i></i></div>
             <span id="scan-text">exposedyet://scan --target=you</span>
@@ -226,7 +194,7 @@
         </div>
 
         <!-- EXPOSURE SCORE -->
-        <div class="card glow exposure" id="exposure" data-mtab="exposed">
+        <div class="card glow exposure" id="exposure" data-mtab="dash">
           <div class="exposure-left">
             <div class="ip-label" style="text-align:center">Your privacy exposure</div>
             <div class="gauge" style="margin:10px auto 0">
@@ -262,7 +230,7 @@
         </div>
 
         <!-- SECURITY HEALTH -->
-        <div class="card health" id="health" data-mtab="exposed">
+        <div class="card health" id="health" data-mtab="dash">
           <div class="health-head">
             <h3><i data-icon="shieldCheck"></i>Your security health</h3>
             <span class="health-chip" id="health-chip">Checking…</span>
@@ -271,7 +239,7 @@
           <div class="findings" id="health-list"></div>
         </div>
 
-        <details class="card wim-box" data-mtab="exposed">
+        <details class="card wim-box" data-mtab="dash">
           <summary><i data-icon="info"></i>Should I be worried? What this means</summary>
           <p class="muted">Not really, but it is useful to know. Advertisers combine these details to build a profile of you, and scammers use your city and provider to make fake messages look believable.</p>
           <ul class="wim-list">
@@ -292,6 +260,23 @@
           <h2>Every free tool</h2>
           <p>Grouped by what you need right now. Tap a group to open it. Our tools run in your browser, so what you type stays on your device.</p>
         </div>
+        <div class="card glow scam-box" id="scam-box">
+          <h3><i data-icon="hook"></i>Is this message a scam?</h3>
+            <form class="chk-box" id="chk-form" action="link-checker.html" method="get" autocomplete="off">
+              <label for="chk-in" class="sr-only">Suspicious message, link or phone number</label>
+              <textarea id="chk-in" name="text" rows="3" maxlength="5000" spellcheck="false" placeholder="Paste the message, link or phone number here"></textarea>
+              <div class="chk-row">
+                <button type="button" class="btn btn-ghost" id="chk-paste" hidden><i data-icon="copy"></i>Paste</button>
+                <button type="submit" class="btn btn-primary" id="chk-go" data-ev="home-check-go"><i data-icon="radar"></i>Check it</button>
+              </div>
+              <div class="chk-alt">
+                <a href="link-checker.html#message" data-ev="home-check-shot"><i data-icon="smartphone"></i>Screenshot</a>
+                <a href="link-checker.html#qr" data-ev="home-check-qr"><i data-icon="qr"></i>QR code</a>
+                <a href="phone-check.html" data-ev="home-check-phone"><i data-icon="phoneCall"></i>Caller</a>
+                <a href="link-checker.html#email" data-ev="home-check-email"><i data-icon="mail"></i>Email</a>
+              </div>
+            </form>
+        </div>
         <div class="grid grid-3 tg-grid">
           <div class="card tg">
             <a class="tg-head" href="tools.html#scam"><span class="icon-badge c-amber"><i data-icon="radar"></i></span><h3>Is this a scam?</h3></a>
@@ -308,9 +293,10 @@
             <a class="tg-head" href="tools.html#about-me"><span class="icon-badge c-violet"><i data-icon="userSearch"></i></span><h3>What is out there about me?</h3></a>
             <p>What leaked, what websites can see, and what a stranger could find.</p>
             <ul class="tg-list">
+            <li><a class="tg-l" href="scan-me.html">Scan me: deep scan of what is online about me</a></li>
             <li><a class="tg-l" href="footprint.html#breach">Has my email been hacked?</a></li>
             <li><a class="tg-l" href="passwords.html#checker">Has my password leaked?</a></li>
-            <li><a class="tg-l" href="footprint.html#search">What is online about me?</a></li>
+            <li><a class="tg-l" href="remove-my-data.html#google">Remove me from Google</a></li>
             <li><a class="tg-l" href="scams.html#companies">Has this company been hacked?</a></li>
             </ul>
             <a class="tg-all" href="tools.html#about-me">See every tool in this group <i data-icon="arrow"></i></a>
@@ -408,14 +394,14 @@
   </main>
 
   <footer id="site-footer" data-mtab="more"></footer>
-  <script src="assets/js/common.js?v=38" defer></script>
-  <script src="assets/js/home.js?v=38" defer></script>
-  <script src="assets/js/breachdb.js?v=38" defer></script>
-  <script src="assets/js/footprint.js?v=38" defer></script>
-  <script src="assets/js/homechecks.js?v=38" defer></script>
-  <script src="assets/js/news-feed.js?v=38" defer></script>
-  <script src="assets/js/mobileapp.js?v=38" defer></script>
-  <script src="assets/js/guides-list.js?v=38" defer></script>
-  <script src="assets/js/scams.js?v=38" defer></script>
+  <script src="assets/js/common.js?v=39" defer></script>
+  <script src="assets/js/home.js?v=39" defer></script>
+  <script src="assets/js/breachdb.js?v=39" defer></script>
+  <script src="assets/js/footprint.js?v=39" defer></script>
+  <script src="assets/js/homechecks.js?v=39" defer></script>
+  <script src="assets/js/news-feed.js?v=39" defer></script>
+  <script src="assets/js/mobileapp.js?v=39" defer></script>
+  <script src="assets/js/guides-list.js?v=39" defer></script>
+  <script src="assets/js/scams.js?v=39" defer></script>
 </body>
 </html>

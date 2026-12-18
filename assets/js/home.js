@@ -631,7 +631,7 @@
   let MAP = null, IPLL = null, PENDING = null;
   // On phones the map can sit in a hidden tab: draw it the first time it becomes visible
   window.addEventListener("ey-tab", (e) => {
-    if (e.detail !== "exposed" && e.detail !== "all") return;
+    if (e.detail !== "dash" && e.detail !== "all") return;
     setTimeout(() => {
       if (PENDING && $("map").offsetWidth > 0) { const p = PENDING; PENDING = null; showMap(p[0], p[1]); return; }
       if (MAP) { try { MAP.invalidateSize(); } catch (x) {} }
@@ -1326,7 +1326,7 @@
     let started = false;
     const start = () => { if (started) return; started = true; requestAnimationFrame(() => setTimeout(run, 0)); };
     const phone = window.matchMedia("(max-width: 760px)").matches && document.body.classList.contains("m-app");
-    if (!phone || DEMO || /^#(exposed|scan|exposure|health)$/.test(location.hash)) { start(); return; }
-    window.addEventListener("ey-tab", (e) => { if (e.detail === "exposed" || e.detail === "all") start(); });
+    if (!phone || DEMO || /^#(dash|scan|exposure|health)$/.test(location.hash)) { start(); return; }
+    window.addEventListener("ey-tab", (e) => { if (e.detail === "dash" || e.detail === "all") start(); });
   });
 })();

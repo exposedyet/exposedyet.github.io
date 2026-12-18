@@ -2,10 +2,10 @@
 (function () {
   "use strict";
   const mq = window.matchMedia("(max-width: 760px)");
-  const TABS = [["home", "radar", "Check"], ["exposed", "database", "Exposed?"], ["attacks", "alert", "New Attacks"], ["more", "sparkles", "Tools"]];
+  const TABS = [["home", "shieldCheck", "Check"], ["dash", "fingerprint", "Dashboard"], ["attacks", "alert", "New Attacks"], ["more", "sparkles", "Tools"]];
   const NAMES = TABS.map((t) => t[0]);
   // links inside the page that belong to a tab
-  const ANCHOR_TAB = { top: "home", check: "home", scan: "exposed", exposure: "exposed", health: "exposed", tools: "more", "scams-now": "more", faq: "more" };
+  const ANCHOR_TAB = { top: "home", check: "home", exposed: "home", scan: "dash", exposure: "dash", health: "dash", tools: "more", "scam-box": "more", "scams-now": "more", faq: "more" };
   let bar = null, cur = null;
   const CALM = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -77,7 +77,7 @@
 
   // ---------- computers: a slim section rail on the right with every section of the page ----------
   const dq = window.matchMedia("(min-width: 1280px)");
-  const RAIL = [["home", "home", "Home", "top"], ["attacks", "alert", "New Attacks", "attacks"], ["exposed", "database", "Exposed?", "exposed"], ["scan", "radar", "Scan", "scan"], ["tools", "sparkles", "Tools", "tools"], ["learn", "listCheck", "Learn", "scams-now"]];
+  const RAIL = [["home", "shieldCheck", "Check", "top"], ["attacks", "alert", "New Attacks", "attacks"], ["scan", "fingerprint", "Dashboard", "scan"], ["tools", "sparkles", "Tools", "tools"], ["learn", "listCheck", "Learn", "scams-now"]];
   let rail = null, ticking = false;
   function firstOf(t) { return t === "home" ? document.querySelector(".hero") : document.querySelector('[data-rail="' + t + '"]'); }
   function spy() {

@@ -1759,7 +1759,7 @@ Leaked data includes: ||| Dati trapelati:
 What to do now ||| Cosa fare adesso
 Also found in: ||| Trovata anche in:
 Email breach check ||| Controllo violazioni email
-: when you press Check, your email address is sent securely (HTTPS) to api.xposedornot.com, a free breach database, so it can tell you which breaches it appears in. ExposedYet never receives or stores it. If you choose "Double check on Have I Been Pwned", the email is only copied to your clipboard. ||| : quando premi Controlla, il tuo indirizzo email viene inviato in modo sicuro (HTTPS) ad api.xposedornot.com, un database gratuito di violazioni, per sapere in quali violazioni compare. ExposedYet non lo riceve e non lo salva mai. Se scegli "Ricontrolla su Have I Been Pwned", l'email viene solo copiata negli appunti.
+: when you press Check or Start my scan, your email address is sent securely (HTTPS) to api.xposedornot.com, a free breach database, so it can tell you which breaches it appears in. ExposedYet never receives or stores it. If you choose "Double check on Have I Been Pwned", the email is only copied to your clipboard. ||| : quando premi Controlla o Avvia la scansione, il tuo indirizzo email viene inviato in modo sicuro (HTTPS) ad api.xposedornot.com, un database gratuito di violazioni, per sapere in quali violazioni compare. ExposedYet non lo riceve e non lo salva mai. Se scegli "Ricontrolla su Have I Been Pwned", l'email viene solo copiata negli appunti.
 Found in at least 1 data breach ||| Trovata in almeno 1 violazione di dati
 Found in at least {n} data breaches ||| Trovata in almeno {n} violazioni di dati
 No database knows every breach. Have I Been Pwned is the largest and often finds more, so press Double check to see the full list. ||| Nessun database conosce tutte le violazioni. Have I Been Pwned è il più grande e spesso ne trova di più, quindi premi Ricontrolla per vedere l'elenco completo.
@@ -2814,3 +2814,139 @@ Tap Install app or Add to Home screen ||| Tocca Installa app o Aggiungi a scherm
 The name changes a little between browsers. ||| Il nome cambia un po' da un browser all'altro.
 Tap Install ||| Tocca Installa
 Learn ||| Impara
+Free, no sign up ||| Gratis, senza registrazione
+Have you been hacked? ||| Ti hanno hackerato?
+Check in 10 seconds ||| Scoprilo in 10 secondi
+See if your email or a password you use is in a data breach. Nothing you type is stored. ||| Scopri se la tua email o una password che usi è finita in un furto di dati. Nulla di ciò che scrivi viene salvato.
+Scan me ||| Scansionami
+Deep scan of what is online about you, with a score and fix list ||| Scansione completa di ciò che c'è online su di te, con punteggio e cose da sistemare
+Remove me from Google ||| Toglimi da Google
+Hide your phone, address and email from Google and people search sites ||| Nascondi telefono, indirizzo ed email da Google e dai siti di ricerca persone
+Live dashboard ||| Dashboard dal vivo
+What every website can see about you, scored out of 100 ||| Cosa vede di te ogni sito web, con un punteggio su 100
+Is this a scam? ||| È una truffa?
+Check a text, email, link or QR code ||| Controlla un SMS, una email, un link o un codice QR
+Is this message a scam? ||| Questo messaggio è una truffa?
+Dashboard ||| Dashboard
+Remove me ||| Rimuovimi
+Scan me: deep scan of what is online about me ||| Scansionami: cosa c'è online su di me
+Run my full Scan me ||| Fai la scansione completa
+Scan Me: Free Deep Scan of What Is Online About You · ExposedYet ||| Scansionami: scansione gratuita di ciò che c'è online su di te · ExposedYet
+One free scan for your email, name, phone and username. See your data breaches, what a stranger finds on Google and people search sites, your exposure score and exactly how to fix it. ||| Una scansione gratuita per email, nome, telefono e nome utente. Scopri i furti di dati che ti riguardano, cosa trova uno sconosciuto su Google e sui siti di ricerca persone, il tuo punteggio di esposizione e come rimediare.
+Deep scan ||| Scansione completa
+Scan me: ||| Scansionami:
+what is out there about you? ||| cosa c'è in giro su di te?
+One scan for your email, name, phone and username. We check data breaches for you, then guide you through the searches a stranger would run. Mark what you find and get your exposure score and a fix list. ||| Una sola scansione per email, nome, telefono e nome utente. Controlliamo noi i furti di dati, poi ti guidiamo nelle ricerche che farebbe uno sconosciuto. Segna cosa trovi e ottieni il tuo punteggio di esposizione e l'elenco delle cose da sistemare.
+Full name ||| Nome e cognome
+City or town ||| Città o paese
+(optional) ||| (facoltativo)
+Phone number ||| Numero di telefono
+Username ||| Nome utente
+Where you live ||| Dove vivi
+Australia ||| Australia
+United Kingdom ||| Regno Unito
+United States ||| Stati Uniti
+Italy ||| Italia
+Somewhere else ||| Altrove
+Start my scan ||| Avvia la scansione
+Only your email is sent, to the free XposedOrNot breach database. Everything else stays on this page and only builds the searches that open in Google when you tap them. Nothing is stored. ||| Viene inviata solo la tua email, al database gratuito XposedOrNot. Tutto il resto rimane in questa pagina e serve solo a creare le ricerche che si aprono su Google quando le tocchi. Nulla viene salvato.
+Data breaches ||| Furti di dati
+Hacked companies that leaked your email, and what leaked with it. ||| Aziende attaccate che hanno perso la tua email, e cosa è uscito insieme.
+Also check a password you use ||| Controlla anche una password che usi
+What a stranger finds on Google ||| Cosa trova uno sconosciuto su Google
+Tap Open, look at the first page of results, then mark what you saw. Only you can see real people results, so this part needs your eyes. ||| Tocca Apri, guarda la prima pagina di risultati e poi segna cosa hai visto. Solo tu puoi riconoscere i risultati che parlano davvero di te, quindi qui servono i tuoi occhi.
+People search sites ||| Siti di ricerca persone
+Sites that sell your address, phone number and relatives. If you are listed, the Remove button takes you to the opt out page. ||| Siti che vendono indirizzo, numero di telefono e parenti. Se ci sei, il pulsante Rimuovi ti porta alla pagina di cancellazione.
+Your fix list ||| Le cose da sistemare
+Built from your results. Start at the top. ||| Create in base ai tuoi risultati. Parti dall'alto.
+Want a second opinion? ||| Vuoi un secondo parere?
+These outside services run their own scans. They are separate companies: what you type there goes to them, under their own privacy policy. ||| Questi servizi esterni fanno le loro scansioni. Sono aziende separate: ciò che scrivi lì arriva a loro, secondo la loro informativa sulla privacy.
+Mozilla Monitor ||| Mozilla Monitor
+Free breach scan and alerts from the makers of Firefox. Its data broker removal is a paid extra and covers the USA only. ||| Scansione gratuita dei furti di dati e avvisi, dai creatori di Firefox. La rimozione dai data broker è a pagamento e copre solo gli Stati Uniti.
+The largest free database of data breaches. Paste your email to see every breach it knows. ||| Il più grande database gratuito di furti di dati. Incolla la tua email per vedere tutti quelli che conosce.
+Pentester ||| Pentester
+Free email scan of breaches, the dark web and data brokers. It sells paid removal plans, so you do not have to buy anything to see the scan. ||| Scansione gratuita della tua email tra furti di dati, dark web e data broker. Vende piani di rimozione a pagamento, ma non devi comprare nulla per vedere la scansione.
+Open ||| Apri
+Found me ||| Ci sono
+Nothing ||| Niente
+Remove ||| Rimuovi
+Your name on Google ||| Il tuo nome su Google
+Photos of you ||| Le tue foto
+Images linked to your name. ||| Immagini collegate al tuo nome.
+Your social media profiles ||| I tuoi profili social
+Facebook, Instagram, LinkedIn, TikTok and X. ||| Facebook, Instagram, LinkedIn, TikTok e X.
+Your address or phone next to your name ||| Indirizzo o telefono accanto al tuo nome
+Pages that list where you live or how to call you. ||| Pagine che mostrano dove vivi o come chiamarti.
+Documents that mention you ||| Documenti che ti nominano
+PDF, Word and Excel files, such as old CVs, minutes and lists. ||| File PDF, Word ed Excel, come vecchi CV, verbali ed elenchi.
+Where your email appears ||| Dove compare la tua email
+Websites that show your email address in public. ||| Siti che mostrano pubblicamente il tuo indirizzo email.
+Your email in leaked lists ||| La tua email in liste rubate
+Paste sites where hackers dump stolen lists. ||| Siti dove gli hacker pubblicano liste rubate.
+Where your phone number appears ||| Dove compare il tuo numero di telefono
+Websites that show your number in public. ||| Siti che mostrano pubblicamente il tuo numero.
+Your username everywhere ||| Il tuo nome utente ovunque
+Accounts and posts that use the same username. ||| Account e post che usano lo stesso nome utente.
+Everything with your exact name. ||| Tutto ciò che contiene il tuo nome esatto.
+Everything with your exact name and town. ||| Tutto ciò che contiene il tuo nome esatto e la tua città.
+Add your name, phone or username above to see these checks. ||| Inserisci sopra nome, telefono o nome utente per vedere questi controlli.
+Add your full name above to check people search sites. ||| Inserisci sopra nome e cognome per controllare i siti di ricerca persone.
+Every opt out link for your country ||| Tutti i link di cancellazione per il tuo paese
+High exposure ||| Esposizione alta
+Medium exposure ||| Esposizione media
+Low exposure ||| Esposizione bassa
+Your exposure score, from the breaches we found and what you mark below. Higher means more of you is out there. ||| Il tuo punteggio di esposizione, in base ai furti di dati trovati e a ciò che segni qui sotto. Più è alto, più cose su di te sono in giro.
+data breaches ||| furti di dati
+public results ||| risultati pubblici
+checks done ||| controlli fatti
+fixes to do ||| cose da sistemare
+Nothing to fix yet. Mark your results above and the fixes appear here. ||| Ancora niente da sistemare. Segna i risultati qui sopra e le soluzioni compariranno qui.
+Stop using the leaked password ||| Smetti di usare la password rubata
+Change it on every account that uses it. A password manager makes this easy. ||| Cambiala su ogni account che la usa. Un gestore di password rende tutto più facile.
+Make a strong password ||| Crea una password sicura
+Change the passwords leaked in breaches ||| Cambia le password uscite nei furti di dati
+Change your password on the breached sites ||| Cambia la password sui siti attaccati
+Start with your email account and anything with money. Never reuse a password. ||| Inizia dall'account email e da tutto ciò che riguarda soldi. Non riusare mai una password.
+Turn on two step login ||| Attiva l'accesso in due passaggi
+Add a code or passkey to email, banking and social media, so a stolen password alone is useless. ||| Aggiungi un codice o una passkey a email, banca e social, così una password rubata da sola non basta.
+Show me how ||| Mostrami come
+Expect scam messages that use your details ||| Aspettati messaggi truffa che usano i tuoi dati
+Scammers use leaked phone numbers, addresses and birthdays to sound real. Never act on a message you did not expect. ||| I truffatori usano numeri, indirizzi e date di nascita rubati per sembrare credibili. Non agire mai su un messaggio che non aspettavi.
+Check a message ||| Controlla un messaggio
+Ask Google to hide your phone, address or email ||| Chiedi a Google di nascondere telefono, indirizzo o email
+Google's free Results about you tool removes results that show your contact details and alerts you when new ones appear. ||| Lo strumento gratuito di Google Risultati che ti riguardano rimuove i risultati con i tuoi contatti e ti avvisa quando ne compaiono di nuovi.
+Open Results about you ||| Apri Risultati che ti riguardano
+Remove yourself from {site} ||| Cancellati da {site}
+Search {site} for your name. ||| Cerca il tuo nome su {site}.
+Find your listing and use the opt out page. It is free. ||| Trova la tua scheda e usa la pagina di cancellazione. È gratis.
+Your email is in a leaked list ||| La tua email è in una lista rubata
+Change your email password now and turn on two step login. ||| Cambia subito la password della email e attiva l'accesso in due passaggi.
+Ask websites to delete what they show ||| Chiedi ai siti di cancellare ciò che mostrano
+Use our free letter to ask any site or company to delete your data. ||| Usa la nostra lettera gratuita per chiedere a qualsiasi sito o azienda di cancellare i tuoi dati.
+Write the letter ||| Scrivi la lettera
+Close accounts you no longer use ||| Chiudi gli account che non usi più
+Old accounts leak data and can be taken over. ||| I vecchi account perdono dati e possono essere rubati.
+Find my accounts ||| Trova i miei account
+Clear old Google results after a site deletes them ||| Elimina i vecchi risultati di Google dopo che un sito li ha cancellati
+Google can show a page for a while after it changes. This tool removes the old copy. ||| Google può mostrare una pagina per un po' anche dopo che è cambiata. Questo strumento elimina la vecchia copia.
+Remove outdated result ||| Rimuovi il risultato obsoleto
+Add your email above to check data breaches. ||| Inserisci sopra la tua email per controllare i furti di dati.
+Fill in at least your email or your name ||| Inserisci almeno la tua email o il tuo nome
+Google and people search sites ||| Google e dai siti di ricerca persone
+Remove your phone, address and email from Google ||| Togli telefono, indirizzo ed email da Google
+Google has a free tool that finds search results showing your contact details and removes them on request. It also alerts you when new ones appear. ||| Google ha uno strumento gratuito che trova i risultati con i tuoi contatti e li rimuove su richiesta. Ti avvisa anche quando ne compaiono di nuovi.
+Sign in with your Google account. ||| Accedi con il tuo account Google.
+Add your details ||| Aggiungi i tuoi dati
+Your name, phone numbers, home address and email. ||| Nome, numeri di telefono, indirizzo di casa ed email.
+Tap Remove on each result ||| Tocca Rimuovi su ogni risultato
+Google reviews each request, usually within a few days. ||| Google esamina ogni richiesta, di solito in pochi giorni.
+Not sure what is out there? Scan me ||| Non sai cosa c'è in giro? Scansionami
+Google only hides the result from its search. The page itself stays online, so also opt out of the sites below or send the deletion letter. ||| Google nasconde il risultato solo dalla sua ricerca. La pagina resta online, quindi cancellati anche dai siti qui sotto o invia la lettera di cancellazione.
+One deep scan of your email, name, phone and username, with an exposure score and a fix list. ||| Una scansione completa di email, nome, telefono e nome utente, con punteggio di esposizione ed elenco delle cose da sistemare.
+New ||| Nuovo
+// live dashboard ||| // dashboard dal vivo
+What to do right now, step by step ||| Cosa fare subito, passo per passo
+Exposure checks ||| Controlli di esposizione
+Sydney ||| Milano
+Scan me ||| Scansionami
+: only your email goes out, to the same breach database. Your name, town, phone number and username never leave your device: they only build Google searches that open when you tap them. Your Found and Nothing marks stay in the page and are gone when you close it. ||| : esce solo la tua email, verso lo stesso database di violazioni. Nome, città, numero di telefono e nome utente non lasciano mai il tuo dispositivo: servono solo a creare ricerche Google che si aprono quando le tocchi. I segni Ci sono e Niente restano nella pagina e spariscono quando la chiudi.

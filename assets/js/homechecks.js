@@ -90,6 +90,6 @@
       $("hx-pw-show").innerHTML = SS.icon(showing ? "eyeOff" : "eye");
     });
     $("hx-pw").addEventListener("input", () => { $("hx-pw-result").hidden = true; });
-    $("hx-name-form").addEventListener("submit", (e) => { e.preventDefault(); searchName(); });
+    if ($("hx-name-form")) $("hx-name-form").addEventListener("submit", (e) => { e.preventDefault(); searchName(); });
   });
 })();
