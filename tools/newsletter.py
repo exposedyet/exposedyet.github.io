@@ -15,6 +15,7 @@ import json
 import os
 import subprocess
 import sys
+import urllib.error
 import urllib.request
 from email.utils import format_datetime
 
@@ -190,9 +191,12 @@ def brevo(path, payload):
     req = urllib.request.Request("https://api.brevo.com/v3/" + path, data=json.dumps(payload).encode(), method="POST",
                                  headers={"content-type": "application/json", "accept": "application/json",
                                           "api-key": os.environ.get("BREVO_API_KEY", "added-by-proxy")})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        raw = r.read()
-        return json.loads(raw) if raw else {}
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            raw = r.read()
+            return json.loads(raw) if raw else {}
+    except urllib.error.HTTPError as err:
+        sys.exit(f"Brevo {path}: HTTP {err.code} {err.read().decode(errors='replace')[:400]}")
 
 
 def send(lang, live):
