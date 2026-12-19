@@ -2974,3 +2974,4 @@ What every website sees about you ||| Cosa vede di te ogni sito
 Every free tool, grouped by need ||| Tutti gli strumenti gratuiti, divisi per esigenza
 Scam guides, habits and answers ||| Guide sulle truffe, buone abitudini e risposte
 While a tab is open, the home page also remembers which section you were on, and forgets it when you close the tab. ||| Finché la scheda resta aperta, la home ricorda anche in quale sezione eri, e lo dimentica quando chiudi la scheda.
+Or choose what you need ||| Oppure scegli cosa ti serve
