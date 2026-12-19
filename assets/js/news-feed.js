@@ -33,6 +33,7 @@
     return id;
   }
 
+  // one entry: what happened is always shown; who is affected and what to do open on a click
   function card(x) {
     const t = text(x), u = safeUrl(x.u);
     return '<article class="bn-item nf-item" id="' + esc(idOf(x)) + '" data-c="' + esc(x.c) + '">' +
@@ -41,13 +42,14 @@
       '<time class="bn-when" datetime="' + esc(x.d) + '">' + esc(date(x.d)) + "</time>" +
       (x.un ? '<span class="tag nf-un">' + esc(T("Not fully confirmed")) + "</span>" : "") + "</div>" +
       '<h3><span class="nf-org">' + esc(x.org) + "</span> " + esc(t.t) + "</h3>" +
+      '<p class="nf-s">' + esc(t.s) + "</p>" +
+      '<div class="nf-foot"><details class="nf-det"><summary>' + SS.icon("arrow") + "<span>" + esc(T("Who is affected and what to do")) + "</span></summary>" +
       '<dl class="bn-facts">' +
-      "<dt>" + esc(T("What happened")) + "</dt><dd>" + esc(t.s) + "</dd>" +
       "<dt>" + esc(T("Who is affected")) + "</dt><dd>" + esc(t.who) + "</dd>" +
       "<dt>" + esc(T("What to do")) + "</dt><dd>" + esc(t.todo) + "</dd>" +
-      "</dl>" +
+      "</dl></details>" +
       (u ? '<p class="nf-src">' + esc(T("Source")) + ': <a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer" data-ev="news-source">' + esc(x.src || new URL(u).hostname) + "</a></p>" : "") +
-      "</article>";
+      "</div></article>";
   }
 
   // short card for the home page: what happened in a few lines, the full entry is one tap away
@@ -75,18 +77,34 @@
     }
   }
 
-  function render(code) {
+  // the full page shows 15 entries at a time, filtered by country and by the search box
+  const STEP = 15;
+  let cur = "ALL", shown = STEP;
+  const norm = (v) => String(v || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  function matches(x, q) {
+    if (!q) return true;
+    const t = text(x);
+    return norm([x.org, t.t, t.s, t.who, x.src].join(" ")).includes(q);
+  }
+  function render(code, keep) {
     const host = $("nf-list");
     if (!host) return;
-    const list = items().filter((x) => code === "ALL" || x.c === code);
+    if (code) cur = code;
+    if (!keep) shown = STEP;
+    const qEl = $("nf-q"), q = norm(qEl && qEl.value.trim());
+    const list = items().filter((x) => (cur === "ALL" || x.c === cur) && matches(x, q));
     if (!list.length) {
-      host.innerHTML = '<div class="alert good"><i data-icon="checkCircle"></i><div><h3>' + esc(T("Nothing recent here")) + "</h3><p>" +
-        esc(T("{place}: no serious incidents on the list lately.", { place: place(code) })) + "</p></div></div>";
+      host.innerHTML = q
+        ? '<div class="alert info"><i data-icon="search"></i><div><h3>' + esc(T("No match on the list")) + "</h3><p>" +
+          esc(T("Nothing here matches {q}. Try another spelling, or search past breaches of any company below.", { q: qEl.value.trim() })) +
+          ' <a href="#companies">' + esc(T("Search past breaches")) + "</a></p></div></div>"
+        : '<div class="alert good"><i data-icon="checkCircle"></i><div><h3>' + esc(T("Nothing recent here")) + "</h3><p>" +
+          esc(T("{place}: no serious incidents on the list lately.", { place: place(cur) })) + "</p></div></div>";
       SS.hydrateIcons(host);
       return;
     }
     let out = "", month = "";
-    list.forEach((x) => {
+    list.slice(0, shown).forEach((x) => {
       const m = x.d.slice(0, 7);
       if (m !== month) {
         if (month) out += "</div>";
@@ -95,8 +113,20 @@
       }
       out += card(x);
     });
-    host.innerHTML = out + "</div>";
+    out += "</div>";
+    const left = list.length - shown;
+    if (left > 0) out += '<button class="btn ghost nf-more" type="button" data-ev="news-more">' + SS.icon("arrow") +
+      "<span>" + esc(T("Show {n} more ({left} left)", { n: Math.min(STEP, left), left: left })) + "</span></button>";
+    host.innerHTML = out;
     SS.hydrateIcons(host);
+    const more = host.querySelector(".nf-more");
+    if (more) more.addEventListener("click", () => {
+      const next = list[shown];
+      shown += STEP;
+      render(null, true);
+      const el = next && document.getElementById(idOf(next));
+      if (el) { const f = el.querySelector("summary"); if (f) f.focus({ preventScroll: true }); }
+    });
   }
 
   function buildTabs() {
@@ -162,13 +192,30 @@
     stamp();
     if (host.dataset.limit) { renderShort(host); return; }
     buildTabs();
-    render("ALL");
-    // a link from the home page to one entry: the list is drawn after the browser looked for it, so scroll to it now
+    const q = $("nf-q");
+    if (q) {
+      let tm = 0, counted = false;
+      q.addEventListener("input", () => {
+        clearTimeout(tm);
+        tm = setTimeout(() => {
+          render(null);
+          if (!counted && q.value.trim()) { counted = true; SS.event("news-search", true); }
+        }, 150);
+      });
+    }
+    // a link from the home page to one entry: draw enough of the list to include it, open it and scroll to it
     const h = decodeURIComponent(location.hash.slice(1));
+    if (h && /^n-/.test(h)) {
+      const pos = items().findIndex((x) => idOf(x) === h);
+      if (pos >= STEP) shown = Math.ceil((pos + 1) / STEP) * STEP;
+    }
+    render("ALL", true);
     const el = h && /^n-/.test(h) && document.getElementById(h);
     if (el) {
       el.classList.add("nf-hit");
-      requestAnimationFrame(() => el.scrollIntoView({ block: "start" }));
+      const d = el.querySelector("details");
+      if (d) d.open = true;
+      requestAnimationFrame(() => el.scrollIntoView({ block: "start", behavior: "instant" }));
     }
   }
 })();

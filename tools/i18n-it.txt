@@ -2961,3 +2961,16 @@ Almost done. Check your inbox and click the link in our confirmation email. If y
 That did not work. Please try again in a minute. ||| Non ha funzionato. Riprova tra un minuto.
 Weekly New Attacks email ||| Email settimanale New Attacks
 : only if you sign up. Your email address goes to Brevo (brevo.com), the email service that keeps the list and sends the email. You are added only after you click the link in the confirmation email, and every email has a one click unsubscribe link. Like most email services, Brevo can record whether an email was delivered, opened or clicked. We use your address only to send this email, never sell or share it, and you can ask us to delete it at hello@exposedyet.com. ||| : solo se ti iscrivi. Il tuo indirizzo email va a Brevo (brevo.com), il servizio di email che conserva l'elenco e invia l'email. Vieni aggiunto solo dopo aver cliccato il link nell'email di conferma, e ogni email ha un link per cancellarti con un clic. Come la maggior parte dei servizi di email, Brevo può registrare se un'email è stata consegnata, aperta o cliccata. Usiamo il tuo indirizzo solo per inviarti questa email, non lo vendiamo né lo condividiamo, e puoi chiederci di cancellarlo scrivendo a hello@exposedyet.com.
+Search a company, for example Qantas ||| Cerca un'azienda, per esempio Poste
+Search the attacks list ||| Cerca nella lista degli attacchi
+Who is affected and what to do ||| Chi è coinvolto e cosa fare
+No match on the list ||| Nessun risultato nella lista
+Nothing here matches {q}. Try another spelling, or search past breaches of any company below. ||| Nessuna voce corrisponde a {q}. Prova a scriverlo in un altro modo, oppure cerca qui sotto le violazioni passate di qualsiasi azienda.
+Search past breaches ||| Cerca le violazioni passate
+Show {n} more ({left} left) ||| Mostra altri {n} (ne restano {left})
+Live dashboard ||| Dashboard dal vivo
+Latest breaches, checked twice a day ||| Le ultime violazioni, controllate due volte al giorno
+What every website sees about you ||| Cosa vede di te ogni sito
+Every free tool, grouped by need ||| Tutti gli strumenti gratuiti, divisi per esigenza
+Scam guides, habits and answers ||| Guide sulle truffe, buone abitudini e risposte
+While a tab is open, the home page also remembers which section you were on, and forgets it when you close the tab. ||| Finché la scheda resta aperta, la home ricorda anche in quale sezione eri, e lo dimentica quando chiudi la scheda.

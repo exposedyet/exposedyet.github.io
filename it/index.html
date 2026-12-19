@@ -34,10 +34,10 @@
   <!-- /seo -->
   <link rel="alternate" type="application/rss+xml" title="ExposedYet New Attacks" href="https://exposedyet.com/it/feed.xml">
   <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="../assets/js/theme.js?v=40"></script>
-  <link rel="stylesheet" href="../assets/css/style.css?v=40">
+  <script src="../assets/js/theme.js?v=41"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=41">
 </head>
-<body class="m-app mt-home">
+<body class="m-app mt-home d-app dt-attacks">
   <header id="site-header"></header>
 
   <main>
@@ -94,27 +94,35 @@
           </div>
         </div>
 
+        <!-- computers: one section at a time instead of one very long page -->
+        <div class="d-tabs" role="tablist" aria-label="Sezioni">
+          <button type="button" class="d-tab on" role="tab" aria-selected="true" data-dt="attacks" id="dt-attacks"><span class="icon-badge c-red"><i data-icon="alert"></i></span><span><b>New Attacks</b><small>Le ultime violazioni, controllate due volte al giorno</small></span></button>
+          <button type="button" class="d-tab" role="tab" aria-selected="false" data-dt="dash" id="dt-dash"><span class="icon-badge c-cyan"><i data-icon="fingerprint"></i></span><span><b>Dashboard dal vivo</b><small>Cosa vede di te ogni sito</small></span></button>
+          <button type="button" class="d-tab" role="tab" aria-selected="false" data-dt="tools" id="dt-tools"><span class="icon-badge c-violet"><i data-icon="sparkles"></i></span><span><b>Strumenti</b><small>Tutti gli strumenti gratuiti, divisi per esigenza</small></span></button>
+          <button type="button" class="d-tab" role="tab" aria-selected="false" data-dt="learn" id="dt-learn"><span class="icon-badge c-green"><i data-icon="listCheck"></i></span><span><b>Impara</b><small>Guide sulle truffe, buone abitudini e risposte</small></span></button>
+        </div>
+
         <!-- 01 NEW ATTACKS -->
-        <div class="zone-head zone-first" id="attacks" data-mtab="attacks" data-rail="attacks">
+        <div class="zone-head zone-first" id="attacks" data-mtab="attacks" data-dtab="attacks" data-rail="attacks">
           <span class="zone-n" aria-hidden="true">01</span>
           <span class="zone-k">// new attacks</span>
           <h2>New Attacks</h2>
           <p>Gli attacchi informatici e le violazioni di dati più gravi nelle notizie, dal più recente, con cosa fare se ci sei finito dentro.</p>
         </div>
-        <div class="nf-home" data-mtab="attacks">
+        <div class="nf-home" data-mtab="attacks" data-dtab="attacks">
           <p class="muted bn-stamp" id="nf-stamp">Controllato due volte al giorno.</p>
-          <div class="nf-compact" id="nf-list" data-limit="10" data-src="../assets/js/news.js?v=40"></div>
+          <div class="nf-compact" id="nf-list" data-limit="10" data-src="../assets/js/news.js?v=41"></div>
           <a class="btn btn-ghost nf-all" href="scams.html" data-ev="home-attacks-all"><i data-icon="alert"></i>Vedi tutti gli attacchi, per paese</a>
           <div class="card nl-box nl-compact" data-newsletter data-compact hidden></div>
         </div>
 
         <!-- 02 LIVE DASHBOARD -->
-        <div class="zone-head zone-sub" data-mtab="dash" data-rail="scan">
+        <div class="zone-head zone-sub" data-mtab="dash" data-dtab="dash" data-rail="scan">
           <span class="zone-k">// dashboard dal vivo</span>
           <h2>Cosa vede di te ogni sito web</h2>
           <p>Niente da installare e niente da scrivere. Qualsiasi sito legge questi dati appena lo apri.</p>
         </div>
-        <div class="card glow scan" id="scan" data-mtab="dash">
+        <div class="card glow scan" id="scan" data-mtab="dash" data-dtab="dash">
           <div class="scan-top">
             <div class="scan-dots"><i></i><i></i><i></i></div>
             <span id="scan-text">exposedyet://scan --target=you</span>
@@ -192,11 +200,11 @@
               <div class="lt"><span class="lt-n" id="lt-away" translate="no">0</span><span class="lt-l">Volte che hai lasciato la scheda</span></div>
             </div>
           </div>
-          <button type="button" class="m-only m-more" data-expand="scan"><span class="m-open"><i data-icon="arrow"></i>Mostra tutti i dettagli</span><span class="m-close">Mostra meno dettagli</span></button>
+          <button type="button" class="m-only m-more d-more" data-expand="scan" aria-expanded="false"><span class="m-open"><i data-icon="arrow"></i>Mostra tutti i dettagli</span><span class="m-close">Mostra meno dettagli</span></button>
         </div>
 
         <!-- EXPOSURE SCORE -->
-        <div class="card glow exposure" id="exposure" data-mtab="dash">
+        <div class="card glow exposure" id="exposure" data-mtab="dash" data-dtab="dash">
           <div class="exposure-left">
             <div class="ip-label" style="text-align:center">La tua esposizione della privacy</div>
             <div class="gauge" style="margin:10px auto 0">
@@ -232,7 +240,7 @@
         </div>
 
         <!-- SECURITY HEALTH -->
-        <div class="card health" id="health" data-mtab="dash">
+        <div class="card health" id="health" data-mtab="dash" data-dtab="dash">
           <div class="health-head">
             <h3><i data-icon="shieldCheck"></i>La tua salute digitale</h3>
             <span class="health-chip" id="health-chip">Controllo in corso…</span>
@@ -241,7 +249,7 @@
           <div class="findings" id="health-list"></div>
         </div>
 
-        <details class="card wim-box" data-mtab="dash">
+        <details class="card wim-box" data-mtab="dash" data-dtab="dash">
           <summary><i data-icon="info"></i>Devo preoccuparmi? Cosa significa</summary>
           <p class="muted">Non proprio, ma è utile saperlo. Gli inserzionisti combinano questi dati per creare un tuo profilo, e i truffatori usano la tua città e il tuo operatore per rendere credibili i messaggi falsi.</p>
           <ul class="wim-list">
@@ -254,7 +262,7 @@
     </section>
 
     <!-- 03 TOOLS -->
-    <section id="tools" data-mtab="more" data-rail="tools">
+    <section id="tools" data-mtab="more" data-dtab="tools" data-rail="tools">
       <div class="container">
         <div class="zone-head">
           <span class="zone-n" aria-hidden="true">03</span>
@@ -348,7 +356,7 @@
     </section>
 
     <!-- 04 LEARN -->
-    <section class="scam-sec" id="scams-now" data-mtab="more" data-rail="learn">
+    <section class="scam-sec" id="scams-now" data-mtab="more" data-dtab="learn" data-rail="learn">
       <div class="container">
         <div class="zone-head">
           <span class="zone-n" aria-hidden="true">04</span>
@@ -391,15 +399,15 @@
   </main>
 
   <footer id="site-footer" data-mtab="more"></footer>
-  <script src="../assets/js/i18n-it.js?v=40" defer></script>
-  <script src="../assets/js/common.js?v=40" defer></script>
-  <script src="../assets/js/home.js?v=40" defer></script>
-  <script src="../assets/js/breachdb.js?v=40" defer></script>
-  <script src="../assets/js/footprint.js?v=40" defer></script>
-  <script src="../assets/js/homechecks.js?v=40" defer></script>
-  <script src="../assets/js/news-feed.js?v=40" defer></script>
-  <script src="../assets/js/mobileapp.js?v=40" defer></script>
-  <script src="../assets/js/guides-list.js?v=40" defer></script>
-  <script src="../assets/js/scams.js?v=40" defer></script>
+  <script src="../assets/js/i18n-it.js?v=41" defer></script>
+  <script src="../assets/js/common.js?v=41" defer></script>
+  <script src="../assets/js/home.js?v=41" defer></script>
+  <script src="../assets/js/breachdb.js?v=41" defer></script>
+  <script src="../assets/js/footprint.js?v=41" defer></script>
+  <script src="../assets/js/homechecks.js?v=41" defer></script>
+  <script src="../assets/js/news-feed.js?v=41" defer></script>
+  <script src="../assets/js/mobileapp.js?v=41" defer></script>
+  <script src="../assets/js/guides-list.js?v=41" defer></script>
+  <script src="../assets/js/scams.js?v=41" defer></script>
 </body>
 </html>

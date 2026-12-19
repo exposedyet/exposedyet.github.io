@@ -5,7 +5,7 @@
   const TABS = [["home", "shieldCheck", "Check"], ["dash", "fingerprint", "Dashboard"], ["attacks", "alert", "New Attacks"], ["more", "sparkles", "Tools"]];
   const NAMES = TABS.map((t) => t[0]);
   // links inside the page that belong to a tab
-  const ANCHOR_TAB = { top: "home", check: "home", exposed: "home", scan: "dash", exposure: "dash", health: "dash", tools: "more", "scam-box": "more", "scams-now": "more", faq: "more" };
+  const ANCHOR_TAB = { top: "home", check: "home", exposed: "home", scan: "dash", exposure: "dash", health: "dash", tools: "more", "scam-box": "more", "scams-now": "more", faq: "more", learn: "more" };
   let bar = null, cur = null;
   const CALM = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -75,35 +75,86 @@
     window.dispatchEvent(new CustomEvent("ey-tab", { detail: "all" }));
   }
 
-  // ---------- computers: a slim section rail on the right with every section of the page ----------
+  // ---------- computers: one section at a time under the check, chosen with big tabs ----------
+  const DT = ["attacks", "dash", "tools", "learn"];
+  // links inside the page that belong to a desktop tab
+  const D_ANCHOR = { attacks: "attacks", dash: "dash", scan: "dash", exposure: "dash", health: "dash", tools: "tools", more: "tools", "scam-box": "tools", learn: "learn", "scams-now": "learn", faq: "learn" };
+  let dcur = null;
+  const dbar = () => document.querySelector(".d-tabs");
+  function dSet(t, opts) {
+    opts = opts || {};
+    if (DT.indexOf(t) < 0) t = "attacks";
+    const changed = t !== dcur;
+    dcur = t;
+    DT.forEach((n) => document.body.classList.toggle("dt-" + n, n === t));
+    document.querySelectorAll(".d-tab").forEach((b) => { const on = b.dataset.dt === t; b.classList.toggle("on", on); b.setAttribute("aria-selected", on ? "true" : "false"); b.tabIndex = on ? 0 : -1; });
+    document.querySelectorAll('[data-dtab="' + t + '"].reveal, [data-dtab="' + t + '"] .reveal').forEach((e) => e.classList.add("in"));
+    try { sessionStorage.setItem("ey-dtab", t); } catch (e) {}
+    if (opts.hash !== false) { try { history.replaceState(null, "", location.pathname + location.search + "#" + t); } catch (e) {} }
+    if (changed) window.dispatchEvent(new CustomEvent("ey-tab", { detail: t }));
+    if (changed && !opts.silent) SS.event("dtab-" + t, true);
+    railSpy();
+  }
+  // bring the tab bar to the top of the screen when the section starts above it
+  function toBar(el) {
+    const bar = dbar();
+    const target = el || bar;
+    if (!target) return;
+    const y = target.getBoundingClientRect().top + window.scrollY - 84;
+    if (!el && bar && bar.getBoundingClientRect().top > 70 && bar.getBoundingClientRect().top < window.innerHeight * 0.6) return;
+    const root = document.documentElement, was = root.style.scrollBehavior;
+    root.style.scrollBehavior = "auto";
+    window.scrollTo(0, Math.max(0, y));
+    root.style.scrollBehavior = was;
+  }
+  function dGo(id, opts) {
+    const t = D_ANCHOR[id];
+    if (!t) return false;
+    dSet(t, opts);
+    const el = DT.indexOf(id) < 0 && ["tools", "scams-now"].indexOf(id) < 0 ? document.getElementById(id) : null;
+    requestAnimationFrame(() => toBar(el));
+    return true;
+  }
+  function dEnable() {
+    document.body.classList.add("d-app");
+    const h = location.hash.replace("#", "");
+    if (h && D_ANCHOR[h]) { dGo(h, { silent: true }); return; }
+    let start = null;
+    try { start = sessionStorage.getItem("ey-dtab"); } catch (e) {}
+    dSet(start || "attacks", { silent: true, hash: false });
+  }
+  function dDisable() {
+    document.body.classList.remove("d-app");
+    DT.forEach((n) => document.body.classList.remove("dt-" + n));
+  }
+
+  // wide screens: a slim rail on the right that stays in reach while you scroll a long section
   const dq = window.matchMedia("(min-width: 1280px)");
-  const RAIL = [["home", "shieldCheck", "Check", "top"], ["attacks", "alert", "New Attacks", "attacks"], ["scan", "fingerprint", "Dashboard", "scan"], ["tools", "sparkles", "Tools", "tools"], ["learn", "listCheck", "Learn", "scams-now"]];
+  const RAIL = [["home", "shieldCheck", "Check"], ["attacks", "alert", "New Attacks"], ["dash", "fingerprint", "Dashboard"], ["tools", "sparkles", "Tools"], ["learn", "listCheck", "Learn"]];
   let rail = null, ticking = false;
-  function firstOf(t) { return t === "home" ? document.querySelector(".hero") : document.querySelector('[data-rail="' + t + '"]'); }
-  function spy() {
+  function railSpy() {
     ticking = false;
     if (!rail || rail.hidden) return;
     rail.classList.toggle("show", window.scrollY > 420);
-    const line = window.innerHeight * 0.4;
-    let on = "home";
-    RAIL.forEach(([t]) => { const el = firstOf(t); if (el && el.getBoundingClientRect().top <= line) on = t; });
+    const bar = dbar();
+    const on = bar && bar.getBoundingClientRect().top > window.innerHeight * 0.5 ? "home" : dcur;
     rail.querySelectorAll("a").forEach((a) => {
       const yes = a.dataset.tab === on;
       a.classList.toggle("on", yes);
       if (yes) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
     });
   }
-  function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(spy); } }
+  function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(railSpy); } }
   function buildRail() {
     rail = document.createElement("nav");
     rail.className = "d-rail";
     rail.setAttribute("aria-label", SS.tr("Sections"));
-    rail.innerHTML = RAIL.map(([k, ic, label, id]) => '<a href="#' + id + '" data-tab="' + k + '"><span class="dr-ic">' + SS.icon(ic) + '</span><span class="dr-l">' + SS.esc(SS.tr(label)) + "</span></a>").join("");
+    rail.innerHTML = RAIL.map(([k, ic, label]) => '<a href="#' + (k === "home" ? "top" : k) + '" data-tab="' + k + '"><span class="dr-ic">' + SS.icon(ic) + '</span><span class="dr-l">' + SS.esc(SS.tr(label)) + "</span></a>").join("");
     rail.querySelectorAll("a").forEach((a) => a.addEventListener("click", (e) => {
       e.preventDefault();
-      const t = a.dataset.tab, el = firstOf(t);
-      const y = t === "home" || !el ? 0 : el.getBoundingClientRect().top + window.scrollY - 84;
-      window.scrollTo({ top: Math.max(0, y), behavior: CALM ? "auto" : "smooth" });
+      const t = a.dataset.tab;
+      if (t === "home") window.scrollTo({ top: 0, behavior: CALM ? "auto" : "smooth" });
+      else { dSet(t); toBar(); }
       SS.event("rail-" + t, true);
     }));
     document.body.appendChild(rail);
@@ -113,7 +164,7 @@
     rail.hidden = false;
     window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("resize", onScroll, { passive: true });
-    spy();
+    railSpy();
   }
   function railOff() {
     if (!rail) return;
@@ -126,6 +177,17 @@
     if (!document.querySelector("[data-mtab]")) return;
     // in page links and buttons that point to a tab
     document.addEventListener("click", (e) => {
+      if (document.body.classList.contains("d-app") && !mq.matches) {
+        const tab = e.target.closest(".d-tab");
+        if (tab) { dSet(tab.dataset.dt); toBar(); return; }
+        const a = e.target.closest('a[href^="#"], [data-goto]');
+        if (!a || a.closest(".d-rail")) return;
+        const id = a.dataset.goto || a.getAttribute("href").slice(1);
+        if (!D_ANCHOR[id]) return;
+        e.preventDefault();
+        dGo(id);
+        return;
+      }
       if (!document.body.classList.contains("m-app")) return;
       const el = e.target.closest('a[href^="#"], [data-goto]');
       if (!el) return;
@@ -156,10 +218,21 @@
       c.addEventListener("click", toggle);
       c.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); } });
     });
-    window.addEventListener("hashchange", () => { if (document.body.classList.contains("m-app")) { const h = location.hash.replace("#", ""); const t = tabFromHash(); if (t && (t !== cur || NAMES.indexOf(h) < 0)) goTo(h); } });
+    // arrow keys move between the desktop tabs
+    const tl = dbar();
+    if (tl) tl.addEventListener("keydown", (e) => {
+      if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+      const i = DT.indexOf(dcur), n = DT[(i + (e.key === "ArrowRight" ? 1 : DT.length - 1)) % DT.length];
+      dSet(n);
+      const b = document.getElementById("dt-" + n); if (b) b.focus();
+      e.preventDefault();
+    });
+    window.addEventListener("hashchange", () => {
+      if (document.body.classList.contains("d-app") && !mq.matches) { const h = location.hash.replace("#", ""); if (D_ANCHOR[h] && D_ANCHOR[h] !== dcur) dGo(h); return; }
+      if (document.body.classList.contains("m-app")) { const h = location.hash.replace("#", ""); const t = tabFromHash(); if (t && (t !== cur || NAMES.indexOf(h) < 0)) goTo(h); } });
     // index.html starts in app mode so phones get the right layout from the first frame; bigger screens switch it off here
-    if (mq.matches) enable(); else if (document.body.classList.contains("m-app")) disable();
-    const onChange = (e) => { if (e.matches) enable(); else disable(); };
+    if (mq.matches) { dDisable(); enable(); } else { if (document.body.classList.contains("m-app")) disable(); dEnable(); }
+    const onChange = (e) => { if (e.matches) { dDisable(); enable(); } else { disable(); dEnable(); } };
     if (mq.addEventListener) mq.addEventListener("change", onChange); else if (mq.addListener) mq.addListener(onChange);
     if (dq.matches) railOn();
     const onDesk = (e) => { if (e.matches) railOn(); else railOff(); };
