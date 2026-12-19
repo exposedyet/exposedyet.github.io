@@ -1,0 +1,491 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>ExposedYet New Attacks</title>
+  <link>https://exposedyet.com/it/scams.html</link>
+  <description>Gli attacchi informatici e le violazioni di dati più gravi, dal più recente, con cosa fare per ciascuno.</description>
+  <language>it-it</language>
+  <lastBuildDate>Sat, 19 Dec 2026 09:00:00 +1100</lastBuildDate>
+  <atom:link href="https://exposedyet.com/it/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Australia: Dati dei mutui di AMP Bank consultati tramite un fornitore di software per i mutui</title>
+    <link>https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942</link>
+    <guid isPermaLink="false">ey-2026-12-18-AMP Bank (Simpology)</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;AMP Bank dice che Simpology, l'azienda che gestisce parte del suo sistema per le domande di mutuo, ha subito un accesso non autorizzato ai dati dei clienti. Le prime verifiche indicano che sono state consultate informazioni su circa 4.950 persone, e l'indagine continua. Simpology dice di aver contenuto l'incidente.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Circa 4.950 clienti e richiedenti di mutui di AMP Bank.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Attendi un avviso da AMP Bank. Diffida di chiamate, email o SMS sul tuo mutuo o sull'home banking, e non condividere mai codici o dati della carta. AMP ha segnalato truffe che chiedono ai clienti di aggiornare l'accesso online e i dati della carta.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942"&gt;ABC News&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Europa: La Ferrovia retica svizzera scopre degli attaccanti nella sua piattaforma di prenotazione</title>
+    <link>https://www.netzwoche.ch/news/2026-12-11/cyberkriminelle-dringen-in-die-buchungsplattform-der-rhaetischen-bahn-ein</link>
+    <guid isPermaLink="false">ey-2026-12-11-Rhaetian Railway (RhB)</guid>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;La Ferrovia retica in Svizzera, che gestisce le linee del Bernina e del Glacier Express, ha rilevato un attacco informatico alla sua piattaforma di prenotazione online. Gli attaccanti avrebbero probabilmente avuto accesso ai dati personali di chi ha prenotato. Non ha detto quante persone né quali dati siano coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Chi ha prenotato biglietti o viaggi sul sito della Ferrovia retica. Il numero non è noto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se hai prenotato con RhB, diffida di email o chiamate su prenotazioni, rimborsi o problemi di pagamento. Controlla l'estratto conto della carta e accedi solo dal sito ufficiale RhB.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Alcuni numeri qui vengono solo dagli attaccanti o da fonti anonime e non sono confermati.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.netzwoche.ch/news/2026-12-11/cyberkriminelle-dringen-in-die-buchungsplattform-der-rhaetischen-bahn-ein"&gt;Netzwoche&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Mondo: GitHub dice che la violazione di maggio ha esposto anche alcuni dati di clienti aziendali</title>
+    <link>https://bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident</link>
+    <guid isPermaLink="false">ey-2026-12-10-GitHub</guid>
+    <pubDate>Thu, 10 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;GitHub ora dice che a maggio gli attaccanti hanno copiato circa 4.300 dei suoi archivi di codice interni, dopo che un dipendente aveva installato un'estensione di VS Code infetta. Alcuni di questi archivi contenevano informazioni di clienti aziendali, come nomi, contatti di lavoro, note di assistenza e dati di configurazione degli account. GitHub dice che il codice e i dati che i clienti tengono su GitHub non sono stati toccati, e ha avvisato i clienti aziendali coinvolti il 10 dicembre.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Alcuni clienti di GitHub Enterprise e il loro personale. Secondo GitHub, gli account personali e il codice che ospitano non sono coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se la tua azienda usa GitHub Enterprise, controlla se è arrivato un avviso da GitHub e sostituisci chiavi o token condivisi con l'assistenza GitHub. Diffida di email che fingono di essere GitHub e chiedono di accedere.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: Alliance Aviation indaga su un incidente informatico che ha toccato i dati del personale</title>
+    <link>https://stockwirex.com/asx-stock-news/industrials/aqz-alliance-aviation-services-cyber-incident-december-2026/</link>
+    <guid isPermaLink="false">ey-2026-12-16-Alliance Aviation Services</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;La compagnia aerea charter Alliance Aviation ha comunicato all'ASX di aver scoperto un incidente informatico il 14 dicembre. Sono state coinvolte poche informazioni personali di dipendenti, ex dipendenti e collaboratori, insieme ad alcuni dati commerciali. Voli e sistemi di sicurezza non sono stati toccati e non risulta alcun accesso ai dati di passeggeri o clienti. L'Australian Cyber Security Centre è stato informato.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Dipendenti ed ex dipendenti di Alliance Aviation e i suoi collaboratori.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se hai lavorato per Alliance Aviation, attendi un avviso dall'azienda. Fai attenzione a email, chiamate o SMS che citano il tuo lavoro o lo stipendio e chiedono credenziali o coordinate bancarie.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://stockwirex.com/asx-stock-news/industrials/aqz-alliance-aviation-services-cyber-incident-december-2026/"&gt;StockWireX (ASX announcement)&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>USA: Allstate dice che attacchi informatici hanno causato i recenti disservizi</title>
+    <link>https://bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks</link>
+    <guid isPermaLink="false">ey-2026-12-15-Allstate</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Attacco informatico</category>
+    <description>&lt;p&gt;La compagnia assicurativa Allstate ha comunicato alle autorità USA di aver rilevato attività sospette nei suoi sistemi dal 18 novembre, che ritiene provenire da attacchi guidati dall'intelligenza artificiale. Per contenerli ha spento alcune applicazioni, bloccando in parte assistenza clienti, supporto agli agenti e nuove vendite. Non ha detto se siano stati presi dati dei clienti e dice che la portata completa non è ancora nota.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Clienti e agenti Allstate negli USA. Allstate dice che nessun cliente perderà la copertura né pagherà penali per il disservizio.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di chiamate, SMS o email sulla tua polizza Allstate o su un problema di pagamento. Contatta Allstate dalla sua app o dal sito ufficiale, non dai link nei messaggi.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>USA: L'assicurazione previdenziale Athene dice che gli hacker hanno probabilmente raggiunto dati personali</title>
+    <link>https://businessinsurance.com/apollos-athene-reveals-data-breach-as-ai-fueled-hacks-surge</link>
+    <guid isPermaLink="false">ey-2026-12-14-Athene</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Athene, la società di rendite e previdenza di proprietà di Apollo, ha comunicato alle autorità USA di aver scoperto attività non autorizzate nei suoi sistemi il 9 dicembre e di averne spenti alcuni. Si aspetta che siano state consultate informazioni personali di un numero consistente di persone. Non ha detto quante persone né quali dati, e avviserà chi è coinvolto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Clienti Athene di rendite e piani previdenziali negli USA. Il numero non è noto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Attendi una lettera da Athene. Diffida di chiamate o email sulla tua rendita o sui risparmi previdenziali, e non condividere mai credenziali né spostare denaro a causa di un messaggio.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://businessinsurance.com/apollos-athene-reveals-data-breach-as-ai-fueled-hacks-surge"&gt;Business Insurance&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: Il gruppo medico ForHealth conferma un incidente informatico</title>
+    <link>https://www.cyberdaily.au/security/14590-exclusive-aussie-healthcare-provider-forhealth-discloses-cyber-security-incident</link>
+    <guid isPermaLink="false">ey-2026-12-15-ForHealth</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;ForHealth, gruppo con sede a Sydney che gestisce più di 95 centri medici, dice di aver scoperto un incidente di sicurezza informatica l'8 dicembre. Le prime verifiche indicano che sono stati consultati alcuni dati personali, e esperti esterni stanno ancora capendo cosa è stato preso e quante persone sono coinvolte. L'azienda ha parlato il giorno dopo che un gruppo di estorsori aveva rivendicato l'attacco online.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Pazienti dei centri medici ForHealth. Il numero delle persone coinvolte non è stato comunicato.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Fai attenzione a chiamate, SMS ed email che parlano del tuo medico, di appuntamenti o di Medicare, soprattutto da numeri o indirizzi che non conosci. Non dare mai dati bancari o codici a chi ti contatta per primo.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.cyberdaily.au/security/14590-exclusive-aussie-healthcare-provider-forhealth-discloses-cyber-security-incident"&gt;Cyber Daily&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>USA: La violazione di Osaic Wealth espone i dati di 3,3 milioni di persone</title>
+    <link>https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/</link>
+    <guid isPermaLink="false">ey-2026-12-02-Osaic Wealth</guid>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;La società statunitense di gestione patrimoniale Osaic dice che un attaccante è stato nei suoi sistemi tra l'1 e il 9 novembre e ha avuto accesso ai dati dei clienti. Una comunicazione al portale delle violazioni del Texas indica 3.336.120 persone in totale. Sono stati esposti nomi, numeri di previdenza sociale (Social Security) e numeri di conto. Osaic dice che password e dati che permettono di accedere direttamente ai conti non sono coinvolti. Ha corretto la falla e offre il monitoraggio del credito gratuito.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Clienti di Osaic Wealth negli Stati Uniti. Circa 3,3 milioni di persone.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se ricevi una lettera da Osaic, attiva il monitoraggio del credito gratuito. Valuta il blocco del credito, controlla i tuoi conti e diffida di chiamate o email sui tuoi investimenti.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Mondo: Foxconn conferma l'attacco ai server, una banda chiede 15 milioni di dollari</title>
+    <link>https://therecord.media/accenture-foxconn-ransomware-cyber</link>
+    <guid isPermaLink="false">ey-2026-12-02-Foxconn</guid>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Attacco informatico</category>
+    <description>&lt;p&gt;Il produttore di elettronica Foxconn ha confermato che alcuni suoi server sono stati compromessi e dice che ora i sistemi sono sicuri, senza file bloccati da ransomware. Un gruppo chiamato WhiteArmor sostiene di aver rubato oltre 30.000 file e chiede un riscatto di 15 milioni di dollari, minacciando di pubblicare i dati il 19 dicembre. Foxconn non ha detto se siano stati sottratti dati.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Forse dipendenti e partner commerciali di Foxconn. Non c'è nulla di confermato sui clienti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Per la maggior parte delle persone non serve fare nulla. Se lavori con Foxconn, diffida di email inattese su fatture, pagamenti o condivisione di file.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Alcuni numeri qui vengono solo dagli attaccanti o da fonti anonime e non sono confermati.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://therecord.media/accenture-foxconn-ransomware-cyber"&gt;The Record&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Regno Unito: Un attacco informatico spegne i servizi online del DWP e di Universal Credit</title>
+    <link>https://www.lbc.co.uk/article/dwp-cyber-attack-services-online-5Hjdp49_2/</link>
+    <guid isPermaLink="false">ey-2026-11-26-DWP (Universal Credit)</guid>
+    <pubDate>Thu, 26 Nov 2026 09:00:00 +1100</pubDate>
+    <category>Disservizio</category>
+    <description>&lt;p&gt;Il Department for Work and Pensions britannico ha spento alcuni servizi online il 26 novembre dopo aver notato un tentativo deliberato di entrare nei suoi sistemi, che in seguito ha detto essere stato aiutato da strumenti di intelligenza artificiale. Universal Credit online è tornato dal 2 dicembre, e altri servizi come le domande per pensione statale, PIP e Pension Credit sono tornati nei giorni successivi. I pagamenti di sussidi e pensioni sono continuati. Gli investigatori dicono di non aver trovato prove del furto di dati o password dei clienti, ma l'indagine è ancora aperta.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Chi nel Regno Unito usa i servizi online del DWP, compreso Universal Credit.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Accedi solo da GOV.UK. Il DWP non ti manderà SMS o email con link che chiedono dati bancari. Ignora i messaggi che offrono arretrati o dicono che i tuoi sussidi sono bloccati a causa dell'attacco.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.lbc.co.uk/article/dwp-cyber-attack-services-online-5Hjdp49_2/"&gt;LBC&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>USA: Violato il sistema di allerta d'emergenza del Dipartimento di Giustizia USA</title>
+    <link>https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/</link>
+    <guid isPermaLink="false">ey-2026-12-16-US Justice Department</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Il Dipartimento di Giustizia degli Stati Uniti dice che è stato colpito un vecchio sistema, ora spento. L'azienda di sicurezza Gambit Security dice che gli attaccanti sono entrati nel sistema di allerta d'emergenza, usato per avvisare il personale, sfruttando la falla NemesIIS dei server Microsoft IIS. Gambit ritiene che i dati rubati comprendano numeri di telefono e messaggi di testo del personale. Il Dipartimento non ha confermato cosa sia stato eventualmente sottratto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Forse il personale del Dipartimento di Giustizia i cui dati erano nel sistema di allerta.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Per la maggior parte delle persone non serve fare nulla. Se gestisci server Microsoft IIS, installa la correzione per NemesIIS pubblicata da Microsoft l'8 dicembre e controlla se ci sono segni di intrusione.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Alcuni numeri qui vengono solo dagli attaccanti o da fonti anonime e non sono confermati.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Mondo: Esposti i dati dei clienti del negozio online di OMEGA</title>
+    <link>https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/</link>
+    <guid isPermaLink="false">ey-2026-12-16-OMEGA</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;L'orologiaio svizzero OMEGA dice che gli attaccanti hanno sfruttato una falla in un modulo di terze parti che collegava il negozio online ai sistemi di pagamento. Sono stati esposti nomi, indirizzi email, numeri di telefono e importi degli acquisti per gli ordini fatti tra il 2017 e il 2021. Carte, conti e password no. OMEGA ha chiuso il negozio online e ha corretto la falla. Non ha detto quanti clienti siano coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Chi ha comprato dal negozio online di OMEGA tra il 2017 e il 2021. Il numero non è stato comunicato.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di email o chiamate sul tuo orologio, su un ordine o su un rimborso. Cambia la password di MyOmega e cambiala ovunque hai usato la stessa.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: Origin Energy scopre una seconda violazione, questa volta nel portale clienti</title>
+    <link>https://www.insurancejournal.com/news/international/2026/12/16/896067.htm</link>
+    <guid isPermaLink="false">ey-2026-12-16-Origin Energy (customer portal)</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Origin Energy ha comunicato all'ASX che qualcuno ha avuto accesso ai dati dei clienti tramite il portale online. Le prime verifiche indicano che sono stati consultati nomi, indirizzi e numeri di telefono. Origin dice che è un caso separato dalla violazione di 1Bill resa nota il 14 dicembre. Dice di aver capito come è avvenuto l'accesso e di aver messo in sicurezza il sistema, ma non ha detto quanti clienti siano coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Clienti di Origin Energy che usano il portale online. Il numero non è stato comunicato.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di email, SMS e chiamate che sembrano di Origin, soprattutto se parlano di bollette, rimborsi o pagamenti scaduti. Paga le bollette solo dal sito o dall'app di Origin che usi già.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.insurancejournal.com/news/international/2026/12/16/896067.htm"&gt;Insurance Journal&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: Consultati dati di detenuti in un sistema di prenotazione di Corrective Services NSW</title>
+    <link>https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080</link>
+    <guid isPermaLink="false">ey-2026-12-16-Corrective Services NSW</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Corrective Services NSW dice che un attaccante è entrato in Just Connect, il sistema usato per prenotare visite e formazione online, tramite un punto di accesso non protetto (API). Secondo il ministro, i dati comprendono nomi e luoghi in cui i detenuti si trovano o si trovavano, con oltre 500.000 insiemi di dati unici, alcuni non aggiornati. Ha detto che non sono stati consultati dati di visitatori, vittime e personale. Il commissario ha detto che l'attaccante ha avuto accesso per circa nove ore. Il sistema è stato spento.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Detenuti attuali ed ex detenuti nel NSW. Il governo dice che visitatori, vittime e personale non sono coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se tu o un familiare siete stati detenuti nel NSW, diffida di messaggi o chiamate che citano dati carcerari o chiedono soldi o informazioni. Se temi per la tua sicurezza, contatta Corrective Services NSW o la polizia a numeri che conosci già.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080"&gt;ABC News&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Italia: Brunello Cucinelli conferma un attacco, un gruppo criminale rivendica il furto di dati</title>
+    <link>https://www.ansa.it/umbria/notizie/2026/12/16/attacco-informatico-emperador-a-cucinelli-nessun-impatto-sulloperativita_7619b9ac-09e6-4134-88aa-dcd361a70763.html</link>
+    <guid isPermaLink="false">ey-2026-12-16-Brunello Cucinelli</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Attacco informatico</category>
+    <description>&lt;p&gt;La casa di moda Brunello Cucinelli dice di aver scoperto il 15 dicembre un incidente informatico sul server che ospita il sito per gli investitori. Dice che negozi e sistemi aziendali hanno continuato a funzionare normalmente. Un gruppo chiamato Emperador sostiene di aver rubato candidature di lavoro, dati di spedizioni e ordini e iscrizioni agli avvisi per gli investitori, e chiede un riscatto. L'azienda sta verificando queste affermazioni con la Polizia di Stato, il CSIRT Italia e il Garante privacy.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Forse chi si è candidato, ha fatto ordini o si è iscritto agli avvisi per gli investitori. Non c'è ancora nulla di confermato.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se hai fatto acquisti o ti sei candidato da Brunello Cucinelli, diffida di email su ordini, consegne o offerte di lavoro che chiedono pagamenti o dati personali.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Alcuni numeri qui vengono solo dagli attaccanti o da fonti anonime e non sono confermati.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.ansa.it/umbria/notizie/2026/12/16/attacco-informatico-emperador-a-cucinelli-nessun-impatto-sulloperativita_7619b9ac-09e6-4134-88aa-dcd361a70763.html"&gt;ANSA&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Italia: Copiati i dati degli ordini dei clienti di Mondo Convenienza</title>
+    <link>https://www.ansa.it/sito/notizie/cronaca/2026/12/15/attacco-hacker-a-mondo-convenienza-acquisiti-dati-su-ordini-clienti_7b595bd2-bc2d-40da-b41a-debbfa9f5913.html</link>
+    <guid isPermaLink="false">ey-2026-12-15-Mondo Convenienza</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Mondo Convenienza dice che un attaccante è entrato nei suoi sistemi il 29 novembre e ha copiato dati degli ordini, tra cui nomi, numeri di telefono e indirizzi email. L'azienda se ne è accorta il 5 dicembre. Non sono stati consultati dati delle carte né password del sito. L'azienda ha avvisato il Garante privacy e le forze dell'ordine.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Clienti di Mondo Convenienza che hanno fatto ordini. Il numero non è stato comunicato.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di email, chiamate o SMS che citano il tuo ordine o la consegna e chiedono pagamenti o dati personali. Contatta Mondo Convenienza solo dal sito ufficiale o in negozio.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.ansa.it/sito/notizie/cronaca/2026/12/15/attacco-hacker-a-mondo-convenienza-acquisiti-dati-su-ordini-clienti_7b595bd2-bc2d-40da-b41a-debbfa9f5913.html"&gt;ANSA&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Regno Unito: Esposti i dati dei clienti Tesco Whoosh tramite un partner delle consegne</title>
+    <link>https://www.grocerygazette.co.uk/2026/12/11/tesco-diverts-whoosh-orders-after-delivery-partner-hit-by-data-breach/</link>
+    <guid isPermaLink="false">ey-2026-12-11-Tesco (Whoosh)</guid>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Tesco dice che una violazione presso uno dei partner delle consegne del servizio rapido Whoosh potrebbe aver esposto nomi, indirizzi, numeri di telefono e date di nascita di alcuni clienti Whoosh. Dati di pagamento e password non sono coinvolti, e Tesco dice che i suoi sistemi non sono stati colpiti. Tesco ha affidato gli ordini Whoosh ad altre aziende di consegna e non ha detto quante persone siano coinvolte.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Alcuni clienti Tesco Whoosh. Tesco ha contattato chi potrebbe essere coinvolto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di chiamate, SMS o email che sembrano di Tesco o di un corriere, soprattutto se conoscono il tuo indirizzo o la tua data di nascita. Non dare mai password o dati della carta a chi ti contatta. Controlla il tuo account solo dall'app o dal sito ufficiale.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.grocerygazette.co.uk/2026/12/11/tesco-diverts-whoosh-orders-after-delivery-partner-hit-by-data-breach/"&gt;Grocery Gazette&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: Consultati i dati dei clienti dell'assicurazione viaggi World Nomads</title>
+    <link>https://www.cyberdaily.au/security/14592-nib-confirms-world-nomads-cyber-incident-service-taken-offline</link>
+    <guid isPermaLink="false">ey-2026-12-08-nib (World Nomads)</guid>
+    <pubDate>Tue, 08 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;nib dice che qualcuno è entrato in un servizio web che gestisce per l'assicurazione viaggi World Nomads. Ha scoperto l'accesso l'8 dicembre, ha spento il servizio e dice che l'incidente è contenuto. Sono stati consultati nomi, cognomi, date di nascita e indirizzi email. nib dice che non sono coinvolti dati bancari o di carte, né dati medici, di viaggio o sui sinistri, e che i clienti della sua assicurazione sanitaria non sono colpiti. nib ha venduto World Nomads a settembre ma gestisce ancora questo servizio per il nuovo proprietario.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Clienti dell'assicurazione viaggi World Nomads. Il numero non è stato comunicato.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di email su polizza, sinistri o rimborsi che chiedono di cliccare un link o di pagare. Accedi solo dal sito di World Nomads che usi già. Attenzione alle truffe che usano la tua data di nascita per sembrare vere.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.cyberdaily.au/security/14592-nib-confirms-world-nomads-cyber-incident-service-taken-offline"&gt;Cyber Daily&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: Universal Store conferma una violazione dei dati di clienti e personale</title>
+    <link>https://www.smartcompany.com.au/retail/universal-store-confirms-data-breach-involving-customers-and-employees/</link>
+    <guid isPermaLink="false">ey-2026-12-16-Universal Store</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Il rivenditore di moda Universal Store ha comunicato alla Borsa australiana che una parte esterna ha avuto accesso a un database con dati personali di clienti e dipendenti. Lo ha scoperto l'11 dicembre e ha informato l'autorità per la privacy e l'Australian Cyber Security Centre. Non ha detto quante persone siano coinvolte né quali dati contenesse il database. Negozi e vendite online funzionano normalmente.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Clienti e personale di Universal Store. Il numero non è ancora noto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di email o SMS che dicono di arrivare da Universal Store e offrono rimborsi, buoni o verifiche dell'account. Non cliccare i link. Usa invece il sito o l'app ufficiale.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.smartcompany.com.au/retail/universal-store-confirms-data-breach-involving-customers-and-employees/"&gt;SmartCompany&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: La violazione di Yotpo espone i clienti di David Jones, Rip Curl, Kathmandu, LSKD e altri marchi</title>
+    <link>https://www.smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more/</link>
+    <guid isPermaLink="false">ey-2026-12-16-Yotpo (David Jones, Rip Curl, Kathmandu, LSKD and more)</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Yotpo, un'azienda che gestisce recensioni e programmi fedeltà per i negozi online, dice che qualcuno è entrato in uno dei suoi sistemi interni e ha scaricato dati degli ordini. A seconda del negozio possono esserci nomi, email, numeri di telefono e dettagli degli ordini. L'elenco dei marchi che hanno avvisato i clienti continua a crescere e ora comprende David Jones, LSKD, Quad Lock, Kathmandu, Rip Curl, Purebaby, Sportscraft, Antler, Kikki.K e P.E Nation. Yotpo dice che la violazione è stata contenuta entro il 14 dicembre. Password e dati di pagamento non sono stati toccati.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Chi compra online da David Jones, LSKD, Quad Lock, Kathmandu, Rip Curl, Oboz, Purebaby, Sportscraft, Antler e altri negozi che usano Yotpo, in Australia e all'estero.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Aspettati email false su ordini, recensioni o premi che usano il tuo nome e indirizzo. Non cliccare i link. Vai direttamente sul sito del negozio per controllare gli ordini.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more/"&gt;SmartCompany&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: Consultati documenti di Legal Aid NSW dopo una finta chiamata dell'assistenza informatica</title>
+    <link>https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112</link>
+    <guid isPermaLink="false">ey-2026-12-15-Legal Aid NSW</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Una persona che fingeva di essere un tecnico informatico ha chiamato Legal Aid NSW e ha ottenuto l'accesso a documenti sui suoi computer. Il responsabile della sicurezza informatica dello Stato lo ha dichiarato un incidente grave. Legal Aid NSW non ha ancora detto quali documenti o dati di chi siano stati consultati.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Forse clienti di Legal Aid NSW, comprese persone coinvolte in cause familiari, penali o di violenza domestica. Non c'è ancora nulla di confermato su persone specifiche.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se sei cliente di Legal Aid NSW, diffida di chiamate, email o SMS che citano la tua causa. Contatta il tuo avvocato o Legal Aid NSW solo a numeri che conosci già. Se la tua sicurezza può essere a rischio, parlane con il tuo avvocato o con la polizia.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112"&gt;ABC News&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: Consultati i dati di accesso di studenti e personale di TAFE NSW</title>
+    <link>https://www.cyberdaily.au/security/14598-tafe-nsw-says-student-and-staff-data-breached-in-cyber-security-incident</link>
+    <guid isPermaLink="false">ey-2026-12-15-TAFE NSW</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;TAFE NSW ha confermato un accesso non autorizzato a indirizzi email e ID utente TAFE di circa 1.600 studenti e dipendenti. Le loro password sono state cambiate automaticamente. TAFE NSW dice che non ci sono prove che siano stati presi dati dai suoi sistemi.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Circa 1.600 studenti e dipendenti di TAFE NSW.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se studi o lavori per TAFE NSW, imposta una nuova password robusta se richiesto e attiva la verifica in due passaggi. Diffida delle email che chiedono di accedere tramite un link.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.cyberdaily.au/security/14598-tafe-nsw-says-student-and-staff-data-breached-in-cyber-security-incident"&gt;Cyber Daily&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: La polizia del NSW spegne alcuni portali dopo la violazione di un fornitore</title>
+    <link>https://www.cyberdaily.au/security/14597-nsw-police-confirms-third-party-data-breach-impacting-insurance-matters</link>
+    <guid isPermaLink="false">ey-2026-12-15-NSW Police</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;La polizia del NSW dice che un fornitore esterno collegato al suo sito è stato violato. I primi accertamenti indicano che i dati consultati riguardano pratiche assicurative. Il Community Portal e il GunSafe Portal sono stati spenti per precauzione.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Chi ha usato i portali online della polizia del NSW, anche per denunce legate ad assicurazioni. Il numero non è noto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di chiamate, email o SMS che dicono di arrivare dalla polizia del NSW per una pratica assicurativa o una denuncia e chiedono denaro o dati personali. Verifica chiamando il numero ufficiale della Police Assistance Line.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.cyberdaily.au/security/14597-nsw-police-confirms-third-party-data-breach-impacting-insurance-matters"&gt;Cyber Daily&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Regno Unito: Consultati i dati dei clienti di The Range, Wilko e Homebase</title>
+    <link>https://www.itv.com/news/2026-12-15/the-range-wilko-and-homebase-customer-data-accessed-in-cyberattack</link>
+    <guid isPermaLink="false">ey-2026-12-15-The Range, Wilko and Homebase</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;CDS Superstores, proprietaria di The Range, Wilko e Homebase, dice che una parte esterna è entrata per breve tempo nei suoi sistemi e ha raggiunto dati di account e ordini online. Sono coinvolti nomi, email e numeri di telefono, oltre agli indirizzi di consegna per Wilko e Homebase. Per alcuni clienti di The Range potrebbero essere coinvolte anche date di scadenza e numeri parziali delle carte. I dati completi di carte e conti no. L'ICO è stato informato e gli ordini procedono.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Clienti online di The Range, Wilko e Homebase nel Regno Unito.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Controlla gli estratti della carta se compri online da The Range. Diffida di chiamate o messaggi che citano parte del numero della tua carta o un ordine e chiedono di confermare i dati di pagamento.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.itv.com/news/2026-12-15/the-range-wilko-and-homebase-customer-data-accessed-in-cyberattack"&gt;ITV News&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Regno Unito: Violato il sito Sainsbury's per i preordini di Natale</title>
+    <link>https://www.itv.com/news/2026-12-15/sainsburys-reveals-food-to-order-customer-data-may-have-been-accessed-in-hack</link>
+    <guid isPermaLink="false">ey-2026-12-15-Sainsbury's</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Sainsbury's dice che alcuni dati dei clienti potrebbero essere stati consultati in un attacco informatico al sito food to order, usato per i preordini di Natale e delle feste. Potrebbero essere coinvolti nomi, email, indirizzi di casa e numeri di telefono. Password, dati Nectar e numeri delle carte no. Il sito principale della spesa, l'app e Argos non sono stati toccati, e gli ordini saranno consegnati.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Clienti del servizio food to order di Sainsbury's nel Regno Unito.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di email o SMS sul tuo ordine di Natale, rimborsi o punti Nectar che chiedono di cliccare un link o pagare. Controlla gli ordini solo dal sito ufficiale di Sainsbury's.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.itv.com/news/2026-12-15/sainsburys-reveals-food-to-order-customer-data-may-have-been-accessed-in-hack"&gt;ITV News&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>USA: Clienti di Barnes &amp; Noble coinvolti nella violazione di Yotpo</title>
+    <link>https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/</link>
+    <guid isPermaLink="false">ey-2026-12-15-Barnes &amp; Noble</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Barnes &amp;amp; Noble dice che Yotpo, l'azienda che gestisce recensioni e valutazioni sui suoi siti, è stata violata. Sono coinvolti nomi, contatti e dettagli degli ordini condivisi con Yotpo, ma non i dati di pagamento. Non ha detto quanti clienti siano coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Clienti online di Barnes &amp;amp; Noble e Paper Source negli USA.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Aspettati email o SMS di phishing che citano i tuoi ordini. Non cliccare i link. Barnes &amp;amp; Noble dice che non chiede mai password o dati di pagamento via email o SMS.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>USA: MetLife conferma che dei dati sono stati esposti in un attacco informatico di novembre</title>
+    <link>https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/</link>
+    <guid isPermaLink="false">ey-2026-12-15-MetLife</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;La compagnia assicurativa MetLife ha comunicato alle autorità USA che un attacco informatico del 18 novembre ha esposto informazioni nel suo portale statunitense per i benefit di gruppo, usato da aziende e dipendenti per gestire i benefit aziendali. I sistemi sono rimasti offline per alcune ore e ora funzionano di nuovo, e i benefit non sono stati toccati. Non ha detto quali dati siano stati presi né quante persone saranno avvisate.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Dipendenti che ricevono benefit aziendali tramite MetLife negli USA. Il numero non è noto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Attendi una lettera o un'email da MetLife. Diffida di chiamate o messaggi sui tuoi benefit o rimborsi che chiedono credenziali, coordinate bancarie o pagamenti.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Mondo: L'azienda di sicurezza Trend Micro violata tramite la falla NemesIIS</title>
+    <link>https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/</link>
+    <guid isPermaLink="false">ey-2026-12-15-Trend Micro</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;L'azienda di sicurezza informatica Trend Micro dice che degli attaccanti hanno usato la falla NemesIIS dei server web Microsoft per rubare dati dei clienti da uno dei suoi server. I dati provengono dal portale per i partner e includono nomi, nomi delle aziende, email, nomi utente e password del portale. Trend Micro ha reimpostato le password coinvolte e non ha visto accessi con esse. Dice che prodotti e servizi non sono stati toccati, e non ha detto quanti clienti siano coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Partner e clienti aziendali di Trend Micro che usano il portale per i partner.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se usi il portale partner di Trend Micro, cambia ogni password che usi anche altrove. Diffida delle email che fingono di arrivare da Trend Micro e chiedono di accedere.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>USA: Uno strumento di hacking con IA usato per violare decine di siti del governo USA</title>
+    <link>https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/</link>
+    <guid isPermaLink="false">ey-2026-12-14-US government websites</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Attacco informatico</category>
+    <description>&lt;p&gt;Diverse aziende di sicurezza dicono che degli attaccanti hanno usato la falla NemesIIS dei server web Microsoft, insieme a uno strumento di hacking basato sull'IA chiamato Artex, per entrare in almeno 80 sistemi governativi statunitensi pochi giorni dopo la scoperta della falla. Le aziende non hanno indicato le agenzie, e non si sa chi ci sia dietro. Questi numeri vengono da ricercatori di sicurezza e potrebbero cambiare.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Agenzie governative federali, statali e locali degli USA. Non sono confermati effetti sui cittadini.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Per ora i cittadini non devono fare nulla. Diffida dei messaggi che dicono di arrivare da un ente pubblico e chiedono di accedere o pagare tramite un link.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Alcuni numeri qui vengono solo dagli attaccanti o da fonti anonime e non sono confermati.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Italia: Una gang ransomware rivendica il furto di esami dell'ASL di Savona</title>
+    <link>https://www.cybersecurity360.it/nuove-minacce/grave-attacco-allasl-di-savona-i-rischi-per-i-pazienti/</link>
+    <guid isPermaLink="false">ey-2026-12-09-ASL 2 Savona</guid>
+    <pubDate>Wed, 09 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Attacco informatico</category>
+    <description>&lt;p&gt;Il gruppo ransomware Rhysida sostiene di aver rubato circa 193.000 esami diagnostici, con immagini e referti dal 2004 al 2026, all'ASL 2 di Savona in Liguria, e chiede un riscatto in bitcoin. Liguria Digitale, la società informatica della Regione, dice di collaborare alla gestione dell'emergenza. L'ASL afferma che non ci sono furti confermati né danni per gli utenti. Le affermazioni della gang non sono state verificate.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Forse pazienti che hanno fatto esami diagnostici con l'ASL 2 di Savona. Non c'è ancora nulla di confermato.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Non cercare e non aprire file trapelati. Diffida di chiamate, email o SMS che citano i tuoi esami medici e chiedono denaro o dati personali.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Alcuni numeri qui vengono solo dagli attaccanti o da fonti anonime e non sono confermati.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.cybersecurity360.it/nuove-minacce/grave-attacco-allasl-di-savona-i-rischi-per-i-pazienti/"&gt;Cybersecurity360&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: Austin Health indaga su un incidente informatico che ha esposto informazioni interne</title>
+    <link>https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/</link>
+    <guid isPermaLink="false">ey-2026-12-15-Austin Health</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Austin Health, che gestisce l'Austin Hospital e altre strutture a Melbourne, dice di indagare su un incidente informatico che ha esposto informazioni interne. Degli specialisti esterni stanno esaminando i file coinvolti. Non ha ancora detto quali dati siano coinvolti né chi sia interessato, e dice che contatterà direttamente le persone quando ne saprà di più. I servizi ospedalieri funzionano normalmente.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Forse pazienti e personale di Austin Health. Non c'è ancora nulla di confermato sui dati personali.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Continua ad andare agli appuntamenti come sempre. Diffida di chiamate, SMS o email che citano le tue visite in ospedale e chiedono pagamenti o dati personali.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/"&gt;SmartCompany&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: Il produttore di robot per piscine Maytronics segnala un accesso ai dati dei clienti australiani</title>
+    <link>https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/</link>
+    <guid isPermaLink="false">ey-2026-12-15-Maytronics</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Maytronics, che vende i robot pulitori per piscine Dolphin, ha segnalato che una terza parte non autorizzata ha avuto accesso ai dati dei suoi clienti e rivenditori australiani. Dice che non sono stati presi dati di pagamento o bancari. Non ha detto quante persone siano coinvolte.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Clienti e rivenditori australiani di Maytronics e dei robot Dolphin.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di email o chiamate sul robot della piscina, sulla garanzia o sull'assistenza che chiedono di pagare o accedere tramite un link.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/"&gt;SmartCompany&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: I dati rubati ad Australia Post messi in vendita online</title>
+    <link>https://www.abc.net.au/news/2026-12-14/australia-post-data-for-sale-on-dark-web/107490980</link>
+    <guid isPermaLink="false">ey-2026-12-14-Australia Post</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;L'ABC ha trovato i dati dei clienti di Australia Post in vendita su un forum del dark web per 15.000 dollari USA, con lo stesso nome di venditore che aveva messo in vendita i dati di Woolworths. L'ABC ha verificato un campione e fonti di sicurezza informatica ritengono l'annuncio autentico. Australia Post dice di indagare insieme alle autorità. Non ci sono ancora segnali che i dati siano stati venduti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Circa 5 milioni di clienti Australia Post e dipendenti attuali ed ex.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Aspettati truffe più credibili su pacchi, consegne e rimborsi che usano il tuo vero nome e indirizzo. Australia Post non manda link via SMS per chiedere pagamenti. Traccia i pacchi solo nell'app ufficiale.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.abc.net.au/news/2026-12-14/australia-post-data-for-sale-on-dark-web/107490980"&gt;ABC News&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>USA: La violazione di MedCom, società di fatturazione sanitaria, coinvolge circa 500.000 pazienti</title>
+    <link>https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/</link>
+    <guid isPermaLink="false">ey-2026-12-14-MedCom Solutions</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;MedCom Solutions, una società statunitense di software per la fatturazione sanitaria, ha comunicato al Dipartimento della Salute USA che una violazione coinvolge 503.779 persone. I file sono stati presi a settembre 2025 da server gestiti da un ex fornitore di hosting, non dalla rete di MedCom. Possono essere coinvolti nomi, date di nascita, numeri di previdenza sociale (SSN), dati assicurativi e informazioni mediche. Ospedali in Iowa e Georgia hanno confermato che i loro pazienti sono coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Pazienti di ospedali statunitensi che usano MedCom Solutions.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se ricevi una notifica, attiva l'eventuale monitoraggio del credito gratuito, blocca il credito e controlla gli estratti dell'assicurazione sanitaria per cure che non hai ricevuto.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Regno Unito: Travelodge nel Regno Unito avvisa gli ospiti dopo una violazione del sistema di prenotazione</title>
+    <link>https://www.lbc.co.uk/article/travelodge-cyber-attack-latest-data-breach-5HjdpMt_2/</link>
+    <guid isPermaLink="false">ey-2026-12-13-Travelodge</guid>
+    <pubDate>Sun, 13 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;La catena alberghiera britannica Travelodge dice che, secondo i primi risultati, attraverso il suo sistema di prenotazione potrebbero essere stati raggiunti nomi, numeri di telefono, indirizzi, email e dettagli delle prenotazioni, compresi hotel e date del soggiorno. Dice che non ci sono segnali che siano stati presi dati di carte o finanziari. Ha sospeso modifiche e cancellazioni online, messo in sicurezza i sistemi e informato l'autorità per la privacy (ICO). Il numero di ospiti coinvolti non è noto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Ospiti di Travelodge nel Regno Unito. Il numero non è stato comunicato.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Aspettati messaggi falsi che citano la tua vera prenotazione e chiedono di pagare di nuovo o confermare la carta. Verifica ogni richiesta direttamente con Travelodge dal sito o dall'app ufficiale.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.lbc.co.uk/article/travelodge-cyber-attack-latest-data-breach-5HjdpMt_2/"&gt;LBC&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Mondo: Una violazione di EVE Online collega i personaggi dei giocatori alla loro vera identità</title>
+    <link>https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/</link>
+    <guid isPermaLink="false">ey-2026-12-11-EVE Online</guid>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Fenris Creations, lo sviluppatore islandese di EVE Online, dice che un attaccante ha usato una credenziale di accesso interna, esposta per errore su uno dei suoi siti, per raccogliere dati degli account dal 5 dicembre. Sono stati presi email, nomi utente e nomi dei personaggi, e per alcuni account più vecchi anche nome completo o data di nascita. Password e dati di pagamento non sono stati esposti. Non ha detto quanti giocatori siano coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Giocatori di EVE Online ed EVE Vanguard.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Attiva la verifica in due passaggi sull'account EVE e cambia ogni password che usi anche altrove. Diffida di email o messaggi nel gioco che usano il tuo vero nome.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Regno Unito: Consultati i dati di prenotazione degli ospiti di Premier Inn</title>
+    <link>https://www.computing.co.uk/news/2026/security/cyber-incident-spree-uk-airlines-retailers-nuclear-ahency</link>
+    <guid isPermaLink="false">ey-2026-12-11-Premier Inn</guid>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Premier Inn dice che una terza parte non autorizzata ha avuto accesso alle informazioni sulle prenotazioni degli ospiti, compresi dati personali. Non sono stati raggiunti dati delle carte di pagamento o altri dati finanziari. Ha sospeso modifiche e cancellazioni online durante le indagini e non ha detto quanti ospiti siano coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Ospiti di Premier Inn nel Regno Unito. Il numero non è stato comunicato.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di email, SMS o messaggi WhatsApp che citano la tua prenotazione e chiedono di pagare o confermare dati. Gestisci le prenotazioni solo dal sito o dall'app ufficiale di Premier Inn.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.computing.co.uk/news/2026/security/cyber-incident-spree-uk-airlines-retailers-nuclear-ahency"&gt;Computing&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Mondo: Una falla critica dei server web Microsoft, NemesIIS, sotto attacco di massa</title>
+    <link>https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/</link>
+    <guid isPermaLink="false">ey-2026-12-10-Microsoft IIS servers</guid>
+    <pubDate>Thu, 10 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Attacco informatico</category>
+    <description>&lt;p&gt;Gli attaccanti stanno sfruttando su larga scala NemesIIS, una falla critica di ASP.NET classico sui server web Microsoft IIS che permette di prendere il controllo di un server con una sola richiesta web e senza credenziali. Microsoft ha rilasciato una correzione l'8 dicembre, e gli attacchi si sono diffusi in pochi giorni. Le agenzie di sicurezza informatica australiana e statunitense hanno avvertito che la falla è sfruttata attivamente.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Organizzazioni con siti su server Windows con IIS e ASP.NET classico. Gli utenti privati non sono colpiti direttamente.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se gestisci un server di questo tipo, installa l'aggiornamento Microsoft di dicembre, riavvia il server e cambia le chiavi macchina ASP.NET, perché la sola patch non annulla un'intrusione. Cerca segni di compromissione.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: Bunnings scopre una seconda violazione, questa volta nei sistemi degli ordini online</title>
+    <link>https://www.itnews.com.au/news/bunnings-hack-hit-more-systems-in-ecommerce-stack-631099</link>
+    <guid isPermaLink="false">ey-2026-12-14-Bunnings</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Wesfarmers ha comunicato alla Borsa australiana che Bunnings ha scoperto un altro accesso non autorizzato, questa volta ai sistemi che gestiscono gli ordini online su siti, app e Bunnings Marketplace in Australia e Nuova Zelanda. Sono stati raggiunti nomi, indirizzi di casa, email, numeri di telefono e dettagli degli ordini. Date di nascita, password e dati delle carte no. Bunnings dice che la causa è la stessa della violazione precedente di circa 70.000 record, e sta ancora verificando quanti clienti siano coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Clienti online e del Marketplace di Bunnings in Australia e Nuova Zelanda. Il numero non è ancora noto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Aspettati falsi messaggi su consegne, rimborsi o ordini che citano un tuo ordine reale. Non cliccare i link. Controlla gli ordini solo nell'app o sul sito Bunnings che usi già.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.itnews.com.au/news/bunnings-hack-hit-more-systems-in-ecommerce-stack-631099"&gt;iTnews&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Regno Unito: AJ Bell dice che alcuni dati dei clienti sono stati consultati in un attacco informatico</title>
+    <link>https://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack</link>
+    <guid isPermaLink="false">ey-2026-12-14-AJ Bell</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;La piattaforma di investimenti britannica AJ Bell dice che una terza parte non autorizzata ha raggiunto informazioni su un piccolo numero di clienti in un attacco alla fine della settimana scorsa. Nel fine settimana ha spento alcuni servizi online, che ora funzionano di nuovo. Dice che denaro e investimenti dei clienti sono al sicuro e che collabora con l'autorità per la privacy (ICO), l'autorità finanziaria (FCA) e il National Cyber Security Centre. Non ha detto quali dati siano coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Un piccolo numero di clienti AJ Bell. L'azienda li sta contattando direttamente.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Fai molta attenzione a chiamate, email o messaggi di assistenza inattesi che dicono di arrivare da AJ Bell. Non spostare mai denaro e non condividere codici di accesso per uno di questi. Entra invece dall'app ufficiale.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack"&gt;ITV News&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Regno Unito: New Look spegne sito e app dopo un incidente informatico</title>
+    <link>https://www.itv.com/news/2026-12-14/new-look-investigating-cyber-incident-with-website-and-app-down</link>
+    <guid isPermaLink="false">ey-2026-12-14-New Look</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Attacco informatico</category>
+    <description>&lt;p&gt;La catena di moda New Look ha fermato le vendite online dopo un incidente informatico venerdì 11 dicembre, e il 14 dicembre sito e app erano ancora offline. I negozi sono aperti. Dice che lo spegnimento è una precauzione, che esperti di sicurezza esterni la stanno aiutando e che le autorità sono state informate. Non c'è ancora una data per il ritorno degli acquisti online, e non ha detto se siano stati presi dati dei clienti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Chi fa acquisti online da New Look nel Regno Unito. Non c'è nulla di confermato sul furto di dati.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Compra in negozio o aspetta la riapertura online. Ignora email o SMS su rimborsi, ordini o sconti New Look che chiedono di accedere o pagare tramite un link.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.itv.com/news/2026-12-14/new-look-investigating-cyber-incident-with-website-and-app-down"&gt;ITV News&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>USA: Deloitte dice che degli hacker hanno raggiunto i dati delle buste paga dei dipendenti USA</title>
+    <link>https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/</link>
+    <guid isPermaLink="false">ey-2026-12-11-Deloitte</guid>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;La filiale statunitense di Deloitte dice che una parte non autorizzata è entrata nei dati interni delle buste paga, un incidente scoperto il 21 settembre. A novembre ha stabilito che possono essere coinvolti nomi, numeri di previdenza sociale (SSN), date di nascita, coordinate bancarie e dati sulla retribuzione, oltre ad alcuni numeri di carte aziendali senza data di scadenza né codice di sicurezza. Deloitte dice che dati e sistemi dei clienti non sono stati toccati. Non ha detto quante persone siano coinvolte né come siano entrati gli attaccanti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Dipendenti attuali e passati di Deloitte negli USA. Secondo Deloitte, i clienti non sono coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se lavori o hai lavorato per Deloitte negli USA, attiva il monitoraggio del credito gratuito, blocca il credito presso le tre agenzie e controlla il conto per pagamenti sconosciuti.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: Origin Energy spegne l'app 1Bill dopo un accesso non autorizzato</title>
+    <link>https://www.bloomberg.com/news/articles/2026-12-13/origin-energy-investigates-cyber-breach-at-1bill-subsidiary</link>
+    <guid isPermaLink="false">ey-2026-12-14-Origin Energy (1Bill)</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Attacco informatico</category>
+    <description>&lt;p&gt;Origin Energy dice che la sua controllata 1Bill, un'app che aiuta le famiglie a gestire le bollette, ha scoperto un accesso non autorizzato ai sistemi dei clienti durante dei test di sicurezza. App e sistemi di 1Bill sono stati spenti per precauzione. Origin non ha ancora detto come sono entrati gli attaccanti né quali dati dei clienti sono stati raggiunti, e dice che le indagini sono in corso.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Chi usa o ha usato l'app 1Bill. Origin non ha detto se siano coinvolti i propri conti per l'energia.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di email, SMS o chiamate su bollette, rimborsi o pagamenti che citano 1Bill o Origin. Non cliccare i link di pagamento al loro interno. Entra invece dall'app o dal sito ufficiale.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.bloomberg.com/news/articles/2026-12-13/origin-energy-investigates-cyber-breach-at-1bill-subsidiary"&gt;Bloomberg&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: Il gruppo di mutui AFG spegne un sistema per i mediatori dopo attività sospette</title>
+    <link>https://www.smartcompany.com.au/economy/live-update-cybersecurity-incidents-breaches-december-14/</link>
+    <guid isPermaLink="false">ey-2026-12-14-Australian Finance Group</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Attacco informatico</category>
+    <description>&lt;p&gt;Australian Finance Group, un grande gruppo di mediazione di mutui, dice di aver scoperto attività sospette il 12 dicembre e di aver spento il suo sistema BrokerEngine. Il sistema è ancora non disponibile e AFG prevede disagi per tutta la settimana. Non ha detto se siano stati raggiunti dati dei clienti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; I mediatori che usano i sistemi AFG, e forse i loro clienti con un mutuo. Non c'è nulla di confermato sul furto di dati.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Aspettati ritardi se il tuo mediatore usa AFG. Diffida dei messaggi sul mutuo che chiedono di pagare, accedere o cambiare coordinate bancarie. Chiama il tuo mediatore a un numero che conosci già.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.smartcompany.com.au/economy/live-update-cybersecurity-incidents-breaches-december-14/"&gt;SmartCompany&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: Gli hacker pubblicano i dati dei pazienti di Monash IVF dopo la scadenza del riscatto</title>
+    <link>https://www.capitalbrief.com/briefing/hackers-leak-monash-ivf-patient-data-despite-court-injunction-fa9850a6-f668-4b6f-8c08-2a5a4d5bd963/</link>
+    <guid isPermaLink="false">ey-2026-12-13-Monash IVF</guid>
+    <pubDate>Sun, 13 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Monash IVF ha confermato nella tarda serata di domenica 13 dicembre che gli hacker hanno messo in atto la minaccia e pubblicato online i dati dei pazienti rubati, dopo il rifiuto di pagare. Un'ordinanza della Corte Suprema del NSW vieta già a chiunque di consultare o condividere i dati, e l'azienda avverte che farlo espone al reato di oltraggio alla corte. Le cliniche restano aperte e ovuli, sperma ed embrioni conservati sono al sicuro. Monash IVF non ha confermato quante persone siano nella fuga di dati.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Pazienti e donatori di Monash IVF e persone che hanno chiesto informazioni sulla fertilità.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Non cercare e non aprire i file trapelati. Aspettati messaggi truffa o di ricatto che citano le tue cure, e non pagare né rispondere. Segnalali a Monash IVF usando contatti che conosci già, e alla polizia.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.capitalbrief.com/briefing/hackers-leak-monash-ivf-patient-data-despite-court-injunction-fa9850a6-f668-4b6f-8c08-2a5a4d5bd963/"&gt;Capital Brief&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>USA: La violazione del prestatore online Avant coinvolge quasi 11 milioni di persone</title>
+    <link>https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/</link>
+    <guid isPermaLink="false">ey-2026-12-11-Avant</guid>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Il prestatore online statunitense Avant ha comunicato al Dipartimento di Giustizia dell'Oregon che una violazione ha coinvolto 10.986.148 persone. Una parte esterna ha usato le credenziali di un fornitore per raggiungere i dati salvati, a partire dall'8 aprile, e Avant se ne è accorta solo il 27 ottobre. A seconda della persona, possono essere coinvolti nomi, date di nascita, numeri di previdenza sociale (SSN), contatti, documenti d'identità e coordinate bancarie. Le notifiche sono partite il 7 dicembre.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Circa 11 milioni di clienti e richiedenti, attuali e passati, di Avant negli USA.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se ricevi una notifica, attiva il monitoraggio del credito gratuito, blocca il credito presso le tre agenzie e controlla il conto. Aspettati truffe su prestiti e debiti che conoscono i tuoi dati.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>USA: L'attacco al portale lavoro dell'FBI ha esposto almeno 100.000 persone</title>
+    <link>https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/</link>
+    <guid isPermaLink="false">ey-2026-12-10-FBI</guid>
+    <pubDate>Thu, 10 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;L'FBI ha comunicato al Congresso che un attacco di settembre al suo portale per le assunzioni ha esposto i dati personali di almeno 100.000 persone, e che il numero reale è probabilmente più alto. Una lettera del deputato Jamie Raskin dice che i documenti includono materiale per i nulla osta di sicurezza di personale della Casa Bianca, giudici federali e staff del Congresso. L'FBI dà la colpa a un appaltatore che non ha installato un aggiornamento di sicurezza su una piattaforma esterna.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Chi si è candidato per lavorare all'FBI o ha fatto i relativi controlli. Il numero finale non è noto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se ti sei candidato all'FBI, attendi avvisi ufficiali e diffida dei messaggi che citano la tua candidatura. Valuta un blocco del credito presso le tre agenzie.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Mondo: La violazione dell'app di pagamento coreana Payco colpisce circa 5,7 milioni di utenti</title>
+    <link>https://koreatimes.co.kr/southkorea/law-crime/20261208/personal-info-of-some-57-mil-digital-wallet-service-users-breached-in-cyberattack</link>
+    <guid isPermaLink="false">ey-2026-12-08-NHN Payco</guid>
+    <pubDate>Tue, 08 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;NHN Payco, un servizio sudcoreano di portafoglio digitale e pagamenti, dice che un malware installato da una parte non autorizzata ha esposto i dati di circa 5,7 milioni di utenti e 360.000 esercenti. Secondo le fonti sono coinvolti nomi, indirizzi, numeri di telefono e numeri di conto, ma l'azienda dice che i dati di pagamento non sono stati presi. Ha rimosso il malware, corretto le falle e segnalato la violazione alle autorità coreane. I numeri sono preliminari e potrebbero cambiare.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Utenti ed esercenti Payco in Corea del Sud.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se usi Payco, cambia la password, attiva la verifica in due passaggi e diffida di SMS o chiamate che dicono di arrivare da Payco o dalla tua banca.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://koreatimes.co.kr/southkorea/law-crime/20261208/personal-info-of-some-57-mil-digital-wallet-service-users-breached-in-cyberattack"&gt;The Korea Times&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Regno Unito: L'autorità britannica per l'energia atomica sospende alcune attività dopo un incidente informatico</title>
+    <link>https://www.itv.com/news/2026-12-12/cybersecurity-incident-that-hit-uks-nuclear-agency-contained</link>
+    <guid isPermaLink="false">ey-2026-12-12-UK Atomic Energy Authority</guid>
+    <pubDate>Sat, 12 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Attacco informatico</category>
+    <description>&lt;p&gt;La UK Atomic Energy Authority, che si occupa di ricerca sulla fusione, ha sospeso alcune attività e spento alcuni servizi Microsoft dopo un incidente informatico scoperto all'inizio della settimana. Sabato ha detto che l'incidente è contenuto e che sta iniziando un ritorno graduale alla normalità. Dice che i suoi siti restano sicuri, e il National Cyber Security Centre la sta aiutando. Non ha detto se siano stati presi dati.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Personale e partner della UK Atomic Energy Authority. Non sono segnalate conseguenze per i cittadini.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; I cittadini non devono fare nulla. Ignora i messaggi sull'incidente che chiedono credenziali o pagamenti.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.itv.com/news/2026-12-12/cybersecurity-incident-that-hit-uks-nuclear-agency-contained"&gt;ITV News&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Regno Unito: Il Partito Laburista spegne i sistemi della campagna dopo un incidente informatico</title>
+    <link>https://breachnews.com/cyber-attacks/labour-party-cyber-incident-digital-tools-offline/</link>
+    <guid isPermaLink="false">ey-2026-12-11-Labour Party</guid>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Attacco informatico</category>
+    <description>&lt;p&gt;Il Partito Laburista britannico ha messo offline otto strumenti digitali dopo un incidente informatico, tra cui Contact Creator, che contiene i contatti di iscritti e sostenitori. Ha segnalato l'incidente all'autorità per la privacy (ICO) e al National Cyber Security Centre. Non si sa ancora se siano stati presi dati personali, e il partito dice che contatterà direttamente chi è coinvolto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Forse iscritti, sostenitori e volontari laburisti. Non c'è ancora nulla di confermato sul furto di dati.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di email, SMS o chiamate che dicono di arrivare dal Partito Laburista e chiedono donazioni, credenziali o dati personali. Contatta il partito dal sito ufficiale.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://breachnews.com/cyber-attacks/labour-party-cyber-incident-digital-tools-offline/"&gt;Breach News&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: Esposti i dati di circa 15.000 iscritti al programma fedeltà di Boost Juice</title>
+    <link>https://tickernews.co/boost-juice-rewards-program-hacked-15000-members-affected/</link>
+    <guid isPermaLink="false">ey-2026-12-10-Boost Juice</guid>
+    <pubDate>Thu, 10 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Retail Zoo, che gestisce Boost Juice, dice che un incidente informatico presso una società esterna che supporta il programma fedeltà Vibe Rewards ha coinvolto circa 15.000 clienti. Tra i dati segnalati ci sono nomi, date di nascita, genere, numeri di cellulare, email e codici postali. Non sono stati raggiunti password o dati di pagamento, e negozi e ordini dall'app funzionano normalmente.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Circa 15.000 iscritti a Boost Juice Vibe Rewards in Australia.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Fai attenzione a SMS o email inattesi che usano il tuo nome o la tua data di nascita, soprattutto offerte di premi. Verifica ogni avviso nell'app Boost o sul sito ufficiale.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://tickernews.co/boost-juice-rewards-program-hacked-15000-members-affected/"&gt;Ticker News&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: Consultati i dati di prenotazione degli ospiti di Adina, Vibe e Travelodge</title>
+    <link>https://travelweekly.com.au/tfe-hotels-confirms-data-breach-with-hannah-st-hotel-and-adina-guests-among-those-notified/</link>
+    <guid isPermaLink="false">ey-2026-12-09-TFE Hotels</guid>
+    <pubDate>Wed, 09 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;TFE Hotels, che gestisce gli hotel Adina, Vibe e Travelodge, dice che il 7 dicembre una parte esterna è entrata nei dati delle prenotazioni tramite una piattaforma di terzi usata dalla sua app per gli ospiti. Potrebbero essere stati visti nomi, contatti, date del soggiorno e codici di prenotazione. Carte, dati bancari e documenti non sono coinvolti, e i sistemi interni non sono stati colpiti. L'app per ora è limitata.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Ospiti dei marchi TFE Hotels, tra cui Adina, Vibe, Travelodge e Hannah St Hotel. Il numero non è stato comunicato.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di email, SMS, messaggi WhatsApp o chiamate che citano la tua prenotazione. I truffatori possono chiederti di pagare di nuovo o di confermare la carta. Verifica ogni richiesta direttamente con l'hotel.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://travelweekly.com.au/tfe-hotels-confirms-data-breach-with-hannah-st-hotel-and-adina-guests-among-those-notified/"&gt;Travel Weekly&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: Un attacco informatico blocca le spedizioni di McPherson's</title>
+    <link>https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/</link>
+    <guid isPermaLink="false">ey-2026-12-09-McPherson's</guid>
+    <pubDate>Wed, 09 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Attacco informatico</category>
+    <description>&lt;p&gt;McPherson's, l'azienda dietro marchi come Manicare e Swisspers, ha comunicato alla Borsa australiana che qualcuno ha avuto accesso non autorizzato ai suoi sistemi informatici. Gli ordini effettuati dal 9 dicembre non sono potuti partire. Dice che l'incidente è contenuto e che degli esperti stanno indagando, ma non ha ancora detto se siano stati raggiunti dati dei clienti o altri dati personali.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Negozi e clienti in attesa di ordini McPherson's. Non si sa ancora se siano stati presi dati personali.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Aspettati ritardi negli ordini. Diffida dei messaggi su ordini o fatture McPherson's che chiedono di pagare o di cambiare coordinate bancarie.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/"&gt;SmartCompany&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: Megaport trova degli attaccanti nei server che gestisce per i clienti</title>
+    <link>https://announcements.asx.com.au/asxpdf/20261209/pdf/077n3ls9tdxg8n.pdf</link>
+    <guid isPermaLink="false">ey-2026-12-09-Megaport</guid>
+    <pubDate>Wed, 09 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Attacco informatico</category>
+    <description>&lt;p&gt;La società di rete Megaport ha comunicato alla Borsa australiana di indagare su un incidente informatico nel suo ambiente di calcolo Latitude.sh, dove affitta server ai clienti. Almeno cinque server sono stati compromessi, su circa 13.000 server dei clienti controllati finora. La rete principale è separata e non è stata colpita, e l'azienda ha avvisato l'Australian Cyber Security Centre.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Le aziende che affittano server Latitude.sh da Megaport. Megaport non ha detto se siano stati presi dati personali.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se la tua azienda usa Latitude.sh, controlla i server per attività insolite e cambia password e chiavi salvate su di essi. Gli utenti privati non devono fare nulla.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://announcements.asx.com.au/asxpdf/20261209/pdf/077n3ls9tdxg8n.pdf"&gt;Megaport ASX announcement&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Regno Unito: Hargreaves Lansdown conferma l'accesso ai dati personali dei clienti</title>
+    <link>https://www.itv.com/news/2026-12-09/investment-giant-hargreaves-lansdown-hit-by-cyber-attack</link>
+    <guid isPermaLink="false">ey-2026-12-09-Hargreaves Lansdown</guid>
+    <pubDate>Wed, 09 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;La piattaforma di investimenti britannica Hargreaves Lansdown dice che una terza parte non autorizzata ha avuto accesso ai dati di alcuni clienti, tra cui nomi, date di nascita, numeri di previdenza sociale (National Insurance) e dati dei conti. Dice che denaro e investimenti dei clienti sono al sicuro, che l'accesso è cessato e che l'autorità per la privacy (ICO) è stata informata. Non ha detto quanti clienti siano coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Alcuni clienti di Hargreaves Lansdown. Il numero non è stato comunicato.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Aspettati chiamate ed email truffa che conoscono i tuoi dati e fingono di essere Hargreaves Lansdown. Non spostare mai denaro e non condividere codici di accesso per una telefonata. Entra invece dall'app ufficiale.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.itv.com/news/2026-12-09/investment-giant-hargreaves-lansdown-hit-by-cyber-attack"&gt;ITV News&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: Hacker in un sistema informatico interno del governo della Tasmania</title>
+    <link>https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074</link>
+    <guid isPermaLink="false">ey-2026-12-12-Tasmanian Government</guid>
+    <pubDate>Sat, 12 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Attacco informatico</category>
+    <description>&lt;p&gt;Un sistema informatico interno del governo della Tasmania è stato violato nella notte di venerdì 11 dicembre. Il governo dice che nessun dato personale è stato compromesso, che i servizi pubblici non si sono fermati e che i cittadini non devono fare nulla. Non ha detto quale dipartimento sia stato colpito.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Secondo il governo, nessun cittadino è coinvolto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Per ora non serve fare nulla. Ignora i messaggi sull'attacco che chiedono dati personali o pagamenti.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074"&gt;ABC News&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Europa: Dati dei passeggeri LOT presi tramite la società che gestisce i reclami</title>
+    <link>https://www.thestar.com.my/tech/tech-news/2026/12/12/lot-polish-airlines-external-service-provider-hit-by-cyberattack-pgl-says</link>
+    <guid isPermaLink="false">ey-2026-12-12-LOT Polish Airlines</guid>
+    <pubDate>Sat, 12 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;La capogruppo di LOT, Polish Aviation Group, dice che gli attaccanti hanno usato credenziali rubate alla società esterna che gestisce i reclami dei passeggeri per entrare in alcuni dati della compagnia. Alcuni dati sono stati scaricati prima che l'accesso venisse bloccato. Non ha detto quanti passeggeri siano coinvolti né quali dati siano stati presi, e ha segnalato l'incidente all'autorità polacca per la protezione dei dati.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Alcuni passeggeri LOT, in particolare chi ha presentato un reclamo. Il numero non è ancora noto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di email o chiamate su rimborsi, risarcimenti o reclami LOT. Non condividere dati della carta o credenziali, e verifica ogni pratica direttamente sul sito ufficiale LOT.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.thestar.com.my/tech/tech-news/2026/12/12/lot-polish-airlines-external-service-provider-hit-by-cyberattack-pgl-says"&gt;Reuters via The Star&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: Nomi di vittime e atti del tribunale dei minori consultati dopo una chiamata di phishing</title>
+    <link>https://www.abc.net.au/news/2026-12-11/qld-department-of-justice-cyber-attack/107487414</link>
+    <guid isPermaLink="false">ey-2026-12-11-Queensland Department of Justice</guid>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Un dipendente del Dipartimento della Giustizia del Queensland è stato ingannato da una chiamata su Microsoft Teams di una persona che fingeva di essere del supporto informatico, e ha condiviso schermo e credenziali. Sono stati poi consultati circa 11.300 documenti, tra cui sentenze di udienze a porte chiuse e del tribunale dei minori. Contenevano dati riservati di almeno 12 vittime o testimoni di reati, e il dipartimento sta ancora controllando circa 2.700 fascicoli del tribunale di Beenleigh.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Almeno 12 vittime e testimoni di reati, più le persone citate nei fascicoli ancora in verifica. Il dipartimento sta contattando le persone coinvolte.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se hai una causa nei tribunali del Queensland, aspettati una lettera o una chiamata dal dipartimento e verificala al numero ufficiale. Il vero supporto informatico non ha mai bisogno della tua password o del tuo schermo.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.abc.net.au/news/2026-12-11/qld-department-of-justice-cyber-attack/107487414"&gt;ABC News&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: Dati dei mediatori familiari consultati in una violazione al governo federale</title>
+    <link>https://www.ag.gov.au/about-us/publications/family-dispute-resolution-register-cyber-security-incident-statement</link>
+    <guid isPermaLink="false">ey-2026-12-11-Attorney-General's Department</guid>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Il Dipartimento del Procuratore Generale australiano dice che qualcuno ha avuto accesso non autorizzato ai dati personali del registro dei mediatori familiari (Family Dispute Resolution Register), che elenca circa 2.500 professionisti accreditati. Il registro non contiene dati dei clienti né dati finanziari. Il registro e alcuni altri sistemi sono stati messi offline, e il registro dovrebbe restare offline almeno fino a martedì 15 dicembre.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Circa 2.500 mediatori familiari accreditati. I dati dei loro clienti non sono nel registro.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se sei nel registro, fai molta attenzione a email, chiamate o SMS inattesi, e cambia la password quando il registro torna online.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.ag.gov.au/about-us/publications/family-dispute-resolution-register-cyber-security-incident-statement"&gt;Attorney-General's Department&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: Il servizio di salute mentale Mind Australia indaga su un presunto furto di dati</title>
+    <link>https://www.cyberdaily.au/security/14565-mind-australia-confirms-cyber-investigation-underway-in-wake-of-ransomware-claims</link>
+    <guid isPermaLink="false">ey-2026-12-11-Mind Australia</guid>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Un gruppo ransomware ha inserito Mind Australia nel suo sito dove pubblica i dati rubati. Mind Australia dice di stare verificando con urgenza, insieme a esperti di sicurezza informatica, se le affermazioni sono vere, e che contatterà direttamente le persone se dati personali risulteranno coinvolti. I servizi funzionano normalmente. Lo stesso gruppo ha rivendicato attacchi a Estia Health e Regis Healthcare.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Forse clienti e personale. Mind Australia assiste più di 25.000 persone l'anno. Per ora non c'è nulla di confermato.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se usi i servizi di Mind Australia, fai attenzione ai messaggi inattesi su cure, piano NDIS o pagamenti, e non aprire link o allegati.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Alcuni numeri qui vengono solo dagli attaccanti o da fonti anonime e non sono confermati.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.cyberdaily.au/security/14565-mind-australia-confirms-cyber-investigation-underway-in-wake-of-ransomware-claims"&gt;Cyber Daily&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+</channel>
+</rss>

@@ -1,0 +1,5 @@
+{
+  "sender": { "name": "ExposedYet", "email": "hello@exposedyet.com" },
+  "lists": { "en": null, "it": null },
+  "test_to": ["hello@exposedyet.com"]
+}

@@ -1952,3 +1952,29 @@ main :is(p, li, .muted) a:not([class]), .foot-bottom span a:not([class]) { text-
 .field input { min-width: 0; }
 .sm-pw .field .btn { flex: none; }
 .sm-pw, .sm-form, .chk-box { grid-template-columns: minmax(0, 1fr); }
+
+/* v40 weekly New Attacks email sign up */
+.nl-box { margin: 22px 0 8px; padding: 22px; }
+.nl-box[hidden] { display: none; }
+.nl-head { display: flex; gap: 14px; align-items: flex-start; }
+.nl-head > div { min-width: 0; }
+.nl-head h3 { margin: 0 0 4px; font-size: 19px; }
+.nl-head p { margin: 0; color: var(--muted); font-size: 14.5px; line-height: 1.5; }
+.nl-ic { flex: none; width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: rgba(34, 211, 238, .12); color: var(--cyan); }
+.nl-ic .ico { width: 22px; height: 22px; }
+.nl-form { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; margin-top: 16px; }
+.nl-form input[type=email] { min-width: 0; width: 100%; padding: 13px 14px; border-radius: var(--radius-sm); border: 1px solid var(--line-strong); background: var(--panel-2); color: var(--text); font: inherit; font-size: 16px; }
+.nl-form input[type=email]:focus { outline: 2px solid var(--cyan); outline-offset: 1px; }
+.nl-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.nl-msg { margin: 10px 0 0; font-size: 14.5px; min-height: 0; }
+.nl-msg:empty { display: none; }
+.nl-msg.good { color: var(--green); font-weight: 600; }
+.nl-msg.bad { color: var(--red); }
+.nl-small { margin: 10px 0 0; font-size: 12.5px; color: var(--muted); }
+.nl-compact { margin-top: 16px; padding: 18px; }
+.nl-compact .nl-head h3 { font-size: 17px; }
+@media (max-width: 520px) {
+  .nl-form { grid-template-columns: minmax(0, 1fr); }
+  .nl-form .btn { width: 100%; justify-content: center; }
+  .nl-box { padding: 18px; }
+}

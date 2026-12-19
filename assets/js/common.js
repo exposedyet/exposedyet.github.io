@@ -235,7 +235,7 @@
       '<li><a href="link-checker.html#clean">Clean a tracking link</a></li><li><a href="footprint.html#photo">What does a photo reveal?</a></li><li><a href="phone-check.html">Is this number a scam?</a></li><li><a href="scam-simulator.html">Scam chat simulator</a></li><li><a href="scan-me.html">Scan me</a></li><li><a href="remove-my-data.html">Remove me from Google</a></li><li><a href="find-my-accounts.html">Find my old accounts</a></li><li><a href="link-checker.html#email">Email header analyser</a></li><li><a href="scams.html#companies">Has a company been hacked?</a></li><li><a href="index.html#exposure">Privacy exposure score</a></li></ul></details>' +
       "<details class='foot-acc'><summary class='foot-h'>Learn</summary><ul>" +
       '<li><a href="help.html">I think I\'ve been scammed</a></li><li><a href="' + (LANG === "it" ? "guide-truffe.html" : "scam-guides.html") + '">Scam guides</a></li><li><a href="phishing.html">Spot phishing</a></li><li><a href="phishing.html#quiz">Phishing quiz</a></li>' +
-      '<li><a href="footprint.html">Your digital footprint</a></li><li><a href="scams.html">New Attacks</a></li><li><a href="checklist.html">Security checklist</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="#" data-feedback>Send feedback</a></li><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy &amp; disclaimer</a></li><li><a href="terms.html">Terms &amp; copyright</a></li></ul></details>' +
+      '<li><a href="footprint.html">Your digital footprint</a></li><li><a href="scams.html">New Attacks</a></li><li data-nl-link hidden><a href="scams.html#newsletter">Get New Attacks by email</a></li><li><a href="checklist.html">Security checklist</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="#" data-feedback>Send feedback</a></li><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy &amp; disclaimer</a></li><li><a href="terms.html">Terms &amp; copyright</a></li></ul></details>' +
       "</div>" +
       '<div class="foot-bottom"><span>&copy; ' + new Date().getFullYear() + " " + SITE.name + "™. " + tr("All rights reserved.") + ' <a href="terms.html">' + tr("Terms") + "</a>. " + tr("Information only. No tool can guarantee a site or message is safe.") + "</span>" +
       '<span>Created by <a href="about.html">Diego Valente</a> · <a href="https://www.linkedin.com/in/diego-valente-cyber" target="_blank" rel="noopener">LinkedIn</a> · <a href="mailto:hello@exposedyet.com">hello@exposedyet.com</a> · No cookies. No ads.</span></div></div>';
@@ -459,6 +459,57 @@
   }
   document.addEventListener("click", (e) => { const b = e.target.closest("[data-install]"); if (b) { e.preventDefault(); doInstall(); } });
 
+  // ---------- Weekly New Attacks email (Brevo) ----------
+  // Paste each Brevo subscription form link here (Brevo: Contacts, Forms, Share, the form "action" link).
+  // While a link is empty, every sign up box and link for that language stays hidden.
+  const NEWSLETTER = { en: "", it: "" };
+  const NL_URL = NEWSLETTER[LANG] || "";
+  function renderNewsletter() {
+    document.querySelectorAll("[data-nl-link]").forEach((a) => { a.hidden = !NL_URL; });
+    document.querySelectorAll("[data-newsletter]").forEach((box) => {
+      if (!NL_URL) { box.hidden = true; return; }
+      box.hidden = false;
+      const compact = box.hasAttribute("data-compact");
+      box.innerHTML =
+        '<div class="nl-head"><span class="nl-ic">' + icon("mail") + "</span><div><h3>" + tr("Get New Attacks by email") + "</h3><p>" +
+        tr("One short email every Friday with the week's serious cyber attacks and data breaches, Australia first, and what to do about each one. Free. Unsubscribe in one click.") + "</p></div></div>" +
+        '<form class="nl-form" novalidate><label class="sr-only" for="nl-' + (compact ? "c" : "m") + '">' + tr("Your email") + "</label>" +
+        '<input type="email" id="nl-' + (compact ? "c" : "m") + '" name="EMAIL" required autocomplete="email" inputmode="email" placeholder="' + tr("you@example.com") + '">' +
+        '<input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" class="nl-hp" aria-hidden="true">' +
+        '<input type="hidden" name="locale" value="' + LANG + '">' +
+        '<button class="btn btn-primary" type="submit">' + icon("mail") + tr("Sign me up") + "</button></form>" +
+        '<p class="nl-msg" role="status" aria-live="polite"></p>' +
+        '<p class="nl-small">' + tr("We will send a confirmation email first. Your address is kept by Brevo, our email service, only to send this email.") + ' <a href="' + ROOT + 'privacy.html#newsletter">' + tr("Privacy") + "</a>" +
+        (compact ? "" : ' · <a href="' + ROOT + (LANG === "it" ? "it/" : "") + 'feed.xml">' + tr("Prefer RSS? Follow the feed") + "</a>") + "</p>";
+      const form = box.querySelector("form"), msg = box.querySelector(".nl-msg"), btn = form.querySelector("button");
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const email = form.EMAIL.value.trim();
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg.className = "nl-msg bad"; msg.textContent = tr("Please enter a valid email address."); form.EMAIL.focus(); return; }
+        if (form.email_address_check.value) return;
+        btn.disabled = true; msg.className = "nl-msg"; msg.textContent = tr("Signing you up…");
+        const fd = new FormData(form);
+        let ok = false;
+        try {
+          const r = await fetch(NL_URL + (NL_URL.includes("?") ? "&" : "?") + "isAjax=1", { method: "POST", body: fd });
+          const j = await r.json().catch(() => ({}));
+          ok = r.ok && j.success !== false;
+        } catch (err) {
+          // Brevo did not allow us to read the answer: send it anyway, the confirmation email is the real check
+          try { await fetch(NL_URL, { method: "POST", body: fd, mode: "no-cors" }); ok = true; } catch (e2) { ok = false; }
+        }
+        btn.disabled = false;
+        if (ok) {
+          form.hidden = true; msg.className = "nl-msg good";
+          msg.textContent = tr("Almost done. Check your inbox and click the link in our confirmation email. If you cannot see it, look in spam.");
+          countEvent("newsletter-signup");
+        } else {
+          msg.className = "nl-msg bad"; msg.textContent = tr("That did not work. Please try again in a minute.");
+        }
+      });
+    });
+  }
+
   window.SS = { icon, hydrateIcons, toast, copyText, esc, fetchTimeout, store, countUp, SITE, tr, lang: LANG, locale: LOCALE, root: ROOT, shareCard, event: countEvent };
 
   // ---------- Feedback button ----------
@@ -546,6 +597,7 @@
     // Below the fold and decorative parts wait for the next task, so the first screen is ready sooner
     setTimeout(() => {
       renderFooter();
+      renderNewsletter();
       footAcc();
       openHashDetails();
       showInstall();

@@ -205,6 +205,7 @@ def build():
         missing[name] = miss
         s = re.sub(r'\b(href|src)="(assets/|favicon\.svg|manifest\.webmanifest|apple-touch-icon\.png)', r'\1="../\2', s)
         s = s.replace('href="scam-guides.html"', 'href="guide-truffe.html"')
+        s = s.replace('href="https://exposedyet.com/feed.xml"', 'href="https://exposedyet.com/it/feed.xml"')
         s = re.sub(r'(<script src="\.\./assets/js/common\.js\?v=(\d+)" defer></script>)', r'<script src="../assets/js/i18n-it.js?v=\2" defer></script>\n  \1', s, count=1)
         if name == "glossary.html":
             s = resort_glossary(s)
