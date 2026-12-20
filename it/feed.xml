@@ -5,8 +5,16 @@
   <link>https://exposedyet.com/it/scams.html</link>
   <description>Gli attacchi informatici e le violazioni di dati più gravi, dal più recente, con cosa fare per ciascuno.</description>
   <language>it-it</language>
-  <lastBuildDate>Sat, 19 Dec 2026 09:00:00 +1100</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/it/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Mondo: Redis dice che gli attaccanti hanno copiato i backup di 26 database dei clienti</title>
+    <link>https://redis.io/blog/security-incident-redis-development-systems-122026/</link>
+    <guid isPermaLink="false">ey-2026-12-16-Redis</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Redis, l'azienda dietro il noto database Redis e il servizio Redis Cloud, dice che un attaccante è entrato nei suoi sistemi di sviluppo usando token di accesso GitHub rubati. Da lì ha copiato i backup di 26 database di clienti del piano cloud di base. L'attaccante ha anche cercato di raggiungere la chiave con cui Redis firma i suoi pacchetti software. Redis dice di non aver trovato versioni del software manomesse, di aver revocato i token rubati e di aver sostituito le chiavi di firma.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; I titolari di 26 piccoli database Redis Cloud, che Redis dice di aver contattato direttamente. Secondo Redis, gli altri piani di Redis Cloud e chi usa Redis sui propri server non sono coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se usi Redis Cloud, controlla se è arrivata un'email da Redis. Se installi Redis dal suo archivio APT o RPM, passa alla nuova chiave di firma pubblicata da Redis, e contatta l'assistenza Redis se hai versioni bloccate o aggiornamenti automatici.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://redis.io/blog/security-incident-redis-development-systems-122026/"&gt;Redis (official statement)&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Australia: Dati dei mutui di AMP Bank consultati tramite un fornitore di software per i mutui</title>
     <link>https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942</link>
@@ -478,14 +486,6 @@
     <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
     <category>Violazione di dati</category>
     <description>&lt;p&gt;Il Dipartimento del Procuratore Generale australiano dice che qualcuno ha avuto accesso non autorizzato ai dati personali del registro dei mediatori familiari (Family Dispute Resolution Register), che elenca circa 2.500 professionisti accreditati. Il registro non contiene dati dei clienti né dati finanziari. Il registro e alcuni altri sistemi sono stati messi offline, e il registro dovrebbe restare offline almeno fino a martedì 15 dicembre.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Circa 2.500 mediatori familiari accreditati. I dati dei loro clienti non sono nel registro.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se sei nel registro, fai molta attenzione a email, chiamate o SMS inattesi, e cambia la password quando il registro torna online.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.ag.gov.au/about-us/publications/family-dispute-resolution-register-cyber-security-incident-statement"&gt;Attorney-General's Department&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: Il servizio di salute mentale Mind Australia indaga su un presunto furto di dati</title>
-    <link>https://www.cyberdaily.au/security/14565-mind-australia-confirms-cyber-investigation-underway-in-wake-of-ransomware-claims</link>
-    <guid isPermaLink="false">ey-2026-12-11-Mind Australia</guid>
-    <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Violazione di dati</category>
-    <description>&lt;p&gt;Un gruppo ransomware ha inserito Mind Australia nel suo sito dove pubblica i dati rubati. Mind Australia dice di stare verificando con urgenza, insieme a esperti di sicurezza informatica, se le affermazioni sono vere, e che contatterà direttamente le persone se dati personali risulteranno coinvolti. I servizi funzionano normalmente. Lo stesso gruppo ha rivendicato attacchi a Estia Health e Regis Healthcare.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Forse clienti e personale. Mind Australia assiste più di 25.000 persone l'anno. Per ora non c'è nulla di confermato.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se usi i servizi di Mind Australia, fai attenzione ai messaggi inattesi su cure, piano NDIS o pagamenti, e non aprire link o allegati.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Alcuni numeri qui vengono solo dagli attaccanti o da fonti anonime e non sono confermati.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.cyberdaily.au/security/14565-mind-australia-confirms-cyber-investigation-underway-in-wake-of-ransomware-claims"&gt;Cyber Daily&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>

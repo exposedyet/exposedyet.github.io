@@ -5,8 +5,16 @@
   <link>https://exposedyet.com/scams.html</link>
   <description>Serious cyber attacks and data breaches, newest first, with what to do about each one.</description>
   <language>en-au</language>
-  <lastBuildDate>Sat, 19 Dec 2026 09:00:00 +1100</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Worldwide: Redis says attackers took backups of 26 customer databases</title>
+    <link>https://redis.io/blog/security-incident-redis-development-systems-122026/</link>
+    <guid isPermaLink="false">ey-2026-12-16-Redis</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Redis, the company behind the popular Redis database and Redis Cloud, says an attacker got into its development systems using stolen GitHub access tokens. From there the attacker copied backups of 26 customer databases on its entry level cloud plan. The attacker also tried to reach the key Redis uses to sign its software packages. Redis says it found no tampered software release, has revoked the stolen tokens and replaced its signing keys.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; The owners of 26 small Redis Cloud databases, who Redis says it contacted directly. Other Redis Cloud plans and people who run Redis on their own servers are not affected, according to Redis.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you use Redis Cloud, check for an email from Redis. If you install Redis from its APT or RPM repository, update to the new signing key Redis published, and contact Redis Support if you have pinned versions or automatic updates.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://redis.io/blog/security-incident-redis-development-systems-122026/"&gt;Redis (official statement)&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Australia: AMP Bank home loan data accessed through a mortgage software provider</title>
     <link>https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942</link>
@@ -478,14 +486,6 @@
     <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
     <category>Data breach</category>
     <description>&lt;p&gt;The federal Attorney-General's Department says someone gained unauthorised access to personal information on its Family Dispute Resolution Register, which lists about 2,500 accredited practitioners. The register holds no client information or financial records. It and some other systems were taken offline, and the register is expected to stay offline until at least Tuesday 15 December.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; About 2,500 accredited family dispute resolution practitioners. Their clients' details are not on the register.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you are on the register, be especially alert to unexpected emails, calls or texts, and reset your password when the register comes back online.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.ag.gov.au/about-us/publications/family-dispute-resolution-register-cyber-security-incident-statement"&gt;Attorney-General's Department&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: Mental health provider Mind Australia investigates data theft claims</title>
-    <link>https://www.cyberdaily.au/security/14565-mind-australia-confirms-cyber-investigation-underway-in-wake-of-ransomware-claims</link>
-    <guid isPermaLink="false">ey-2026-12-11-Mind Australia</guid>
-    <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Data breach</category>
-    <description>&lt;p&gt;A ransomware group listed Mind Australia on its leak site. Mind Australia says it is urgently checking whether the claims are true with cyber security specialists, and will contact people directly if personal data was affected. Its services are running as normal. The same group has claimed attacks on Estia Health and Regis Healthcare.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Possibly clients and staff. Mind Australia supports more than 25,000 people a year. Nothing is confirmed yet.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you use Mind Australia, be careful with unexpected messages about your care, NDIS plan or payments, and do not open links or attachments in them.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Some figures here come only from the attackers or from unnamed sources, and are not confirmed.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.cyberdaily.au/security/14565-mind-australia-confirms-cyber-investigation-underway-in-wake-of-ransomware-claims"&gt;Cyber Daily&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
