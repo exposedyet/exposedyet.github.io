@@ -5,8 +5,24 @@
   <link>https://exposedyet.com/it/scams.html</link>
   <description>Gli attacchi informatici e le violazioni di dati più gravi, dal più recente, con cosa fare per ciascuno.</description>
   <language>it-it</language>
-  <lastBuildDate>Sun, 20 Dec 2026 09:00:00 +1100</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/it/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Australia: Il Dipartimento degli Affari Interni australiano mette offline alcuni moduli e portali dopo un attacco informatico</title>
+    <link>https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296</link>
+    <guid isPermaLink="false">ey-2026-12-20-Department of Home Affairs</guid>
+    <pubDate>Sun, 20 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Attacco informatico</category>
+    <description>&lt;p&gt;Il Department of Home Affairs, il ministero federale australiano che gestisce anche visti e cittadinanza, dice di essere alle prese con un incidente informatico che colpisce un numero limitato di servizi online non essenziali. Per precauzione ha messo offline alcuni moduli e portali mentre indaga, e ha predisposto altri modi per accedere ai servizi coinvolti. Il dipartimento non ha detto se siano stati sottratti dati personali né chi ci sia dietro l'attacco.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Chi usa i moduli e i portali online di Home Affairs. Il dipartimento non ha detto quali servizi siano coinvolti né se i dati di qualcuno siano stati consultati.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se un modulo o un portale di Home Affairs non funziona, controlla sul sito del dipartimento le soluzioni alternative. Fai molta attenzione a email, SMS o chiamate che parlano di Home Affairs, visti o cittadinanza e chiedono di accedere, pagare o inviare documenti. Vai tu stesso sul sito invece di usare un link.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296"&gt;ABC News&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Mondo: 1Password dice che un falso colloquio di lavoro ha causato la violazione di novembre</title>
+    <link>https://bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview</link>
+    <guid isPermaLink="false">ey-2026-12-17-1Password</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Il gestore di password 1Password dice che uno dei suoi sviluppatori è stato contattato da un finto selezionatore e ha eseguito, su un computer personale, un test di programmazione che conteneva codice malevolo nascosto. Gli attaccanti sono poi entrati in un servizio dell'azienda e hanno scaricato una parte dei dati degli account dei clienti negli Stati Uniti. 1Password dice che le casseforti cifrate con le password non sono state toccate, e che i suoi sistemi canadesi ed europei sono separati e non sono coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Alcuni clienti di 1Password con account ospitati negli Stati Uniti. 1Password dice di aver avvisato i clienti coinvolti entro il 1° dicembre.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se usi 1Password, controlla se è arrivato un avviso dall'azienda. Secondo 1Password le password salvate non sono esposte, ma considera come possibile truffa qualsiasi email inattesa su reimpostazione della password, nuovi dispositivi o recupero dell'account, e apri tu stesso l'app invece di cliccare un link.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Mondo: Redis dice che gli attaccanti hanno copiato i backup di 26 database dei clienti</title>
     <link>https://redis.io/blog/security-incident-redis-development-systems-122026/</link>
@@ -470,22 +486,6 @@
     <pubDate>Sat, 12 Dec 2026 09:00:00 +1100</pubDate>
     <category>Violazione di dati</category>
     <description>&lt;p&gt;La capogruppo di LOT, Polish Aviation Group, dice che gli attaccanti hanno usato credenziali rubate alla società esterna che gestisce i reclami dei passeggeri per entrare in alcuni dati della compagnia. Alcuni dati sono stati scaricati prima che l'accesso venisse bloccato. Non ha detto quanti passeggeri siano coinvolti né quali dati siano stati presi, e ha segnalato l'incidente all'autorità polacca per la protezione dei dati.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Alcuni passeggeri LOT, in particolare chi ha presentato un reclamo. Il numero non è ancora noto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di email o chiamate su rimborsi, risarcimenti o reclami LOT. Non condividere dati della carta o credenziali, e verifica ogni pratica direttamente sul sito ufficiale LOT.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.thestar.com.my/tech/tech-news/2026/12/12/lot-polish-airlines-external-service-provider-hit-by-cyberattack-pgl-says"&gt;Reuters via The Star&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: Nomi di vittime e atti del tribunale dei minori consultati dopo una chiamata di phishing</title>
-    <link>https://www.abc.net.au/news/2026-12-11/qld-department-of-justice-cyber-attack/107487414</link>
-    <guid isPermaLink="false">ey-2026-12-11-Queensland Department of Justice</guid>
-    <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Violazione di dati</category>
-    <description>&lt;p&gt;Un dipendente del Dipartimento della Giustizia del Queensland è stato ingannato da una chiamata su Microsoft Teams di una persona che fingeva di essere del supporto informatico, e ha condiviso schermo e credenziali. Sono stati poi consultati circa 11.300 documenti, tra cui sentenze di udienze a porte chiuse e del tribunale dei minori. Contenevano dati riservati di almeno 12 vittime o testimoni di reati, e il dipartimento sta ancora controllando circa 2.700 fascicoli del tribunale di Beenleigh.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Almeno 12 vittime e testimoni di reati, più le persone citate nei fascicoli ancora in verifica. Il dipartimento sta contattando le persone coinvolte.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se hai una causa nei tribunali del Queensland, aspettati una lettera o una chiamata dal dipartimento e verificala al numero ufficiale. Il vero supporto informatico non ha mai bisogno della tua password o del tuo schermo.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.abc.net.au/news/2026-12-11/qld-department-of-justice-cyber-attack/107487414"&gt;ABC News&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: Dati dei mediatori familiari consultati in una violazione al governo federale</title>
-    <link>https://www.ag.gov.au/about-us/publications/family-dispute-resolution-register-cyber-security-incident-statement</link>
-    <guid isPermaLink="false">ey-2026-12-11-Attorney-General's Department</guid>
-    <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Violazione di dati</category>
-    <description>&lt;p&gt;Il Dipartimento del Procuratore Generale australiano dice che qualcuno ha avuto accesso non autorizzato ai dati personali del registro dei mediatori familiari (Family Dispute Resolution Register), che elenca circa 2.500 professionisti accreditati. Il registro non contiene dati dei clienti né dati finanziari. Il registro e alcuni altri sistemi sono stati messi offline, e il registro dovrebbe restare offline almeno fino a martedì 15 dicembre.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Circa 2.500 mediatori familiari accreditati. I dati dei loro clienti non sono nel registro.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se sei nel registro, fai molta attenzione a email, chiamate o SMS inattesi, e cambia la password quando il registro torna online.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.ag.gov.au/about-us/publications/family-dispute-resolution-register-cyber-security-incident-statement"&gt;Attorney-General's Department&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>

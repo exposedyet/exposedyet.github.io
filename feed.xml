@@ -5,8 +5,24 @@
   <link>https://exposedyet.com/scams.html</link>
   <description>Serious cyber attacks and data breaches, newest first, with what to do about each one.</description>
   <language>en-au</language>
-  <lastBuildDate>Sun, 20 Dec 2026 09:00:00 +1100</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Australia: Home Affairs takes some online forms and portals offline after a cyber attack</title>
+    <link>https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296</link>
+    <guid isPermaLink="false">ey-2026-12-20-Department of Home Affairs</guid>
+    <pubDate>Sun, 20 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Cyber attack</category>
+    <description>&lt;p&gt;The federal Department of Home Affairs says it is responding to a cyber incident that affects a limited number of its online services that are not core services. As a precaution it has taken some online forms and portals offline while it investigates, and has set up other ways to reach the affected services. The department has not said whether any personal data was taken, or who is behind the attack.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; People who use Home Affairs online forms and portals. The department has not said which services are affected or whether anyone's details were accessed.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If a Home Affairs form or portal is not working, check the department's website for the alternative arrangements. Be very careful with emails, texts or calls that mention Home Affairs, visas or citizenship and ask you to log in, pay or send documents. Go to the website yourself instead of using a link.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296"&gt;ABC News&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Worldwide: 1Password says a fake job interview led to its November breach</title>
+    <link>https://bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview</link>
+    <guid isPermaLink="false">ey-2026-12-17-1Password</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Password manager 1Password says one of its developers was contacted by a fake recruiter and ran a coding test on a personal computer that contained hidden malicious code. The attackers then got into a company service and downloaded part of its customer account records in the United States. 1Password says the encrypted vaults that hold passwords were not touched, and its Canadian and European systems are separate and were not affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Some 1Password customers whose accounts are hosted in the United States. 1Password says it told affected customers by 1 December.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you use 1Password, check for a notice from the company. Your stored passwords are not exposed, according to 1Password, but treat any unexpected email about a password reset, a new device or account recovery as a possible scam, and open the app yourself instead of clicking a link.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Worldwide: Redis says attackers took backups of 26 customer databases</title>
     <link>https://redis.io/blog/security-incident-redis-development-systems-122026/</link>
@@ -470,22 +486,6 @@
     <pubDate>Sat, 12 Dec 2026 09:00:00 +1100</pubDate>
     <category>Data breach</category>
     <description>&lt;p&gt;LOT's parent company, Polish Aviation Group, says attackers used logins stolen from the outside company that handles LOT passenger claims to get into some airline data. Some data was downloaded before access was cut off. It has not said how many passengers are affected or what was taken, and it has reported the incident to Poland's data protection authority.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Some LOT passengers, especially people who made a claim. The number is not known yet.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Be wary of emails or calls about LOT refunds, compensation or claims. Do not share card details or logins, and check any claim directly on the official LOT website.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.thestar.com.my/tech/tech-news/2026/12/12/lot-polish-airlines-external-service-provider-hit-by-cyberattack-pgl-says"&gt;Reuters via The Star&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: Victims' names and children's court files accessed after a phishing call</title>
-    <link>https://www.abc.net.au/news/2026-12-11/qld-department-of-justice-cyber-attack/107487414</link>
-    <guid isPermaLink="false">ey-2026-12-11-Queensland Department of Justice</guid>
-    <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Data breach</category>
-    <description>&lt;p&gt;A Queensland Department of Justice staff member was tricked by a Microsoft Teams call from someone pretending to be IT support, and shared their screen and login. About 11,300 documents were then accessed, including judgments from closed and children's courts. They held confidential details of at least 12 victims or witnesses of crime, and the department is still checking about 2,700 Beenleigh Magistrates Court files.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; At least 12 victims and witnesses of crime, plus people named in the court files still being checked. The department is contacting the people affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you have a matter in the Queensland courts, watch for a letter or call from the department and confirm it on the department's official number. Real IT support never needs your password or your screen.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.abc.net.au/news/2026-12-11/qld-department-of-justice-cyber-attack/107487414"&gt;ABC News&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: Family dispute resolution practitioners' details accessed in a federal breach</title>
-    <link>https://www.ag.gov.au/about-us/publications/family-dispute-resolution-register-cyber-security-incident-statement</link>
-    <guid isPermaLink="false">ey-2026-12-11-Attorney-General's Department</guid>
-    <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Data breach</category>
-    <description>&lt;p&gt;The federal Attorney-General's Department says someone gained unauthorised access to personal information on its Family Dispute Resolution Register, which lists about 2,500 accredited practitioners. The register holds no client information or financial records. It and some other systems were taken offline, and the register is expected to stay offline until at least Tuesday 15 December.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; About 2,500 accredited family dispute resolution practitioners. Their clients' details are not on the register.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you are on the register, be especially alert to unexpected emails, calls or texts, and reset your password when the register comes back online.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.ag.gov.au/about-us/publications/family-dispute-resolution-register-cyber-security-incident-statement"&gt;Attorney-General's Department&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
