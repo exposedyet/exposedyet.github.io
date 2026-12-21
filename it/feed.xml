@@ -5,8 +5,16 @@
   <link>https://exposedyet.com/it/scams.html</link>
   <description>Gli attacchi informatici e le violazioni di dati più gravi, dal più recente, con cosa fare per ciascuno.</description>
   <language>it-it</language>
-  <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +1100</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/it/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Europa: Eurostar avverte i passeggeri che i dati delle prenotazioni potrebbero essere stati esposti tramite l'app di un fornitore</title>
+    <link>https://therecord.media/eurostar-cyberattack-europe-trains</link>
+    <guid isPermaLink="false">ey-2026-12-20-Eurostar</guid>
+    <pubDate>Sun, 20 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;L'operatore ferroviario Eurostar dice di aver rilevato il 17 dicembre un'attività non autorizzata in un'applicazione fornita da uno dei suoi fornitori esterni. Potrebbero essere stati esposti nomi dei passeggeri, indirizzi email, date di viaggio, tratte, codici di prenotazione e numeri di posto. Eurostar dice che i suoi sistemi principali non sono stati toccati e che carte di pagamento, password e dati dei passaporti non sono stati sottratti. Non ha detto quanti passeggeri sono coinvolti né il nome del fornitore.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Alcuni passeggeri di Eurostar. Eurostar non ha detto quanti, né quali prenotazioni.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se hai viaggiato o prenotato con Eurostar, aspettati email e SMS truffa che citano la tua vera prenotazione, per esempio falsi rimborsi o indennizzi per ritardi. Non cliccare i link in quei messaggi: accedi tu stesso al sito o all'app di Eurostar per controllare la prenotazione.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://therecord.media/eurostar-cyberattack-europe-trains"&gt;The Record&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Australia: Il Dipartimento degli Affari Interni australiano mette offline alcuni moduli e portali dopo un attacco informatico</title>
     <link>https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296</link>
@@ -478,14 +486,6 @@
     <pubDate>Sat, 12 Dec 2026 09:00:00 +1100</pubDate>
     <category>Attacco informatico</category>
     <description>&lt;p&gt;Un sistema informatico interno del governo della Tasmania è stato violato nella notte di venerdì 11 dicembre. Il governo dice che nessun dato personale è stato compromesso, che i servizi pubblici non si sono fermati e che i cittadini non devono fare nulla. Non ha detto quale dipartimento sia stato colpito.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Secondo il governo, nessun cittadino è coinvolto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Per ora non serve fare nulla. Ignora i messaggi sull'attacco che chiedono dati personali o pagamenti.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074"&gt;ABC News&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Europa: Dati dei passeggeri LOT presi tramite la società che gestisce i reclami</title>
-    <link>https://www.thestar.com.my/tech/tech-news/2026/12/12/lot-polish-airlines-external-service-provider-hit-by-cyberattack-pgl-says</link>
-    <guid isPermaLink="false">ey-2026-12-12-LOT Polish Airlines</guid>
-    <pubDate>Sat, 12 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Violazione di dati</category>
-    <description>&lt;p&gt;La capogruppo di LOT, Polish Aviation Group, dice che gli attaccanti hanno usato credenziali rubate alla società esterna che gestisce i reclami dei passeggeri per entrare in alcuni dati della compagnia. Alcuni dati sono stati scaricati prima che l'accesso venisse bloccato. Non ha detto quanti passeggeri siano coinvolti né quali dati siano stati presi, e ha segnalato l'incidente all'autorità polacca per la protezione dei dati.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Alcuni passeggeri LOT, in particolare chi ha presentato un reclamo. Il numero non è ancora noto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di email o chiamate su rimborsi, risarcimenti o reclami LOT. Non condividere dati della carta o credenziali, e verifica ogni pratica direttamente sul sito ufficiale LOT.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.thestar.com.my/tech/tech-news/2026/12/12/lot-polish-airlines-external-service-provider-hit-by-cyberattack-pgl-says"&gt;Reuters via The Star&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>

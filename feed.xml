@@ -5,8 +5,16 @@
   <link>https://exposedyet.com/scams.html</link>
   <description>Serious cyber attacks and data breaches, newest first, with what to do about each one.</description>
   <language>en-au</language>
-  <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +1100</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Europe: Eurostar warns passengers that booking details may have been exposed through a supplier app</title>
+    <link>https://therecord.media/eurostar-cyberattack-europe-trains</link>
+    <guid isPermaLink="false">ey-2026-12-20-Eurostar</guid>
+    <pubDate>Sun, 20 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Rail operator Eurostar says it detected unauthorised activity on 17 December in an application supplied by one of its outside providers. Passenger names, email addresses, travel dates, routes, booking references and seat numbers may have been exposed. Eurostar says its own core systems were not affected, and that payment cards, passwords and passport details were not taken. It has not said how many passengers are involved or named the supplier.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Some Eurostar passengers. Eurostar has not said how many, or which bookings.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you have travelled or booked with Eurostar, expect scam emails and texts that quote your real booking, for example fake refunds or delay compensation. Do not click links in those messages: log in to the Eurostar website or app yourself to check your booking.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://therecord.media/eurostar-cyberattack-europe-trains"&gt;The Record&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Australia: Home Affairs takes some online forms and portals offline after a cyber attack</title>
     <link>https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296</link>
@@ -478,14 +486,6 @@
     <pubDate>Sat, 12 Dec 2026 09:00:00 +1100</pubDate>
     <category>Cyber attack</category>
     <description>&lt;p&gt;An internal Tasmanian Government IT system was hacked overnight on Friday 11 December. The government says no personal data was compromised, government services were not disrupted and the public does not need to do anything. It has not said which department was hit.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; The government says no members of the public are affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Nothing to do for now. Ignore any message about the hack that asks for personal details or payments.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074"&gt;ABC News&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Europe: LOT passenger data taken through the company that handles its claims</title>
-    <link>https://www.thestar.com.my/tech/tech-news/2026/12/12/lot-polish-airlines-external-service-provider-hit-by-cyberattack-pgl-says</link>
-    <guid isPermaLink="false">ey-2026-12-12-LOT Polish Airlines</guid>
-    <pubDate>Sat, 12 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Data breach</category>
-    <description>&lt;p&gt;LOT's parent company, Polish Aviation Group, says attackers used logins stolen from the outside company that handles LOT passenger claims to get into some airline data. Some data was downloaded before access was cut off. It has not said how many passengers are affected or what was taken, and it has reported the incident to Poland's data protection authority.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Some LOT passengers, especially people who made a claim. The number is not known yet.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Be wary of emails or calls about LOT refunds, compensation or claims. Do not share card details or logins, and check any claim directly on the official LOT website.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.thestar.com.my/tech/tech-news/2026/12/12/lot-polish-airlines-external-service-provider-hit-by-cyberattack-pgl-says"&gt;Reuters via The Star&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
