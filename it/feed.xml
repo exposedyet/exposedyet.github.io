@@ -8,6 +8,14 @@
   <lastBuildDate>Tue, 22 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/it/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Australia: Rolex Australia avvisa i clienti che i loro dati sono stati copiati dai sistemi Rolex</title>
+    <link>https://gbhackers.com/rolex-confirms-data-breach/</link>
+    <guid isPermaLink="false">ey-2026-12-21-Rolex Australia</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Rolex Australia ha comunicato ai clienti che un soggetto esterno ha copiato dati dai sistemi gestiti dalla casa madre svizzera, Rolex SA, che ha avvisato la filiale australiana a inizio dicembre. I dati comprendono nomi, numeri di telefono, indirizzi postali e indirizzi email. Rolex dice che non sono stati sottratti password né dati bancari. Non ha detto quanti clienti siano coinvolti né quando l'intruso sia entrato.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; I clienti Rolex in Australia i cui dati sono conservati da Rolex. Rolex non ha detto quanti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se hai acquistato da Rolex o ti sei registrato, aspettati email, SMS e chiamate false che usano il tuo nome e indirizzo, per esempio offerte di orologi rari, assistenza o problemi di consegna. Non pagare e non dare dati tramite un messaggio: contatta Rolex o il tuo rivenditore autorizzato con recapiti trovati da te.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://gbhackers.com/rolex-confirms-data-breach/"&gt;GBHackers&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>Europa: Eurostar avverte i passeggeri che i dati delle prenotazioni potrebbero essere stati esposti tramite l'app di un fornitore</title>
     <link>https://therecord.media/eurostar-cyberattack-europe-trains</link>
     <guid isPermaLink="false">ey-2026-12-20-Eurostar</guid>
@@ -478,14 +486,6 @@
     <pubDate>Wed, 09 Dec 2026 09:00:00 +1100</pubDate>
     <category>Violazione di dati</category>
     <description>&lt;p&gt;La piattaforma di investimenti britannica Hargreaves Lansdown dice che una terza parte non autorizzata ha avuto accesso ai dati di alcuni clienti, tra cui nomi, date di nascita, numeri di previdenza sociale (National Insurance) e dati dei conti. Dice che denaro e investimenti dei clienti sono al sicuro, che l'accesso è cessato e che l'autorità per la privacy (ICO) è stata informata. Non ha detto quanti clienti siano coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Alcuni clienti di Hargreaves Lansdown. Il numero non è stato comunicato.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Aspettati chiamate ed email truffa che conoscono i tuoi dati e fingono di essere Hargreaves Lansdown. Non spostare mai denaro e non condividere codici di accesso per una telefonata. Entra invece dall'app ufficiale.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.itv.com/news/2026-12-09/investment-giant-hargreaves-lansdown-hit-by-cyber-attack"&gt;ITV News&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: Hacker in un sistema informatico interno del governo della Tasmania</title>
-    <link>https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074</link>
-    <guid isPermaLink="false">ey-2026-12-12-Tasmanian Government</guid>
-    <pubDate>Sat, 12 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Attacco informatico</category>
-    <description>&lt;p&gt;Un sistema informatico interno del governo della Tasmania è stato violato nella notte di venerdì 11 dicembre. Il governo dice che nessun dato personale è stato compromesso, che i servizi pubblici non si sono fermati e che i cittadini non devono fare nulla. Non ha detto quale dipartimento sia stato colpito.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Secondo il governo, nessun cittadino è coinvolto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Per ora non serve fare nulla. Ignora i messaggi sull'attacco che chiedono dati personali o pagamenti.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074"&gt;ABC News&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>

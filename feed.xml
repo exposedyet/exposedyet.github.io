@@ -8,6 +8,14 @@
   <lastBuildDate>Tue, 22 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Australia: Rolex Australia tells customers their details were copied from Rolex systems</title>
+    <link>https://gbhackers.com/rolex-confirms-data-breach/</link>
+    <guid isPermaLink="false">ey-2026-12-21-Rolex Australia</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Rolex Australia has told customers that an outside party copied data from systems run by its Swiss parent, Rolex SA, which alerted the Australian business in early December. The details include names, phone numbers, postal addresses and email addresses. Rolex says no passwords or banking details were taken. It has not said how many customers are affected or when the intruder first got in.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Rolex customers in Australia whose details are held by Rolex. Rolex has not said how many.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you have bought from or registered with Rolex, expect fake emails, texts and calls that use your name and address, for example offers of rare watches, servicing or delivery problems. Do not pay or share details through a message: contact Rolex or your authorised dealer using details you find yourself.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://gbhackers.com/rolex-confirms-data-breach/"&gt;GBHackers&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>Europe: Eurostar warns passengers that booking details may have been exposed through a supplier app</title>
     <link>https://therecord.media/eurostar-cyberattack-europe-trains</link>
     <guid isPermaLink="false">ey-2026-12-20-Eurostar</guid>
@@ -478,14 +486,6 @@
     <pubDate>Wed, 09 Dec 2026 09:00:00 +1100</pubDate>
     <category>Data breach</category>
     <description>&lt;p&gt;UK investment platform Hargreaves Lansdown says an unauthorised third party accessed some customers' data, including names, dates of birth, National Insurance numbers and account information. It says client money and investments are safe, the access has stopped and the Information Commissioner's Office has been told. It has not said how many customers are affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Some Hargreaves Lansdown customers. The number has not been given.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Expect scam calls and emails that know your details and pretend to be Hargreaves Lansdown. Never move money or share login codes because of a call. Log in through the official app instead.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.itv.com/news/2026-12-09/investment-giant-hargreaves-lansdown-hit-by-cyber-attack"&gt;ITV News&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: Hackers get into an internal Tasmanian Government IT system</title>
-    <link>https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074</link>
-    <guid isPermaLink="false">ey-2026-12-12-Tasmanian Government</guid>
-    <pubDate>Sat, 12 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Cyber attack</category>
-    <description>&lt;p&gt;An internal Tasmanian Government IT system was hacked overnight on Friday 11 December. The government says no personal data was compromised, government services were not disrupted and the public does not need to do anything. It has not said which department was hit.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; The government says no members of the public are affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Nothing to do for now. Ignore any message about the hack that asks for personal details or payments.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074"&gt;ABC News&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
