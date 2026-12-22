@@ -464,7 +464,7 @@
   // While a link is empty, every sign up box and link for that language stays hidden.
   const NEWSLETTER = {
     en: "https://9df2610b.sibforms.com/serve/MUIFAKsqwFb3q6ZaVq4Gdv48WL_UKfKsvHAaEBBBdKOx1x1m31xJKKt9OIG7bLF9046LCdJIc20bnPMggeCRKwBeQO9sij1_Ol-HIEBoasw4-sTZ3JLLBp0DDM8TAnrUThGyGFnEzAJ-MQri_22e7ZCD2Xa9iHchcr6nMxe2JlEaTif2o28nigXqzWxm0ouy8EVlFaXEfqbRfbwpZw==",
-    it: ""
+    it: "https://9df2610b.sibforms.com/serve/MUIFAFcHvauW_9_qrhvxm6_Y_N10r0iXaT2jeMZ5N87ULdfsS902IG7L5HN3xrwuaGtQ-6UMIawDIUtGKRcYK-ACK3-DUKXYEFoqgUXZq2p_QpRrcoRimHXgEraCvuFQu0CWMuc8ADl4Zh88xPLhrsoWKcsTy8UE_0JqFEjaST7Yr1o_NQJ7rshNwOFmsQ5Y9EpeSqeLzDHwzXUroQ=="
   };
   const NL_URL = NEWSLETTER[LANG] || "";
   function renderNewsletter() {
