@@ -462,7 +462,10 @@
   // ---------- Weekly New Attacks email (Brevo) ----------
   // Paste each Brevo subscription form link here (Brevo: Contacts, Forms, Share, the form "action" link).
   // While a link is empty, every sign up box and link for that language stays hidden.
-  const NEWSLETTER = { en: "", it: "" };
+  const NEWSLETTER = {
+    en: "https://9df2610b.sibforms.com/serve/MUIFAKsqwFb3q6ZaVq4Gdv48WL_UKfKsvHAaEBBBdKOx1x1m31xJKKt9OIG7bLF9046LCdJIc20bnPMggeCRKwBeQO9sij1_Ol-HIEBoasw4-sTZ3JLLBp0DDM8TAnrUThGyGFnEzAJ-MQri_22e7ZCD2Xa9iHchcr6nMxe2JlEaTif2o28nigXqzWxm0ouy8EVlFaXEfqbRfbwpZw==",
+    it: ""
+  };
   const NL_URL = NEWSLETTER[LANG] || "";
   function renderNewsletter() {
     document.querySelectorAll("[data-nl-link]").forEach((a) => { a.hidden = !NL_URL; });
@@ -495,8 +498,9 @@
           const j = await r.json().catch(() => ({}));
           ok = r.ok && j.success !== false;
         } catch (err) {
-          // Brevo did not allow us to read the answer: send it anyway, the confirmation email is the real check
-          try { await fetch(NL_URL, { method: "POST", body: fd, mode: "no-cors" }); ok = true; } catch (e2) { ok = false; }
+          // a plain form post is still delivered when the browser may not read Brevo's answer, so only an offline browser counts as a failure.
+          // The confirmation email is the real check.
+          ok = navigator.onLine !== false;
         }
         btn.disabled = false;
         if (ok) {
