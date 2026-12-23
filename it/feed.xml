@@ -5,8 +5,16 @@
   <link>https://exposedyet.com/it/scams.html</link>
   <description>Gli attacchi informatici e le violazioni di dati più gravi, dal più recente, con cosa fare per ciascuno.</description>
   <language>it-it</language>
-  <lastBuildDate>Wed, 23 Dec 2026 09:00:00 +1100</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/it/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Australia: Golf Australia dice che i dati di alcuni golfisti sono stati sottratti tramite un software per gli handicap</title>
+    <link>https://www.news24.com.au/latest/golf-australia-apple-issue-cyber-warnings-as-hackers-target-aussies/news-story/57178b89e8d2f61b41a11e1f9bbd6d42?nk=f087339de04dde48f7eadd3452553cbe-1797987506</link>
+    <guid isPermaLink="false">ey-2026-12-22-Golf Australia</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Golf Australia ha spento i collegamenti dei software esterni alla sua piattaforma per gli handicap dopo un'attività non autorizzata scoperta il 18 dicembre, che ha bloccato gli handicap delle gare in tutto il paese. In seguito ha detto, secondo quanto riportato, che sono stati sottratti i dati personali di 4.405 golfisti di 38 club e strutture tramite un fornitore esterno di software per gli handicap. Dice che non sono state toccate password né informazioni di pagamento o finanziarie.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Circa 4.405 golfisti legati a 38 club e strutture che usano il software coinvolto. Golf Australia non ha nominato pubblicamente tutti i club.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se giochi a golf in un club in Australia, fai attenzione a email e SMS falsi su handicap, quote associative o iscrizioni alle gare. Non pagare e non accedere tramite un link in un messaggio: vai direttamente al tuo club o all'app Golf Australia. Cambia la password del software del club se il club te lo chiede.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Alcuni numeri qui vengono solo dagli attaccanti o da fonti anonime e non sono confermati.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.news24.com.au/latest/golf-australia-apple-issue-cyber-warnings-as-hackers-target-aussies/news-story/57178b89e8d2f61b41a11e1f9bbd6d42?nk=f087339de04dde48f7eadd3452553cbe-1797987506"&gt;news24.com.au&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Mondo: Coinbase dice che una violazione presso la sua ex azienda di verifica identità ha esposto dati di alcuni clienti</title>
     <link>https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach</link>
@@ -478,14 +486,6 @@
     <pubDate>Wed, 09 Dec 2026 09:00:00 +1100</pubDate>
     <category>Attacco informatico</category>
     <description>&lt;p&gt;McPherson's, l'azienda dietro marchi come Manicare e Swisspers, ha comunicato alla Borsa australiana che qualcuno ha avuto accesso non autorizzato ai suoi sistemi informatici. Gli ordini effettuati dal 9 dicembre non sono potuti partire. Dice che l'incidente è contenuto e che degli esperti stanno indagando, ma non ha ancora detto se siano stati raggiunti dati dei clienti o altri dati personali.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Negozi e clienti in attesa di ordini McPherson's. Non si sa ancora se siano stati presi dati personali.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Aspettati ritardi negli ordini. Diffida dei messaggi su ordini o fatture McPherson's che chiedono di pagare o di cambiare coordinate bancarie.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/"&gt;SmartCompany&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: Megaport trova degli attaccanti nei server che gestisce per i clienti</title>
-    <link>https://announcements.asx.com.au/asxpdf/20261209/pdf/077n3ls9tdxg8n.pdf</link>
-    <guid isPermaLink="false">ey-2026-12-09-Megaport</guid>
-    <pubDate>Wed, 09 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Attacco informatico</category>
-    <description>&lt;p&gt;La società di rete Megaport ha comunicato alla Borsa australiana di indagare su un incidente informatico nel suo ambiente di calcolo Latitude.sh, dove affitta server ai clienti. Almeno cinque server sono stati compromessi, su circa 13.000 server dei clienti controllati finora. La rete principale è separata e non è stata colpita, e l'azienda ha avvisato l'Australian Cyber Security Centre.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Le aziende che affittano server Latitude.sh da Megaport. Megaport non ha detto se siano stati presi dati personali.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se la tua azienda usa Latitude.sh, controlla i server per attività insolite e cambia password e chiavi salvate su di essi. Gli utenti privati non devono fare nulla.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://announcements.asx.com.au/asxpdf/20261209/pdf/077n3ls9tdxg8n.pdf"&gt;Megaport ASX announcement&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>

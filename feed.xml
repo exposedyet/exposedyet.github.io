@@ -5,8 +5,16 @@
   <link>https://exposedyet.com/scams.html</link>
   <description>Serious cyber attacks and data breaches, newest first, with what to do about each one.</description>
   <language>en-au</language>
-  <lastBuildDate>Wed, 23 Dec 2026 09:00:00 +1100</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Australia: Golf Australia says golfers' details were taken through handicap software</title>
+    <link>https://www.news24.com.au/latest/golf-australia-apple-issue-cyber-warnings-as-hackers-target-aussies/news-story/57178b89e8d2f61b41a11e1f9bbd6d42?nk=f087339de04dde48f7eadd3452553cbe-1797987506</link>
+    <guid isPermaLink="false">ey-2026-12-22-Golf Australia</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Golf Australia switched off outside software connections to its handicapping platform after unauthorised activity was found on 18 December, which disrupted competition handicaps across the country. It has since said, as reported, that personal details of 4,405 golfers from 38 clubs and facilities were taken through a third party handicap software provider. It says no passwords, payment or financial information was accessed.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; About 4,405 golfers linked to 38 clubs and facilities that use the affected handicap software. Golf Australia has not named every club publicly.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you play club golf in Australia, watch for fake emails and texts about your handicap, membership fees or competition entries. Do not pay or log in through a link in a message: go to your club or the Golf Australia app directly. Change your club software password if your club asks you to.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Some figures here come only from the attackers or from unnamed sources, and are not confirmed.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.news24.com.au/latest/golf-australia-apple-issue-cyber-warnings-as-hackers-target-aussies/news-story/57178b89e8d2f61b41a11e1f9bbd6d42?nk=f087339de04dde48f7eadd3452553cbe-1797987506"&gt;news24.com.au&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Worldwide: Coinbase says a breach at its former ID check company exposed some customer details</title>
     <link>https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach</link>
@@ -478,14 +486,6 @@
     <pubDate>Wed, 09 Dec 2026 09:00:00 +1100</pubDate>
     <category>Cyber attack</category>
     <description>&lt;p&gt;McPherson's, the company behind brands such as Manicare and Swisspers, told the ASX that someone got unauthorised access to its IT systems. Orders placed from 9 December could not be sent out. It says the incident is contained and specialists are investigating, but it has not yet said whether customer or other personal data was reached.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Shops and customers waiting on McPherson's orders. Whether any personal data was taken is not known yet.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Expect delays on orders. Be wary of messages about McPherson's orders or invoices that ask you to pay or change bank details.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/"&gt;SmartCompany&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: Megaport finds attackers in servers it runs for customers</title>
-    <link>https://announcements.asx.com.au/asxpdf/20261209/pdf/077n3ls9tdxg8n.pdf</link>
-    <guid isPermaLink="false">ey-2026-12-09-Megaport</guid>
-    <pubDate>Wed, 09 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Cyber attack</category>
-    <description>&lt;p&gt;Network company Megaport told the ASX it is investigating a cyber incident in its Latitude.sh computing environment, where it rents servers to customers. At least five servers were compromised, out of about 13,000 customer servers checked so far. Its core network is separate and was not affected, and it has told the Australian Cyber Security Centre.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Businesses that rent Latitude.sh servers from Megaport. Megaport has not said whether personal data was taken.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If your business uses Latitude.sh, check your servers for unusual activity and change any passwords and keys stored on them. Home users do not need to do anything.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://announcements.asx.com.au/asxpdf/20261209/pdf/077n3ls9tdxg8n.pdf"&gt;Megaport ASX announcement&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
