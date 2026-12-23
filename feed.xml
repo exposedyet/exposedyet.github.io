@@ -5,8 +5,16 @@
   <link>https://exposedyet.com/scams.html</link>
   <description>Serious cyber attacks and data breaches, newest first, with what to do about each one.</description>
   <language>en-au</language>
-  <lastBuildDate>Tue, 22 Dec 2026 09:00:00 +1100</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Worldwide: Coinbase says a breach at its former ID check company exposed some customer details</title>
+    <link>https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach</link>
+    <guid isPermaLink="false">ey-2026-12-18-Coinbase</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Coinbase says attackers got into systems run by AU10TIX, the company it used to check customer identity documents. Access was first detected on 25 November. The exposed records include names, ID numbers, dates of birth and links to ID images and verification photos. Coinbase says no funds, passwords or bank details were taken, and it has stopped using AU10TIX. It has not said how many customers are affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; A small group of Coinbase customers who verified their identity through AU10TIX. Coinbase says it has written to them directly.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you use Coinbase, expect convincing scam calls, emails and texts that quote your real name, birth date or ID details. Coinbase will never ask you to move funds or share a login code. Check messages only inside the Coinbase app, and turn on the strongest login protection it offers.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach"&gt;Decrypt&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Australia: Rolex Australia tells customers their details were copied from Rolex systems</title>
     <link>https://gbhackers.com/rolex-confirms-data-breach/</link>
@@ -478,14 +486,6 @@
     <pubDate>Wed, 09 Dec 2026 09:00:00 +1100</pubDate>
     <category>Cyber attack</category>
     <description>&lt;p&gt;Network company Megaport told the ASX it is investigating a cyber incident in its Latitude.sh computing environment, where it rents servers to customers. At least five servers were compromised, out of about 13,000 customer servers checked so far. Its core network is separate and was not affected, and it has told the Australian Cyber Security Centre.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Businesses that rent Latitude.sh servers from Megaport. Megaport has not said whether personal data was taken.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If your business uses Latitude.sh, check your servers for unusual activity and change any passwords and keys stored on them. Home users do not need to do anything.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://announcements.asx.com.au/asxpdf/20261209/pdf/077n3ls9tdxg8n.pdf"&gt;Megaport ASX announcement&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>UK: Hargreaves Lansdown confirms customers' personal data was accessed</title>
-    <link>https://www.itv.com/news/2026-12-09/investment-giant-hargreaves-lansdown-hit-by-cyber-attack</link>
-    <guid isPermaLink="false">ey-2026-12-09-Hargreaves Lansdown</guid>
-    <pubDate>Wed, 09 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Data breach</category>
-    <description>&lt;p&gt;UK investment platform Hargreaves Lansdown says an unauthorised third party accessed some customers' data, including names, dates of birth, National Insurance numbers and account information. It says client money and investments are safe, the access has stopped and the Information Commissioner's Office has been told. It has not said how many customers are affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Some Hargreaves Lansdown customers. The number has not been given.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Expect scam calls and emails that know your details and pretend to be Hargreaves Lansdown. Never move money or share login codes because of a call. Log in through the official app instead.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.itv.com/news/2026-12-09/investment-giant-hargreaves-lansdown-hit-by-cyber-attack"&gt;ITV News&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>

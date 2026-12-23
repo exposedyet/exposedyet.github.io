@@ -5,8 +5,16 @@
   <link>https://exposedyet.com/it/scams.html</link>
   <description>Gli attacchi informatici e le violazioni di dati più gravi, dal più recente, con cosa fare per ciascuno.</description>
   <language>it-it</language>
-  <lastBuildDate>Tue, 22 Dec 2026 09:00:00 +1100</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/it/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Mondo: Coinbase dice che una violazione presso la sua ex azienda di verifica identità ha esposto dati di alcuni clienti</title>
+    <link>https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach</link>
+    <guid isPermaLink="false">ey-2026-12-18-Coinbase</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Coinbase dice che degli attaccanti sono entrati nei sistemi di AU10TIX, l'azienda che usava per verificare i documenti d'identità dei clienti. L'accesso è stato rilevato per la prima volta il 25 novembre. I dati esposti comprendono nomi, numeri dei documenti, date di nascita e link alle immagini dei documenti e alle foto di verifica. Coinbase dice che non sono stati sottratti fondi, password né dati bancari, e ha smesso di usare AU10TIX. Non ha detto quanti clienti siano coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Un piccolo gruppo di clienti Coinbase che hanno verificato la propria identità tramite AU10TIX. Coinbase dice di averli contattati direttamente.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se usi Coinbase, aspettati chiamate, email e SMS truffa molto credibili che citano il tuo vero nome, la data di nascita o i dati del documento. Coinbase non ti chiederà mai di spostare fondi o di dare un codice di accesso. Controlla i messaggi solo dentro l'app Coinbase e attiva la protezione di accesso più forte disponibile.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach"&gt;Decrypt&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Australia: Rolex Australia avvisa i clienti che i loro dati sono stati copiati dai sistemi Rolex</title>
     <link>https://gbhackers.com/rolex-confirms-data-breach/</link>
@@ -478,14 +486,6 @@
     <pubDate>Wed, 09 Dec 2026 09:00:00 +1100</pubDate>
     <category>Attacco informatico</category>
     <description>&lt;p&gt;La società di rete Megaport ha comunicato alla Borsa australiana di indagare su un incidente informatico nel suo ambiente di calcolo Latitude.sh, dove affitta server ai clienti. Almeno cinque server sono stati compromessi, su circa 13.000 server dei clienti controllati finora. La rete principale è separata e non è stata colpita, e l'azienda ha avvisato l'Australian Cyber Security Centre.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Le aziende che affittano server Latitude.sh da Megaport. Megaport non ha detto se siano stati presi dati personali.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se la tua azienda usa Latitude.sh, controlla i server per attività insolite e cambia password e chiavi salvate su di essi. Gli utenti privati non devono fare nulla.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://announcements.asx.com.au/asxpdf/20261209/pdf/077n3ls9tdxg8n.pdf"&gt;Megaport ASX announcement&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Regno Unito: Hargreaves Lansdown conferma l'accesso ai dati personali dei clienti</title>
-    <link>https://www.itv.com/news/2026-12-09/investment-giant-hargreaves-lansdown-hit-by-cyber-attack</link>
-    <guid isPermaLink="false">ey-2026-12-09-Hargreaves Lansdown</guid>
-    <pubDate>Wed, 09 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Violazione di dati</category>
-    <description>&lt;p&gt;La piattaforma di investimenti britannica Hargreaves Lansdown dice che una terza parte non autorizzata ha avuto accesso ai dati di alcuni clienti, tra cui nomi, date di nascita, numeri di previdenza sociale (National Insurance) e dati dei conti. Dice che denaro e investimenti dei clienti sono al sicuro, che l'accesso è cessato e che l'autorità per la privacy (ICO) è stata informata. Non ha detto quanti clienti siano coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Alcuni clienti di Hargreaves Lansdown. Il numero non è stato comunicato.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Aspettati chiamate ed email truffa che conoscono i tuoi dati e fingono di essere Hargreaves Lansdown. Non spostare mai denaro e non condividere codici di accesso per una telefonata. Entra invece dall'app ufficiale.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.itv.com/news/2026-12-09/investment-giant-hargreaves-lansdown-hit-by-cyber-attack"&gt;ITV News&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
