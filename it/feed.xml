@@ -5,8 +5,16 @@
   <link>https://exposedyet.com/it/scams.html</link>
   <description>Gli attacchi informatici e le violazioni di dati più gravi, dal più recente, con cosa fare per ciascuno.</description>
   <language>it-it</language>
-  <lastBuildDate>Thu, 24 Dec 2026 09:00:00 +1100</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/it/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>USA: Voya Financial dice che degli intrusi hanno sottratto i numeri di previdenza sociale di consulenti finanziari</title>
+    <link>https://www.investmentnews.com/goria/technology/financial-advisors-the-targets-of-tech-breach-at-voya-financial/269576</link>
+    <guid isPermaLink="false">ey-2026-12-21-Voya Financial</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;La società di servizi finanziari americana Voya dice che un intruso è entrato a fine ottobre nei portali online usati dai consulenti finanziari e ha preso informazioni personali. Gli avvisi depositati presso alcuni stati americani dicono che i dati esposti comprendono nomi e numeri di previdenza sociale (Social Security). Voya non ha reso noto il numero totale di persone coinvolte e offre due anni di monitoraggio del credito gratuito.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Consulenti finanziari e altri professionisti che usano i portali di Voya per i consulenti. Voya non ha detto quanti in totale.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se hai ricevuto una lettera di Voya, attiva il monitoraggio del credito gratuito offerto e valuta il blocco del credito presso le tre agenzie di credito americane. Diffida di chiamate o email che citano il tuo numero di previdenza sociale.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.investmentnews.com/goria/technology/financial-advisors-the-targets-of-tech-breach-at-voya-financial/269576"&gt;InvestmentNews&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Australia: La Melbourne Dental Clinic dice che due ex dipendenti hanno sottratto dati dei pazienti</title>
     <link>https://www.abc.net.au/news/2026-12-24/melbourne-university-dental-clinic-data-breach-victoria/107534284</link>
@@ -478,14 +486,6 @@
     <pubDate>Sat, 12 Dec 2026 09:00:00 +1100</pubDate>
     <category>Attacco informatico</category>
     <description>&lt;p&gt;La UK Atomic Energy Authority, che si occupa di ricerca sulla fusione, ha sospeso alcune attività e spento alcuni servizi Microsoft dopo un incidente informatico scoperto all'inizio della settimana. Sabato ha detto che l'incidente è contenuto e che sta iniziando un ritorno graduale alla normalità. Dice che i suoi siti restano sicuri, e il National Cyber Security Centre la sta aiutando. Non ha detto se siano stati presi dati.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Personale e partner della UK Atomic Energy Authority. Non sono segnalate conseguenze per i cittadini.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; I cittadini non devono fare nulla. Ignora i messaggi sull'incidente che chiedono credenziali o pagamenti.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.itv.com/news/2026-12-12/cybersecurity-incident-that-hit-uks-nuclear-agency-contained"&gt;ITV News&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Regno Unito: Il Partito Laburista spegne i sistemi della campagna dopo un incidente informatico</title>
-    <link>https://breachnews.com/cyber-attacks/labour-party-cyber-incident-digital-tools-offline/</link>
-    <guid isPermaLink="false">ey-2026-12-11-Labour Party</guid>
-    <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Attacco informatico</category>
-    <description>&lt;p&gt;Il Partito Laburista britannico ha messo offline otto strumenti digitali dopo un incidente informatico, tra cui Contact Creator, che contiene i contatti di iscritti e sostenitori. Ha segnalato l'incidente all'autorità per la privacy (ICO) e al National Cyber Security Centre. Non si sa ancora se siano stati presi dati personali, e il partito dice che contatterà direttamente chi è coinvolto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Forse iscritti, sostenitori e volontari laburisti. Non c'è ancora nulla di confermato sul furto di dati.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di email, SMS o chiamate che dicono di arrivare dal Partito Laburista e chiedono donazioni, credenziali o dati personali. Contatta il partito dal sito ufficiale.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://breachnews.com/cyber-attacks/labour-party-cyber-incident-digital-tools-offline/"&gt;Breach News&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>

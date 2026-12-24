@@ -5,8 +5,16 @@
   <link>https://exposedyet.com/scams.html</link>
   <description>Serious cyber attacks and data breaches, newest first, with what to do about each one.</description>
   <language>en-au</language>
-  <lastBuildDate>Thu, 24 Dec 2026 09:00:00 +1100</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>USA: Voya Financial says intruders took financial advisors' Social Security numbers</title>
+    <link>https://www.investmentnews.com/goria/technology/financial-advisors-the-targets-of-tech-breach-at-voya-financial/269576</link>
+    <guid isPermaLink="false">ey-2026-12-21-Voya Financial</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;US financial services company Voya says an intruder got into online portals used by financial advisors in late October and took personal information. Notices filed with US states say the exposed data includes names and Social Security numbers. Voya has not published the total number of people affected, and is offering two years of free credit monitoring.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Financial advisors and other professionals who use Voya's advisor portals. Voya has not said how many in total.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you received a Voya letter, sign up for the free credit monitoring it offers and consider a credit freeze with the three US credit bureaus. Be wary of calls or emails quoting your Social Security number.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.investmentnews.com/goria/technology/financial-advisors-the-targets-of-tech-breach-at-voya-financial/269576"&gt;InvestmentNews&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Australia: Melbourne Dental Clinic says two former staff took patient data</title>
     <link>https://www.abc.net.au/news/2026-12-24/melbourne-university-dental-clinic-data-breach-victoria/107534284</link>
@@ -478,14 +486,6 @@
     <pubDate>Sat, 12 Dec 2026 09:00:00 +1100</pubDate>
     <category>Cyber attack</category>
     <description>&lt;p&gt;The UK Atomic Energy Authority, which runs fusion research, paused some operations and switched off some Microsoft services after a cyber incident found earlier in the week. On Saturday it said the incident is contained and it is starting a phased return to normal. It says its sites remain safe, and the National Cyber Security Centre is helping. It has not said whether any data was taken.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Staff and partners of the UK Atomic Energy Authority. No impact on the public has been reported.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Nothing to do for the public. Ignore messages about the incident that ask for logins or payments.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.itv.com/news/2026-12-12/cybersecurity-incident-that-hit-uks-nuclear-agency-contained"&gt;ITV News&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>UK: Labour Party takes campaign systems offline after a cyber incident</title>
-    <link>https://breachnews.com/cyber-attacks/labour-party-cyber-incident-digital-tools-offline/</link>
-    <guid isPermaLink="false">ey-2026-12-11-Labour Party</guid>
-    <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Cyber attack</category>
-    <description>&lt;p&gt;The UK Labour Party took eight digital tools offline after a cyber incident, including Contact Creator, which holds contact details of members and supporters. It has reported the incident to the Information Commissioner's Office and the National Cyber Security Centre. It is not yet known whether any personal data was taken, and the party says it will contact anyone affected directly.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Possibly Labour members, supporters and volunteers. Nothing about stolen data is confirmed yet.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Be wary of emails, texts or calls that claim to come from Labour and ask for donations, logins or personal details. Contact the party through its official website.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://breachnews.com/cyber-attacks/labour-party-cyber-incident-digital-tools-offline/"&gt;Breach News&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
