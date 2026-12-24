@@ -8,6 +8,30 @@
   <lastBuildDate>Thu, 24 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Australia: Melbourne Dental Clinic says two former staff took patient data</title>
+    <link>https://www.abc.net.au/news/2026-12-24/melbourne-university-dental-clinic-data-breach-victoria/107534284</link>
+    <guid isPermaLink="false">ey-2026-12-24-Melbourne Dental Clinic</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;The University of Melbourne says patient information was taken from its Melbourne Dental Clinic by two former employees. It says this was not a cyber attack. The clinic has reported the breach to the Office of the Australian Information Commissioner and is still working out how much data was taken and how many patients are affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Patients of the Melbourne Dental Clinic. The clinic has not yet said how many.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you have been a patient at the clinic, watch for the clinic's own notice and for unexpected calls or messages that mention your dental treatment or details. Do not share card or Medicare details with anyone who contacts you out of the blue.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.abc.net.au/news/2026-12-24/melbourne-university-dental-clinic-data-breach-victoria/107534284"&gt;ABC News&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>UK: Fidelity International says hackers took some UK customers' personal details</title>
+    <link>https://thenextweb.com/news/fidelity-data-breach-uk-finance-australia-asic-woolworths</link>
+    <guid isPermaLink="false">ey-2026-12-23-Fidelity International</guid>
+    <pubDate>Wed, 23 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Investment firm Fidelity International has told some UK customers that hackers stole their names, email addresses, dates of birth and postcodes. It says the attackers got in through the platform it uses to send emails to customers. Fidelity says customers' money and investments are safe. It has not said how many people are affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Some Fidelity International customers in the UK. The number has not been given.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you invest with Fidelity in the UK, expect fake emails that look like they come from Fidelity and use your name and birth date. Do not click links in them: log in through the Fidelity app or website you normally use, and never share a security code.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://thenextweb.com/news/fidelity-data-breach-uk-finance-australia-asic-woolworths"&gt;The Next Web&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>USA: USPS confirms a cyber attack after a gang claims it stole customer data</title>
+    <link>https://www.techradar.com/pro/security/usps-confirms-cyberattack-after-criminals-steal-data-but-dont-worry-itll-keep-working-during-christmas</link>
+    <guid isPermaLink="false">ey-2026-12-22-United States Postal Service (USPS)</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Cyber attack</category>
+    <description>&lt;p&gt;The United States Postal Service has confirmed a cyber attack after an extortion group called The Cabal claimed it took customer, employee and financial data, including about 5,700 passwords. USPS has not confirmed or denied that any records were stolen, and the claims have not been independently checked. It says deliveries continue over Christmas.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Possibly USPS customers and staff, if the gang's claims are true. USPS has not said who is affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Expect even more fake USPS delivery texts and emails over the holidays. USPS does not text you a link to pay a fee or fix an address. If you reuse your USPS website password anywhere else, change it now.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Some figures here come only from the attackers or from unnamed sources, and are not confirmed.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.techradar.com/pro/security/usps-confirms-cyberattack-after-criminals-steal-data-but-dont-worry-itll-keep-working-during-christmas"&gt;TechRadar&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>Australia: Golf Australia says golfers' details were taken through handicap software</title>
     <link>https://www.news24.com.au/latest/golf-australia-apple-issue-cyber-warnings-as-hackers-target-aussies/news-story/57178b89e8d2f61b41a11e1f9bbd6d42?nk=f087339de04dde48f7eadd3452553cbe-1797987506</link>
     <guid isPermaLink="false">ey-2026-12-22-Golf Australia</guid>
@@ -462,30 +486,6 @@
     <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
     <category>Cyber attack</category>
     <description>&lt;p&gt;The UK Labour Party took eight digital tools offline after a cyber incident, including Contact Creator, which holds contact details of members and supporters. It has reported the incident to the Information Commissioner's Office and the National Cyber Security Centre. It is not yet known whether any personal data was taken, and the party says it will contact anyone affected directly.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Possibly Labour members, supporters and volunteers. Nothing about stolen data is confirmed yet.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Be wary of emails, texts or calls that claim to come from Labour and ask for donations, logins or personal details. Contact the party through its official website.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://breachnews.com/cyber-attacks/labour-party-cyber-incident-digital-tools-offline/"&gt;Breach News&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: About 15,000 Boost Juice rewards members' details exposed</title>
-    <link>https://tickernews.co/boost-juice-rewards-program-hacked-15000-members-affected/</link>
-    <guid isPermaLink="false">ey-2026-12-10-Boost Juice</guid>
-    <pubDate>Thu, 10 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Data breach</category>
-    <description>&lt;p&gt;Retail Zoo, which runs Boost Juice, says a cyber incident at an outside company that supports its Vibe Rewards loyalty program affected about 15,000 customers. Reported details include names, dates of birth, gender, mobile numbers, emails and postcodes. No passwords or payment details were accessed, and stores and app ordering are working as normal.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; About 15,000 Boost Juice Vibe Rewards members in Australia.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Treat unexpected texts or emails that use your name or birthday with care, especially rewards or prize offers. Check any notice in the Boost app or on the official website.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://tickernews.co/boost-juice-rewards-program-hacked-15000-members-affected/"&gt;Ticker News&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: Adina, Vibe and Travelodge guest booking details accessed</title>
-    <link>https://travelweekly.com.au/tfe-hotels-confirms-data-breach-with-hannah-st-hotel-and-adina-guests-among-those-notified/</link>
-    <guid isPermaLink="false">ey-2026-12-09-TFE Hotels</guid>
-    <pubDate>Wed, 09 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Data breach</category>
-    <description>&lt;p&gt;TFE Hotels, which runs Adina, Vibe and Travelodge hotels, says an outside party got into guest reservation details on 7 December through a third party platform behind its guest app. Names, contact details, stay dates and booking references may have been seen. Card, bank and ID details were not involved, and its own systems were not affected. The app has been restricted for now.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Guests of TFE Hotels brands, including Adina, Vibe, Travelodge and Hannah St Hotel. The number has not been given.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Be wary of emails, texts, WhatsApp messages or calls that quote your booking. Scammers may ask you to pay again or confirm card details. Check any request directly with the hotel.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://travelweekly.com.au/tfe-hotels-confirms-data-breach-with-hannah-st-hotel-and-adina-guests-among-those-notified/"&gt;Travel Weekly&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: Cyber attack stops McPherson's from sending out orders</title>
-    <link>https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/</link>
-    <guid isPermaLink="false">ey-2026-12-09-McPherson's</guid>
-    <pubDate>Wed, 09 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Cyber attack</category>
-    <description>&lt;p&gt;McPherson's, the company behind brands such as Manicare and Swisspers, told the ASX that someone got unauthorised access to its IT systems. Orders placed from 9 December could not be sent out. It says the incident is contained and specialists are investigating, but it has not yet said whether customer or other personal data was reached.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Shops and customers waiting on McPherson's orders. Whether any personal data was taken is not known yet.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Expect delays on orders. Be wary of messages about McPherson's orders or invoices that ask you to pay or change bank details.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/"&gt;SmartCompany&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>

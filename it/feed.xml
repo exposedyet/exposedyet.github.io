@@ -8,6 +8,30 @@
   <lastBuildDate>Thu, 24 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/it/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Australia: La Melbourne Dental Clinic dice che due ex dipendenti hanno sottratto dati dei pazienti</title>
+    <link>https://www.abc.net.au/news/2026-12-24/melbourne-university-dental-clinic-data-breach-victoria/107534284</link>
+    <guid isPermaLink="false">ey-2026-12-24-Melbourne Dental Clinic</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;L'Università di Melbourne dice che informazioni dei pazienti sono state sottratte dalla sua Melbourne Dental Clinic da due ex dipendenti. Dice che non si è trattato di un attacco informatico. La clinica ha segnalato la violazione al Garante australiano per l'informazione (OAIC) e sta ancora verificando quanti dati siano stati presi e quanti pazienti siano coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; I pazienti della Melbourne Dental Clinic. La clinica non ha ancora detto quanti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se sei stato paziente della clinica, attendi l'avviso ufficiale della clinica e fai attenzione a chiamate o messaggi inattesi che citano le tue cure dentistiche o i tuoi dati. Non dare dati della carta o della Medicare a chi ti contatta senza preavviso.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.abc.net.au/news/2026-12-24/melbourne-university-dental-clinic-data-breach-victoria/107534284"&gt;ABC News&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Regno Unito: Fidelity International dice che degli hacker hanno sottratto dati personali di alcuni clienti nel Regno Unito</title>
+    <link>https://thenextweb.com/news/fidelity-data-breach-uk-finance-australia-asic-woolworths</link>
+    <guid isPermaLink="false">ey-2026-12-23-Fidelity International</guid>
+    <pubDate>Wed, 23 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;La società di investimenti Fidelity International ha comunicato ad alcuni clienti nel Regno Unito che degli hacker hanno rubato nomi, indirizzi email, date di nascita e codici postali. Dice che gli attaccanti sono entrati tramite la piattaforma che usa per inviare email ai clienti. Fidelity dice che il denaro e gli investimenti dei clienti sono al sicuro. Non ha detto quante persone siano coinvolte.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Alcuni clienti di Fidelity International nel Regno Unito. Il numero non è stato reso noto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se investi con Fidelity nel Regno Unito, aspettati email false che sembrano di Fidelity e usano il tuo nome e la data di nascita. Non cliccare i link: accedi dall'app o dal sito Fidelity che usi di solito e non condividere mai un codice di sicurezza.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://thenextweb.com/news/fidelity-data-breach-uk-finance-australia-asic-woolworths"&gt;The Next Web&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>USA: Le poste americane USPS confermano un attacco informatico dopo che una banda dice di aver rubato dati dei clienti</title>
+    <link>https://www.techradar.com/pro/security/usps-confirms-cyberattack-after-criminals-steal-data-but-dont-worry-itll-keep-working-during-christmas</link>
+    <guid isPermaLink="false">ey-2026-12-22-United States Postal Service (USPS)</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Attacco informatico</category>
+    <description>&lt;p&gt;Il servizio postale degli Stati Uniti (USPS) ha confermato un attacco informatico dopo che un gruppo di estorsori chiamato The Cabal ha detto di aver preso dati di clienti, dipendenti e finanziari, tra cui circa 5.700 password. USPS non ha confermato né smentito il furto di dati, e le affermazioni non sono state verificate in modo indipendente. Dice che le consegne continuano durante il Natale.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Forse clienti e dipendenti USPS, se le affermazioni della banda sono vere. USPS non ha detto chi sia coinvolto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Aspettati ancora più SMS ed email falsi di consegne USPS durante le feste. USPS non invia SMS con un link per pagare una tassa o correggere un indirizzo. Se usi la password del sito USPS anche altrove, cambiala subito.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Alcuni numeri qui vengono solo dagli attaccanti o da fonti anonime e non sono confermati.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.techradar.com/pro/security/usps-confirms-cyberattack-after-criminals-steal-data-but-dont-worry-itll-keep-working-during-christmas"&gt;TechRadar&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>Australia: Golf Australia dice che i dati di alcuni golfisti sono stati sottratti tramite un software per gli handicap</title>
     <link>https://www.news24.com.au/latest/golf-australia-apple-issue-cyber-warnings-as-hackers-target-aussies/news-story/57178b89e8d2f61b41a11e1f9bbd6d42?nk=f087339de04dde48f7eadd3452553cbe-1797987506</link>
     <guid isPermaLink="false">ey-2026-12-22-Golf Australia</guid>
@@ -462,30 +486,6 @@
     <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
     <category>Attacco informatico</category>
     <description>&lt;p&gt;Il Partito Laburista britannico ha messo offline otto strumenti digitali dopo un incidente informatico, tra cui Contact Creator, che contiene i contatti di iscritti e sostenitori. Ha segnalato l'incidente all'autorità per la privacy (ICO) e al National Cyber Security Centre. Non si sa ancora se siano stati presi dati personali, e il partito dice che contatterà direttamente chi è coinvolto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Forse iscritti, sostenitori e volontari laburisti. Non c'è ancora nulla di confermato sul furto di dati.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di email, SMS o chiamate che dicono di arrivare dal Partito Laburista e chiedono donazioni, credenziali o dati personali. Contatta il partito dal sito ufficiale.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://breachnews.com/cyber-attacks/labour-party-cyber-incident-digital-tools-offline/"&gt;Breach News&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: Esposti i dati di circa 15.000 iscritti al programma fedeltà di Boost Juice</title>
-    <link>https://tickernews.co/boost-juice-rewards-program-hacked-15000-members-affected/</link>
-    <guid isPermaLink="false">ey-2026-12-10-Boost Juice</guid>
-    <pubDate>Thu, 10 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Violazione di dati</category>
-    <description>&lt;p&gt;Retail Zoo, che gestisce Boost Juice, dice che un incidente informatico presso una società esterna che supporta il programma fedeltà Vibe Rewards ha coinvolto circa 15.000 clienti. Tra i dati segnalati ci sono nomi, date di nascita, genere, numeri di cellulare, email e codici postali. Non sono stati raggiunti password o dati di pagamento, e negozi e ordini dall'app funzionano normalmente.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Circa 15.000 iscritti a Boost Juice Vibe Rewards in Australia.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Fai attenzione a SMS o email inattesi che usano il tuo nome o la tua data di nascita, soprattutto offerte di premi. Verifica ogni avviso nell'app Boost o sul sito ufficiale.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://tickernews.co/boost-juice-rewards-program-hacked-15000-members-affected/"&gt;Ticker News&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: Consultati i dati di prenotazione degli ospiti di Adina, Vibe e Travelodge</title>
-    <link>https://travelweekly.com.au/tfe-hotels-confirms-data-breach-with-hannah-st-hotel-and-adina-guests-among-those-notified/</link>
-    <guid isPermaLink="false">ey-2026-12-09-TFE Hotels</guid>
-    <pubDate>Wed, 09 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Violazione di dati</category>
-    <description>&lt;p&gt;TFE Hotels, che gestisce gli hotel Adina, Vibe e Travelodge, dice che il 7 dicembre una parte esterna è entrata nei dati delle prenotazioni tramite una piattaforma di terzi usata dalla sua app per gli ospiti. Potrebbero essere stati visti nomi, contatti, date del soggiorno e codici di prenotazione. Carte, dati bancari e documenti non sono coinvolti, e i sistemi interni non sono stati colpiti. L'app per ora è limitata.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Ospiti dei marchi TFE Hotels, tra cui Adina, Vibe, Travelodge e Hannah St Hotel. Il numero non è stato comunicato.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di email, SMS, messaggi WhatsApp o chiamate che citano la tua prenotazione. I truffatori possono chiederti di pagare di nuovo o di confermare la carta. Verifica ogni richiesta direttamente con l'hotel.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://travelweekly.com.au/tfe-hotels-confirms-data-breach-with-hannah-st-hotel-and-adina-guests-among-those-notified/"&gt;Travel Weekly&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: Un attacco informatico blocca le spedizioni di McPherson's</title>
-    <link>https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/</link>
-    <guid isPermaLink="false">ey-2026-12-09-McPherson's</guid>
-    <pubDate>Wed, 09 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Attacco informatico</category>
-    <description>&lt;p&gt;McPherson's, l'azienda dietro marchi come Manicare e Swisspers, ha comunicato alla Borsa australiana che qualcuno ha avuto accesso non autorizzato ai suoi sistemi informatici. Gli ordini effettuati dal 9 dicembre non sono potuti partire. Dice che l'incidente è contenuto e che degli esperti stanno indagando, ma non ha ancora detto se siano stati raggiunti dati dei clienti o altri dati personali.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Negozi e clienti in attesa di ordini McPherson's. Non si sa ancora se siano stati presi dati personali.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Aspettati ritardi negli ordini. Diffida dei messaggi su ordini o fatture McPherson's che chiedono di pagare o di cambiare coordinate bancarie.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/"&gt;SmartCompany&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
