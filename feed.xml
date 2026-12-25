@@ -5,8 +5,24 @@
   <link>https://exposedyet.com/scams.html</link>
   <description>Serious cyber attacks and data breaches, newest first, with what to do about each one.</description>
   <language>en-au</language>
-  <lastBuildDate>Fri, 25 Dec 2026 09:00:00 +1100</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Australia: Supré says hackers captured customers' card details from its online store</title>
+    <link>https://www.1news.co.nz/2026/12/25/card-details-stolen-in-major-hack-on-popular-australian-label/</link>
+    <guid isPermaLink="false">ey-2026-12-25-Supré</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Australian fashion label Supré says hackers used an outside website analytics service to capture payment card details and personal information from customers who ordered online from 10 November. The company says it switched the service off as soon as the hack was found. One report puts the number of affected customers at 32,462, a figure not yet confirmed by Supré.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; People who bought from the Supré online store from 10 November 2026 until the hack was found.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you ordered from Supré online since 10 November, call your bank and ask for a new card, and check your statements for small test charges. Watch for fake emails about your order or a refund.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Some figures here come only from the attackers or from unnamed sources, and are not confirmed.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.1news.co.nz/2026/12/25/card-details-stolen-in-major-hack-on-popular-australian-label/"&gt;1News&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Europe: Iberia tells passengers hackers accessed its lost luggage system</title>
+    <link>https://www.todoalicante.es/english/iberia-fresh-cyberattack-airline-20261225031238-nt.html</link>
+    <guid isPermaLink="false">ey-2026-12-25-Iberia</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Spanish airline Iberia has started telling passengers that criminals got into the system it uses to manage lost luggage claims. The exposed data includes names, email addresses, phone numbers and ticket and booking details. The airline found the intrusion on 19 December. It has not said how many passengers are affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Iberia passengers who made a lost or delayed luggage claim. Iberia is contacting them directly.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you made a luggage claim with Iberia, expect fake emails or calls about compensation that quote your booking. Do not pay any fee or share card details: check your claim only on the official Iberia website or app.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.todoalicante.es/english/iberia-fresh-cyberattack-airline-20261225031238-nt.html"&gt;TodoAlicante&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>USA: Orlando Health confirms a cyber attack that took systems offline</title>
     <link>https://www.clickorlando.com/news/local/2026/12/25/orlando-health-confirms-cyberattack-from-ai-powered-hacking-tool/</link>
@@ -470,22 +486,6 @@
     <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
     <category>Data breach</category>
     <description>&lt;p&gt;US online lender Avant told the Oregon Department of Justice that a breach affected 10,986,148 people. An outside party used a vendor's login details to reach stored data, starting on 8 April, and Avant only spotted signs of it on 27 October. Depending on the person, names, dates of birth, Social Security numbers, contact details, government ID and bank account and routing numbers may be involved. Notices started going out on 7 December.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; About 11 million current and past Avant customers and applicants in the US.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you get a notice, take up the free credit monitoring, freeze your credit with the three credit bureaus and watch your bank account. Expect loan and debt scams that know your details.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>USA: FBI jobs portal hack exposed at least 100,000 people</title>
-    <link>https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/</link>
-    <guid isPermaLink="false">ey-2026-12-10-FBI</guid>
-    <pubDate>Thu, 10 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Data breach</category>
-    <description>&lt;p&gt;The FBI has told Congress that a September hack of its recruitment portal exposed the personal information of at least 100,000 people, and that the real number is likely higher. A letter from Representative Jamie Raskin says the records include security clearance material for White House staff, federal judges and congressional staff. The FBI blames a contractor that did not install a security patch on an outside platform.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; People who applied for FBI jobs or went through related background checks. The final number is not known.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you applied to the FBI, watch for official notices and be wary of messages that quote your application. Consider a credit freeze with the three credit bureaus.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Worldwide: South Korean payment app Payco breach hits about 5.7 million users</title>
-    <link>https://koreatimes.co.kr/southkorea/law-crime/20261208/personal-info-of-some-57-mil-digital-wallet-service-users-breached-in-cyberattack</link>
-    <guid isPermaLink="false">ey-2026-12-08-NHN Payco</guid>
-    <pubDate>Tue, 08 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Data breach</category>
-    <description>&lt;p&gt;NHN Payco, a South Korean digital wallet and payment service, says malware planted by an unauthorised party exposed data of about 5.7 million users and 360,000 merchants. Reports say names, addresses, phone numbers and account numbers are involved, but the company says payment information was not taken. It removed the malware, fixed the weaknesses and reported the breach to Korean regulators. The figures are early and may change.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Payco users and merchants in South Korea.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you use Payco, change your password, turn on two step sign in and be wary of texts or calls that claim to be from Payco or your bank.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://koreatimes.co.kr/southkorea/law-crime/20261208/personal-info-of-some-57-mil-digital-wallet-service-users-breached-in-cyberattack"&gt;The Korea Times&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>

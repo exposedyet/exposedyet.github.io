@@ -5,8 +5,24 @@
   <link>https://exposedyet.com/it/scams.html</link>
   <description>Gli attacchi informatici e le violazioni di dati più gravi, dal più recente, con cosa fare per ciascuno.</description>
   <language>it-it</language>
-  <lastBuildDate>Fri, 25 Dec 2026 09:00:00 +1100</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/it/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Australia: Supré dice che degli hacker hanno catturato i dati delle carte dei clienti dal suo negozio online</title>
+    <link>https://www.1news.co.nz/2026/12/25/card-details-stolen-in-major-hack-on-popular-australian-label/</link>
+    <guid isPermaLink="false">ey-2026-12-25-Supré</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Il marchio di moda australiano Supré dice che degli hacker hanno usato un servizio esterno di analisi del sito per catturare i dati delle carte di pagamento e informazioni personali dei clienti che hanno ordinato online dal 10 novembre. L'azienda dice di aver spento il servizio appena scoperto l'attacco. Un articolo parla di 32.462 clienti coinvolti, una cifra non ancora confermata da Supré.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Chi ha acquistato nel negozio online di Supré dal 10 novembre 2026 fino alla scoperta dell'attacco.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se hai ordinato online da Supré dal 10 novembre, chiama la tua banca e chiedi una nuova carta, e controlla gli estratti conto per piccoli addebiti di prova. Fai attenzione a email false sul tuo ordine o su un rimborso.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Alcuni numeri qui vengono solo dagli attaccanti o da fonti anonime e non sono confermati.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.1news.co.nz/2026/12/25/card-details-stolen-in-major-hack-on-popular-australian-label/"&gt;1News&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Europa: Iberia avvisa i passeggeri che degli hacker sono entrati nel sistema dei bagagli smarriti</title>
+    <link>https://www.todoalicante.es/english/iberia-fresh-cyberattack-airline-20261225031238-nt.html</link>
+    <guid isPermaLink="false">ey-2026-12-25-Iberia</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;La compagnia aerea spagnola Iberia ha iniziato ad avvisare i passeggeri che dei criminali sono entrati nel sistema che usa per gestire le richieste per bagagli smarriti. I dati esposti comprendono nomi, indirizzi email, numeri di telefono e dati di biglietti e prenotazioni. La compagnia ha scoperto l'intrusione il 19 dicembre. Non ha detto quanti passeggeri siano coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; I passeggeri Iberia che hanno presentato una richiesta per bagagli smarriti o in ritardo. Iberia li sta contattando direttamente.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se hai presentato una richiesta per bagagli con Iberia, aspettati email o chiamate false su rimborsi che citano la tua prenotazione. Non pagare nessuna commissione e non dare dati della carta: controlla la tua pratica solo sul sito o sull'app ufficiale di Iberia.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.todoalicante.es/english/iberia-fresh-cyberattack-airline-20261225031238-nt.html"&gt;TodoAlicante&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>USA: Orlando Health conferma un attacco informatico che ha messo offline alcuni sistemi</title>
     <link>https://www.clickorlando.com/news/local/2026/12/25/orlando-health-confirms-cyberattack-from-ai-powered-hacking-tool/</link>
@@ -470,22 +486,6 @@
     <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
     <category>Violazione di dati</category>
     <description>&lt;p&gt;Il prestatore online statunitense Avant ha comunicato al Dipartimento di Giustizia dell'Oregon che una violazione ha coinvolto 10.986.148 persone. Una parte esterna ha usato le credenziali di un fornitore per raggiungere i dati salvati, a partire dall'8 aprile, e Avant se ne è accorta solo il 27 ottobre. A seconda della persona, possono essere coinvolti nomi, date di nascita, numeri di previdenza sociale (SSN), contatti, documenti d'identità e coordinate bancarie. Le notifiche sono partite il 7 dicembre.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Circa 11 milioni di clienti e richiedenti, attuali e passati, di Avant negli USA.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se ricevi una notifica, attiva il monitoraggio del credito gratuito, blocca il credito presso le tre agenzie e controlla il conto. Aspettati truffe su prestiti e debiti che conoscono i tuoi dati.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>USA: L'attacco al portale lavoro dell'FBI ha esposto almeno 100.000 persone</title>
-    <link>https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/</link>
-    <guid isPermaLink="false">ey-2026-12-10-FBI</guid>
-    <pubDate>Thu, 10 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Violazione di dati</category>
-    <description>&lt;p&gt;L'FBI ha comunicato al Congresso che un attacco di settembre al suo portale per le assunzioni ha esposto i dati personali di almeno 100.000 persone, e che il numero reale è probabilmente più alto. Una lettera del deputato Jamie Raskin dice che i documenti includono materiale per i nulla osta di sicurezza di personale della Casa Bianca, giudici federali e staff del Congresso. L'FBI dà la colpa a un appaltatore che non ha installato un aggiornamento di sicurezza su una piattaforma esterna.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Chi si è candidato per lavorare all'FBI o ha fatto i relativi controlli. Il numero finale non è noto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se ti sei candidato all'FBI, attendi avvisi ufficiali e diffida dei messaggi che citano la tua candidatura. Valuta un blocco del credito presso le tre agenzie.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Mondo: La violazione dell'app di pagamento coreana Payco colpisce circa 5,7 milioni di utenti</title>
-    <link>https://koreatimes.co.kr/southkorea/law-crime/20261208/personal-info-of-some-57-mil-digital-wallet-service-users-breached-in-cyberattack</link>
-    <guid isPermaLink="false">ey-2026-12-08-NHN Payco</guid>
-    <pubDate>Tue, 08 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Violazione di dati</category>
-    <description>&lt;p&gt;NHN Payco, un servizio sudcoreano di portafoglio digitale e pagamenti, dice che un malware installato da una parte non autorizzata ha esposto i dati di circa 5,7 milioni di utenti e 360.000 esercenti. Secondo le fonti sono coinvolti nomi, indirizzi, numeri di telefono e numeri di conto, ma l'azienda dice che i dati di pagamento non sono stati presi. Ha rimosso il malware, corretto le falle e segnalato la violazione alle autorità coreane. I numeri sono preliminari e potrebbero cambiare.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Utenti ed esercenti Payco in Corea del Sud.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se usi Payco, cambia la password, attiva la verifica in due passaggi e diffida di SMS o chiamate che dicono di arrivare da Payco o dalla tua banca.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://koreatimes.co.kr/southkorea/law-crime/20261208/personal-info-of-some-57-mil-digital-wallet-service-users-breached-in-cyberattack"&gt;The Korea Times&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
