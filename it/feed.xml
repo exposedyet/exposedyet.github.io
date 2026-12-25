@@ -8,6 +8,14 @@
   <lastBuildDate>Fri, 25 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/it/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>USA: Orlando Health conferma un attacco informatico che ha messo offline alcuni sistemi</title>
+    <link>https://www.clickorlando.com/news/local/2026/12/25/orlando-health-confirms-cyberattack-from-ai-powered-hacking-tool/</link>
+    <guid isPermaLink="false">ey-2026-12-25-Orlando Health</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Attacco informatico</category>
+    <description>&lt;p&gt;Il gruppo ospedaliero della Florida Orlando Health ha confermato che quello che aveva chiamato un evento informatico era un attacco informatico. Ha spento alcuni sistemi per proteggere pazienti e personale, e i disagi durano da diversi giorni. Non ha detto se siano state sottratte informazioni dei pazienti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Pazienti e personale degli ospedali e delle cliniche Orlando Health in Florida, finora soprattutto per ritardi e sistemi non disponibili.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se sei paziente di Orlando Health, mantieni gli appuntamenti salvo diversa indicazione dell'ospedale e porta con te l'elenco dei tuoi farmaci. Diffida di chiamate o email su fatture o cartelle cliniche che citano l'attacco: contatta l'ospedale con il numero indicato sul suo sito.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.clickorlando.com/news/local/2026/12/25/orlando-health-confirms-cyberattack-from-ai-powered-hacking-tool/"&gt;News 6 ClickOrlando&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>USA: Voya Financial dice che degli intrusi hanno sottratto i numeri di previdenza sociale di consulenti finanziari</title>
     <link>https://www.investmentnews.com/goria/technology/financial-advisors-the-targets-of-tech-breach-at-voya-financial/269576</link>
     <guid isPermaLink="false">ey-2026-12-21-Voya Financial</guid>
@@ -478,14 +486,6 @@
     <pubDate>Tue, 08 Dec 2026 09:00:00 +1100</pubDate>
     <category>Violazione di dati</category>
     <description>&lt;p&gt;NHN Payco, un servizio sudcoreano di portafoglio digitale e pagamenti, dice che un malware installato da una parte non autorizzata ha esposto i dati di circa 5,7 milioni di utenti e 360.000 esercenti. Secondo le fonti sono coinvolti nomi, indirizzi, numeri di telefono e numeri di conto, ma l'azienda dice che i dati di pagamento non sono stati presi. Ha rimosso il malware, corretto le falle e segnalato la violazione alle autorità coreane. I numeri sono preliminari e potrebbero cambiare.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Utenti ed esercenti Payco in Corea del Sud.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se usi Payco, cambia la password, attiva la verifica in due passaggi e diffida di SMS o chiamate che dicono di arrivare da Payco o dalla tua banca.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://koreatimes.co.kr/southkorea/law-crime/20261208/personal-info-of-some-57-mil-digital-wallet-service-users-breached-in-cyberattack"&gt;The Korea Times&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Regno Unito: L'autorità britannica per l'energia atomica sospende alcune attività dopo un incidente informatico</title>
-    <link>https://www.itv.com/news/2026-12-12/cybersecurity-incident-that-hit-uks-nuclear-agency-contained</link>
-    <guid isPermaLink="false">ey-2026-12-12-UK Atomic Energy Authority</guid>
-    <pubDate>Sat, 12 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Attacco informatico</category>
-    <description>&lt;p&gt;La UK Atomic Energy Authority, che si occupa di ricerca sulla fusione, ha sospeso alcune attività e spento alcuni servizi Microsoft dopo un incidente informatico scoperto all'inizio della settimana. Sabato ha detto che l'incidente è contenuto e che sta iniziando un ritorno graduale alla normalità. Dice che i suoi siti restano sicuri, e il National Cyber Security Centre la sta aiutando. Non ha detto se siano stati presi dati.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Personale e partner della UK Atomic Energy Authority. Non sono segnalate conseguenze per i cittadini.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; I cittadini non devono fare nulla. Ignora i messaggi sull'incidente che chiedono credenziali o pagamenti.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.itv.com/news/2026-12-12/cybersecurity-incident-that-hit-uks-nuclear-agency-contained"&gt;ITV News&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>

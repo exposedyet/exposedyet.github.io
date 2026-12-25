@@ -8,6 +8,14 @@
   <lastBuildDate>Fri, 25 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>USA: Orlando Health confirms a cyber attack that took systems offline</title>
+    <link>https://www.clickorlando.com/news/local/2026/12/25/orlando-health-confirms-cyberattack-from-ai-powered-hacking-tool/</link>
+    <guid isPermaLink="false">ey-2026-12-25-Orlando Health</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Cyber attack</category>
+    <description>&lt;p&gt;Florida hospital group Orlando Health has confirmed that what it first called a cyber event was a cyber attack. It took some systems offline to protect patients and staff, and the disruption has lasted several days. It has not said whether patient information was taken.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Patients and staff of Orlando Health hospitals and clinics in Florida, mainly through delays and offline systems so far.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you are an Orlando Health patient, keep any appointments unless the hospital tells you otherwise, and bring a list of your medicines. Be wary of calls or emails about your bills or records that mention the attack: contact the hospital using the number on its website.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.clickorlando.com/news/local/2026/12/25/orlando-health-confirms-cyberattack-from-ai-powered-hacking-tool/"&gt;News 6 ClickOrlando&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>USA: Voya Financial says intruders took financial advisors' Social Security numbers</title>
     <link>https://www.investmentnews.com/goria/technology/financial-advisors-the-targets-of-tech-breach-at-voya-financial/269576</link>
     <guid isPermaLink="false">ey-2026-12-21-Voya Financial</guid>
@@ -478,14 +486,6 @@
     <pubDate>Tue, 08 Dec 2026 09:00:00 +1100</pubDate>
     <category>Data breach</category>
     <description>&lt;p&gt;NHN Payco, a South Korean digital wallet and payment service, says malware planted by an unauthorised party exposed data of about 5.7 million users and 360,000 merchants. Reports say names, addresses, phone numbers and account numbers are involved, but the company says payment information was not taken. It removed the malware, fixed the weaknesses and reported the breach to Korean regulators. The figures are early and may change.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Payco users and merchants in South Korea.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you use Payco, change your password, turn on two step sign in and be wary of texts or calls that claim to be from Payco or your bank.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://koreatimes.co.kr/southkorea/law-crime/20261208/personal-info-of-some-57-mil-digital-wallet-service-users-breached-in-cyberattack"&gt;The Korea Times&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>UK: UK Atomic Energy Authority suspends some work after a cyber incident</title>
-    <link>https://www.itv.com/news/2026-12-12/cybersecurity-incident-that-hit-uks-nuclear-agency-contained</link>
-    <guid isPermaLink="false">ey-2026-12-12-UK Atomic Energy Authority</guid>
-    <pubDate>Sat, 12 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Cyber attack</category>
-    <description>&lt;p&gt;The UK Atomic Energy Authority, which runs fusion research, paused some operations and switched off some Microsoft services after a cyber incident found earlier in the week. On Saturday it said the incident is contained and it is starting a phased return to normal. It says its sites remain safe, and the National Cyber Security Centre is helping. It has not said whether any data was taken.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Staff and partners of the UK Atomic Energy Authority. No impact on the public has been reported.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Nothing to do for the public. Ignore messages about the incident that ask for logins or payments.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.itv.com/news/2026-12-12/cybersecurity-incident-that-hit-uks-nuclear-agency-contained"&gt;ITV News&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
