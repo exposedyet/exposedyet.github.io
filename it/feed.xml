@@ -8,6 +8,22 @@
   <lastBuildDate>Sat, 26 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/it/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Australia: Praemium dice che credenziali rubate sono state usate per accedere ai dati della sua piattaforma Powerwrap</title>
+    <link>https://www.privatebankerinternational.com/news/australias-praemium-reports-data-security-incident/</link>
+    <guid isPermaLink="false">ey-2026-12-24-Praemium</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Il fornitore di piattaforme di investimento Praemium ha comunicato alla Borsa australiana (ASX) che qualcuno ha usato credenziali compromesse per entrare in un ambiente cloud secondario usato per la sua piattaforma Powerwrap. Dice di aver revocato gli accessi e messo in sicurezza l'ambiente. Secondo alcuni articoli potrebbero essere stati esposti nomi, recapiti e informazioni finanziarie di alcuni clienti. Praemium dice che non ci sono segni che il denaro di qualcuno sia stato toccato e ha avvisato il Garante per la privacy.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Alcuni investitori e consulenti che usano la piattaforma Powerwrap. Praemium sta ancora verificando chi sia coinvolto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se investi tramite Powerwrap o una piattaforma Praemium, fai attenzione a email o chiamate false sul tuo portafoglio, su trasferimenti o controlli del conto. Non condividere codici di accesso e verifica ogni richiesta con il tuo consulente o al numero indicato sul sito ufficiale.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.privatebankerinternational.com/news/australias-praemium-reports-data-security-incident/"&gt;Private Banker International&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Italia: Nexi dice che dati di carte e transazioni sono stati rubati in una violazione scoperta il 10 dicembre</title>
+    <link>https://www.punto-informatico.it/attacco-nexi-rubati-dati-carte-cvv/</link>
+    <guid isPermaLink="false">ey-2026-12-25-Nexi</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;La società di pagamenti italiana Nexi dice che qualcuno ha ottenuto un accesso non autorizzato a uno dei suoi sistemi, scoperto il 10 dicembre, e ha sottratto dati. L'indagine ha accertato che sono stati presi dati di carte e transazioni e, in un numero limitato di casi, anche il codice di sicurezza (CVV) e i recapiti. Nexi non ha detto quante carte o persone siano coinvolte. Ha avvisato le autorità e i clienti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Alcuni titolari di carte emesse o gestite da Nexi, soprattutto in Italia. Nexi non ha detto quanti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se hai una carta Nexi, controlla l'estratto conto e l'app Nexi per pagamenti che non riconosci e segnalali subito. Non confermare mai nell'app un pagamento che non hai fatto tu e ignora chiamate o SMS che chiedono i codici della carta. Se Nexi ti dice che la tua carta è coinvolta, chiedine la sostituzione.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.punto-informatico.it/attacco-nexi-rubati-dati-carte-cvv/"&gt;Punto Informatico&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>Australia: Supré dice che degli hacker hanno catturato i dati delle carte dei clienti dal suo negozio online</title>
     <link>https://www.1news.co.nz/2026/12/25/card-details-stolen-in-major-hack-on-popular-australian-label/</link>
     <guid isPermaLink="false">ey-2026-12-25-Supré</guid>
@@ -470,22 +486,6 @@
     <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
     <category>Attacco informatico</category>
     <description>&lt;p&gt;Australian Finance Group, un grande gruppo di mediazione di mutui, dice di aver scoperto attività sospette il 12 dicembre e di aver spento il suo sistema BrokerEngine. Il sistema è ancora non disponibile e AFG prevede disagi per tutta la settimana. Non ha detto se siano stati raggiunti dati dei clienti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; I mediatori che usano i sistemi AFG, e forse i loro clienti con un mutuo. Non c'è nulla di confermato sul furto di dati.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Aspettati ritardi se il tuo mediatore usa AFG. Diffida dei messaggi sul mutuo che chiedono di pagare, accedere o cambiare coordinate bancarie. Chiama il tuo mediatore a un numero che conosci già.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.smartcompany.com.au/economy/live-update-cybersecurity-incidents-breaches-december-14/"&gt;SmartCompany&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: Gli hacker pubblicano i dati dei pazienti di Monash IVF dopo la scadenza del riscatto</title>
-    <link>https://www.capitalbrief.com/briefing/hackers-leak-monash-ivf-patient-data-despite-court-injunction-fa9850a6-f668-4b6f-8c08-2a5a4d5bd963/</link>
-    <guid isPermaLink="false">ey-2026-12-13-Monash IVF</guid>
-    <pubDate>Sun, 13 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Violazione di dati</category>
-    <description>&lt;p&gt;Monash IVF ha confermato nella tarda serata di domenica 13 dicembre che gli hacker hanno messo in atto la minaccia e pubblicato online i dati dei pazienti rubati, dopo il rifiuto di pagare. Un'ordinanza della Corte Suprema del NSW vieta già a chiunque di consultare o condividere i dati, e l'azienda avverte che farlo espone al reato di oltraggio alla corte. Le cliniche restano aperte e ovuli, sperma ed embrioni conservati sono al sicuro. Monash IVF non ha confermato quante persone siano nella fuga di dati.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Pazienti e donatori di Monash IVF e persone che hanno chiesto informazioni sulla fertilità.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Non cercare e non aprire i file trapelati. Aspettati messaggi truffa o di ricatto che citano le tue cure, e non pagare né rispondere. Segnalali a Monash IVF usando contatti che conosci già, e alla polizia.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.capitalbrief.com/briefing/hackers-leak-monash-ivf-patient-data-despite-court-injunction-fa9850a6-f668-4b6f-8c08-2a5a4d5bd963/"&gt;Capital Brief&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>USA: La violazione del prestatore online Avant coinvolge quasi 11 milioni di persone</title>
-    <link>https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/</link>
-    <guid isPermaLink="false">ey-2026-12-11-Avant</guid>
-    <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Violazione di dati</category>
-    <description>&lt;p&gt;Il prestatore online statunitense Avant ha comunicato al Dipartimento di Giustizia dell'Oregon che una violazione ha coinvolto 10.986.148 persone. Una parte esterna ha usato le credenziali di un fornitore per raggiungere i dati salvati, a partire dall'8 aprile, e Avant se ne è accorta solo il 27 ottobre. A seconda della persona, possono essere coinvolti nomi, date di nascita, numeri di previdenza sociale (SSN), contatti, documenti d'identità e coordinate bancarie. Le notifiche sono partite il 7 dicembre.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Circa 11 milioni di clienti e richiedenti, attuali e passati, di Avant negli USA.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se ricevi una notifica, attiva il monitoraggio del credito gratuito, blocca il credito presso le tre agenzie e controlla il conto. Aspettati truffe su prestiti e debiti che conoscono i tuoi dati.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>

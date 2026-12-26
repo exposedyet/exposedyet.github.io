@@ -8,6 +8,22 @@
   <lastBuildDate>Sat, 26 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Australia: Praemium says stolen logins were used to reach data behind its Powerwrap platform</title>
+    <link>https://www.privatebankerinternational.com/news/australias-praemium-reports-data-security-incident/</link>
+    <guid isPermaLink="false">ey-2026-12-24-Praemium</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Investment platform provider Praemium told the ASX that someone used compromised credentials to get into a secondary cloud data environment used for its Powerwrap platform. It says it revoked the logins and secured the environment. Reports say some customer names, contact details and financial information may have been exposed. Praemium says there is no sign that anyone's money was touched, and it has told the privacy regulator.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Some investors and advisers who use the Powerwrap platform. Praemium is still working out who is affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you invest through Powerwrap or a Praemium platform, watch for fake emails or calls about your portfolio, transfers or account checks. Do not share login codes, and confirm any request through your adviser or the number on the official website.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.privatebankerinternational.com/news/australias-praemium-reports-data-security-incident/"&gt;Private Banker International&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Italy: Nexi says card and transaction details were stolen in a breach found on 10 December</title>
+    <link>https://www.punto-informatico.it/attacco-nexi-rubati-dati-carte-cvv/</link>
+    <guid isPermaLink="false">ey-2026-12-25-Nexi</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Italian payments company Nexi says someone got unauthorised access to one of its systems, found on 10 December, and stole data. The investigation found that card and transaction details were taken and, in a limited number of cases, the card security code (CVV) and contact details too. Nexi has not said how many cards or people are affected. It has notified regulators and customers.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Some holders of cards issued or processed by Nexi, mainly in Italy. Nexi has not said how many.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you have a Nexi card, check your statements and the Nexi app for payments you do not recognise and report them straight away. Never confirm a payment in the app that you did not start, and ignore calls or texts asking for your card codes. If Nexi tells you your card is affected, ask for a replacement.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.punto-informatico.it/attacco-nexi-rubati-dati-carte-cvv/"&gt;Punto Informatico&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>Australia: Supré says hackers captured customers' card details from its online store</title>
     <link>https://www.1news.co.nz/2026/12/25/card-details-stolen-in-major-hack-on-popular-australian-label/</link>
     <guid isPermaLink="false">ey-2026-12-25-Supré</guid>
@@ -470,22 +486,6 @@
     <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
     <category>Cyber attack</category>
     <description>&lt;p&gt;Australian Finance Group, a large mortgage broking group, says it found suspicious activity on 12 December and took its BrokerEngine system offline. The system is still unavailable and AFG expects the disruption to last through the week. It has not said whether any customer data was accessed.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Mortgage brokers who use AFG systems, and possibly their home loan customers. Nothing about stolen data is confirmed.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Expect delays if your broker uses AFG. Be wary of messages about your home loan that ask you to pay, sign in or change bank details. Call your broker on a number you already know.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.smartcompany.com.au/economy/live-update-cybersecurity-incidents-breaches-december-14/"&gt;SmartCompany&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: Hackers publish Monash IVF patient data after the ransom deadline</title>
-    <link>https://www.capitalbrief.com/briefing/hackers-leak-monash-ivf-patient-data-despite-court-injunction-fa9850a6-f668-4b6f-8c08-2a5a4d5bd963/</link>
-    <guid isPermaLink="false">ey-2026-12-13-Monash IVF</guid>
-    <pubDate>Sun, 13 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Data breach</category>
-    <description>&lt;p&gt;Monash IVF confirmed late on Sunday 13 December that the hackers carried out their threat and published stolen patient data online after it refused to pay. A NSW Supreme Court order already bans anyone from accessing or sharing the data, and the company warns that doing so risks contempt of court. Clinics remain open and stored eggs, sperm and embryos are safe. Monash IVF has not confirmed how many people are in the leak.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Monash IVF patients, donors and people who made fertility enquiries.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Do not search for or open the leaked files. Expect scam or blackmail messages that mention your treatment, and do not pay or reply. Report them to Monash IVF using contact details you already know, and to the police.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.capitalbrief.com/briefing/hackers-leak-monash-ivf-patient-data-despite-court-injunction-fa9850a6-f668-4b6f-8c08-2a5a4d5bd963/"&gt;Capital Brief&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>USA: Online lender Avant breach affects nearly 11 million people</title>
-    <link>https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/</link>
-    <guid isPermaLink="false">ey-2026-12-11-Avant</guid>
-    <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Data breach</category>
-    <description>&lt;p&gt;US online lender Avant told the Oregon Department of Justice that a breach affected 10,986,148 people. An outside party used a vendor's login details to reach stored data, starting on 8 April, and Avant only spotted signs of it on 27 October. Depending on the person, names, dates of birth, Social Security numbers, contact details, government ID and bank account and routing numbers may be involved. Notices started going out on 7 December.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; About 11 million current and past Avant customers and applicants in the US.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you get a notice, take up the free credit monitoring, freeze your credit with the three credit bureaus and watch your bank account. Expect loan and debt scams that know your details.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
