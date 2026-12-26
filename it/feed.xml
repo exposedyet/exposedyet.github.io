@@ -5,8 +5,16 @@
   <link>https://exposedyet.com/it/scams.html</link>
   <description>Gli attacchi informatici e le violazioni di dati più gravi, dal più recente, con cosa fare per ciascuno.</description>
   <language>it-it</language>
-  <lastBuildDate>Sat, 26 Dec 2026 09:00:00 +1100</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/it/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Mondo: NHG Health di Singapore dice che sono stati consultati i dati di circa 1,1 milioni di persone</title>
+    <link>https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/</link>
+    <guid isPermaLink="false">ey-2026-12-24-NHG Health (Singapore)</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Il gruppo sanitario pubblico di Singapore NHG Health dice che qualcuno è entrato nel suo sistema di gestione dei rapporti con i pazienti tramite un'app online per i questionari di gradimento, in tre date tra agosto e settembre. Sono stati consultati nomi, recapiti, numeri del documento d'identità NRIC, età e codici di malattie croniche. Cartelle cliniche, dati delle carte e informazioni bancarie non sono stati toccati. Il ministro della salute si è scusato e ha detto che finora non ci sono prove che i dati siano stati scaricati.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Circa 1,1 milioni di pazienti e residenti a Singapore presenti negli archivi di NHG Health.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se sei paziente di NHG Health, aspettati chiamate o messaggi truffa che citano il tuo numero NRIC o la tua condizione di salute. Il personale sanitario e i funzionari pubblici non ti chiederanno mai di trasferire denaro o di dare codici di accesso: riaggancia e richiama al numero ufficiale.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Australia: Praemium dice che credenziali rubate sono state usate per accedere ai dati della sua piattaforma Powerwrap</title>
     <link>https://www.privatebankerinternational.com/news/australias-praemium-reports-data-security-incident/</link>
@@ -478,14 +486,6 @@
     <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
     <category>Attacco informatico</category>
     <description>&lt;p&gt;Origin Energy dice che la sua controllata 1Bill, un'app che aiuta le famiglie a gestire le bollette, ha scoperto un accesso non autorizzato ai sistemi dei clienti durante dei test di sicurezza. App e sistemi di 1Bill sono stati spenti per precauzione. Origin non ha ancora detto come sono entrati gli attaccanti né quali dati dei clienti sono stati raggiunti, e dice che le indagini sono in corso.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Chi usa o ha usato l'app 1Bill. Origin non ha detto se siano coinvolti i propri conti per l'energia.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di email, SMS o chiamate su bollette, rimborsi o pagamenti che citano 1Bill o Origin. Non cliccare i link di pagamento al loro interno. Entra invece dall'app o dal sito ufficiale.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.bloomberg.com/news/articles/2026-12-13/origin-energy-investigates-cyber-breach-at-1bill-subsidiary"&gt;Bloomberg&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: Il gruppo di mutui AFG spegne un sistema per i mediatori dopo attività sospette</title>
-    <link>https://www.smartcompany.com.au/economy/live-update-cybersecurity-incidents-breaches-december-14/</link>
-    <guid isPermaLink="false">ey-2026-12-14-Australian Finance Group</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Attacco informatico</category>
-    <description>&lt;p&gt;Australian Finance Group, un grande gruppo di mediazione di mutui, dice di aver scoperto attività sospette il 12 dicembre e di aver spento il suo sistema BrokerEngine. Il sistema è ancora non disponibile e AFG prevede disagi per tutta la settimana. Non ha detto se siano stati raggiunti dati dei clienti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; I mediatori che usano i sistemi AFG, e forse i loro clienti con un mutuo. Non c'è nulla di confermato sul furto di dati.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Aspettati ritardi se il tuo mediatore usa AFG. Diffida dei messaggi sul mutuo che chiedono di pagare, accedere o cambiare coordinate bancarie. Chiama il tuo mediatore a un numero che conosci già.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.smartcompany.com.au/economy/live-update-cybersecurity-incidents-breaches-december-14/"&gt;SmartCompany&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>

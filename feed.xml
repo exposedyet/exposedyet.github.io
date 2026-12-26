@@ -5,8 +5,16 @@
   <link>https://exposedyet.com/scams.html</link>
   <description>Serious cyber attacks and data breaches, newest first, with what to do about each one.</description>
   <language>en-au</language>
-  <lastBuildDate>Sat, 26 Dec 2026 09:00:00 +1100</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Worldwide: Singapore's NHG Health says data of about 1.1 million people was accessed</title>
+    <link>https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/</link>
+    <guid isPermaLink="false">ey-2026-12-24-NHG Health (Singapore)</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Singapore public healthcare group NHG Health says someone got into its customer relationship system through an online feedback survey app on three dates in August and September. Names, contact details, NRIC numbers, ages and codes for chronic conditions were accessed. Medical records, card details and bank information were not. The health minister apologised and said there is no evidence so far that the data was downloaded.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; About 1.1 million patients and residents in Singapore who are in NHG Health records.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you are an NHG Health patient, expect scam calls or messages that quote your NRIC number or health condition. Health staff and government officers will never ask you to transfer money or share login codes: hang up and call back using the official number.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Australia: Praemium says stolen logins were used to reach data behind its Powerwrap platform</title>
     <link>https://www.privatebankerinternational.com/news/australias-praemium-reports-data-security-incident/</link>
@@ -478,14 +486,6 @@
     <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
     <category>Cyber attack</category>
     <description>&lt;p&gt;Origin Energy says its subsidiary 1Bill, an app that helps households manage their bills, found unauthorised access to its customer systems during security testing. 1Bill's app and systems were taken offline as a precaution. Origin has not yet said how the attackers got in or what customer data was reached, and says the investigation is ongoing.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; People who use or have used the 1Bill app. Origin has not said whether its own energy accounts are affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Be wary of emails, texts or calls about your bills, refunds or payments that mention 1Bill or Origin. Do not click payment links in them. Log in through the official app or website instead.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.bloomberg.com/news/articles/2026-12-13/origin-energy-investigates-cyber-breach-at-1bill-subsidiary"&gt;Bloomberg&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: Mortgage group AFG takes broker system offline after suspicious activity</title>
-    <link>https://www.smartcompany.com.au/economy/live-update-cybersecurity-incidents-breaches-december-14/</link>
-    <guid isPermaLink="false">ey-2026-12-14-Australian Finance Group</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Cyber attack</category>
-    <description>&lt;p&gt;Australian Finance Group, a large mortgage broking group, says it found suspicious activity on 12 December and took its BrokerEngine system offline. The system is still unavailable and AFG expects the disruption to last through the week. It has not said whether any customer data was accessed.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Mortgage brokers who use AFG systems, and possibly their home loan customers. Nothing about stolen data is confirmed.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Expect delays if your broker uses AFG. Be wary of messages about your home loan that ask you to pay, sign in or change bank details. Call your broker on a number you already know.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.smartcompany.com.au/economy/live-update-cybersecurity-incidents-breaches-december-14/"&gt;SmartCompany&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
