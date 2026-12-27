@@ -5,8 +5,16 @@
   <link>https://exposedyet.com/scams.html</link>
   <description>Serious cyber attacks and data breaches, newest first, with what to do about each one.</description>
   <language>en-au</language>
-  <lastBuildDate>Sun, 27 Dec 2026 09:00:00 +1100</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Europe: Hostelworld says attackers reached guest booking details, and WhatsApp scams follow</title>
+    <link>https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/</link>
+    <guid isPermaLink="false">ey-2026-12-27-Hostelworld</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Travel booking site Hostelworld says an attacker used a weakness in its IT systems around 10 December to reach guest booking records. Names, email addresses, phone numbers, booking dates and the properties booked were exposed. Hostelworld says passwords, payment details and bank information were not affected, and it has told Ireland's data protection authority. Guests report WhatsApp messages that quote their real bookings and ask for card details. It has not said how many people are affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; People who booked hostels through Hostelworld, including travellers from Australia, the UK and Italy.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Hostelworld says it does not use WhatsApp for bookings. Ignore any WhatsApp or text message about your reservation that asks for card details or a payment, even if it shows your real booking. Check bookings only in the official Hostelworld app or website, and call your bank if you already shared card details.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Australia: Queensland Health says a provider breach exposed data of about 29,000 people and 6,800 businesses</title>
     <link>https://www.intelligentcio.com/apac/2026/12/22/queensland-health-confirms-data-breach-affecting-nearly-29000-individuals/</link>
@@ -478,14 +486,6 @@
     <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
     <category>Cyber attack</category>
     <description>&lt;p&gt;Fashion retailer New Look stopped online trading after a cyber incident on Friday 11 December, and its website and app were still offline on 14 December. Stores are open. It says the shutdown is a precaution, outside security experts are helping and the authorities have been told. There is no date yet for online shopping to return, and it has not said whether customer data was taken.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; New Look online shoppers in the UK. Nothing about stolen data is confirmed.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Shop in store or wait for New Look to reopen online. Ignore emails or texts about New Look refunds, orders or discounts that ask you to log in or pay through a link.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.itv.com/news/2026-12-14/new-look-investigating-cyber-incident-with-website-and-app-down"&gt;ITV News&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>USA: Deloitte says hackers reached US staff payroll records</title>
-    <link>https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/</link>
-    <guid isPermaLink="false">ey-2026-12-11-Deloitte</guid>
-    <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Data breach</category>
-    <description>&lt;p&gt;Deloitte's US firm says an unauthorised party got into internal payroll records, an incident it detected on 21 September. In November it found that names, Social Security numbers, dates of birth, bank details and pay information may be involved, plus some corporate card numbers without expiry dates or security codes. Deloitte says no client data or client systems were affected. It has not said how many people are affected or how the attackers got in.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Current and past Deloitte employees in the US. Clients are not affected, Deloitte says.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you work or worked for Deloitte in the US, take up the free credit monitoring, freeze your credit with the three credit bureaus and watch your bank account for unknown payments.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
