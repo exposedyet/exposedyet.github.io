@@ -8,6 +8,14 @@
   <lastBuildDate>Sun, 27 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Australia: Queensland Health says a provider breach exposed data of about 29,000 people and 6,800 businesses</title>
+    <link>https://www.intelligentcio.com/apac/2026/12/22/queensland-health-confirms-data-breach-affecting-nearly-29000-individuals/</link>
+    <guid isPermaLink="false">ey-2026-12-22-Queensland Health</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Queensland Health says a third party provider that runs MAPLE, the platform for its licensing and regulatory compliance work, was breached. Early advice is that 28,965 individuals and 6,841 businesses are affected. It says there is no evidence its own network was breached, and no patient or clinical records were accessed.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; People and businesses that hold Queensland Health licences or approvals managed through MAPLE, for example for medicines, poisons, pest control or radiation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you or your business deal with Queensland Health licences, watch for fake emails or invoices about renewals, fees or compliance checks. Log in only through the official Queensland Health website, and call the department if a request seems unusual.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.intelligentcio.com/apac/2026/12/22/queensland-health-confirms-data-breach-affecting-nearly-29000-individuals/"&gt;Intelligent CIO&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>Worldwide: Singapore's NHG Health says data of about 1.1 million people was accessed</title>
     <link>https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/</link>
     <guid isPermaLink="false">ey-2026-12-24-NHG Health (Singapore)</guid>
@@ -478,14 +486,6 @@
     <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
     <category>Data breach</category>
     <description>&lt;p&gt;Deloitte's US firm says an unauthorised party got into internal payroll records, an incident it detected on 21 September. In November it found that names, Social Security numbers, dates of birth, bank details and pay information may be involved, plus some corporate card numbers without expiry dates or security codes. Deloitte says no client data or client systems were affected. It has not said how many people are affected or how the attackers got in.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Current and past Deloitte employees in the US. Clients are not affected, Deloitte says.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you work or worked for Deloitte in the US, take up the free credit monitoring, freeze your credit with the three credit bureaus and watch your bank account for unknown payments.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: Origin Energy takes its 1Bill app offline after unauthorised access</title>
-    <link>https://www.bloomberg.com/news/articles/2026-12-13/origin-energy-investigates-cyber-breach-at-1bill-subsidiary</link>
-    <guid isPermaLink="false">ey-2026-12-14-Origin Energy (1Bill)</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Cyber attack</category>
-    <description>&lt;p&gt;Origin Energy says its subsidiary 1Bill, an app that helps households manage their bills, found unauthorised access to its customer systems during security testing. 1Bill's app and systems were taken offline as a precaution. Origin has not yet said how the attackers got in or what customer data was reached, and says the investigation is ongoing.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; People who use or have used the 1Bill app. Origin has not said whether its own energy accounts are affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Be wary of emails, texts or calls about your bills, refunds or payments that mention 1Bill or Origin. Do not click payment links in them. Log in through the official app or website instead.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.bloomberg.com/news/articles/2026-12-13/origin-energy-investigates-cyber-breach-at-1bill-subsidiary"&gt;Bloomberg&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
