@@ -8,6 +8,22 @@
   <lastBuildDate>Mon, 28 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Australia: Bunnings emails all online customers, suggesting its breach may be bigger than first said</title>
+    <link>https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944</link>
+    <guid isPermaLink="false">ey-2026-12-27-Bunnings</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Bunnings has emailed all of its online customers to say their information may have been illegally accessed in the breach it first detected on 9 December. It had earlier said about 70,000 customers and suppliers were affected, and the email suggests the number may be larger. Bunnings says it has stopped the access and brought in outside cyber experts.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; People who have shopped online with Bunnings, its app or Bunnings Marketplace.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you got the Bunnings email, expect fake messages about orders, refunds or deliveries that quote your real details. Do not click links in them. Check orders only in the Bunnings app or website you already use.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Some figures here come only from the attackers or from unnamed sources, and are not confirmed.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944"&gt;ABC News&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>UK: Vodafone confirms a breach that exposed bank details of thousands of UK customers</title>
+    <link>https://www.scworld.com/brief/vodafone-confirms-data-breach-affecting-thousands-of-uk-customers</link>
+    <guid isPermaLink="false">ey-2026-12-27-Vodafone UK</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Vodafone has confirmed that someone got unauthorised access to parts of its systems, and it is contacting affected UK customers directly. Reports say fewer than 25,000 customers are affected. The exposed data may include email addresses, contact details, bank account numbers, sort codes, partial card details and Vodafone account information, depending on the customer.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Some Vodafone UK customers. Vodafone is contacting those affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If Vodafone contacts you, watch your bank account for direct debits you did not set up and tell your bank. Expect calls or messages pretending to be Vodafone or your bank that quote your account details. Never share passcodes, and call back on the number printed on your card or bill.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.scworld.com/brief/vodafone-confirms-data-breach-affecting-thousands-of-uk-customers"&gt;SC Media&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>Europe: Hostelworld says attackers reached guest booking details, and WhatsApp scams follow</title>
     <link>https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/</link>
     <guid isPermaLink="false">ey-2026-12-27-Hostelworld</guid>
@@ -470,22 +486,6 @@
     <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
     <category>Data breach</category>
     <description>&lt;p&gt;Wesfarmers told the ASX that Bunnings found further unauthorised access, this time to the systems that process online orders on its websites, apps and Bunnings Marketplace in Australia and New Zealand. Names, home addresses, emails, phone numbers and order details were accessed. Dates of birth, passwords and card details were not. Bunnings says it is linked to the same cause as its earlier breach of about 70,000 records, and it is still working out how many customers are affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Bunnings online and Marketplace customers in Australia and New Zealand. The number is not known yet.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Expect fake delivery, refund or order messages that quote your real order. Do not click links in them. Check orders only in the Bunnings app or website you already use.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.itnews.com.au/news/bunnings-hack-hit-more-systems-in-ecommerce-stack-631099"&gt;iTnews&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>UK: AJ Bell says some customer data was accessed in a cyber attack</title>
-    <link>https://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack</link>
-    <guid isPermaLink="false">ey-2026-12-14-AJ Bell</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Data breach</category>
-    <description>&lt;p&gt;UK investment platform AJ Bell says information about a small number of customers was reached by an unauthorised third party in an attack late last week. It took some online services offline over the weekend, and they are now running again. It says customer money and investments are secure, and it is working with the Information Commissioner's Office, the Financial Conduct Authority and the National Cyber Security Centre. It has not said what data was involved.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; A small number of AJ Bell customers. AJ Bell is contacting them directly.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Be especially careful with unexpected calls, emails or support messages that claim to be from AJ Bell. Never move money or share login codes because of one. Log in through the official app instead.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack"&gt;ITV News&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>UK: New Look shuts its website and app after a cyber incident</title>
-    <link>https://www.itv.com/news/2026-12-14/new-look-investigating-cyber-incident-with-website-and-app-down</link>
-    <guid isPermaLink="false">ey-2026-12-14-New Look</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Cyber attack</category>
-    <description>&lt;p&gt;Fashion retailer New Look stopped online trading after a cyber incident on Friday 11 December, and its website and app were still offline on 14 December. Stores are open. It says the shutdown is a precaution, outside security experts are helping and the authorities have been told. There is no date yet for online shopping to return, and it has not said whether customer data was taken.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; New Look online shoppers in the UK. Nothing about stolen data is confirmed.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Shop in store or wait for New Look to reopen online. Ignore emails or texts about New Look refunds, orders or discounts that ask you to log in or pay through a link.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.itv.com/news/2026-12-14/new-look-investigating-cyber-incident-with-website-and-app-down"&gt;ITV News&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>

@@ -8,6 +8,22 @@
   <lastBuildDate>Mon, 28 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/it/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Australia: Bunnings scrive a tutti i clienti online, segno che la violazione potrebbe essere più ampia del previsto</title>
+    <link>https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944</link>
+    <guid isPermaLink="false">ey-2026-12-27-Bunnings</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Bunnings ha inviato un'email a tutti i suoi clienti online per dire che i loro dati potrebbero essere stati consultati illegalmente nella violazione scoperta per la prima volta il 9 dicembre. In precedenza aveva parlato di circa 70.000 clienti e fornitori coinvolti, e l'email fa pensare che il numero possa essere più alto. Bunnings dice di aver fermato l'accesso e di aver chiamato esperti informatici esterni.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Chi ha fatto acquisti online con Bunnings, la sua app o Bunnings Marketplace.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se hai ricevuto l'email di Bunnings, aspettati messaggi falsi su ordini, rimborsi o consegne che citano i tuoi dati reali. Non cliccare sui link. Controlla gli ordini solo nell'app o sul sito di Bunnings che usi già.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Alcuni numeri qui vengono solo dagli attaccanti o da fonti anonime e non sono confermati.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944"&gt;ABC News&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Regno Unito: Vodafone conferma una violazione che ha esposto i dati bancari di migliaia di clienti nel Regno Unito</title>
+    <link>https://www.scworld.com/brief/vodafone-confirms-data-breach-affecting-thousands-of-uk-customers</link>
+    <guid isPermaLink="false">ey-2026-12-27-Vodafone UK</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Vodafone ha confermato che qualcuno ha ottenuto un accesso non autorizzato a parti dei suoi sistemi e sta contattando direttamente i clienti coinvolti nel Regno Unito. Secondo alcuni articoli i clienti coinvolti sono meno di 25.000. I dati esposti possono comprendere indirizzi email, recapiti, numeri di conto, sort code bancari, dati parziali della carta e informazioni sull'account Vodafone, a seconda del cliente.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Alcuni clienti di Vodafone nel Regno Unito. Vodafone sta contattando le persone coinvolte.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se Vodafone ti contatta, controlla il conto per addebiti diretti che non hai autorizzato e avvisa la tua banca. Aspettati chiamate o messaggi che fingono di essere Vodafone o la tua banca e citano i dati del tuo conto. Non dare mai codici di accesso e richiama al numero stampato sulla carta o sulla bolletta.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.scworld.com/brief/vodafone-confirms-data-breach-affecting-thousands-of-uk-customers"&gt;SC Media&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>Europa: Hostelworld dice che degli attaccanti hanno raggiunto i dati delle prenotazioni, e seguono truffe su WhatsApp</title>
     <link>https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/</link>
     <guid isPermaLink="false">ey-2026-12-27-Hostelworld</guid>
@@ -470,22 +486,6 @@
     <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
     <category>Violazione di dati</category>
     <description>&lt;p&gt;Wesfarmers ha comunicato alla Borsa australiana che Bunnings ha scoperto un altro accesso non autorizzato, questa volta ai sistemi che gestiscono gli ordini online su siti, app e Bunnings Marketplace in Australia e Nuova Zelanda. Sono stati raggiunti nomi, indirizzi di casa, email, numeri di telefono e dettagli degli ordini. Date di nascita, password e dati delle carte no. Bunnings dice che la causa è la stessa della violazione precedente di circa 70.000 record, e sta ancora verificando quanti clienti siano coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Clienti online e del Marketplace di Bunnings in Australia e Nuova Zelanda. Il numero non è ancora noto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Aspettati falsi messaggi su consegne, rimborsi o ordini che citano un tuo ordine reale. Non cliccare i link. Controlla gli ordini solo nell'app o sul sito Bunnings che usi già.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.itnews.com.au/news/bunnings-hack-hit-more-systems-in-ecommerce-stack-631099"&gt;iTnews&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Regno Unito: AJ Bell dice che alcuni dati dei clienti sono stati consultati in un attacco informatico</title>
-    <link>https://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack</link>
-    <guid isPermaLink="false">ey-2026-12-14-AJ Bell</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Violazione di dati</category>
-    <description>&lt;p&gt;La piattaforma di investimenti britannica AJ Bell dice che una terza parte non autorizzata ha raggiunto informazioni su un piccolo numero di clienti in un attacco alla fine della settimana scorsa. Nel fine settimana ha spento alcuni servizi online, che ora funzionano di nuovo. Dice che denaro e investimenti dei clienti sono al sicuro e che collabora con l'autorità per la privacy (ICO), l'autorità finanziaria (FCA) e il National Cyber Security Centre. Non ha detto quali dati siano coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Un piccolo numero di clienti AJ Bell. L'azienda li sta contattando direttamente.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Fai molta attenzione a chiamate, email o messaggi di assistenza inattesi che dicono di arrivare da AJ Bell. Non spostare mai denaro e non condividere codici di accesso per uno di questi. Entra invece dall'app ufficiale.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack"&gt;ITV News&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Regno Unito: New Look spegne sito e app dopo un incidente informatico</title>
-    <link>https://www.itv.com/news/2026-12-14/new-look-investigating-cyber-incident-with-website-and-app-down</link>
-    <guid isPermaLink="false">ey-2026-12-14-New Look</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Attacco informatico</category>
-    <description>&lt;p&gt;La catena di moda New Look ha fermato le vendite online dopo un incidente informatico venerdì 11 dicembre, e il 14 dicembre sito e app erano ancora offline. I negozi sono aperti. Dice che lo spegnimento è una precauzione, che esperti di sicurezza esterni la stanno aiutando e che le autorità sono state informate. Non c'è ancora una data per il ritorno degli acquisti online, e non ha detto se siano stati presi dati dei clienti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Chi fa acquisti online da New Look nel Regno Unito. Non c'è nulla di confermato sul furto di dati.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Compra in negozio o aspetta la riapertura online. Ignora email o SMS su rimborsi, ordini o sconti New Look che chiedono di accedere o pagare tramite un link.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.itv.com/news/2026-12-14/new-look-investigating-cyber-incident-with-website-and-app-down"&gt;ITV News&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
