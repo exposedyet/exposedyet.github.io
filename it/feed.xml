@@ -5,8 +5,24 @@
   <link>https://exposedyet.com/it/scams.html</link>
   <description>Gli attacchi informatici e le violazioni di dati più gravi, dal più recente, con cosa fare per ciascuno.</description>
   <language>it-it</language>
-  <lastBuildDate>Mon, 28 Dec 2026 09:00:00 +1100</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/it/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Australia: Electrolux blocca i pagamenti online dopo aver trovato un sistema che ruba i dati delle carte su cinque negozi australiani</title>
+    <link>https://www.canberratimes.com.au/story/8489464/cybersecurity-breach-affects-major-brands-and-thousands-of-customers/</link>
+    <guid isPermaLink="false">ey-2026-12-28-Electrolux Australia</guid>
+    <pubDate>Mon, 28 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Il gruppo Electrolux ha bloccato i pagamenti online il 25 dicembre dopo che è stato trovato un sistema per rubare i dati delle carte nella pagina di pagamento condivisa dai negozi online australiani di Electrolux, Westinghouse, AEG, Beefeater e Unilux. Il falso modulo di pagamento era fatto per catturare numero della carta, scadenza e codice di sicurezza. Secondo alcuni articoli potrebbero essere coinvolti fino a 18.000 clienti, una cifra non confermata da Electrolux.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Chi ha pagato con carta sui siti australiani di Electrolux, Westinghouse, AEG, Beefeater o Unilux prima del 25 dicembre.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se hai comprato online in uno di questi negozi, chiedi alla tua banca una nuova carta e controlla l'estratto conto per addebiti che non riconosci. Diffida di email o chiamate su rimborsi o garanzie che chiedono i dati della carta.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Alcuni numeri qui vengono solo dagli attaccanti o da fonti anonime e non sono confermati.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.canberratimes.com.au/story/8489464/cybersecurity-breach-affects-major-brands-and-thousands-of-customers/"&gt;The Canberra Times&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Europa: Il sito immobiliare irlandese MyHome.ie va offline dopo un accesso ai dati degli utenti</title>
+    <link>https://thejournal.ie/myhome-data-breach-cyberattack-7270198-Dec2026</link>
+    <guid isPermaLink="false">ey-2026-12-28-MyHome.ie</guid>
+    <pubDate>Mon, 28 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Il sito immobiliare irlandese MyHome.ie ha confermato che i dati personali degli utenti sono stati consultati in un incidente informatico, e il sito è stato messo offline. Sono stati esposti nomi e indirizzi email. L'azienda ha avvisato il Garante irlandese per la protezione dei dati.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Chi ha un account su MyHome.ie.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se usi MyHome.ie, aspettati email false su annunci, visite o caparre che usano il tuo nome. Non pagare mai una caparra e non dare dati bancari per una email: controlla gli annunci solo sul sito ufficiale quando torna online.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://thejournal.ie/myhome-data-breach-cyberattack-7270198-Dec2026"&gt;TheJournal.ie&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Australia: Bunnings scrive a tutti i clienti online, segno che la violazione potrebbe essere più ampia del previsto</title>
     <link>https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944</link>
@@ -470,22 +486,6 @@
     <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
     <category>Violazione di dati</category>
     <description>&lt;p&gt;Premier Inn dice che una terza parte non autorizzata ha avuto accesso alle informazioni sulle prenotazioni degli ospiti, compresi dati personali. Non sono stati raggiunti dati delle carte di pagamento o altri dati finanziari. Ha sospeso modifiche e cancellazioni online durante le indagini e non ha detto quanti ospiti siano coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Ospiti di Premier Inn nel Regno Unito. Il numero non è stato comunicato.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di email, SMS o messaggi WhatsApp che citano la tua prenotazione e chiedono di pagare o confermare dati. Gestisci le prenotazioni solo dal sito o dall'app ufficiale di Premier Inn.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.computing.co.uk/news/2026/security/cyber-incident-spree-uk-airlines-retailers-nuclear-ahency"&gt;Computing&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Mondo: Una falla critica dei server web Microsoft, NemesIIS, sotto attacco di massa</title>
-    <link>https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/</link>
-    <guid isPermaLink="false">ey-2026-12-10-Microsoft IIS servers</guid>
-    <pubDate>Thu, 10 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Attacco informatico</category>
-    <description>&lt;p&gt;Gli attaccanti stanno sfruttando su larga scala NemesIIS, una falla critica di ASP.NET classico sui server web Microsoft IIS che permette di prendere il controllo di un server con una sola richiesta web e senza credenziali. Microsoft ha rilasciato una correzione l'8 dicembre, e gli attacchi si sono diffusi in pochi giorni. Le agenzie di sicurezza informatica australiana e statunitense hanno avvertito che la falla è sfruttata attivamente.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Organizzazioni con siti su server Windows con IIS e ASP.NET classico. Gli utenti privati non sono colpiti direttamente.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se gestisci un server di questo tipo, installa l'aggiornamento Microsoft di dicembre, riavvia il server e cambia le chiavi macchina ASP.NET, perché la sola patch non annulla un'intrusione. Cerca segni di compromissione.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: Bunnings scopre una seconda violazione, questa volta nei sistemi degli ordini online</title>
-    <link>https://www.itnews.com.au/news/bunnings-hack-hit-more-systems-in-ecommerce-stack-631099</link>
-    <guid isPermaLink="false">ey-2026-12-14-Bunnings</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Violazione di dati</category>
-    <description>&lt;p&gt;Wesfarmers ha comunicato alla Borsa australiana che Bunnings ha scoperto un altro accesso non autorizzato, questa volta ai sistemi che gestiscono gli ordini online su siti, app e Bunnings Marketplace in Australia e Nuova Zelanda. Sono stati raggiunti nomi, indirizzi di casa, email, numeri di telefono e dettagli degli ordini. Date di nascita, password e dati delle carte no. Bunnings dice che la causa è la stessa della violazione precedente di circa 70.000 record, e sta ancora verificando quanti clienti siano coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Clienti online e del Marketplace di Bunnings in Australia e Nuova Zelanda. Il numero non è ancora noto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Aspettati falsi messaggi su consegne, rimborsi o ordini che citano un tuo ordine reale. Non cliccare i link. Controlla gli ordini solo nell'app o sul sito Bunnings che usi già.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.itnews.com.au/news/bunnings-hack-hit-more-systems-in-ecommerce-stack-631099"&gt;iTnews&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
