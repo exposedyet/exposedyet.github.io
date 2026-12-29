@@ -8,6 +8,22 @@
   <lastBuildDate>Tue, 29 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Worldwide: HelloFresh says attackers used AI methods to reach customer information</title>
+    <link>https://www.ctvnews.ca/canada/article/hellofresh-says-hackers-used-ai-to-access-customer-data-across-its-brands/</link>
+    <guid isPermaLink="false">ey-2026-12-24-HelloFresh</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Meal kit company HelloFresh says unauthorised actors used AI powered methods to get some information about its customers, across its brands. It found the intrusion on 21 December. A customer notice lists names, emails, phone numbers and addresses. HelloFresh says passwords and full payment details were not affected, and it found no sign that customer accounts were accessed. It has not said how many people are affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Some HelloFresh customers and customers of its other brands. HelloFresh is contacting them directly.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Expect fake emails or texts about your HelloFresh box, a refund or a free offer that use your real name and address. Do not click links in them. Manage your account only in the official app or website.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.ctvnews.ca/canada/article/hellofresh-says-hackers-used-ai-to-access-customer-data-across-its-brands/"&gt;CTV News&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: Officeworks says its photo printing partner Fujifilm had customer contact details accessed</title>
+    <link>https://www.officeworks.com.au/resources/pdfs/media-centre/2026/media_release_fujifilm.pdf</link>
+    <guid isPermaLink="false">ey-2026-12-25-Officeworks (Fujifilm photo service)</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Officeworks says Fujifilm, which runs its photo printing service, had an incident where an unauthorised third party got access to its systems. Fujifilm has advised that some customers' email addresses and phone numbers may have been accessed. No card or payment details were affected. Fujifilm photo services had been offline since 11 December. Officeworks has not said how many customers are affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Some Officeworks customers who used its online photo printing service.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Expect fake messages about a photo order, a refund or a delivery that look like Officeworks or Fujifilm. Do not click links in them, and check orders only through the official Officeworks website or app.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.officeworks.com.au/resources/pdfs/media-centre/2026/media_release_fujifilm.pdf"&gt;Officeworks&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>Australia: Electrolux stops online payments after a card skimmer is found on five Australian stores</title>
     <link>https://www.canberratimes.com.au/story/8489464/cybersecurity-breach-affects-major-brands-and-thousands-of-customers/</link>
     <guid isPermaLink="false">ey-2026-12-28-Electrolux Australia</guid>
@@ -470,22 +486,6 @@
     <pubDate>Sun, 13 Dec 2026 09:00:00 +1100</pubDate>
     <category>Data breach</category>
     <description>&lt;p&gt;UK hotel chain Travelodge says early findings suggest names, phone numbers, addresses, emails and booking details, including hotel locations and stay dates, may have been accessed through its booking system. It says there is no sign that card or financial details were taken. It has paused online changes and cancellations, secured its systems and told the Information Commissioner's Office. The number of guests affected is not known.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Travelodge UK guests. The number has not been given.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Expect fake messages that quote your real booking and ask you to pay again or confirm card details. Check any request directly with Travelodge through its official website or app.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.lbc.co.uk/article/travelodge-cyber-attack-latest-data-breach-5HjdpMt_2/"&gt;LBC&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Worldwide: EVE Online breach links players' characters to their real identities</title>
-    <link>https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/</link>
-    <guid isPermaLink="false">ey-2026-12-11-EVE Online</guid>
-    <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Data breach</category>
-    <description>&lt;p&gt;Fenris Creations, the Icelandic developer of EVE Online, says an attacker used an internal login credential, accidentally exposed on one of its websites, to collect account data from 5 December. Emails, usernames and character names were taken, and some older accounts also had full names or dates of birth. Passwords and payment details were not exposed. It has not said how many players are affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; EVE Online and EVE Vanguard players.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Turn on two step sign in for your EVE account and change any password you reuse elsewhere. Be wary of emails or in game messages that try to use your real name.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>UK: Premier Inn guest booking details accessed</title>
-    <link>https://www.computing.co.uk/news/2026/security/cyber-incident-spree-uk-airlines-retailers-nuclear-ahency</link>
-    <guid isPermaLink="false">ey-2026-12-11-Premier Inn</guid>
-    <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Data breach</category>
-    <description>&lt;p&gt;Premier Inn says an unauthorised third party accessed guest booking information, including personal details. No payment card or other financial details were accessed. It has paused online booking changes and cancellations while it investigates, and has not said how many guests are affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Premier Inn guests in the UK. The number has not been given.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Be wary of emails, texts or WhatsApp messages that quote your booking and ask you to pay or confirm details. Manage bookings only through the official Premier Inn website or app.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.computing.co.uk/news/2026/security/cyber-incident-spree-uk-airlines-retailers-nuclear-ahency"&gt;Computing&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>

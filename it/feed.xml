@@ -8,6 +8,22 @@
   <lastBuildDate>Tue, 29 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/it/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Mondo: HelloFresh dice che degli attaccanti hanno usato metodi basati sull'IA per accedere ai dati dei clienti</title>
+    <link>https://www.ctvnews.ca/canada/article/hellofresh-says-hackers-used-ai-to-access-customer-data-across-its-brands/</link>
+    <guid isPermaLink="false">ey-2026-12-24-HelloFresh</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;L'azienda di box per pasti HelloFresh dice che soggetti non autorizzati hanno usato metodi basati sull'intelligenza artificiale per ottenere alcune informazioni sui suoi clienti, in tutti i suoi marchi. Ha scoperto l'intrusione il 21 dicembre. Un avviso ai clienti elenca nomi, email, numeri di telefono e indirizzi. HelloFresh dice che password e dati di pagamento completi non sono stati toccati e che non ci sono segni di accesso agli account. Non ha detto quante persone siano coinvolte.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Alcuni clienti di HelloFresh e dei suoi altri marchi. HelloFresh li sta contattando direttamente.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Aspettati email o SMS falsi sulla tua box HelloFresh, su un rimborso o un'offerta gratuita che usano il tuo vero nome e indirizzo. Non cliccare sui link. Gestisci l'account solo nell'app o sul sito ufficiale.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.ctvnews.ca/canada/article/hellofresh-says-hackers-used-ai-to-access-customer-data-across-its-brands/"&gt;CTV News&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: Officeworks dice che presso il suo partner di stampa foto Fujifilm sono stati consultati i recapiti dei clienti</title>
+    <link>https://www.officeworks.com.au/resources/pdfs/media-centre/2026/media_release_fujifilm.pdf</link>
+    <guid isPermaLink="false">ey-2026-12-25-Officeworks (Fujifilm photo service)</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;La catena australiana Officeworks dice che Fujifilm, che gestisce il suo servizio di stampa foto, ha avuto un incidente in cui un soggetto non autorizzato ha avuto accesso ai suoi sistemi. Fujifilm ha comunicato che potrebbero essere stati consultati indirizzi email e numeri di telefono di alcuni clienti. Nessun dato di carte o di pagamento è stato toccato. I servizi fotografici di Fujifilm erano offline dall'11 dicembre. Officeworks non ha detto quanti clienti siano coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Alcuni clienti di Officeworks che hanno usato il servizio online di stampa foto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Aspettati messaggi falsi su un ordine di foto, un rimborso o una consegna che sembrano di Officeworks o Fujifilm. Non cliccare sui link e controlla gli ordini solo tramite il sito o l'app ufficiale di Officeworks.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.officeworks.com.au/resources/pdfs/media-centre/2026/media_release_fujifilm.pdf"&gt;Officeworks&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>Australia: Electrolux blocca i pagamenti online dopo aver trovato un sistema che ruba i dati delle carte su cinque negozi australiani</title>
     <link>https://www.canberratimes.com.au/story/8489464/cybersecurity-breach-affects-major-brands-and-thousands-of-customers/</link>
     <guid isPermaLink="false">ey-2026-12-28-Electrolux Australia</guid>
@@ -470,22 +486,6 @@
     <pubDate>Sun, 13 Dec 2026 09:00:00 +1100</pubDate>
     <category>Violazione di dati</category>
     <description>&lt;p&gt;La catena alberghiera britannica Travelodge dice che, secondo i primi risultati, attraverso il suo sistema di prenotazione potrebbero essere stati raggiunti nomi, numeri di telefono, indirizzi, email e dettagli delle prenotazioni, compresi hotel e date del soggiorno. Dice che non ci sono segnali che siano stati presi dati di carte o finanziari. Ha sospeso modifiche e cancellazioni online, messo in sicurezza i sistemi e informato l'autorità per la privacy (ICO). Il numero di ospiti coinvolti non è noto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Ospiti di Travelodge nel Regno Unito. Il numero non è stato comunicato.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Aspettati messaggi falsi che citano la tua vera prenotazione e chiedono di pagare di nuovo o confermare la carta. Verifica ogni richiesta direttamente con Travelodge dal sito o dall'app ufficiale.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.lbc.co.uk/article/travelodge-cyber-attack-latest-data-breach-5HjdpMt_2/"&gt;LBC&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Mondo: Una violazione di EVE Online collega i personaggi dei giocatori alla loro vera identità</title>
-    <link>https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/</link>
-    <guid isPermaLink="false">ey-2026-12-11-EVE Online</guid>
-    <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Violazione di dati</category>
-    <description>&lt;p&gt;Fenris Creations, lo sviluppatore islandese di EVE Online, dice che un attaccante ha usato una credenziale di accesso interna, esposta per errore su uno dei suoi siti, per raccogliere dati degli account dal 5 dicembre. Sono stati presi email, nomi utente e nomi dei personaggi, e per alcuni account più vecchi anche nome completo o data di nascita. Password e dati di pagamento non sono stati esposti. Non ha detto quanti giocatori siano coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Giocatori di EVE Online ed EVE Vanguard.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Attiva la verifica in due passaggi sull'account EVE e cambia ogni password che usi anche altrove. Diffida di email o messaggi nel gioco che usano il tuo vero nome.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Regno Unito: Consultati i dati di prenotazione degli ospiti di Premier Inn</title>
-    <link>https://www.computing.co.uk/news/2026/security/cyber-incident-spree-uk-airlines-retailers-nuclear-ahency</link>
-    <guid isPermaLink="false">ey-2026-12-11-Premier Inn</guid>
-    <pubDate>Fri, 11 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Violazione di dati</category>
-    <description>&lt;p&gt;Premier Inn dice che una terza parte non autorizzata ha avuto accesso alle informazioni sulle prenotazioni degli ospiti, compresi dati personali. Non sono stati raggiunti dati delle carte di pagamento o altri dati finanziari. Ha sospeso modifiche e cancellazioni online durante le indagini e non ha detto quanti ospiti siano coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Ospiti di Premier Inn nel Regno Unito. Il numero non è stato comunicato.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di email, SMS o messaggi WhatsApp che citano la tua prenotazione e chiedono di pagare o confermare dati. Gestisci le prenotazioni solo dal sito o dall'app ufficiale di Premier Inn.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.computing.co.uk/news/2026/security/cyber-incident-spree-uk-airlines-retailers-nuclear-ahency"&gt;Computing&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
