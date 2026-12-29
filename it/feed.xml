@@ -5,8 +5,24 @@
   <link>https://exposedyet.com/it/scams.html</link>
   <description>Gli attacchi informatici e le violazioni di dati più gravi, dal più recente, con cosa fare per ciascuno.</description>
   <language>it-it</language>
-  <lastBuildDate>Tue, 29 Dec 2026 09:00:00 +1100</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/it/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Mondo: Rogers avvisa i clienti internet e TV che i loro dati potrebbero essere stati consultati</title>
+    <link>https://www.ctvnews.ca/canada/article/rogers-reports-cybersecurity-incident-warns-customer-data-may-have-been-accessed/</link>
+    <guid isPermaLink="false">ey-2026-12-26-Rogers (Canada)</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;L'operatore canadese Rogers dice che un soggetto esterno è entrato in un sistema interno che il personale usa per assistere i clienti internet e TV, privati e aziende, in Ontario, New Brunswick e Terranova e Labrador. Potrebbero essere stati consultati nomi, indirizzi, email, numeri di telefono e numeri di conto. Secondo alcuni articoli non sono inclusi numeri di carte, date di nascita e password. Rogers non ha detto quanti clienti siano coinvolti. È la seconda violazione dei dati dei clienti Rogers quest'anno.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Clienti internet e TV di Rogers, privati e aziende, in Ontario, New Brunswick e Terranova e Labrador.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se sei cliente Rogers, aspettati chiamate, SMS o email che fingono di essere Rogers e citano il tuo numero di conto. Non dare mai codici monouso o password e richiama al numero indicato sulla bolletta. Chiedi a Rogers di aggiungere un PIN al tuo account.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.ctvnews.ca/canada/article/rogers-reports-cybersecurity-incident-warns-customer-data-may-have-been-accessed/"&gt;CTV News&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Mondo: Citrix conferma una violazione del suo servizio cloud e chiede ai clienti di cambiare le credenziali</title>
+    <link>https://www.csoonline.com/article/4265519/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning.html</link>
+    <guid isPermaLink="false">ey-2026-12-28-Citrix</guid>
+    <pubDate>Mon, 28 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;L'azienda di software Citrix dice che un attaccante è entrato nel suo servizio cloud Endpoint Management il 24 dicembre sfruttando una vulnerabilità in un componente di terze parti, e che sono stati copiati dati dei clienti. Non ha detto quanti clienti siano coinvolti. Citrix chiede a tutti i clienti del servizio di cambiare le credenziali, anche a chi non è stato avvisato.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Aziende e organizzazioni che usano il servizio cloud Citrix Endpoint Management, e forse il loro personale.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se il tuo posto di lavoro usa Citrix Endpoint Management, avvisa il reparto informatico perché cambi chiavi e password usate dal servizio. Il personale deve aspettarsi email false che chiedono di registrare di nuovo un dispositivo o di accedere di nuovo: chiedi sempre prima al reparto informatico.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.csoonline.com/article/4265519/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning.html"&gt;CSO Online&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Mondo: HelloFresh dice che degli attaccanti hanno usato metodi basati sull'IA per accedere ai dati dei clienti</title>
     <link>https://www.ctvnews.ca/canada/article/hellofresh-says-hackers-used-ai-to-access-customer-data-across-its-brands/</link>
@@ -470,22 +486,6 @@
     <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
     <category>Violazione di dati</category>
     <description>&lt;p&gt;L'ABC ha trovato i dati dei clienti di Australia Post in vendita su un forum del dark web per 15.000 dollari USA, con lo stesso nome di venditore che aveva messo in vendita i dati di Woolworths. L'ABC ha verificato un campione e fonti di sicurezza informatica ritengono l'annuncio autentico. Australia Post dice di indagare insieme alle autorità. Non ci sono ancora segnali che i dati siano stati venduti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Circa 5 milioni di clienti Australia Post e dipendenti attuali ed ex.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Aspettati truffe più credibili su pacchi, consegne e rimborsi che usano il tuo vero nome e indirizzo. Australia Post non manda link via SMS per chiedere pagamenti. Traccia i pacchi solo nell'app ufficiale.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.abc.net.au/news/2026-12-14/australia-post-data-for-sale-on-dark-web/107490980"&gt;ABC News&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>USA: La violazione di MedCom, società di fatturazione sanitaria, coinvolge circa 500.000 pazienti</title>
-    <link>https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/</link>
-    <guid isPermaLink="false">ey-2026-12-14-MedCom Solutions</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Violazione di dati</category>
-    <description>&lt;p&gt;MedCom Solutions, una società statunitense di software per la fatturazione sanitaria, ha comunicato al Dipartimento della Salute USA che una violazione coinvolge 503.779 persone. I file sono stati presi a settembre 2025 da server gestiti da un ex fornitore di hosting, non dalla rete di MedCom. Possono essere coinvolti nomi, date di nascita, numeri di previdenza sociale (SSN), dati assicurativi e informazioni mediche. Ospedali in Iowa e Georgia hanno confermato che i loro pazienti sono coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Pazienti di ospedali statunitensi che usano MedCom Solutions.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se ricevi una notifica, attiva l'eventuale monitoraggio del credito gratuito, blocca il credito e controlla gli estratti dell'assicurazione sanitaria per cure che non hai ricevuto.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Regno Unito: Travelodge nel Regno Unito avvisa gli ospiti dopo una violazione del sistema di prenotazione</title>
-    <link>https://www.lbc.co.uk/article/travelodge-cyber-attack-latest-data-breach-5HjdpMt_2/</link>
-    <guid isPermaLink="false">ey-2026-12-13-Travelodge</guid>
-    <pubDate>Sun, 13 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Violazione di dati</category>
-    <description>&lt;p&gt;La catena alberghiera britannica Travelodge dice che, secondo i primi risultati, attraverso il suo sistema di prenotazione potrebbero essere stati raggiunti nomi, numeri di telefono, indirizzi, email e dettagli delle prenotazioni, compresi hotel e date del soggiorno. Dice che non ci sono segnali che siano stati presi dati di carte o finanziari. Ha sospeso modifiche e cancellazioni online, messo in sicurezza i sistemi e informato l'autorità per la privacy (ICO). Il numero di ospiti coinvolti non è noto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Ospiti di Travelodge nel Regno Unito. Il numero non è stato comunicato.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Aspettati messaggi falsi che citano la tua vera prenotazione e chiedono di pagare di nuovo o confermare la carta. Verifica ogni richiesta direttamente con Travelodge dal sito o dall'app ufficiale.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.lbc.co.uk/article/travelodge-cyber-attack-latest-data-breach-5HjdpMt_2/"&gt;LBC&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>

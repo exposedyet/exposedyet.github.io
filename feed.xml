@@ -5,8 +5,24 @@
   <link>https://exposedyet.com/scams.html</link>
   <description>Serious cyber attacks and data breaches, newest first, with what to do about each one.</description>
   <language>en-au</language>
-  <lastBuildDate>Tue, 29 Dec 2026 09:00:00 +1100</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Worldwide: Rogers warns internet and TV customers that their details may have been accessed</title>
+    <link>https://www.ctvnews.ca/canada/article/rogers-reports-cybersecurity-incident-warns-customer-data-may-have-been-accessed/</link>
+    <guid isPermaLink="false">ey-2026-12-26-Rogers (Canada)</guid>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Canadian telco Rogers says a third party got into an internal system its staff use to support home and business internet and TV customers in Ontario, New Brunswick and Newfoundland and Labrador. Names, addresses, emails, phone numbers and account numbers may have been accessed. Reports say card numbers, dates of birth and passwords were not included. Rogers has not said how many customers are affected. It is the second Rogers customer data breach this year.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Rogers home and business internet and TV customers in Ontario, New Brunswick and Newfoundland and Labrador.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you are a Rogers customer, expect calls, texts or emails pretending to be Rogers that quote your account number. Never give a one time code or password, and call back on the number on your bill. Ask Rogers to add a PIN to your account.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.ctvnews.ca/canada/article/rogers-reports-cybersecurity-incident-warns-customer-data-may-have-been-accessed/"&gt;CTV News&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Worldwide: Citrix confirms a breach of its cloud service and urges customers to change credentials</title>
+    <link>https://www.csoonline.com/article/4265519/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning.html</link>
+    <guid isPermaLink="false">ey-2026-12-28-Citrix</guid>
+    <pubDate>Mon, 28 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Software company Citrix says an attacker got into its Endpoint Management cloud service on 24 December through a flaw in a third party component, and customer data was copied. It has not said how many customers are affected. Citrix is urging all customers of the service to change their credentials, including those who were not notified.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Businesses and organisations that use the Citrix Endpoint Management cloud service, and possibly their staff.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If your workplace uses Citrix Endpoint Management, tell your IT team so they can change the keys and passwords it uses. Staff should expect fake emails asking them to re enrol a device or sign in again: check with IT before you do anything.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.csoonline.com/article/4265519/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning.html"&gt;CSO Online&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Worldwide: HelloFresh says attackers used AI methods to reach customer information</title>
     <link>https://www.ctvnews.ca/canada/article/hellofresh-says-hackers-used-ai-to-access-customer-data-across-its-brands/</link>
@@ -470,22 +486,6 @@
     <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
     <category>Data breach</category>
     <description>&lt;p&gt;The ABC found the Australia Post customer data advertised for sale on a dark web forum for 15,000 US dollars, from the same seller name that listed the Woolworths data. The ABC checked a sample and cybersecurity sources believe the listing is genuine. Australia Post says it is investigating with the authorities. There is no sign yet that the data has been sold.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; About 5 million Australia Post customers and current and former staff.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Expect more convincing parcel, delivery and refund scams that use your real name and address. Australia Post does not text links asking you to pay. Track parcels only in the official app.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.abc.net.au/news/2026-12-14/australia-post-data-for-sale-on-dark-web/107490980"&gt;ABC News&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>USA: Health billing firm MedCom breach affects about 500,000 patients</title>
-    <link>https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/</link>
-    <guid isPermaLink="false">ey-2026-12-14-MedCom Solutions</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Data breach</category>
-    <description>&lt;p&gt;MedCom Solutions, a US healthcare billing software company, has told the US health department that a breach affects 503,779 people. The files were taken in September 2025 from servers run by a former hosting provider, not from MedCom's own network. Names, dates of birth, Social Security numbers, insurance details and medical information may be involved. Hospitals in Iowa and Georgia have confirmed their patients are affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Patients of US hospitals that use MedCom Solutions.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you get a notice, take up any free credit monitoring, freeze your credit and check your health insurance statements for treatments you did not receive.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/"&gt;SecurityWeek&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>UK: Travelodge UK warns guests after its booking system is breached</title>
-    <link>https://www.lbc.co.uk/article/travelodge-cyber-attack-latest-data-breach-5HjdpMt_2/</link>
-    <guid isPermaLink="false">ey-2026-12-13-Travelodge</guid>
-    <pubDate>Sun, 13 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Data breach</category>
-    <description>&lt;p&gt;UK hotel chain Travelodge says early findings suggest names, phone numbers, addresses, emails and booking details, including hotel locations and stay dates, may have been accessed through its booking system. It says there is no sign that card or financial details were taken. It has paused online changes and cancellations, secured its systems and told the Information Commissioner's Office. The number of guests affected is not known.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Travelodge UK guests. The number has not been given.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Expect fake messages that quote your real booking and ask you to pay again or confirm card details. Check any request directly with Travelodge through its official website or app.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.lbc.co.uk/article/travelodge-cyber-attack-latest-data-breach-5HjdpMt_2/"&gt;LBC&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
