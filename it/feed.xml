@@ -8,6 +8,14 @@
   <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/it/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Australia: Dicker Data dice che credenziali rubate sono state usate per raggiungere account cloud Microsoft che gestisce per i partner</title>
+    <link>https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/</link>
+    <guid isPermaLink="false">ey-2026-12-20-Dicker Data</guid>
+    <pubDate>Sun, 20 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Attacco informatico</category>
+    <description>&lt;p&gt;Il distributore informatico australiano Dicker Data dice che un intruso ha usato credenziali applicative rubate per entrare nei sistemi con cui gestisce gli account cloud Microsoft dei suoi rivenditori, e poi ha aggirato l'autenticazione a più fattori con pass di accesso temporanei. Decine di account cloud dei partner sono stati presi di mira e diversi sono stati violati. Dice di non aver trovato finora prove di furto di dati, e che i propri sistemi, la fatturazione e il sito non sono stati toccati. Ha avvisato i partner coinvolti e l'Australian Cyber Security Centre.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Fornitori informatici che acquistano servizi cloud Microsoft tramite Dicker Data, e forse le aziende che seguono.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se la tua azienda usa Microsoft 365 tramite un fornitore informatico che si appoggia a Dicker Data, chiedigli se il vostro account è stato preso di mira e di controllare accessi e permessi di amministrazione recenti. Il personale deve aspettarsi email false di accesso a Microsoft: segnalale invece di cliccare.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>Mondo: Rogers avvisa i clienti internet e TV che i loro dati potrebbero essere stati consultati</title>
     <link>https://www.ctvnews.ca/canada/article/rogers-reports-cybersecurity-incident-warns-customer-data-may-have-been-accessed/</link>
     <guid isPermaLink="false">ey-2026-12-26-Rogers (Canada)</guid>
@@ -478,14 +486,6 @@
     <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
     <category>Violazione di dati</category>
     <description>&lt;p&gt;Maytronics, che vende i robot pulitori per piscine Dolphin, ha segnalato che una terza parte non autorizzata ha avuto accesso ai dati dei suoi clienti e rivenditori australiani. Dice che non sono stati presi dati di pagamento o bancari. Non ha detto quante persone siano coinvolte.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Clienti e rivenditori australiani di Maytronics e dei robot Dolphin.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di email o chiamate sul robot della piscina, sulla garanzia o sull'assistenza che chiedono di pagare o accedere tramite un link.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/"&gt;SmartCompany&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: I dati rubati ad Australia Post messi in vendita online</title>
-    <link>https://www.abc.net.au/news/2026-12-14/australia-post-data-for-sale-on-dark-web/107490980</link>
-    <guid isPermaLink="false">ey-2026-12-14-Australia Post</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Violazione di dati</category>
-    <description>&lt;p&gt;L'ABC ha trovato i dati dei clienti di Australia Post in vendita su un forum del dark web per 15.000 dollari USA, con lo stesso nome di venditore che aveva messo in vendita i dati di Woolworths. L'ABC ha verificato un campione e fonti di sicurezza informatica ritengono l'annuncio autentico. Australia Post dice di indagare insieme alle autorità. Non ci sono ancora segnali che i dati siano stati venduti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Circa 5 milioni di clienti Australia Post e dipendenti attuali ed ex.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Aspettati truffe più credibili su pacchi, consegne e rimborsi che usano il tuo vero nome e indirizzo. Australia Post non manda link via SMS per chiedere pagamenti. Traccia i pacchi solo nell'app ufficiale.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.abc.net.au/news/2026-12-14/australia-post-data-for-sale-on-dark-web/107490980"&gt;ABC News&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>

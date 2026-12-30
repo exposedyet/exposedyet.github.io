@@ -8,6 +8,14 @@
   <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Australia: Dicker Data says stolen logins were used to reach Microsoft cloud accounts it manages for partners</title>
+    <link>https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/</link>
+    <guid isPermaLink="false">ey-2026-12-20-Dicker Data</guid>
+    <pubDate>Sun, 20 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Cyber attack</category>
+    <description>&lt;p&gt;Australian IT distributor Dicker Data says an intruder used stolen application credentials to get into the systems it uses to manage Microsoft cloud accounts for its reseller partners, then got around multi factor checks with temporary access passes. Dozens of partner cloud accounts were targeted and several were accessed. It says it has found no evidence so far that data was stolen, and its own systems, billing and website were not accessed. It has told affected partners and the Australian Cyber Security Centre.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; IT providers that buy Microsoft cloud services through Dicker Data, and possibly the businesses they look after.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If your business gets Microsoft 365 through an IT provider that uses Dicker Data, ask them whether your account was targeted and to review recent sign ins and admin access. Staff should expect fake Microsoft sign in emails: report them instead of clicking.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>Worldwide: Rogers warns internet and TV customers that their details may have been accessed</title>
     <link>https://www.ctvnews.ca/canada/article/rogers-reports-cybersecurity-incident-warns-customer-data-may-have-been-accessed/</link>
     <guid isPermaLink="false">ey-2026-12-26-Rogers (Canada)</guid>
@@ -478,14 +486,6 @@
     <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
     <category>Data breach</category>
     <description>&lt;p&gt;Maytronics, which sells Dolphin robotic pool cleaners, reported that an unauthorised third party accessed data about its Australian customers and dealers. It says no payment or banking information was taken. It has not said how many people are affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Australian Maytronics and Dolphin pool robot customers and dealers.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Be wary of emails or calls about your pool robot, warranty or service that ask you to pay or sign in through a link.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/"&gt;SmartCompany&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: Stolen Australia Post data advertised for sale online</title>
-    <link>https://www.abc.net.au/news/2026-12-14/australia-post-data-for-sale-on-dark-web/107490980</link>
-    <guid isPermaLink="false">ey-2026-12-14-Australia Post</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Data breach</category>
-    <description>&lt;p&gt;The ABC found the Australia Post customer data advertised for sale on a dark web forum for 15,000 US dollars, from the same seller name that listed the Woolworths data. The ABC checked a sample and cybersecurity sources believe the listing is genuine. Australia Post says it is investigating with the authorities. There is no sign yet that the data has been sold.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; About 5 million Australia Post customers and current and former staff.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Expect more convincing parcel, delivery and refund scams that use your real name and address. Australia Post does not text links asking you to pay. Track parcels only in the official app.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.abc.net.au/news/2026-12-14/australia-post-data-for-sale-on-dark-web/107490980"&gt;ABC News&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
