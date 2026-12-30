@@ -5,8 +5,16 @@
   <link>https://exposedyet.com/scams.html</link>
   <description>Serious cyber attacks and data breaches, newest first, with what to do about each one.</description>
   <language>en-au</language>
-  <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +1100</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Europe: Belgian party MR hit by a cyber attack, with member data published online</title>
+    <link>https://dhnet.be/actu/belgique/2026/12/25/le-mr-victime-dune-cyberattaque-des-donnees-personnelles-dadherents-et-delus-liberaux-divulguees-voici-ce-que-lon-sait-GJWREHAZQVAFDNTDZBXCLBWMCM</link>
+    <guid isPermaLink="false">ey-2026-12-25-Mouvement Réformateur (Belgium)</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Belgian political party Mouvement Réformateur (MR) was hit by a cyber attack on 25 December. A group calling itself GoonSec says it stole personal data of members and elected officials and published internal documents, and the party websites were briefly offline. Party leader Georges Louis Bouchez says the attack is under control and the party will press charges. The party has not said exactly what data was taken.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; MR members, supporters and elected officials in Belgium.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you are an MR member or supporter, expect fake emails, calls or donation requests that use your name and address. Do not pay or share bank details because of a message: contact the party through its official website.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Some figures here come only from the attackers or from unnamed sources, and are not confirmed.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://dhnet.be/actu/belgique/2026/12/25/le-mr-victime-dune-cyberattaque-des-donnees-personnelles-dadherents-et-delus-liberaux-divulguees-voici-ce-que-lon-sait-GJWREHAZQVAFDNTDZBXCLBWMCM"&gt;DH Les Sports+&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Australia: Dicker Data says stolen logins were used to reach Microsoft cloud accounts it manages for partners</title>
     <link>https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/</link>
@@ -478,14 +486,6 @@
     <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
     <category>Data breach</category>
     <description>&lt;p&gt;Austin Health, which runs the Austin Hospital and other sites in Melbourne, says it is investigating a cyber security incident that exposed internal information. Outside specialists are reviewing the affected files. It has not yet said what data was involved or who is affected, and says it will contact people directly once it knows more. Hospital services are running as normal.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Possibly Austin Health patients and staff. Nothing about personal data is confirmed yet.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Keep going to your appointments as usual. Be wary of calls, texts or emails that mention your hospital visits and ask for payment or personal details.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/"&gt;SmartCompany&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: Pool robot maker Maytronics reports access to Australian customer data</title>
-    <link>https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/</link>
-    <guid isPermaLink="false">ey-2026-12-15-Maytronics</guid>
-    <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Data breach</category>
-    <description>&lt;p&gt;Maytronics, which sells Dolphin robotic pool cleaners, reported that an unauthorised third party accessed data about its Australian customers and dealers. It says no payment or banking information was taken. It has not said how many people are affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Australian Maytronics and Dolphin pool robot customers and dealers.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Be wary of emails or calls about your pool robot, warranty or service that ask you to pay or sign in through a link.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/"&gt;SmartCompany&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>

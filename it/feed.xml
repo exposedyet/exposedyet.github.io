@@ -5,8 +5,16 @@
   <link>https://exposedyet.com/it/scams.html</link>
   <description>Gli attacchi informatici e le violazioni di dati più gravi, dal più recente, con cosa fare per ciascuno.</description>
   <language>it-it</language>
-  <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +1100</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/it/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Europa: Il partito belga MR colpito da un attacco informatico, con dati degli iscritti pubblicati online</title>
+    <link>https://dhnet.be/actu/belgique/2026/12/25/le-mr-victime-dune-cyberattaque-des-donnees-personnelles-dadherents-et-delus-liberaux-divulguees-voici-ce-que-lon-sait-GJWREHAZQVAFDNTDZBXCLBWMCM</link>
+    <guid isPermaLink="false">ey-2026-12-25-Mouvement Réformateur (Belgium)</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Il partito politico belga Mouvement Réformateur (MR) è stato colpito da un attacco informatico il 25 dicembre. Un gruppo che si fa chiamare GoonSec dice di aver rubato dati personali di iscritti e di eletti e ha pubblicato documenti interni, e i siti del partito sono rimasti offline per qualche ora. Il leader del partito Georges Louis Bouchez dice che l'attacco è sotto controllo e che il partito sporgerà denuncia. Il partito non ha detto con precisione quali dati siano stati sottratti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Iscritti, sostenitori ed eletti del MR in Belgio.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se sei iscritto o sostenitore del MR, aspettati email, chiamate o richieste di donazioni false che usano il tuo nome e indirizzo. Non pagare e non dare dati bancari per un messaggio: contatta il partito tramite il suo sito ufficiale.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Alcuni numeri qui vengono solo dagli attaccanti o da fonti anonime e non sono confermati.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://dhnet.be/actu/belgique/2026/12/25/le-mr-victime-dune-cyberattaque-des-donnees-personnelles-dadherents-et-delus-liberaux-divulguees-voici-ce-que-lon-sait-GJWREHAZQVAFDNTDZBXCLBWMCM"&gt;DH Les Sports+&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Australia: Dicker Data dice che credenziali rubate sono state usate per raggiungere account cloud Microsoft che gestisce per i partner</title>
     <link>https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/</link>
@@ -478,14 +486,6 @@
     <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
     <category>Violazione di dati</category>
     <description>&lt;p&gt;Austin Health, che gestisce l'Austin Hospital e altre strutture a Melbourne, dice di indagare su un incidente informatico che ha esposto informazioni interne. Degli specialisti esterni stanno esaminando i file coinvolti. Non ha ancora detto quali dati siano coinvolti né chi sia interessato, e dice che contatterà direttamente le persone quando ne saprà di più. I servizi ospedalieri funzionano normalmente.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Forse pazienti e personale di Austin Health. Non c'è ancora nulla di confermato sui dati personali.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Continua ad andare agli appuntamenti come sempre. Diffida di chiamate, SMS o email che citano le tue visite in ospedale e chiedono pagamenti o dati personali.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/"&gt;SmartCompany&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: Il produttore di robot per piscine Maytronics segnala un accesso ai dati dei clienti australiani</title>
-    <link>https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/</link>
-    <guid isPermaLink="false">ey-2026-12-15-Maytronics</guid>
-    <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Violazione di dati</category>
-    <description>&lt;p&gt;Maytronics, che vende i robot pulitori per piscine Dolphin, ha segnalato che una terza parte non autorizzata ha avuto accesso ai dati dei suoi clienti e rivenditori australiani. Dice che non sono stati presi dati di pagamento o bancari. Non ha detto quante persone siano coinvolte.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Clienti e rivenditori australiani di Maytronics e dei robot Dolphin.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di email o chiamate sul robot della piscina, sulla garanzia o sull'assistenza che chiedono di pagare o accedere tramite un link.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/"&gt;SmartCompany&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
