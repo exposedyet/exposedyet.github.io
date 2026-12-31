@@ -8,6 +8,14 @@
   <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/it/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Europa: Mistral AI avvisa alcuni utenti che un intruso è entrato nei loro ambienti di prova e chiede di cambiare le chiavi</title>
+    <link>https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</link>
+    <guid isPermaLink="false">ey-2026-12-28-Mistral AI</guid>
+    <pubDate>Mon, 28 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;L'azienda francese di intelligenza artificiale Mistral dice che un intruso sconosciuto è entrato in un numero limitato dei suoi ambienti di prova per la programmazione Vibe, creati il 3 e 4 novembre. Il 24 dicembre ha iniziato a scrivere ai clienti coinvolti chiedendo di revocare o cambiare password, chiavi o token salvati in quegli ambienti. Mistral dice di non poter confermare con precisione quali dati ci fossero in ogni ambiente né cosa sia stato copiato. Ha revocato le credenziali rubate e chiuso gli ambienti coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Utenti di Mistral Vibe che hanno creato ambienti di prova il 3 o 4 novembre 2026. Mistral sta scrivendo alle persone coinvolte.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se hai usato Mistral Vibe all'inizio di novembre, cambia chiavi API, token o password che hai inserito in un ambiente di prova e controlla i servizi a cui danno accesso per attività che non riconosci. In futuro usa solo chiavi di prova con i permessi minimi negli ambienti di programmazione.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>Europa: Il partito belga MR colpito da un attacco informatico, con dati degli iscritti pubblicati online</title>
     <link>https://dhnet.be/actu/belgique/2026/12/25/le-mr-victime-dune-cyberattaque-des-donnees-personnelles-dadherents-et-delus-liberaux-divulguees-voici-ce-que-lon-sait-GJWREHAZQVAFDNTDZBXCLBWMCM</link>
     <guid isPermaLink="false">ey-2026-12-25-Mouvement Réformateur (Belgium)</guid>
@@ -478,14 +486,6 @@
     <pubDate>Wed, 09 Dec 2026 09:00:00 +1100</pubDate>
     <category>Attacco informatico</category>
     <description>&lt;p&gt;Il gruppo ransomware Rhysida sostiene di aver rubato circa 193.000 esami diagnostici, con immagini e referti dal 2004 al 2026, all'ASL 2 di Savona in Liguria, e chiede un riscatto in bitcoin. Liguria Digitale, la società informatica della Regione, dice di collaborare alla gestione dell'emergenza. L'ASL afferma che non ci sono furti confermati né danni per gli utenti. Le affermazioni della gang non sono state verificate.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Forse pazienti che hanno fatto esami diagnostici con l'ASL 2 di Savona. Non c'è ancora nulla di confermato.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Non cercare e non aprire file trapelati. Diffida di chiamate, email o SMS che citano i tuoi esami medici e chiedono denaro o dati personali.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Alcuni numeri qui vengono solo dagli attaccanti o da fonti anonime e non sono confermati.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.cybersecurity360.it/nuove-minacce/grave-attacco-allasl-di-savona-i-rischi-per-i-pazienti/"&gt;Cybersecurity360&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: Austin Health indaga su un incidente informatico che ha esposto informazioni interne</title>
-    <link>https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/</link>
-    <guid isPermaLink="false">ey-2026-12-15-Austin Health</guid>
-    <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Violazione di dati</category>
-    <description>&lt;p&gt;Austin Health, che gestisce l'Austin Hospital e altre strutture a Melbourne, dice di indagare su un incidente informatico che ha esposto informazioni interne. Degli specialisti esterni stanno esaminando i file coinvolti. Non ha ancora detto quali dati siano coinvolti né chi sia interessato, e dice che contatterà direttamente le persone quando ne saprà di più. I servizi ospedalieri funzionano normalmente.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Forse pazienti e personale di Austin Health. Non c'è ancora nulla di confermato sui dati personali.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Continua ad andare agli appuntamenti come sempre. Diffida di chiamate, SMS o email che citano le tue visite in ospedale e chiedono pagamenti o dati personali.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/"&gt;SmartCompany&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>

@@ -8,6 +8,14 @@
   <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Europe: Mistral AI tells some users an intruder reached their coding sandboxes and to change stored keys</title>
+    <link>https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</link>
+    <guid isPermaLink="false">ey-2026-12-28-Mistral AI</guid>
+    <pubDate>Mon, 28 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;French AI company Mistral says an unknown intruder got into a limited number of its Vibe coding sandboxes created on 3 and 4 November. It started emailing affected customers on 24 December, asking them to revoke or change any passwords, keys or tokens stored in those sandboxes. Mistral says it cannot confirm exactly what data was in each sandbox or what was copied. It revoked the stolen credentials and shut down the affected sandboxes.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Mistral Vibe users who created sandboxes on 3 or 4 November 2026. Mistral is emailing those affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you used Mistral Vibe in early November, change any API keys, tokens or passwords you put in a sandbox, and check the services they unlock for activity you do not recognise. In future, use only test keys with the least access in coding sandboxes.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>Europe: Belgian party MR hit by a cyber attack, with member data published online</title>
     <link>https://dhnet.be/actu/belgique/2026/12/25/le-mr-victime-dune-cyberattaque-des-donnees-personnelles-dadherents-et-delus-liberaux-divulguees-voici-ce-que-lon-sait-GJWREHAZQVAFDNTDZBXCLBWMCM</link>
     <guid isPermaLink="false">ey-2026-12-25-Mouvement Réformateur (Belgium)</guid>
@@ -478,14 +486,6 @@
     <pubDate>Wed, 09 Dec 2026 09:00:00 +1100</pubDate>
     <category>Cyber attack</category>
     <description>&lt;p&gt;The Rhysida ransomware group claims it stole about 193,000 diagnostic exams, with images and reports from 2004 to 2026, from the Savona local health authority in Liguria, and is asking for a ransom in bitcoin. Liguria Digitale, the regional IT company, says it is helping manage the emergency. The health authority says no theft has been confirmed and patients have not been harmed. The gang's claims have not been verified.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Possibly patients who had scans or diagnostic tests with ASL 2 Savona. Nothing is confirmed yet.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Do not search for or open leaked files. Be wary of calls, emails or texts that mention your medical tests and ask for money or personal details.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Some figures here come only from the attackers or from unnamed sources, and are not confirmed.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.cybersecurity360.it/nuove-minacce/grave-attacco-allasl-di-savona-i-rischi-per-i-pazienti/"&gt;Cybersecurity360&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: Austin Health investigates a cyber incident that exposed internal information</title>
-    <link>https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/</link>
-    <guid isPermaLink="false">ey-2026-12-15-Austin Health</guid>
-    <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Data breach</category>
-    <description>&lt;p&gt;Austin Health, which runs the Austin Hospital and other sites in Melbourne, says it is investigating a cyber security incident that exposed internal information. Outside specialists are reviewing the affected files. It has not yet said what data was involved or who is affected, and says it will contact people directly once it knows more. Hospital services are running as normal.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Possibly Austin Health patients and staff. Nothing about personal data is confirmed yet.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Keep going to your appointments as usual. Be wary of calls, texts or emails that mention your hospital visits and ask for payment or personal details.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/"&gt;SmartCompany&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
