@@ -5,8 +5,16 @@
   <link>https://exposedyet.com/scams.html</link>
   <description>Serious cyber attacks and data breaches, newest first, with what to do about each one.</description>
   <language>en-au</language>
-  <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +1100</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Worldwide: Zoho confirms hackers tricked two staff and copied customer records</title>
+    <link>https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/</link>
+    <guid isPermaLink="false">ey-2026-12-31-Zoho</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Business software company Zoho says attackers took over the work accounts of two employees through a social engineering attack, then copied data from the internal system where it keeps customer records. The data may include names, job titles, emails, phone numbers, company names and addresses, and subscription, invoice, payment and contract records. Zoho says card numbers, bank account numbers and login details were not exposed. It has not said how many customers are affected and will contact them directly.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Some business customers of Zoho, and the staff contacts listed on their accounts.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If your business uses Zoho, expect fake invoices, renewal notices or payment change requests that quote your real subscription. Confirm any request to change bank details by phone using a number you already have, and never share login codes.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Europe: Mistral AI tells some users an intruder reached their coding sandboxes and to change stored keys</title>
     <link>https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</link>
@@ -478,14 +486,6 @@
     <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
     <category>Cyber attack</category>
     <description>&lt;p&gt;Security firms say attackers used the NemesIIS flaw in Microsoft web servers, together with an AI powered hacking tool called Artex, to break into at least 80 US government systems within days of the flaw becoming public. The firms have not named the agencies, and it is not known who is behind the attacks. These figures come from security researchers and may change.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; US federal, state and local government agencies. No impact on the public has been confirmed.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Nothing for the public to do right now. Be wary of messages that claim to come from a government agency and ask you to log in or pay through a link.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Some figures here come only from the attackers or from unnamed sources, and are not confirmed.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Italy: Ransomware gang claims theft of Savona health authority scans</title>
-    <link>https://www.cybersecurity360.it/nuove-minacce/grave-attacco-allasl-di-savona-i-rischi-per-i-pazienti/</link>
-    <guid isPermaLink="false">ey-2026-12-09-ASL 2 Savona</guid>
-    <pubDate>Wed, 09 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Cyber attack</category>
-    <description>&lt;p&gt;The Rhysida ransomware group claims it stole about 193,000 diagnostic exams, with images and reports from 2004 to 2026, from the Savona local health authority in Liguria, and is asking for a ransom in bitcoin. Liguria Digitale, the regional IT company, says it is helping manage the emergency. The health authority says no theft has been confirmed and patients have not been harmed. The gang's claims have not been verified.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Possibly patients who had scans or diagnostic tests with ASL 2 Savona. Nothing is confirmed yet.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Do not search for or open leaked files. Be wary of calls, emails or texts that mention your medical tests and ask for money or personal details.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Some figures here come only from the attackers or from unnamed sources, and are not confirmed.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.cybersecurity360.it/nuove-minacce/grave-attacco-allasl-di-savona-i-rischi-per-i-pazienti/"&gt;Cybersecurity360&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>

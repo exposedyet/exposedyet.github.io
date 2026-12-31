@@ -5,8 +5,16 @@
   <link>https://exposedyet.com/it/scams.html</link>
   <description>Gli attacchi informatici e le violazioni di dati più gravi, dal più recente, con cosa fare per ciascuno.</description>
   <language>it-it</language>
-  <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +1100</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/it/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Mondo: Zoho conferma che degli hacker hanno ingannato due dipendenti e copiato i dati dei clienti</title>
+    <link>https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/</link>
+    <guid isPermaLink="false">ey-2026-12-31-Zoho</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;L'azienda di software per le imprese Zoho dice che degli attaccanti hanno preso il controllo degli account di lavoro di due dipendenti con un attacco di ingegneria sociale, e poi hanno copiato dati dal sistema interno in cui conserva i dati dei clienti. I dati possono comprendere nomi, ruoli, email, numeri di telefono, nomi e indirizzi delle aziende, e dati di abbonamenti, fatture, pagamenti e contratti. Zoho dice che numeri di carte, numeri di conto e credenziali di accesso non sono stati esposti. Non ha detto quanti clienti siano coinvolti e li contatterà direttamente.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Alcuni clienti aziendali di Zoho e i referenti indicati nei loro account.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se la tua azienda usa Zoho, aspettati fatture false, avvisi di rinnovo o richieste di cambio dei dati di pagamento che citano il vostro vero abbonamento. Conferma ogni richiesta di cambio delle coordinate bancarie per telefono a un numero che hai già e non condividere mai codici di accesso.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Europa: Mistral AI avvisa alcuni utenti che un intruso è entrato nei loro ambienti di prova e chiede di cambiare le chiavi</title>
     <link>https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</link>
@@ -478,14 +486,6 @@
     <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
     <category>Attacco informatico</category>
     <description>&lt;p&gt;Diverse aziende di sicurezza dicono che degli attaccanti hanno usato la falla NemesIIS dei server web Microsoft, insieme a uno strumento di hacking basato sull'IA chiamato Artex, per entrare in almeno 80 sistemi governativi statunitensi pochi giorni dopo la scoperta della falla. Le aziende non hanno indicato le agenzie, e non si sa chi ci sia dietro. Questi numeri vengono da ricercatori di sicurezza e potrebbero cambiare.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Agenzie governative federali, statali e locali degli USA. Non sono confermati effetti sui cittadini.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Per ora i cittadini non devono fare nulla. Diffida dei messaggi che dicono di arrivare da un ente pubblico e chiedono di accedere o pagare tramite un link.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Alcuni numeri qui vengono solo dagli attaccanti o da fonti anonime e non sono confermati.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Italia: Una gang ransomware rivendica il furto di esami dell'ASL di Savona</title>
-    <link>https://www.cybersecurity360.it/nuove-minacce/grave-attacco-allasl-di-savona-i-rischi-per-i-pazienti/</link>
-    <guid isPermaLink="false">ey-2026-12-09-ASL 2 Savona</guid>
-    <pubDate>Wed, 09 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Attacco informatico</category>
-    <description>&lt;p&gt;Il gruppo ransomware Rhysida sostiene di aver rubato circa 193.000 esami diagnostici, con immagini e referti dal 2004 al 2026, all'ASL 2 di Savona in Liguria, e chiede un riscatto in bitcoin. Liguria Digitale, la società informatica della Regione, dice di collaborare alla gestione dell'emergenza. L'ASL afferma che non ci sono furti confermati né danni per gli utenti. Le affermazioni della gang non sono state verificate.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Forse pazienti che hanno fatto esami diagnostici con l'ASL 2 di Savona. Non c'è ancora nulla di confermato.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Non cercare e non aprire file trapelati. Diffida di chiamate, email o SMS che citano i tuoi esami medici e chiedono denaro o dati personali.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Alcuni numeri qui vengono solo dagli attaccanti o da fonti anonime e non sono confermati.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.cybersecurity360.it/nuove-minacce/grave-attacco-allasl-di-savona-i-rischi-per-i-pazienti/"&gt;Cybersecurity360&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
