@@ -5,8 +5,32 @@
   <link>https://exposedyet.com/scams.html</link>
   <description>Serious cyber attacks and data breaches, newest first, with what to do about each one.</description>
   <language>en-au</language>
-  <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +1100</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Australia: Chemist Warehouse says data of about 4,300 customers was stolen and takes its website offline</title>
+    <link>https://itwire.com/business-it-news/security/pyjamas-pills-and-private-meetings-the-peter-alexander-chemist-warehouse-and-plaud-hacks-carry-australias-breach-wave-into-2027</link>
+    <guid isPermaLink="false">ey-2027-01-01-Chemist Warehouse</guid>
+    <pubDate>Fri, 01 Jan 2027 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Chemist Warehouse says personal information of about 4,300 customers in Australia and New Zealand was accessed. The records relate to declined online payments that were flagged as possible fraud, and include the last four digits and expiry dates of the cards used. It took its website offline. In December it had said the site outage was only a precaution.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; About 4,300 Chemist Warehouse online customers in Australia and New Zealand, mainly people whose online payment was declined.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If Chemist Warehouse contacts you, watch your card statements and tell your bank about anything you do not recognise. Expect fake texts or emails about a failed payment or an order that ask you to re enter card details. Do not click them.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://itwire.com/business-it-news/security/pyjamas-pills-and-private-meetings-the-peter-alexander-chemist-warehouse-and-plaud-hacks-carry-australias-breach-wave-into-2027"&gt;iTWire&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: Peter Alexander and Smiggle warn customers their names and emails were exposed</title>
+    <link>https://itwire.com/business-it-news/security/pyjamas-pills-and-private-meetings-the-peter-alexander-chemist-warehouse-and-plaud-hacks-carry-australias-breach-wave-into-2027</link>
+    <guid isPermaLink="false">ey-2027-01-01-Peter Alexander and Smiggle</guid>
+    <pubDate>Fri, 01 Jan 2027 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Sleepwear brand Peter Alexander and its sister chain Smiggle, both owned by Premier Investments, sent customers the same notice on New Year's Eve about a cyber incident. First names and email addresses were exposed, plus surnames and mobile numbers where customers gave them. Passwords, payment details and home addresses were reportedly not affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Peter Alexander and Smiggle customers who have an account or gave their details online.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Expect fake emails or texts about orders, gift cards or sales that use your name. Do not click links in them, and shop only by typing the Peter Alexander or Smiggle address yourself.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://itwire.com/business-it-news/security/pyjamas-pills-and-private-meetings-the-peter-alexander-chemist-warehouse-and-plaud-hacks-carry-australias-breach-wave-into-2027"&gt;iTWire&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Europe: France takes its passport, ID and driving licence portal offline after a breach</title>
+    <link>https://www.malaymail.com/news/world/2027/01/01/frances-passport-and-id-portal-goes-dark-after-hackers-breach-system-steal-personal-data/249140</link>
+    <guid isPermaLink="false">ey-2027-01-01-France Titres (ANTS)</guid>
+    <pubDate>Fri, 01 Jan 2027 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;France Titres (ANTS), the French government portal for passports, ID cards and driving licences, was taken offline as a precaution after a breach. The interior ministry confirmed that personal data from its online services appears to have been compromised. A hacker claims to have stolen large numbers of driving licence records, and a prosecutor said millions of records were being offered for sale. These claims are not yet verified.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; People in France who used the France Titres (ANTS) online services, for example for a driving licence, passport or ID card.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you have used ANTS, expect fake messages about your licence, fines or an ID renewal that ask for payment or documents. Never pay through a link in a message: go to the official ants.gouv.fr site yourself once it is back.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Some figures here come only from the attackers or from unnamed sources, and are not confirmed.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.malaymail.com/news/world/2027/01/01/frances-passport-and-id-portal-goes-dark-after-hackers-breach-system-steal-personal-data/249140"&gt;Malay Mail (AFP)&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Worldwide: Basecamp and HEY maker 37signals says details from about 76,000 accounts were accessed</title>
     <link>https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/</link>
@@ -462,30 +486,6 @@
     <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
     <category>Data breach</category>
     <description>&lt;p&gt;Sainsbury's says some customer data may have been accessed in a cyber attack on its food to order website, used for Christmas and festive pre orders. Names, emails, home addresses and phone numbers may be involved. Passwords, Nectar details and card numbers were not. The main groceries website, the app and Argos were not affected, and orders will go ahead.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Sainsbury's food to order customers in the UK.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Be wary of emails or texts about your Christmas order, refunds or Nectar points that ask you to click a link or pay. Check orders only through the official Sainsbury's website.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.itv.com/news/2026-12-15/sainsburys-reveals-food-to-order-customer-data-may-have-been-accessed-in-hack"&gt;ITV News&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>USA: Barnes &amp; Noble customers caught up in the Yotpo breach</title>
-    <link>https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/</link>
-    <guid isPermaLink="false">ey-2026-12-15-Barnes &amp; Noble</guid>
-    <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Data breach</category>
-    <description>&lt;p&gt;Barnes &amp;amp; Noble says Yotpo, the company behind reviews and ratings on its websites, was breached. Names, contact details and order details shared with Yotpo were involved, but payment data was not. It has not said how many customers are affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Barnes &amp;amp; Noble and Paper Source online customers in the US.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Expect phishing emails or texts that mention your orders. Do not click their links. Barnes &amp;amp; Noble says it never asks for passwords or payment details by email or text.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>USA: MetLife confirms data was exposed in a November cyber attack</title>
-    <link>https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/</link>
-    <guid isPermaLink="false">ey-2026-12-15-MetLife</guid>
-    <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Data breach</category>
-    <description>&lt;p&gt;Insurer MetLife told US regulators that a cyber attack on 18 November exposed information in its US group benefits portal, which employers and their staff use to manage workplace benefits. Systems were offline for a few hours and are running again, and benefits were not affected. It has not said what data was taken or how many people will be notified.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Employees who get workplace benefits through MetLife in the US. The number is not known.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Watch for a letter or email from MetLife. Be wary of calls or messages about your benefits or claims that ask for login details, bank details or payment.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Worldwide: Security firm Trend Micro breached through the NemesIIS flaw</title>
-    <link>https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/</link>
-    <guid isPermaLink="false">ey-2026-12-15-Trend Micro</guid>
-    <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Data breach</category>
-    <description>&lt;p&gt;Cybersecurity company Trend Micro says attackers used the NemesIIS flaw in Microsoft web servers to steal customer information from one of its servers. The data comes from its partner portal and includes names, company names, emails, usernames and portal passwords. Trend Micro has reset the affected passwords and has seen no logins with them. It says its products and services were not affected, and it has not said how many customers are involved.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Trend Micro partners and business customers who use its partner portal.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you use the Trend Micro partner portal, change any password you reused elsewhere. Be wary of emails that pretend to be from Trend Micro and ask you to log in.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
