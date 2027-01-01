@@ -8,6 +8,14 @@
   <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Worldwide: Basecamp and HEY maker 37signals says details from about 76,000 accounts were accessed</title>
+    <link>https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/</link>
+    <guid isPermaLink="false">ey-2026-12-30-37signals (Basecamp, HEY)</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;37signals, the company behind Basecamp and the HEY email service, says someone used an internal key that it had mistakenly published in public code to access details from about 76,000 accounts across its products. Its logs only go back about a month, so it cannot rule out earlier access.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; About 76,000 Basecamp, HEY and other 37signals account holders.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you use Basecamp or HEY, change your password, turn on two step sign in, and watch for fake emails that ask you to log in or confirm your account. Sign in only by typing the address yourself.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/"&gt;9to5Mac&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>Worldwide: Zoho confirms hackers tricked two staff and copied customer records</title>
     <link>https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/</link>
     <guid isPermaLink="false">ey-2026-12-31-Zoho</guid>
@@ -478,14 +486,6 @@
     <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
     <category>Data breach</category>
     <description>&lt;p&gt;Cybersecurity company Trend Micro says attackers used the NemesIIS flaw in Microsoft web servers to steal customer information from one of its servers. The data comes from its partner portal and includes names, company names, emails, usernames and portal passwords. Trend Micro has reset the affected passwords and has seen no logins with them. It says its products and services were not affected, and it has not said how many customers are involved.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Trend Micro partners and business customers who use its partner portal.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you use the Trend Micro partner portal, change any password you reused elsewhere. Be wary of emails that pretend to be from Trend Micro and ask you to log in.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>USA: AI hacking tool used to break into dozens of US government websites</title>
-    <link>https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/</link>
-    <guid isPermaLink="false">ey-2026-12-14-US government websites</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Cyber attack</category>
-    <description>&lt;p&gt;Security firms say attackers used the NemesIIS flaw in Microsoft web servers, together with an AI powered hacking tool called Artex, to break into at least 80 US government systems within days of the flaw becoming public. The firms have not named the agencies, and it is not known who is behind the attacks. These figures come from security researchers and may change.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; US federal, state and local government agencies. No impact on the public has been confirmed.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Nothing for the public to do right now. Be wary of messages that claim to come from a government agency and ask you to log in or pay through a link.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Some figures here come only from the attackers or from unnamed sources, and are not confirmed.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>

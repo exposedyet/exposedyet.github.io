@@ -8,6 +8,14 @@
   <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/it/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Mondo: 37signals, che produce Basecamp e HEY, dice che sono stati consultati i dati di circa 76.000 account</title>
+    <link>https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/</link>
+    <guid isPermaLink="false">ey-2026-12-30-37signals (Basecamp, HEY)</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;37signals, l'azienda dietro Basecamp e il servizio email HEY, dice che qualcuno ha usato una chiave interna che aveva pubblicato per errore in codice pubblico per accedere ai dati di circa 76.000 account dei suoi prodotti. I suoi registri risalgono solo a circa un mese fa, quindi non può escludere accessi precedenti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Circa 76.000 titolari di account Basecamp, HEY e di altri prodotti 37signals.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se usi Basecamp o HEY, cambia la password, attiva la verifica in due passaggi e fai attenzione a email false che ti chiedono di accedere o confermare l'account. Accedi solo digitando tu l'indirizzo.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/"&gt;9to5Mac&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>Mondo: Zoho conferma che degli hacker hanno ingannato due dipendenti e copiato i dati dei clienti</title>
     <link>https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/</link>
     <guid isPermaLink="false">ey-2026-12-31-Zoho</guid>
@@ -478,14 +486,6 @@
     <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
     <category>Violazione di dati</category>
     <description>&lt;p&gt;L'azienda di sicurezza informatica Trend Micro dice che degli attaccanti hanno usato la falla NemesIIS dei server web Microsoft per rubare dati dei clienti da uno dei suoi server. I dati provengono dal portale per i partner e includono nomi, nomi delle aziende, email, nomi utente e password del portale. Trend Micro ha reimpostato le password coinvolte e non ha visto accessi con esse. Dice che prodotti e servizi non sono stati toccati, e non ha detto quanti clienti siano coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Partner e clienti aziendali di Trend Micro che usano il portale per i partner.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se usi il portale partner di Trend Micro, cambia ogni password che usi anche altrove. Diffida delle email che fingono di arrivare da Trend Micro e chiedono di accedere.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>USA: Uno strumento di hacking con IA usato per violare decine di siti del governo USA</title>
-    <link>https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/</link>
-    <guid isPermaLink="false">ey-2026-12-14-US government websites</guid>
-    <pubDate>Mon, 14 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Attacco informatico</category>
-    <description>&lt;p&gt;Diverse aziende di sicurezza dicono che degli attaccanti hanno usato la falla NemesIIS dei server web Microsoft, insieme a uno strumento di hacking basato sull'IA chiamato Artex, per entrare in almeno 80 sistemi governativi statunitensi pochi giorni dopo la scoperta della falla. Le aziende non hanno indicato le agenzie, e non si sa chi ci sia dietro. Questi numeri vengono da ricercatori di sicurezza e potrebbero cambiare.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Agenzie governative federali, statali e locali degli USA. Non sono confermati effetti sui cittadini.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Per ora i cittadini non devono fare nulla. Diffida dei messaggi che dicono di arrivare da un ente pubblico e chiedono di accedere o pagare tramite un link.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Alcuni numeri qui vengono solo dagli attaccanti o da fonti anonime e non sono confermati.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
