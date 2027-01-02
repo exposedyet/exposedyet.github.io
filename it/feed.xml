@@ -8,6 +8,30 @@
   <lastBuildDate>Sat, 02 Jan 2027 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/it/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Australia: Clienti CommSec avvisati dopo il furto di documenti d'identità presso un fornitore di verifica</title>
+    <link>https://www.australianconveyancer.com.au/article/australian-share-traders-alerted-over-data-breach</link>
+    <guid isPermaLink="false">ey-2027-01-01-CommSec</guid>
+    <pubDate>Fri, 01 Jan 2027 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Commonwealth Bank ha avvisato i clienti della piattaforma di trading CommSec di possibili truffe dopo che sono stati sottratti documenti d'identità conservati da un fornitore esterno di verifica dell'identità. Secondo alcuni articoli sono coinvolti dati di patenti e passaporti. La banca non ha detto quanti clienti siano coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Clienti CommSec la cui identità è stata verificata tramite il fornitore esterno.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se usi CommSec, fai attenzione a chiamate, SMS o email che fingono di essere CommBank o CommSec e citano i tuoi dati. Non condividere mai codici di accesso e richiama al numero indicato nell'app CommSec. Se la tua patente o il tuo passaporto sono coinvolti, chiedi all'ente emittente come sostituirli e contatta IDCARE al 1800 595 160.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Alcuni numeri qui vengono solo dagli attaccanti o da fonti anonime e non sono confermati.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.australianconveyancer.com.au/article/australian-share-traders-alerted-over-data-breach"&gt;Australian Conveyancer&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: mycar Tyre &amp; Auto dice che sono stati consultati nomi, recapiti e dati parziali delle carte dei clienti</title>
+    <link>https://smbtech.au/news/mycar-tyre-and-auto-hit-by-cyber-attack-with-customer-names-and-partial-payment-details-accessed/</link>
+    <guid isPermaLink="false">ey-2027-01-01-mycar Tyre &amp; Auto</guid>
+    <pubDate>Fri, 01 Jan 2027 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;La catena australiana di assistenza auto mycar Tyre &amp;amp; Auto dice che nomi, recapiti e dati parziali delle carte sono stati consultati tramite il suo sito e la piattaforma di prenotazione. Dice che non sono stati consultati numeri completi delle carte né codici di sicurezza, e che la violazione è contenuta. Non ha detto quanti clienti siano coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Clienti mycar che hanno prenotato o pagato tramite il sito o la piattaforma di prenotazione online.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se hai prenotato con mycar online, controlla gli estratti conto e aspettati messaggi falsi su una prenotazione o un pagamento. Non cliccare sui link: chiama il tuo punto vendita o usa il sito ufficiale di mycar.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://smbtech.au/news/mycar-tyre-and-auto-hit-by-cyber-attack-with-customer-names-and-partial-payment-details-accessed/"&gt;SMB Tech&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Mondo: Il produttore di registratori con IA Plaud dice che sono state consultate registrazioni, trascrizioni e riassunti di alcuni utenti</title>
+    <link>https://www.digitaltrends.com/computing/plaud-data-breach-private-recordings/</link>
+    <guid isPermaLink="false">ey-2026-12-31-Plaud</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Violazione di dati</category>
+    <description>&lt;p&gt;Plaud, che produce registratori vocali con intelligenza artificiale, dice che un soggetto non autorizzato ha avuto accesso ad alcune registrazioni, trascrizioni e riassunti creati dall'IA di alcuni clienti. Ha notato attività insolite in una parte del suo archivio cloud il 15 dicembre e ha pubblicato un avviso il 31 dicembre. Non ha detto quanti clienti siano coinvolti.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Alcuni utenti Plaud le cui registrazioni erano salvate nel suo cloud.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se usi Plaud, pensa a cosa c'era nelle tue registrazioni, come dettagli di riunioni, salute o soldi, e fai attenzione a truffe che usano quelle informazioni. Cambia la password di Plaud e attiva la verifica in due passaggi se disponibile.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.digitaltrends.com/computing/plaud-data-breach-private-recordings/"&gt;Digital Trends&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>Australia: Chemist Warehouse dice che sono stati rubati i dati di circa 4.300 clienti e mette offline il sito</title>
     <link>https://itwire.com/business-it-news/security/pyjamas-pills-and-private-meetings-the-peter-alexander-chemist-warehouse-and-plaud-hacks-carry-australias-breach-wave-into-2027</link>
     <guid isPermaLink="false">ey-2027-01-01-Chemist Warehouse</guid>
@@ -462,30 +486,6 @@
     <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
     <category>Violazione di dati</category>
     <description>&lt;p&gt;TAFE NSW ha confermato un accesso non autorizzato a indirizzi email e ID utente TAFE di circa 1.600 studenti e dipendenti. Le loro password sono state cambiate automaticamente. TAFE NSW dice che non ci sono prove che siano stati presi dati dai suoi sistemi.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Circa 1.600 studenti e dipendenti di TAFE NSW.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Se studi o lavori per TAFE NSW, imposta una nuova password robusta se richiesto e attiva la verifica in due passaggi. Diffida delle email che chiedono di accedere tramite un link.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.cyberdaily.au/security/14598-tafe-nsw-says-student-and-staff-data-breached-in-cyber-security-incident"&gt;Cyber Daily&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: La polizia del NSW spegne alcuni portali dopo la violazione di un fornitore</title>
-    <link>https://www.cyberdaily.au/security/14597-nsw-police-confirms-third-party-data-breach-impacting-insurance-matters</link>
-    <guid isPermaLink="false">ey-2026-12-15-NSW Police</guid>
-    <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Violazione di dati</category>
-    <description>&lt;p&gt;La polizia del NSW dice che un fornitore esterno collegato al suo sito è stato violato. I primi accertamenti indicano che i dati consultati riguardano pratiche assicurative. Il Community Portal e il GunSafe Portal sono stati spenti per precauzione.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Chi ha usato i portali online della polizia del NSW, anche per denunce legate ad assicurazioni. Il numero non è noto.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di chiamate, email o SMS che dicono di arrivare dalla polizia del NSW per una pratica assicurativa o una denuncia e chiedono denaro o dati personali. Verifica chiamando il numero ufficiale della Police Assistance Line.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.cyberdaily.au/security/14597-nsw-police-confirms-third-party-data-breach-impacting-insurance-matters"&gt;Cyber Daily&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Regno Unito: Consultati i dati dei clienti di The Range, Wilko e Homebase</title>
-    <link>https://www.itv.com/news/2026-12-15/the-range-wilko-and-homebase-customer-data-accessed-in-cyberattack</link>
-    <guid isPermaLink="false">ey-2026-12-15-The Range, Wilko and Homebase</guid>
-    <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Violazione di dati</category>
-    <description>&lt;p&gt;CDS Superstores, proprietaria di The Range, Wilko e Homebase, dice che una parte esterna è entrata per breve tempo nei suoi sistemi e ha raggiunto dati di account e ordini online. Sono coinvolti nomi, email e numeri di telefono, oltre agli indirizzi di consegna per Wilko e Homebase. Per alcuni clienti di The Range potrebbero essere coinvolte anche date di scadenza e numeri parziali delle carte. I dati completi di carte e conti no. L'ICO è stato informato e gli ordini procedono.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Clienti online di The Range, Wilko e Homebase nel Regno Unito.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Controlla gli estratti della carta se compri online da The Range. Diffida di chiamate o messaggi che citano parte del numero della tua carta o un ordine e chiedono di confermare i dati di pagamento.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.itv.com/news/2026-12-15/the-range-wilko-and-homebase-customer-data-accessed-in-cyberattack"&gt;ITV News&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Regno Unito: Violato il sito Sainsbury's per i preordini di Natale</title>
-    <link>https://www.itv.com/news/2026-12-15/sainsburys-reveals-food-to-order-customer-data-may-have-been-accessed-in-hack</link>
-    <guid isPermaLink="false">ey-2026-12-15-Sainsbury's</guid>
-    <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Violazione di dati</category>
-    <description>&lt;p&gt;Sainsbury's dice che alcuni dati dei clienti potrebbero essere stati consultati in un attacco informatico al sito food to order, usato per i preordini di Natale e delle feste. Potrebbero essere coinvolti nomi, email, indirizzi di casa e numeri di telefono. Password, dati Nectar e numeri delle carte no. Il sito principale della spesa, l'app e Argos non sono stati toccati, e gli ordini saranno consegnati.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Chi è coinvolto:&lt;/b&gt; Clienti del servizio food to order di Sainsbury's nel Regno Unito.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Cosa fare:&lt;/b&gt; Diffida di email o SMS sul tuo ordine di Natale, rimborsi o punti Nectar che chiedono di cliccare un link o pagare. Controlla gli ordini solo dal sito ufficiale di Sainsbury's.&lt;/p&gt;&lt;p&gt;Fonte: &lt;a href="https://www.itv.com/news/2026-12-15/sainsburys-reveals-food-to-order-customer-data-may-have-been-accessed-in-hack"&gt;ITV News&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>

@@ -8,6 +8,30 @@
   <lastBuildDate>Sat, 02 Jan 2027 09:00:00 +1100</lastBuildDate>
   <atom:link href="https://exposedyet.com/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Australia: CommSec customers warned after identity documents were taken from a verification provider</title>
+    <link>https://www.australianconveyancer.com.au/article/australian-share-traders-alerted-over-data-breach</link>
+    <guid isPermaLink="false">ey-2027-01-01-CommSec</guid>
+    <pubDate>Fri, 01 Jan 2027 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Commonwealth Bank has warned CommSec share trading customers about scams after identity documents held by an outside identity verification provider were taken. Reports say driver licence and passport details are involved. The bank has not said how many customers are affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; CommSec customers whose identity was checked through the outside verification provider.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you use CommSec, watch for calls, texts or emails pretending to be CommBank or CommSec that quote your details. Never share a login code, and call back on the number in the CommSec app. If your licence or passport is affected, ask the issuing agency about replacing it and contact IDCARE on 1800 595 160.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Some figures here come only from the attackers or from unnamed sources, and are not confirmed.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.australianconveyancer.com.au/article/australian-share-traders-alerted-over-data-breach"&gt;Australian Conveyancer&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Australia: mycar Tyre &amp; Auto says customer names, contact details and partial card details were accessed</title>
+    <link>https://smbtech.au/news/mycar-tyre-and-auto-hit-by-cyber-attack-with-customer-names-and-partial-payment-details-accessed/</link>
+    <guid isPermaLink="false">ey-2027-01-01-mycar Tyre &amp; Auto</guid>
+    <pubDate>Fri, 01 Jan 2027 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Car servicing chain mycar Tyre &amp;amp; Auto says names, contact details and partial card information were accessed through its website and booking platform. It says no full card numbers or card security codes were accessed, and the breach is contained. It has not said how many customers are affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; mycar customers who booked or paid through its website or online booking platform.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you booked with mycar online, watch your card statements and expect fake messages about a service booking or payment. Do not click links in them: call your local store or use the official mycar website.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://smbtech.au/news/mycar-tyre-and-auto-hit-by-cyber-attack-with-customer-names-and-partial-payment-details-accessed/"&gt;SMB Tech&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Worldwide: AI recorder maker Plaud says some users' recordings, transcripts and summaries were accessed</title>
+    <link>https://www.digitaltrends.com/computing/plaud-data-breach-private-recordings/</link>
+    <guid isPermaLink="false">ey-2026-12-31-Plaud</guid>
+    <pubDate>Thu, 31 Dec 2026 09:00:00 +1100</pubDate>
+    <category>Data breach</category>
+    <description>&lt;p&gt;Plaud, which makes AI voice recorders, says an unauthorised party got access to certain recordings, transcripts and AI summaries belonging to some customers. It noticed unusual activity in part of its cloud storage on 15 December and posted a notice on 31 December. It has not said how many customers are affected.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Some Plaud users whose recordings were stored in its cloud.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you use Plaud, think about what was said in your recordings, such as meeting details, health or money matters, and watch for scams that use that information. Change your Plaud password and turn on two step sign in if it is offered.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.digitaltrends.com/computing/plaud-data-breach-private-recordings/"&gt;Digital Trends&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>Australia: Chemist Warehouse says data of about 4,300 customers was stolen and takes its website offline</title>
     <link>https://itwire.com/business-it-news/security/pyjamas-pills-and-private-meetings-the-peter-alexander-chemist-warehouse-and-plaud-hacks-carry-australias-breach-wave-into-2027</link>
     <guid isPermaLink="false">ey-2027-01-01-Chemist Warehouse</guid>
@@ -462,30 +486,6 @@
     <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
     <category>Data breach</category>
     <description>&lt;p&gt;TAFE NSW confirmed unauthorised access to the email addresses and TAFE user IDs of about 1,600 students and staff. Their passwords were changed automatically. TAFE NSW says there is no evidence that any data was taken from its systems.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; About 1,600 TAFE NSW students and staff.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; If you are a TAFE NSW student or staff member, set a new strong password if asked and turn on two step sign in. Be wary of emails that ask you to log in through a link.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.cyberdaily.au/security/14598-tafe-nsw-says-student-and-staff-data-breached-in-cyber-security-incident"&gt;Cyber Daily&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Australia: NSW Police takes portals offline after a supplier breach</title>
-    <link>https://www.cyberdaily.au/security/14597-nsw-police-confirms-third-party-data-breach-impacting-insurance-matters</link>
-    <guid isPermaLink="false">ey-2026-12-15-NSW Police</guid>
-    <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Data breach</category>
-    <description>&lt;p&gt;NSW Police says a third party provider linked to its website was breached. Early findings show the details accessed relate to insurance matters. The Community Portal and the GunSafe Portal were taken offline as a precaution.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; People who used the NSW Police online portals, including for insurance related reports. The number is not known.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Be wary of calls, emails or texts that claim to be from NSW Police about an insurance claim or a report and ask for money or personal details. Call the Police Assistance Line on its official number to check.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.cyberdaily.au/security/14597-nsw-police-confirms-third-party-data-breach-impacting-insurance-matters"&gt;Cyber Daily&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>UK: The Range, Wilko and Homebase customer data accessed</title>
-    <link>https://www.itv.com/news/2026-12-15/the-range-wilko-and-homebase-customer-data-accessed-in-cyberattack</link>
-    <guid isPermaLink="false">ey-2026-12-15-The Range, Wilko and Homebase</guid>
-    <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Data breach</category>
-    <description>&lt;p&gt;CDS Superstores, which owns The Range, Wilko and Homebase, says an outside party briefly got into its systems and reached online account and order information. Names, emails and phone numbers were affected, plus delivery addresses for Wilko and Homebase. For some The Range customers, card expiry dates and partial card numbers may also be involved. Full card and bank details were not. The ICO has been told and orders are going ahead.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Online customers of The Range, Wilko and Homebase in the UK.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Watch your card statements if you shop at The Range online. Be wary of calls or messages that quote part of your card number or an order and ask you to confirm payment details.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.itv.com/news/2026-12-15/the-range-wilko-and-homebase-customer-data-accessed-in-cyberattack"&gt;ITV News&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>UK: Sainsbury's Christmas pre order site hacked</title>
-    <link>https://www.itv.com/news/2026-12-15/sainsburys-reveals-food-to-order-customer-data-may-have-been-accessed-in-hack</link>
-    <guid isPermaLink="false">ey-2026-12-15-Sainsbury's</guid>
-    <pubDate>Tue, 15 Dec 2026 09:00:00 +1100</pubDate>
-    <category>Data breach</category>
-    <description>&lt;p&gt;Sainsbury's says some customer data may have been accessed in a cyber attack on its food to order website, used for Christmas and festive pre orders. Names, emails, home addresses and phone numbers may be involved. Passwords, Nectar details and card numbers were not. The main groceries website, the app and Argos were not affected, and orders will go ahead.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Who is affected:&lt;/b&gt; Sainsbury's food to order customers in the UK.&lt;/p&gt;&lt;p&gt;&lt;b&gt;What to do:&lt;/b&gt; Be wary of emails or texts about your Christmas order, refunds or Nectar points that ask you to click a link or pay. Check orders only through the official Sainsbury's website.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.itv.com/news/2026-12-15/sainsburys-reveals-food-to-order-customer-data-may-have-been-accessed-in-hack"&gt;ITV News&lt;/a&gt;&lt;/p&gt;</description>
   </item>
 </channel>
 </rss>
